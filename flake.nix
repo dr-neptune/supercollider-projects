@@ -1,7 +1,7 @@
 {
-  description = "Render Copper Current with SuperCollider and the Bjorklund Quark";
+  description = "SuperCollider studio with SC3 plugins and the Copper Current renderer";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/550e11f27ba790351d390d9eca3b80ad0f0254e7";
+  inputs.nixpkgs.url = "https://codeload.github.com/NixOS/nixpkgs/tar.gz/085af13c1607f4f73ab1e7a51071faf6577a7e87";
   inputs.bjorklund = {
     url = "github:redFrik/Bjorklund";
     flake = false;
@@ -9,14 +9,39 @@
 
   outputs = { nixpkgs, bjorklund, ... }:
     let
+      systems = [ "x86_64-linux" "aarch64-linux" ];
       packagesFor = system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
+          sc3Plugins = pkgs.supercolliderPlugins.sc3-plugins;
+          studio = pkgs.symlinkJoin {
+            name = "supercollider-studio-${pkgs.supercollider_scel.version}";
+            paths = [ pkgs.supercollider_scel ];
+            nativeBuildInputs = [ pkgs.makeWrapper ];
+            postBuild = ''
+              for exe in "$out"/bin/*; do
+                wrapProgram "$exe" \
+                  --prefix PATH : "$out/bin" \
+                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins"
+              done
+              # Include only SC3 classes; the interpreter already loads its SCEL bridge.
+              wrapProgram "$out/bin/sclang" \
+                --add-flags "--include-path ${sc3Plugins}/share/SuperCollider/Extensions"
+            '';
+          };
           languageConfig = pkgs.writeText "copper-sclang.yaml" ''
             includePaths:
               - ${bjorklund}
           '';
         in {
+          inherit studio;
+          sclang = pkgs.writeShellScriptBin "sclang" ''
+            export PATH="${studio}/bin:$PATH"
+            if [ -z "''${PIPEWIRE_PROPS:-}" ]; then
+              export PIPEWIRE_PROPS='{ jack.default-as-system = true }'
+            fi
+            exec ${pkgs.pipewire.jack}/bin/pw-jack ${studio}/bin/sclang "$@"
+          '';
           default = pkgs.runCommand "copper-current" {
             nativeBuildInputs = [ pkgs.supercollider pkgs.ffmpeg ];
           } ''
@@ -35,6 +60,14 @@
           '';
         };
     in {
-      packages = nixpkgs.lib.genAttrs [ "x86_64-linux" "aarch64-linux" ] packagesFor;
+      packages = nixpkgs.lib.genAttrs systems packagesFor;
+      devShells = nixpkgs.lib.genAttrs systems (system:
+        let pkgs = nixpkgs.legacyPackages.${system};
+        in {
+          default = pkgs.mkShell {
+            packages = [ (packagesFor system).studio pkgs.pipewire.jack ];
+            PIPEWIRE_PROPS = "{ jack.default-as-system = true }";
+          };
+        });
     };
 }

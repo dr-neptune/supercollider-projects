@@ -1,6 +1,6 @@
 # SuperCollider projects
 
-Three short pieces for headphones or stereo speakers. Each score contains the instruments and the arrangement, so you can change a few notes, play it again, and hear the difference.
+Short pieces for headphones or stereo speakers. Each score contains the instruments and the arrangement, so you can change a few notes, play it again, and hear the difference.
 
 ## The pieces
 
@@ -9,6 +9,29 @@ Three short pieces for headphones or stereo speakers. Each score contains the in
 | [Afterglow](pieces/afterglow.scd) · 42 seconds | Bell-like keys and a hi-hat open a C-minor groove. When the bass enters, listen for the octave jump just after beat two. Change `bpm` near the top to hear how the same phrase feels at a different pace. |
 | [Neon Stairwell](pieces/neon-stairwell.scd) · 30 seconds | The same plucked riff plays five times, first dry, then through stereo delay, reverb, distortion, and finally all three. Each pass leaves a quiet bar for the tail. Swap the two values in `echoBeats` to reverse which ear hears the echo first. |
 | [Copper Current](pieces/copper-current.scd) · 56 seconds | A metallic mallet plays three hits across eight eighth notes while the bass plays five across sixteen sixteenth notes. Both land together on the next downbeat. Change `bassHits` from `5` to `7` to give the bass a busier rhythm. |
+| [Contact Bounce](pieces/contact-bounce.scd) · 25 seconds | A prepared-piano riff opens into double-tracked baritone strings, plucked bass, and punchy drums. Dark stereo delay carries the notes between hits. |
+
+## Play Contact Bounce
+
+From the repository root, open the score with the flake's SC3-enabled SuperCollider.
+
+```sh
+nix develop -c pw-jack scide pieces/contact-bounce.scd
+```
+
+The environment supplies the SC3 plugins, including the stiff-string physical model and MDA piano used by this score. Select all and press **Ctrl+Enter** to play. Press **Ctrl+.** to stop.
+
+### Play from Emacs
+
+Set SCEL's interpreter to this checkout's launcher. Evaluate the following with **M-:**, using your checkout's absolute path.
+
+```elisp
+(setq sclang-program "/home/neptune/Documents/supercollider/bin/sclang")
+```
+
+If a server is already running, evaluate `s.quit;` in the current SuperCollider session. Run **M-x sclang-start** to restart the interpreter, then evaluate the score. The launcher loads the pinned SC3 plugins, the SCEL language bridge, and PipeWire support. It works from an existing Emacs session and from any working directory.
+
+To save the interpreter setting, use **M-x customize-variable**, choose `sclang-program`, enter the same launcher path, and save it.
 
 ## Play on NixOS
 
