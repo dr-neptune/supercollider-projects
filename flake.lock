@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "bjorklund": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1711964601,
+        "narHash": "sha256-xj96YlpRXlUHf3KkD2fKDAHnq9dZQE9Wl1Lgz/QrpgA=",
+        "owner": "redFrik",
+        "repo": "Bjorklund",
+        "rev": "0746ffbd949fd2b3adbc547c219b567430f20b70",
+        "type": "github"
+      },
+      "original": {
+        "owner": "redFrik",
+        "repo": "Bjorklund",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1738824222,
+        "narHash": "sha256-U3SNq+waitGIotmgg/Et3J7o4NvUtP2gb2VhME5QXiw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "550e11f27ba790351d390d9eca3b80ad0f0254e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "550e11f27ba790351d390d9eca3b80ad0f0254e7",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bjorklund": "bjorklund",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
