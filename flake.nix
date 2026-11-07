@@ -1,5 +1,5 @@
 {
-  description = "SuperCollider studio with SC3 plugins and the Copper Current renderer";
+  description = "SuperCollider studio with SC3, VST3 instruments, and the Copper Current renderer";
 
   inputs.nixpkgs.url = "https://codeload.github.com/NixOS/nixpkgs/tar.gz/085af13c1607f4f73ab1e7a51071faf6577a7e87";
   inputs.bjorklund = {
@@ -14,6 +14,11 @@
         let
           pkgs = nixpkgs.legacyPackages.${system};
           sc3Plugins = pkgs.supercolliderPlugins.sc3-plugins;
+          vstPlugin = pkgs.callPackage ./nix/vstplugin.nix { };
+          instruments = pkgs.callPackage ./nix/instruments.nix { };
+          sfizz = pkgs.sfizz-ui.overrideAttrs (old: {
+            patches = (old.patches or [ ]) ++ [ ./nix/sfizz-thread-priority.patch ];
+          });
           studio = pkgs.symlinkJoin {
             name = "supercollider-studio-${pkgs.supercollider_scel.version}";
             paths = [ pkgs.supercollider_scel ];
@@ -22,11 +27,15 @@
               for exe in "$out"/bin/*; do
                 wrapProgram "$exe" \
                   --prefix PATH : "$out/bin" \
-                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins"
+                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins" \
+                  --set SWH_INSTRUMENTS "${instruments}/presets" \
+                  --set SWH_SURGE_VST "${pkgs.surge-xt}/lib/vst3" \
+                  --set SWH_SFIZZ_VST "${sfizz}/lib/vst3"
               done
-              # Include only SC3 classes; the interpreter already loads its SCEL bridge.
+              # The interpreter already loads SCEL. Add the instrument extensions.
               wrapProgram "$out/bin/sclang" \
-                --add-flags "--include-path ${sc3Plugins}/share/SuperCollider/Extensions"
+                --add-flags "--include-path ${sc3Plugins}/share/SuperCollider/Extensions" \
+                --add-flags "--include-path ${vstPlugin}/share/SuperCollider/Extensions"
             '';
           };
           languageConfig = pkgs.writeText "copper-sclang.yaml" ''
@@ -34,7 +43,7 @@
               - ${bjorklund}
           '';
         in {
-          inherit studio;
+          inherit studio instruments vstPlugin;
           sclang = pkgs.writeShellScriptBin "sclang" ''
             export PATH="${studio}/bin:$PATH"
             if [ -z "''${PIPEWIRE_PROPS:-}" ]; then

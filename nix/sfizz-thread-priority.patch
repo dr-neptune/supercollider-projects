@@ -1,0 +1,23 @@
+--- a/library/src/sfizz/FilePool.cpp
++++ b/library/src/sfizz/FilePool.cpp
+@@ -38,2 +38,3 @@
+ #include <algorithm>
++#include <atomic>
+ #include <memory>
+@@ -589,2 +590,9 @@
+ #else
++    // Loading jobs share worker threads. Configure each worker only once.
++    static thread_local bool priorityAttempted = false;
++    if (priorityAttempted)
++        return;
++
++    priorityAttempted = true;
++
+     pthread_t thread = pthread_self();
+@@ -604,3 +612,5 @@
+     if (pthread_setschedparam(thread, policy, &param) != 0) {
+-        DBG("[sfizz] Cannot set current thread scheduling parameters");
++        static std::atomic_flag warned = ATOMIC_FLAG_INIT;
++        if (!warned.test_and_set(std::memory_order_relaxed))
++            DBG("[sfizz] Realtime scheduling unavailable. Sample loading continues at the current thread priority.");
+         return;
