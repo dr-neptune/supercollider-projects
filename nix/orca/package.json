@@ -1,0 +1,10 @@
+{
+  "name": "orca-livecoding",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "dependencies": {
+    "@electron/remote": "2.1.4",
+    "node-osc": "4.1.9"
+  }
+}

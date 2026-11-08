@@ -20,10 +20,40 @@ For Emacs, load the project helper once:
 
 Open a track's `score.scd`, press **C-c r** to restart and play, and **C-c C-s** to stop. Adjust the helper path for another checkout.
 
+## Orca
+
+Launch [Hundred Rabbits' Orca](https://github.com/hundredrabbits/Orca) from this folder:
+
+```sh
+./bin/orca
+```
+
+Or use `nix run path:.#orca`. Inside `nix develop`, run `orca`.
+The Nix package pins the desktop app and its dependencies, using the project's
+Electron with a compatibility patch for Orca's menus. The first launch downloads
+the runtime; no separate Node.js or npm setup is needed.
+
+Press **Ctrl+G** for the operator guide, **Ctrl+O** to open an `.orca` file,
+and **Space** to play or pause. Orca sends MIDI, OSC, or UDP to an instrument;
+it does not generate sound itself. To target SuperCollider's language port,
+press **Ctrl+K**, enter `osc:57120`, and press **Enter**. A SuperCollider
+receiver must handle the OSC paths and trigger the desired instruments.
+
+To play Orca and SuperCollider together, with a complete generative IDM draft:
+
+```sh
+./bin/orca-track
+```
+
+This loads [Lattice Bloom](tracks/lattice-bloom/README.md), including Orca's
+evolving pattern and a six-operator FM synth. **Space** pauses/resumes the
+dedicated Orca window; closing it stops this session.
+
 ## Tracks
 
 | Track | Description |
 | --- | --- |
+| [Lattice Bloom](tracks/lattice-bloom/README.md) | Generative IDM: an evolving Orca hook, interlocking rhythms and six-operator FM. |
 | [Same Way Home](tracks/same-way-home/README.md) | 120-bar EP opener: AM lead, synth bass, synthetic drums, and DiffSinger vocals. |
 | [Open Windows](tracks/open-windows/score.scd) | Second-track draft in D major, using the shared AM, bass, and drum voices. |
 | [Afterglow](tracks/afterglow/score.scd) | Bell-like keys over a C-minor groove. |
@@ -38,7 +68,7 @@ Open a track's `score.scd`, press **C-c r** to restart and play, and **C-c C-s**
 tracks/<track>/    score.scd, parts, sketches, samples, sessions, renders, notes
 instruments/      Reusable SuperCollider voices and drum kits
 studies/          Standalone sound experiments and their renders
-tools/            Browser-based Bessel drum laboratory
+tools/            Bessel drum laboratory and Orca session/score helpers
 bin/              Project launcher and rendering tools
 emacs/            Restart-and-play helper
 nix/              Pinned engines, libraries, presets, and plugins

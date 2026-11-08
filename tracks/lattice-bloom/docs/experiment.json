@@ -1,0 +1,316 @@
+{
+  "title": "Lattice Bloom",
+  "issue": "KOL-16",
+  "status": "Native Orca / six-operator FM draft technically checked; awaiting listening feedback",
+  "user_direction": [
+    "Synchronize Orca with SuperCollider and make a track.",
+    "Generative IDM.",
+    "A stronger repeating hook and more ornate and unique structures.",
+    "Explore the hundredrabbits Orca examples and use more native mechanisms.",
+    "More interesting SuperCollider synthesis, including FM operator configurations."
+  ],
+  "assistant_choices": {
+    "bpm": 116,
+    "bars": 64,
+    "musical_seconds": 132.41379310344828,
+    "harmony": "D Dorian / minor colours with secondary dominant and Ebmaj7(#11) contrast",
+    "phrase_groups": [
+      "5+3",
+      "3+5",
+      "5+3+3+5"
+    ],
+    "initial_hook_midi": [
+      74,
+      69,
+      72,
+      77,
+      76,
+      74,
+      69,
+      72
+    ],
+    "hook_steps_per_32_frames": [
+      0,
+      3,
+      6,
+      8,
+      11,
+      14,
+      16,
+      22
+    ],
+    "musical_acceptance": false
+  },
+  "orca": {
+    "upstream_commit": "223e45c84db14cb77fb1d31e29a3ad94652080d8",
+    "examples_commit": "da9f09eeab23eb9d61d735042ee3ab81c2598182",
+    "grid": [
+      90,
+      55
+    ],
+    "operators": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "K",
+      "P",
+      "Q",
+      "T",
+      "U",
+      "V",
+      "X"
+    ],
+    "memory": "I state and P ring; V is per-frame sharing, not persistent memory",
+    "first_and_last_degree_anchors": [
+      0,
+      6
+    ],
+    "nondeterministic_random_operator": false,
+    "trace_frames": 1024,
+    "trace_packets": 2886,
+    "trace_path": "tracks/lattice-bloom/docs/orca-trace.tsv",
+    "trace_sha256": "836efa9d4e19bd8b2cae9851f1d95334481b4d23aa940588c25d45bba9ec98ac",
+    "core_sha256": {
+      "core/operator.js": "f9ce46da399453cd3b27d3261d3a9d6df4ba35e729b0190f6baf3401e27bb42f",
+      "core/library.js": "a0a20db009fcb090bfee81400cc791141ca2bccaaa62a2d06ac64140cabe8304",
+      "core/orca.js": "e1891f257680c3056bec3053fb50d8e26d5f1d5c7a3b1d09379314c1e8ef737f"
+    }
+  },
+  "synthesis": {
+    "engine": "Native SC six-operator audio-rate frequency modulation",
+    "configurations": [
+      "two parallel three-operator stacks",
+      "six-operator cascade with quiet feedback",
+      "braided stacks with bounded feedback"
+    ],
+    "feedback_delay": "one server control block",
+    "attack_seconds": 0.008,
+    "release_seconds": 0.72,
+    "native_macro_controls": [
+      "algorithm",
+      "modulation index",
+      "velocity"
+    ],
+    "shared_instruments_unmodified": [
+      "electronic-voice-am.scd",
+      "round-bass.scd",
+      "synthetic-drums.scd"
+    ],
+    "new_samples": false,
+    "new_plugins": false
+  },
+  "audio": {
+    "lattice-bloom-native-am-bars09-16.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-am-bars09-16.wav",
+      "sha256": "286d9c1b0b6b67456524fbff792fb698e03867c2316218c444ac4c373081464a",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.3855324983596802,
+      "peak_dbfs": -8.278780146636551,
+      "rms": 0.05252404849238372,
+      "final_half_second_peak": 9.157589353492313e-09
+    },
+    "lattice-bloom-native-fm-bars09-16.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-fm-bars09-16.wav",
+      "sha256": "7214edba1388a1f025efceca3515d3bafd8263891d41f3e02d229dc819b40b91",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.37801557779312134,
+      "peak_dbfs": -8.449806055626238,
+      "rms": 0.04898021244964077,
+      "final_half_second_peak": 1.0832877705979627e-08
+    },
+    "lattice-bloom-native-fm-bars09-16-matched.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-fm-bars09-16-matched.wav",
+      "sha256": "3d89e8e3a5de7ace83a23b017189ed6e2542f755cc86b03f3272fced35207047",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.40536466240882874,
+      "peak_dbfs": -7.843082270717257,
+      "rms": 0.05252388534060442,
+      "final_half_second_peak": 1.161662677162667e-08
+    },
+    "lattice-bloom-native-fm-full.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-fm-full.wav",
+      "sha256": "3b21af37a4cc87b03204f39c6b1a26f0a606dcee52e0f2c55906a157791f5019",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 6654464,
+      "seconds": 138.63466666666667,
+      "finite": true,
+      "peak": 0.42791053652763367,
+      "peak_dbfs": -7.372940393271944,
+      "rms": 0.048483967567951806,
+      "final_half_second_peak": 7.485946862395565e-10
+    },
+    "lattice-bloom-fm-algorithms-solo.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-fm-algorithms-solo.wav",
+      "sha256": "2fdcd095b1f15fde4c077662fab10e13185e2121bf211184c69f69224cf47c6d",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 735104,
+      "seconds": 15.314666666666668,
+      "finite": true,
+      "peak": 0.2005743831396103,
+      "peak_dbfs": -13.954490695656581,
+      "rms": 0.0464185276144054,
+      "final_half_second_peak": 0.0
+    },
+    "lattice-bloom-native-fm-live-final-raw.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-fm-live-final-raw.wav",
+      "sha256": "72a8a3a31a1821402c656084ab0f456204938107739c18300a324b655a144bd7",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 1254400,
+      "seconds": 26.133333333333333,
+      "finite": true,
+      "peak": 0.3201794922351837,
+      "peak_dbfs": -9.892129769029026,
+      "rms": 0.04528694313280418,
+      "final_half_second_peak": 0.0
+    },
+    "lattice-bloom-native-fm-live-bars09-16-trimmed.wav": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-native-fm-live-bars09-16-trimmed.wav",
+      "sha256": "6f19355a1bf3932a6143acbc4c4e298c7b92b0b815612c93d61376ae58063beb",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 1110015,
+      "seconds": 23.1253125,
+      "finite": true,
+      "peak": 0.3201794922351837,
+      "peak_dbfs": -9.892129769029026,
+      "rms": 0.04814227459447237,
+      "final_half_second_peak": 0.0
+    }
+  },
+  "comparison": {
+    "same_trace": true,
+    "same_passage": "bars 9\u201316",
+    "active_passage_gain": 1.072349124077532,
+    "gain_db": 0.6067240275798429,
+    "reference": "lattice-bloom-native-am-bars09-16.wav",
+    "matched": "lattice-bloom-native-fm-bars09-16-matched.wav",
+    "solo_algorithm_rms": [
+      0.04896671545058083,
+      0.05145358934675856,
+      0.04954170126570365
+    ]
+  },
+  "live": {
+    "actual_electron_window": true,
+    "private_server_and_audio_runtime": true,
+    "nonzero_start_bar": 9,
+    "silent_native_preroll_frames": 128,
+    "received_packets": 359,
+    "exact_match_to_compiled_trace": true,
+    "packet_audit_path": "tracks/lattice-bloom/docs/live-packets.tsv",
+    "packet_audit_sha256": "96db2a0a13aeb15cdbc79711eb4e7e6042179c7f99348842b9c26c12e717f237",
+    "record_start_language_seconds": 2.511002527,
+    "first_frame_language_seconds": 5.412756311,
+    "scheduled_playback_offset_seconds": 3.101753784,
+    "detected_first_audible_sample_seconds": 3.088020833333333,
+    "trimmed_setup_seconds": 3.008020833333333,
+    "retained_lead_in_seconds": 0.08,
+    "clock_mean_interval_seconds": 0.12895413834645672,
+    "clock_max_interval_seconds": 0.13824374800000072,
+    "server_latency_seconds": 0.2,
+    "late_server_bundles": 0,
+    "limitation": "Single-clock synchronization follows actual Electron timer frames; it is not an external sample-accurate clock."
+  },
+  "verification": {
+    "emacs_batch_lifecycle": "LB_LIFECYCLE_PASSED",
+    "lifecycle_log": "tracks/lattice-bloom/docs/lifecycle.log",
+    "lifecycle_log_sha256": "9ccb0fb45f8a2cf14e33c3af6948164e5fd43d5e23baf19f37722fac1bfc616b",
+    "cases": [
+      "absolute frame and reset",
+      "tempo and paused frame",
+      "malformed packets",
+      "reevaluation with notes queued",
+      "emergency during normal release",
+      "interruption while resources allocated and loading",
+      "natural completion",
+      "recording to owned non-default server",
+      "emergency stop"
+    ],
+    "remaining_synths": 0,
+    "remaining_audio_bus_allocations": 0,
+    "remaining_buffer_allocations": 0,
+    "python_suite": "21 tests passed on final source: python3 -m unittest discover -s tests -p test_*.py (pinned Nix numpy/scipy, Node, ORCA_APP_DIR)",
+    "nix_flake_check": "no-build check passed",
+    "aarch64": "Orca and session derivations evaluated; not built or played",
+    "audio_checks": [
+      "expected duration",
+      "48kHz stereo float WAV",
+      "finite non-silent samples",
+      "headroom",
+      "clean ending"
+    ],
+    "independent_review": "FM graph bounded, routing matches stated configurations; natural endpoint release timing finding fixed. Earlier loading, queued-note, emergency and recording lifecycle findings were covered by runtime checks.",
+    "git_diff_check": "Passed with the byte-preserved raw lifecycle log excluded; that generated log contains one trailing space."
+  },
+  "provenance": {
+    "base_git_revision": "fde137f10a469abb2dbd10b5137ecf85b7419094",
+    "committed": false,
+    "final_source_sha256": {
+      "flake.nix": "2f88befdcac8b23a397335f34a3a62ba9a6724a5662eeb88f60c4a5ae1a9925d",
+      "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+      "bin/orca": "21d7836f318e38cce2cb97ce1e302b1f6d1546a43af4f29a48e3ddd94a6dbb28",
+      "bin/orca-track": "33465c8aa40aec40b56681781f3eaff635419099b01c86176a1c4a559bc30b35",
+      "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e",
+      "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+      "tools/orca-session/session.py": "94023d2ceba347a4af771841c22a55f74684990ca23823473049092d36270a17",
+      "nix/orca/default.nix": "5376d0c9decd4013cf2800c95964ff47ddee3114d164cdb9ecd991eb598cbd71",
+      "nix/orca/electron-compat.patch": "b2dd64c789530ff9c4adfe44571f270ae726287ac29d4c223986ce6b80fc6e2a",
+      "nix/orca/package.json": "6322c59764f54cd307f861df7475b8ad78c8cda171ecbae547c12a197cc0580d",
+      "nix/orca/package-lock.json": "f706f06c7beebaf3385938eb792e155d12b0762cbddfb3fcfb3ca38b0d0836d1",
+      "nix/orca/project-startup.js": "77b250754e60a4fa3862453ea995f9b00e7c17cd2d29c8f08b842c17d09c957b",
+      "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899",
+      "tracks/lattice-bloom/score.scd": "6faff78d60015b0e84d9509a9f3255de7a66ed1884411018767c5af82c98b5a1",
+      "tracks/lattice-bloom/lattice-bloom.orca": "0e7541b20d4c9a05b175fb89b0fb6af28eaa6096f5fa0d14481f80072e6c9f84",
+      "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+      "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+      "tracks/lattice-bloom/sketches/am-native-reference-engine.scd": "2b85efade30bc6760d2d9383e845d4374b93823745dd2e98a7975a00c22fba06",
+      "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+      "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+      "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "tests/test_orca_trace.py": "f0e4594a39b3866f813e832a90190cc88f4ebb950875904d57cb1f608e3eef64",
+      "tests/lattice-bloom-lifecycle.scd": "32767f992b14f306224ce303b7825adb988c92424110b006cf5bc33fd3f55512"
+    },
+    "frozen_source_directory": "/tmp/lattice-bloom-final-evidence/frozen",
+    "server": "/nix/store/wg6y8ab8ifvmvkw9p1nfd9mycr09z3fx-supercollider-studio-3.14.1/bin/scsynth",
+    "orca_package": "/nix/store/bfpnj1k9imaa8nxhf4nxvlpdakb1vhcf-orca-livecoding-unstable-2025-11-16",
+    "render_logs": "/tmp/lattice-bloom-final-evidence",
+    "live_logs": "/tmp/lattice-bloom-native-fm-live-final"
+  },
+  "history": [
+    {
+      "stage": "first clocked AM groove",
+      "feedback": "stronger repeating hook and more ornate structures"
+    },
+    {
+      "stage": "AM hook with 5+3 / 3+5 phrasing",
+      "feedback": "use more native Orca features and interesting FM operator configurations"
+    },
+    {
+      "stage": "native memory / six-operator FM",
+      "feedback": null
+    }
+  ],
+  "unsuccessful_technical_approaches": [
+    "A private capture initially wrote only a WAV header: recorder node followed the default server; fixed with explicit owned-server recording target.",
+    "An interrupted reload could free a group while timestamped notes were pending; reproduced /s_new target failures, then retained the owned group until in-flight bundles finished.",
+    "Cached server synth counts after CmdPeriod gave a false loading leak indication; direct node-tree diagnosis showed no live nodes, and lifecycle tests now query a fresh /status.reply."
+  ],
+  "next_listening_question": "Does the evolving FM hook keep its identity while the inner notes, operator routing and drum phases change?"
+}

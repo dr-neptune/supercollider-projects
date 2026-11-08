@@ -1,0 +1,37 @@
+diff --git a/main.js b/main.js
+--- a/main.js
++++ b/main.js
+@@ -4,6 +4,9 @@
+
+ const { app, BrowserWindow, Menu } = require('electron')
+ const path = require('path')
++const remote = require('@electron/remote/main')
++
++remote.initialize()
+
+ let isShown = true
+
+@@ -21,9 +24,10 @@ app.on('ready', () => {
+     frame: process.platform !== 'darwin',
+     skipTaskbar: process.platform === 'darwin',
+     autoHideMenuBar: process.platform === 'darwin',
+-    webPreferences: { zoomFactor: 1.0, nodeIntegration: true, backgroundThrottling: false }
++    webPreferences: { zoomFactor: 1.0, nodeIntegration: true, contextIsolation: false, backgroundThrottling: false }
+   })
+
++  remote.enable(app.win.webContents)
+   app.win.loadURL(`file://${__dirname}/sources/index.html`)
+   // app.inspect()
+
+diff --git a/sources/scripts/lib/acels.js b/sources/scripts/lib/acels.js
+--- a/sources/scripts/lib/acels.js
++++ b/sources/scripts/lib/acels.js
+@@ -94,7 +94,7 @@ function Acels (client) {
+   // Electron specifics
+
+   this.inject = (name = 'Untitled') => {
+-    const app = require('electron').remote.app
++    const app = require('@electron/remote').app
+     const injection = []
+
+     injection.push({

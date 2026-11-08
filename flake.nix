@@ -24,6 +24,14 @@
           instruments = pkgs.callPackage ./nix/instruments.nix { };
           drums = pkgs.callPackage ./nix/drums.nix { };
           openutau = pkgs.callPackage ./nix/openutau.nix { };
+          orca = pkgs.callPackage ./nix/orca { };
+          orcaSession = pkgs.writeShellScriptBin "orca-session" ''
+            export LB_ORCA_BIN="${orca}/bin/orca"
+            export LB_SCLANG_BIN="${studio}/bin/sclang"
+            export LB_PW_JACK_BIN="${pkgs.pipewire.jack}/bin/pw-jack"
+            export LB_PIPEWIRE_BIN="${pkgs.pipewire}/bin/pipewire"
+            exec ${pkgs.python3}/bin/python3 ${./tools/orca-session/session.py} "$@"
+          '';
           sfizz = pkgs.sfizz-ui.overrideAttrs (old: {
             patches = (old.patches or [ ]) ++ [ ./nix/sfizz-thread-priority.patch ];
           });
@@ -56,7 +64,8 @@
               - ${bjorklund}
           '';
         in {
-          inherit studio instruments drums vstPlugin openutau;
+          inherit studio instruments drums vstPlugin openutau orca;
+          orca-session = orcaSession;
           inherit (pkgs) rubberband reaper chow-phaser sooperlooper;
           sclang = pkgs.writeShellScriptBin "sclang" ''
             export PATH="${studio}/bin:$PATH"
@@ -98,6 +107,8 @@
               pkgs.chow-phaser
               pkgs.sooperlooper
               (packagesFor system).openutau
+              (packagesFor system).orca
+              pkgs.nodejs
             ] ++ pkgs.lib.optionals (system == "x86_64-linux") [ pkgs.chow-tape-model ];
             PIPEWIRE_PROPS = "{ jack.default-as-system = true }";
           };

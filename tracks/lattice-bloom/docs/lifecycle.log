@@ -1,0 +1,80 @@
+Warning (files): Missing ‘lexical-binding’ cookie in "/tmp/lattice-bloom-lifecycle-5k3v9a_a/lifecycle.el".
+You can add one with ‘M-x elisp-enable-lexical-binding RET’.
+See ‘(elisp)Selecting Lisp Dialect’ and ‘(elisp)Converting to Lexical Binding’
+for more information.
+waiting for another Nix process to finish fetching input 'path:/home/neptune/Documents/supercollider'...
+waiting for another Nix process to finish fetching input 'path:/home/neptune/Documents/supercollider'...
+waiting for another Nix process to finish fetching input 'path:/home/neptune/Documents/supercollider'...
+compiling class library...
+	Found 887 primitives.
+	Compiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/SCClassLibrary'
+	Compiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/Extensions'
+	Compiling directory '/home/neptune/.local/share/SuperCollider/Extensions'
+	Compiling directory '/home/neptune/.local/share/SuperCollider/downloaded-quarks/Bjorklund'
+	Compiling directory '/nix/store/2y2vv2fvs2pg4fs7hyrclsr3y8sibfxx-sc-equation-drums-1/share/SuperCollider/Extensions'
+	Compiling directory '/nix/store/hn1pznqfckgaa52nrww3hv1cvrvppafl-sc3-plugins-3.14.1/share/SuperCollider/Extensions'
+	Compiling directory '/nix/store/z8nhrjfh06wxb688fy18zxkcql977954-supercollider-vstplugin-0.6.2/share/SuperCollider/Extensions'
+	numentries = 1308511 / 20721780 = 0.063
+	6059 method selectors, 3420 classes
+	method table size 21462576 bytes, big table size 165774240
+	Number of Symbols 15633
+	Byte Code Size 479503
+	compiled 568 files in 0.17 seconds
+
+Info: 4 methods are currently overwritten by extensions. To see which, execute:
+MethodOverride.printAll
+
+compile done
+localhost : setting clientID to 0.
+internal : setting clientID to 0.
+Couldn't set realtime scheduling priority 1: Operation not permitted
+Class tree inited in 0.07 seconds
+
+
+*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).
+Couldn't set realtime scheduling priority 1: Operation not permitted
+lbLifecycle : setting clientID to 0.
+Booting server 'lbLifecycle' on address 127.0.0.1:46823.
+Found 0 LADSPA plugins
+VSTPlugin 0.6.2
+JackDriver: client name is 'SuperCollider'
+SC_AudioDriver: sample rate = 48000.000000, driver's block size = 1024
+SuperCollider 3 server ready.
+Requested notification messages from server 'lbLifecycle'
+lbLifecycle: server process's maxLogins (1) matches with my options.
+lbLifecycle: keeping clientID (0) as confirmed by server process.
+Shared memory server interface initialized
+[LB_READY, 45708, 46823, 51454, 1, 1]
+[LB_FIRST_FRAME, 2.525109866]
+[LB_BAR, 1, 0.46153846153846]
+FRAME_RESET_TEMPO_PAUSE_AND_VALIDATION_PASSED
+[LB_READY, 45708, 46823, 51454, 1, 1]
+[LB_STOPPED, 4, 0]
+REEVALUATION_PASSED
+[LB_STOPPED, 0, 0]
+[EMERGENCY_DURING_RELEASE, 0, 0, 0, nil]
+[INTERRUPT_LOADING, false]
+[LB_STOPPED, 0, 0]
+[LOADING_INTERRUPTION, 0, 0, 0, nil]
+Preparing recording on 'lbLifecycle'
+Recording channels [0, 1] ... 
+path: '/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/lattice-bloom-lifecycle-recording.wav'
+[LB_RECORD_START, 5.993150585]
+[LB_READY, 45708, 46823, 51454, 1, 1]
+[LB_FIRST_FRAME, 5.998575914]
+[LB_BAR, 1, 0.51724137931034]
+[LB_BAR, 2, 0.51724137931034]
+Recording Stopped: (lattice-bloom-lifecycle-recording.wav)
+[LB_STOPPED, 2, 16]
+[NATURAL_COMPLETION, 0, 0, 0, nil]
+OWNED_SERVER_RECORDING_PASSED
+[LB_READY, 45708, 46823, 51454, 1, 1]
+[LB_FIRST_FRAME, 13.468241196]
+[LB_BAR, 1, 0.51724137931034]
+[LB_STOPPED, 2, 0]
+[EMERGENCY_STOP, 0, 0, 0, nil]
+server 'lbLifecycle' disconnected shared memory interface
+'/quit' message sent to server 'lbLifecycle'.
+Server 'lbLifecycle' exited with exit code 0.
+LB_LIFECYCLE_PASSED
+cleaning up OSC
