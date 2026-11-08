@@ -56,10 +56,10 @@
 
 ## Controller completion
 
-- [ ] Review each task's exact diff and evidence; route fixes to its implementer.
-- [ ] Full-branch review against spec and final source hashes. No redundant full render unless source changed.
-- [ ] Update KOL-13 description and handoff document with actual 120-bar status, previews, verified metrics and commit links. Preserve historical references as historical.
-- [ ] Push the scoped feature branch if possible; do not merge to main. Deliver inline previews and full render, source link and concise verification.
+- [x] Review each task's exact diff and evidence; route fixes to its implementer.
+- [x] Full-branch review against spec and final source hashes. No redundant full render unless source changed.
+- [x] Update KOL-13 description and handoff document with actual 120-bar status, previews, verified metrics and commit links. Preserve historical references as historical.
+- [x] Push the scoped feature branch if possible; do not merge to main. Deliver inline previews and full render, source link and concise verification.
 
 
 ## Execution record
@@ -68,8 +68,17 @@
 - Task reviews approved the composition and the final render helper. The render review found two defects, fixed with regression tests: cleanup of descendant sessions and reuse of stale capture data. Real Emacs child-session behavior is covered.
 - 120 bars at 116 BPM: 248.276 seconds of music. Full listening file is 257.376 seconds including the 8.5-second release and 0.6-second capture allowance.
 - Main score SHA-256: `55a8bd61d5647f581a0534bbbd2c61e402d61c50240d44173c5fa5ecc065407d`.
-- 2,136 SC form checks and 10 Python render-helper tests pass. Actual playback matched 872 pitched calls and 217 bass/kick pairs. The three singer cues and final E over held D were checked. Stereo 48 kHz WAV peak 0.329106; decoded MP3 peak 0.329788; silent final half-second.
+- 2,136 SC form checks and 15 Python render-helper tests pass. Actual playback matched 872 pitched calls and 217 bass/kick pairs. The three singer cues and final E over held D were checked. Stereo 48 kHz WAV peak 0.329106; decoded MP3 peak 0.329788; silent final half-second.
 - Full playback, loading interruption, reevaluation during AM/vocals, emergency stop and resource cleanup passed. Emacs was exercised in batch through the project launcher; interactive keypresses were not simulated.
 - Current evidence and listening paths: `samples/same-way-home-120-bars.json`. All five exports and source hashes were checked again after runner fixes. The original capture stays tied to its historical runner at `c7f5bd1`; no provenance was restamped.
 - Known environment notices (realtime scheduling priority, normal-priority sfizz loading and VST parameter metadata) are retained with the evidence. No audio errors or xruns were found.
 - Full MP3 and all three previews are attached to KOL-13. Musical acceptance awaits listening feedback, particularly the new middle and final return.
+
+- Final whole-branch review approved after export publication was moved behind complete validation, protected by a destination lock and rollback. Fifteen Python tests now cover process cleanup, capture provenance and publication failures/concurrency. Vocal-plan status now links completed verification; its original capture-time hash is intentionally retained in historical metadata.
+- The composition and all five audio exports remain byte-identical to the verified take through the tool fixes. Final delivery uses a pushed feature branch; main was not merged.
+
+## Integration decisions
+
+- Used 120 bars instead of 112 so written music itself exceeds four minutes; the additional eight bars develop the final return (16.55 seconds).
+- Used a dedicated branch in the existing checkout to preserve the active runtime and parallel assets. Staging was scoped to this work; unrelated README, flake and instrument experiments remain outside these commits.
+- Treated the explicit request as authorization for both the structural handoff and the full-song expansion, proceeding through previews and verification without another approval gate. Musical adjustments remain reversible through Git and the preserved baseline.
