@@ -6,6 +6,7 @@ with numpy/scipy. From the repository root, run each stage in order:
   python bin/render-same-way-home capture --work /tmp/unique-swh-capture
   python bin/render-same-way-home lifecycle --work /tmp/unique-swh-capture
   python bin/render-same-way-home finish --work /tmp/unique-swh-capture
+Prepare requires an empty work directory; captures cannot overwrite an old take.
 Capture and lifecycle may run concurrently. Capture takes about 4.5 minutes.
 Each process uses a private PipeWire runtime and randomly allocated UDP ports.
 The musical sources stay unchanged; only the frozen copy receives logging.
@@ -13,7 +14,7 @@ Outputs are float WAV, MP3, three unnormalized excerpts, and checked metadata.
 The ffmpeg path below belongs to the existing pinned project environment.
 """
 from pathlib import Path
-import argparse, hashlib, json, os, re, shutil, socket, subprocess, tempfile, time
+import argparse, hashlib, json, os, re, shutil, signal, socket, subprocess, tempfile, time
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ['pieces/same-way-home' + x + '.scd' for x in ['', '-form', '-electronic-voice-am', '-round-bass', '-synthetic-drums', '-synthetic-rushes', '-singer-returns', '-diffsinger-vocal']]
@@ -111,21 +112,140 @@ s.waitForBoot {{
   (princ (buffer-string))
   (kill-emacs (if (numberp status) status 1)))\n''')
 
+def owned_popen(command, **kwargs):
+    """Own a process session so descendants share a cleanup boundary."""
+    return subprocess.Popen(command, start_new_session=True, **kwargs)
+
+
+def private_runtime_groups(runtime):
+    """Find owned descendants even when Emacs call-process calls setsid()."""
+    if runtime is None:
+        return set()
+    marker = os.fsencode('PIPEWIRE_RUNTIME_DIR=' + str(runtime))
+    groups = set()
+    for entry in Path('/proc').glob('[0-9]*'):
+        try:
+            if marker in (entry/'environ').read_bytes().split(b'\0'):
+                group = os.getpgid(int(entry.name))
+                if group == os.getpgrp():
+                    raise RuntimeError("refusing to clean the caller's process group")
+                groups.add(group)
+        except (FileNotFoundError, ProcessLookupError, PermissionError):
+            pass
+    return groups
+
+
+def live_process_groups():
+    # Linux already supplies /proc for the pinned runtime inspection. Exclude
+    # orphan zombies, which cannot run and must be reaped by their new parent.
+    groups = set()
+    for entry in Path('/proc').glob('[0-9]*/stat'):
+        try:
+            fields = entry.read_text().rsplit(')', 1)[1].split()
+            if fields[0] != 'Z':
+                groups.add(int(fields[2]))
+        except (FileNotFoundError, ProcessLookupError, PermissionError):
+            pass
+    return groups
+
+
+def stop_owned_process(process, grace=5, runtime=None):
+    """Stop owned groups, including descendants in new Emacs sessions."""
+    groups = {process.pid} | private_runtime_groups(runtime)
+    def signal_groups(targets, sig):
+        for group in targets:
+            try:
+                os.killpg(group, sig)
+            except ProcessLookupError:
+                pass
+
+    signal_groups(groups, signal.SIGTERM)
+    deadline = time.monotonic() + grace
+    while time.monotonic() < deadline:
+        process.poll()
+        discovered = private_runtime_groups(runtime) - groups
+        groups.update(discovered)
+        signal_groups(discovered, signal.SIGTERM)
+        if not groups.intersection(live_process_groups()):
+            process.wait()
+            return
+        time.sleep(.02)
+    signal_groups(groups, signal.SIGKILL)
+    process.wait()
+    deadline = time.monotonic() + grace
+    while time.monotonic() < deadline and groups.intersection(live_process_groups()):
+        time.sleep(.02)
+
+
+def prepare(w):
+    # Refuse before touching even one file: old audio/logs must never acquire a
+    # new source manifest when the requested edit changes only gain or samples.
+    if any(w.iterdir()):
+        raise ValueError("prepare requires an empty, uninitialized work directory")
+    freeze(w)
+    instrument(w)
+    write_capture(w)
+    write_lifecycle(w)
+
+
+def capture_inputs(w):
+    manifest = json.loads((w/'sources.json').read_text())
+    for name in SOURCES + SAMPLES:
+        if sha(w/'frozen'/name) != manifest[name]:
+            raise ValueError('capture binding does not match prepared inputs: ' + name)
+    paths = [w/'sources.json', w/'capture.scd', w/'instrumentation.diff']
+    paths += sorted(p for p in (w/'frozen').rglob('*') if p.is_file())
+    return {str(p.relative_to(w)): sha(p) for p in paths}
+
+
+def begin_capture(w):
+    if any((w/name).exists() for name in ['capture-binding.json', 'raw.wav', 'capture.log']):
+        raise ValueError("capture already initialized; prepare a new empty work directory")
+    binding = {'complete': False, 'input_sha256': capture_inputs(w),
+               'capture_harness_sha256': sha(Path(__file__))}
+    with (w/'capture-binding.json').open('x') as stream:
+        json.dump(binding, stream, indent=2)
+
+
+def complete_capture(w):
+    binding = json.loads((w/'capture-binding.json').read_text())
+    if binding['input_sha256'] != capture_inputs(w):
+        raise ValueError("capture inputs changed during recording")
+    binding['output_sha256'] = {name: sha(w/name) for name in ['raw.wav', 'capture.log']}
+    binding['complete'] = True
+    (w/'capture-binding.json').write_text(json.dumps(binding, indent=2)+'\n')
+
+
+def verify_capture_binding(w):
+    try:
+        binding = json.loads((w/'capture-binding.json').read_text())
+        if not binding['complete']:
+            raise ValueError("capture binding is incomplete")
+        if binding['input_sha256'] != capture_inputs(w):
+            raise ValueError("capture binding does not match prepared inputs")
+        if binding['output_sha256'] != {name: sha(w/name) for name in ['raw.wav', 'capture.log']}:
+            raise ValueError("capture binding does not match recorded output")
+    except (OSError, KeyError, json.JSONDecodeError) as error:
+        raise ValueError("missing or invalid capture binding") from error
+    return binding
+
+
 def run(w, mode):
+    if mode == 'capture': begin_capture(w)
     runtime=Path(tempfile.mkdtemp(prefix='swh-120-pw-')); procs=[]
     env=os.environ.copy(); env.update(PIPEWIRE_RUNTIME_DIR=str(runtime),PIPEWIRE_REMOTE='pipewire-0',QT_QPA_PLATFORM='offscreen')
     # Make the accepted voice explicit and exclude caller overrides.
     env.update(SWH_LEAD_VOICE='am', SWH_AM_LEVEL='1.6972')
     try:
         with (w/(mode+'-pipewire.log')).open('w') as pl, (w/(mode+'.log')).open('w') as sl:
-            p=subprocess.Popen(['/run/current-system/sw/bin/pipewire'],env=env,stdout=pl,stderr=pl); procs.append(p)
+            p=owned_popen(['/run/current-system/sw/bin/pipewire'],env=env,stdout=pl,stderr=pl); procs.append(p)
             for _ in range(100):
                 if (runtime/'pipewire-0').exists(): break
                 time.sleep(.05)
             assert (runtime/'pipewire-0').exists(), 'private PipeWire did not start'
             cmd=([str(ROOT/'bin/sclang'),'-u',str(port()),'-D',str(w/'capture.scd')] if mode=='capture' else ['/home/neptune/.nix-profile/bin/emacs','--quick','--batch','--load',str(w/'check.el')])
             (w/(mode+'-command.json')).write_text(json.dumps({'argv':cmd,'runtime':str(runtime),'environment':{k:env[k] for k in ['PIPEWIRE_RUNTIME_DIR','PIPEWIRE_REMOTE','QT_QPA_PLATFORM','SWH_LEAD_VOICE','SWH_AM_LEVEL']}},indent=2))
-            p=subprocess.Popen(cmd,env=env,stdout=sl,stderr=sl); procs.append(p)
+            p=owned_popen(cmd,env=env,stdout=sl,stderr=sl); procs.append(p)
             # Freeze immutable Nix dependency identities while the child is alive.
             if mode == 'capture':
                 for _ in range(100):
@@ -143,12 +263,10 @@ def run(w, mode):
                 assert (w/'nix-closure.json').exists(), 'cannot freeze pinned runtime closure'
             code=p.wait(timeout=430 if mode=='capture' else 260)
             assert code==0, (mode,code)
+            if mode == 'capture': complete_capture(w)
     finally:
         for p in reversed(procs):
-            if p.poll() is None:
-                p.terminate()
-                try: p.wait(timeout=5)
-                except subprocess.TimeoutExpired: p.kill(); p.wait()
+            stop_owned_process(p, runtime=runtime)
         shutil.rmtree(runtime)
 
 def expected_schedule(w):
@@ -164,12 +282,13 @@ def main():
     parser.add_argument('mode',choices=['prepare','capture','lifecycle','finish'])
     parser.add_argument('--work',type=Path,required=True,help='unique absolute scratch directory, reused by the four stages')
     args=parser.parse_args(); w=args.work.resolve(); w.mkdir(parents=True,exist_ok=True)
-    if args.mode=='prepare': freeze(w); instrument(w); write_capture(w); write_lifecycle(w)
+    if args.mode=='prepare': prepare(w)
     elif args.mode in ['capture','lifecycle']: run(w,args.mode)
     else: finish(w)
 
 # Verification/export is kept here so the source manifest also identifies it.
 def finish(w):
+    binding = verify_capture_binding(w)
     from scipy.io import wavfile
     import numpy as np
     hashes=json.loads((w/'sources.json').read_text())
@@ -249,7 +368,14 @@ def finish(w):
     trace.write_text('\n'.join('\t'.join(r) for r in rows)+'\n')
     runtime_manifest=ROOT/'samples/same-way-home-120-bars-runtime.json'
     runtime_manifest.write_text(json.dumps({path:{k:info[k] for k in ['narHash','narSize','references']} for path,info in json.loads((w/'nix-closure.json').read_text()).items()}, separators=(',',':'))+'\n')
-    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(ROOT)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(ROOT)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(ROOT)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(ROOT)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
+    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'capture_harness_sha256':binding['capture_harness_sha256'],'capture_binding_sha256':sha(w/'capture-binding.json'),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(ROOT)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(ROOT)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(ROOT)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(ROOT)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
     target=ROOT/'samples/same-way-home-120-bars.json'; target.write_text(json.dumps(metadata,indent=2)+'\n'); print(json.dumps({k:metadata[k] for k in ['capture','mp3','excerpts','lifecycle','warnings']},indent=2))
 
-if __name__=='__main__': main()
+def terminate_requested(signum, _frame):
+    # Let finally blocks clean up owned sessions on ordinary external stop.
+    raise SystemExit(128 + signum)
+
+
+if __name__=='__main__':
+    signal.signal(signal.SIGTERM, terminate_requested)
+    main()
