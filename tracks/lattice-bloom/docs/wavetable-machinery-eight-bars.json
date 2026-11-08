@@ -1,0 +1,219 @@
+{
+  "issue": "KOL-26",
+  "parent_issue": "KOL-18",
+  "previous_experiment": "KOL-24",
+  "status": "Rendered instrumentation audition; awaiting user listening feedback",
+  "base_git_revision": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "user_feedback": "Darker arrangement helps a bit; FM operator structure and bubbly bass still feel generic. Rework instruments and effects; try a wavetable engine.",
+  "question": "Does this give the fixed hook a distinctive, more abrasive identity?",
+  "source_passage": {
+    "start_bar": 9,
+    "bars": 8,
+    "bpm": 116,
+    "music_seconds": 16.551724137931036,
+    "lead_in_seconds": 0.1,
+    "release_seconds": 6.12
+  },
+  "engine": {
+    "kind": "Native SuperCollider VOsc wavetable engine; no VST or new dependency",
+    "lead_tables": 8,
+    "bass_tables": 4,
+    "table_frames": 2048,
+    "buffer_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "allocation": "b_alloc with b_gen sine1 flag 7 completion; consecutive equal-size mono tables",
+    "lead": "Single oscillator, per-note table scan, parallel wavefold edge, fixed 1750Hz notch, 6200Hz lowpass; no six-operator FM",
+    "bass": "Stable pitch, no glide or filter pluck; 9ms attack, flat gate and 48ms release, saturated wavetable grit plus sine sub",
+    "effects": "Phrase-tail sends into stereo 3/4- and 5/4-beat comb echoes; +37/-53Hz shifted allpass return; highpassed 480Hz and lowpassed 3700Hz",
+    "orca_macros": "Former algorithm selects table scene [0.35,2.15,4.7]; former modulation index selects fold drive [1.25,2.6]",
+    "assistant_choices": "Custom harmonic banks and engine, shorter lead hold at 0.78x, envelope shapes, stable bass texture, effect topology and phrase-tail send pattern chosen for this audition"
+  },
+  "preserved": {
+    "main_score_changed": false,
+    "new_samples": false,
+    "new_plugins": false,
+    "hook_pitches_timestamps_velocities_match_dark_export": true,
+    "bass_pitch_timestamps_match_dark_export": true,
+    "percussion_and_chord_osc_messages_identical": true,
+    "same_native_orca_trace_sha256": "140bb785efa40ad9dcfe76bd0ca5f197e4bc8eb65101a0e6dcf59be99cc64d3c"
+  },
+  "scheduled_event_counts": {
+    "lbChord": 4,
+    "lbSpace": 1,
+    "lbToneChannel": 1,
+    "lbWTBass": 1,
+    "lbWTFX": 1,
+    "lbWTLead": 32,
+    "swhCircuitGhost": 10,
+    "swhCircuitHat": 72,
+    "swhCircuitKick": 24,
+    "swhCircuitSnare": 16,
+    "bass_hits": 24
+  },
+  "audio": {
+    "mix_raw": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-mix.wav",
+      "sha256": "0c6dfe2b8d27f2b41e68c90eac30b4ba5b9845495ff4ff9bc10912b57f2eba52",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.3875528872013092,
+      "peak_dbfs": -8.233380466899469,
+      "active_rms": 0.06384637658641512,
+      "final_half_second_peak": 4.014168442090238e-10,
+      "finite": true
+    },
+    "mix_matched": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-matched.wav",
+      "sha256": "170ca8314b3df8a887b8238661d305663ab22ea35108f46736f10ce13b3ae894",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.3487415015697479,
+      "peak_dbfs": -9.149927336952354,
+      "active_rms": 0.0574524975518159,
+      "final_half_second_peak": 3.6121705626612766e-10,
+      "finite": true
+    },
+    "dry_raw": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-dry.wav",
+      "sha256": "cf319e6a5cab74505e3aac2ff76b27a90efa70fcebacfc0d915e069f962b24c0",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.38807767629623413,
+      "peak_dbfs": -8.221626776233158,
+      "active_rms": 0.06379535144444781,
+      "final_half_second_peak": 4.6239626017019475e-10,
+      "finite": true
+    },
+    "dry_matched": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-dry-matched.wav",
+      "sha256": "4fecfe3bd5e99514ca978026c35e78fb8d66dff6e482b9e7a6553645395c5d16",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.3494930565357208,
+      "peak_dbfs": -9.131228961351773,
+      "active_rms": 0.05745249749116018,
+      "final_half_second_peak": 4.1642250758755495e-10,
+      "finite": true
+    },
+    "solo_raw": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-solo.wav",
+      "sha256": "a0e6b73b511fae76fac6674737667c04a944f2b70e5666515774da01ee986941",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.3218710422515869,
+      "peak_dbfs": -9.846361873932823,
+      "active_rms": 0.05891483252333346,
+      "final_half_second_peak": 1.8083066988250351e-10,
+      "finite": true
+    },
+    "solo_matched": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-wavetable-machinery-bars09-16-solo-matched.wav",
+      "sha256": "41eace0cbe28fe1e72a87433be5f5af35c81faf33b46e8a958dcd61c446a9629",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.28963735699653625,
+      "peak_dbfs": -10.76290848408749,
+      "active_rms": 0.05301482170338627,
+      "final_half_second_peak": 1.6272143354978397e-10,
+      "finite": true
+    },
+    "dark_reference": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-dark-physical-bars09-16-matched.wav",
+      "sha256": "96314f121fa305f90fd42c4d071c47d701f0466e24b63e6c81732cdfbca07e48",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "peak": 0.510117769241333,
+      "peak_dbfs": -5.84659096325001,
+      "active_rms": 0.057452498797561695,
+      "final_half_second_peak": 5.076454812069642e-10,
+      "finite": true
+    }
+  },
+  "matching": {
+    "method": "Active-passage RMS over same eight bars against KOL-24 dark matched mix; solo uses same gain as wet mix",
+    "gain": {
+      "mix": 0.8998552755738706,
+      "dry": 0.9005750026722653,
+      "solo": 0.8998552755738706
+    },
+    "gain_db": {
+      "mix": -0.9165466572966976,
+      "dry": -0.9096022390043423,
+      "solo": -0.9165466572966976
+    }
+  },
+  "source_sha256": {
+    "tracks/lattice-bloom/sketches/wavetable-machinery-engine.scd": "3b73068268a9d34831049786dca3e90236243e9e8e2394eba5bceea653836217",
+    "tracks/lattice-bloom/sketches/wavetable-machinery-eight-bars.scd": "928c58ae0c8bef96484b914bef747696af41642b5c526715cf3a21a51b495394",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.scd": "35fc317072f9b9171fd550575bf32a2cd063468426bfdc6254798d96eef97e63",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.orca": "6b2975a4f987c6219d581b1e2a704904d68a4a312e27fc19acca45ce4b88ec13",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+    "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899",
+    "flake.nix": "2f88befdcac8b23a397335f34a3a62ba9a6724a5662eeb88f60c4a5ae1a9925d",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e"
+  },
+  "trace_sha256": "140bb785efa40ad9dcfe76bd0ca5f197e4bc8eb65101a0e6dcf59be99cc64d3c",
+  "score_sha256": {
+    "mix": "51bb6a065b4f5fe787a5154b19b0bc91b4f95021d83d6641a79250a69a158a3d",
+    "dry": "a75433141b43f2bd12bf05b8b4931bbe60264de0add1d7c1e7d18e724446b327",
+    "solo": "0a86d50135ae28ccee2e0da5fe5956d8dfe6bf7a9888b3c880c84bdb928b7956"
+  },
+  "log_sha256": {
+    "mix-compile": "71d243c7b2d50283aa79047bca13c055942d66f521eca2d983ae5ddee5a6a6f4",
+    "mix-render": "48062374ecea7309e56901df346d7763e786275dde5d724ce57f3d890209c1a6",
+    "dry-compile": "777e51a074d82c0988e0b7bf5c0e71838725a910def510db2e9b9480a340147c",
+    "dry-render": "48062374ecea7309e56901df346d7763e786275dde5d724ce57f3d890209c1a6",
+    "solo-compile": "8b4fc20a9489c933c8e64a4f37f711fb198736a866c6a6de358d1900b87a1286",
+    "solo-render": "9761a78300d5afc5c22bd02c4e1a31ebb9221b3a43233098b6aa0674bb9e2c1e"
+  },
+  "evidence_directory": "/tmp/lattice-bloom-wavetable.dfvc5hwq",
+  "verification": [
+    "Actual pinned Orca core executed for 256 frames; trace is identical to KOL-24",
+    "All three scores compiled with bin/sclang and rendered with pinned scsynth",
+    "Compiler and server logs inspected without synthesis/compile errors",
+    "Exported OSC verified to contain 12 wavetable buffers, new voices, 32 hook notes, 24 bass/kick attacks and four chord notes",
+    "Old FM/round-bass nodes absent; unchanged percussion/chord OSC and hook/bass pitches/times checked against previous actual score",
+    "Duration, stereo 48kHz float format, finite/non-silent samples, headroom and complete tails checked"
+  ],
+  "musical_acceptance": false,
+  "scope": "Offline sketch only; no live receiver or Emacs/launcher changes. Historical live/full-song checks belong to their original revisions."
+}

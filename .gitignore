@@ -32,3 +32,20 @@ __pycache__/
 
 # Required Freesound sources for Open Windows (credits beside the WAVs).
 !/tracks/open-windows/samples/freesound/*.wav
+
+# Reused CC0 break sources for Lattice Bloom (credits beside the WAVs).
+!/tracks/lattice-bloom/samples/breaks/*.wav
+
+# Licensed Tanzbar source files stay local; reproduce with the pinned package.
+/tracks/lattice-bloom/samples/tanzbar/*
+!/tracks/lattice-bloom/samples/tanzbar/credits.json
+
+# Required credited piano/vowel sources for the warm-corridor listening sketch.
+!/tracks/lattice-bloom/samples/warm-corridor/*.wav
+
+# Credited CC0 glass source for the corridor foreground audition.
+!/tracks/lattice-bloom/samples/corridor-glass/*.wav
+
+# Reproducible CC0 bowed-body and water support for the full Lattice Bloom.
+!/tracks/lattice-bloom/samples/ecology-v1/*.wav
+!/tracks/lattice-bloom/samples/ecology-v1/*.mp3

@@ -1,0 +1,167 @@
+{
+  "issue": "KOL-24",
+  "parent_issue": "KOL-18",
+  "status": "Rendered eight-bar listening test; awaiting user response",
+  "base_git_revision": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "source_passage": {
+    "start_bar": 9,
+    "bars": 8,
+    "bpm": 116,
+    "music_seconds": 16.551724137931036,
+    "lead_in_seconds": 0.1,
+    "release_seconds": 6.12
+  },
+  "question": "Does the fixed hook feel more assertive over the composed, drier kick/bass groove?",
+  "user_authorized": "Darker, more physical eight-bar test with fixed hook, stronger kick/bass and less chord wash.",
+  "assistant_choices": {
+    "fixed_melody_midi": [
+      74,
+      69,
+      72,
+      77,
+      76,
+      74,
+      69,
+      72
+    ],
+    "shared_kick_bass_steps_per_32": [
+      0,
+      6,
+      10,
+      16,
+      23,
+      28
+    ],
+    "bass_interval_indices_per_hit": [
+      0,
+      2,
+      0,
+      0,
+      4,
+      2
+    ],
+    "kick_amp_anchor": 0.7568,
+    "kick_amp_other": 0.6364,
+    "bass_amp": 0.48,
+    "bass_decay_anchor_seconds": 0.34,
+    "bass_decay_other_seconds": 0.26,
+    "room_mix": 0.08,
+    "lead_send": 0.07,
+    "glint_send": 0.18,
+    "chord_touches_source_bars": [
+      9,
+      13
+    ],
+    "chord_notes_per_touch": 2,
+    "chord_amp": 0.011,
+    "chord_hold_seconds": 0.1,
+    "old_zap_flurries": "omitted in this focused backbone audition"
+  },
+  "preserved": {
+    "main_score_edited": false,
+    "same_harmonic_palette": true,
+    "same_tempo": true,
+    "same_fm_definition_bytes": true,
+    "fm_synthdef_sha256": "e8dfebfcf6ea5e1d6d0745a0d03eba8e9e001bcdbbf6e89eae91d38283182e9f",
+    "same_hook_attack_rhythm": true,
+    "same_hook_velocity_and_fm_macros": true,
+    "new_samples": false,
+    "new_plugins": false
+  },
+  "rendered_event_counts": {
+    "reference": {
+      "swhCircuitKick": 38,
+      "lbSixFM": 32,
+      "lbChord": 20,
+      "bass_hits": 29
+    },
+    "dark": {
+      "swhCircuitKick": 24,
+      "lbSixFM": 32,
+      "lbChord": 4,
+      "bass_hits": 24
+    }
+  },
+  "audio": {
+    "reference": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-dark-test-reference-bars09-16.wav",
+      "sha256": "94eb93672878d78ac5c724af59193af5dead3045171a0a1ee870743257ec0468",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.3738321363925934,
+      "peak_dbfs": -8.546467346566743,
+      "active_rms": 0.057452497903480934,
+      "final_half_second_peak": 1.0835876196324534e-08
+    },
+    "dark_raw": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-dark-physical-bars09-16.wav",
+      "sha256": "c405a9e305cea6e9828d52220520faed6f6adf2ec7f9f8bb15047f73b0751653",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.48810020089149475,
+      "peak_dbfs": -6.2298202719443685,
+      "active_rms": 0.0549727507981797,
+      "final_half_second_peak": 4.857346191933232e-10
+    },
+    "dark_matched": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-dark-physical-bars09-16-matched.wav",
+      "sha256": "96314f121fa305f90fd42c4d071c47d701f0466e24b63e6c81732cdfbca07e48",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "frames": 1093056,
+      "seconds": 22.772,
+      "finite": true,
+      "peak": 0.510117769241333,
+      "peak_dbfs": -5.84659096325001,
+      "active_rms": 0.057452498797561695,
+      "final_half_second_peak": 5.076454812069642e-10
+    }
+  },
+  "matching": {
+    "method": "RMS over active music, same 8 bars; one linear gain applied to new mix",
+    "gain": 1.0451086596413026,
+    "gain_db": 0.3832289252928123,
+    "low_band_under_180hz_rms_change_db_after_matching": 0.6801564674087179
+  },
+  "verification": [
+    "both scores compiled using bin/sclang",
+    "both rendered with pinned scsynth",
+    "compiler and renderer logs inspected",
+    "fixed hook and kick/bass positions checked by executing actual Orca core",
+    "FM definition compared byte-for-byte in exported OSC",
+    "actual scheduled note counts checked",
+    "48kHz stereo float, duration, finite/non-silent samples, headroom and clean endings verified"
+  ],
+  "source_sha256": {
+    "tracks/lattice-bloom/lattice-bloom.orca": "0e7541b20d4c9a05b175fb89b0fb6af28eaa6096f5fa0d14481f80072e6c9f84",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "tracks/lattice-bloom/score.scd": "6faff78d60015b0e84d9509a9f3255de7a66ed1884411018767c5af82c98b5a1",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.orca": "6b2975a4f987c6219d581b1e2a704904d68a4a312e27fc19acca45ce4b88ec13",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.scd": "35fc317072f9b9171fd550575bf32a2cd063468426bfdc6254798d96eef97e63",
+    "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+    "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899",
+    "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e",
+    "flake.nix": "2f88befdcac8b23a397335f34a3a62ba9a6724a5662eeb88f60c4a5ae1a9925d",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd"
+  },
+  "trace_sha256": {
+    "reference": "ad75bbd2b55b18392edcf7b69d9e9522cfd3add58a890bf97b1fb1377fdaf1e2",
+    "dark": "140bb785efa40ad9dcfe76bd0ca5f197e4bc8eb65101a0e6dcf59be99cc64d3c"
+  },
+  "evidence_directory": "/tmp/lattice-bloom-dark-pass.1oty8t",
+  "server": "/nix/store/wg6y8ab8ifvmvkw9p1nfd9mycr09z3fx-supercollider-studio-3.14.1/bin/scsynth",
+  "musical_acceptance": false,
+  "historical_checks": "Prior full-song and live lifecycle results belong to e8fc07f; this new pass is an offline audition only."
+}

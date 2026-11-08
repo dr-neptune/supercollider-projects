@@ -1,0 +1,688 @@
+{
+  "issue": "KOL-43",
+  "parent_issue": "KOL-18",
+  "previous_experiment": "KOL-42",
+  "status": "Glass-to-vocal-body foreground audition rendered; awaiting user response",
+  "user_feedback": "yes! Can you make it even more beautiful through sound design? Let's eschew the usual soft piano in favor of something more interesting",
+  "accepted_scope": "Positive response to warm infinite-corridor direction; piano source replacement requested. No acceptance of this new voice inferred.",
+  "question": "Does the evolving glass/vocal foreground retain warmth and make the corridor more distinctive?",
+  "passage": {
+    "bars": 8,
+    "bpm": 72,
+    "body_seconds": 26.666666666666668,
+    "lead_in_seconds": 0.35,
+    "tail_seconds": 17.2,
+    "excerpt_fade": "Four-second master fade begins at 39.2167 s; last second silent.",
+    "first_piano_seconds": 1.1833333333333,
+    "harmonic_opening_seconds": [
+      0.35,
+      7.016666666666667,
+      13.683333333333334,
+      20.35
+    ]
+  },
+  "choices": {
+    "author": "Assistant source-design proposal within the user's request",
+    "source": "Actual recorded Eneasz spoon-on-glass resonance, tuned from measured 2008.30078125 Hz, evolves toward the existing pitched UW/AA vowel cycles.",
+    "engine": "Already-pinned FluCoMa 1.0.10 FluidAudioTransport native UGen; no new engine install/runtime packaging edit.",
+    "processing": "Window/hop/FFT/maxFFT 1024/64/2048/2048. Glass HP130 / LP existing note cutoff, 12ms attack. Vowel target 91% UW / 9% AA, gain .22, 160ms attack / 600ms body / 1900ms release, LP min(cutoff,2400). Spectral interpolation .05\u2192.12\u2192.60\u2192.74 over .035/.55/1.1s.",
+    "anchor": "First 25 ms of delayed dry glass retained; 80 ms body introduction; 30% dry pitched anchor thereafter. Additional 12% short stereo allpass halo at 7.1/13.7 ms, .14 s decay.",
+    "lifetime": "3.3 seconds plus processing latency, then .18 s cleanup fade. Sustained/ringing body changes with the source; note-on grid remains the control.",
+    "preserved": "All 49 musical event records exactly equal KOL-42: 12 lead notes/24 reflections/9 fixed-floor or pad voices/4 field markers. Same 72 BPM, notes, onsets, harmonic/floor voices, global space and upward reflections. Existing piano sample/definition entirely absent from compiled candidate OSC.",
+    "latency": "1024 samples at 48 kHz =21.333 ms; start foreground nodes early by that amount and delay dry anchor equivalently. Musical event timestamps stay unchanged; dry actual onset verified within one 64-sample NRT block.",
+    "spectral_caveat": "Transport deliberately alters upper partials between two sources; same note controls and dry anchor preserved, not a claim of identical spectra or perceived pitch.",
+    "new_download": false,
+    "new_inference": false
+  },
+  "audio": {
+    "mix": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-glass-breath-eight-bars.wav",
+      "sha256": "9aff68cef00ce53c832d28f85440a63b5e8dadc3151ff111f2c8f0de45eeec19",
+      "seconds": 44.217333333333336,
+      "frames": 2122432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "finite": true,
+      "peak": 0.257710337638855,
+      "peak_dbfs": -11.777363201394536,
+      "active_body_rms": 0.05199999999937914,
+      "final_half_second_peak": 0
+    },
+    "foreground_only": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-glass-breath-foreground.wav",
+      "sha256": "4e9ec89aedafd32470452dcf990df72ee817bc13168c04d7d043bcc4e808fc17",
+      "seconds": 44.217333333333336,
+      "frames": 2122432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "finite": true,
+      "peak": 0.1830921769142151,
+      "peak_dbfs": -14.746604233089041,
+      "active_body_rms": 0.025169135762181702,
+      "final_half_second_peak": 0
+    },
+    "dry_reference": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-glass-breath-dry.wav",
+      "sha256": "d6d9f90532bfa7d9a26d9465982e1e5e89aa9a5a91a49bc2b9da1a10d62a4f27",
+      "seconds": 44.217333333333336,
+      "frames": 2122432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "finite": true,
+      "peak": 0.21250168979167938,
+      "peak_dbfs": -13.452752242693713,
+      "active_body_rms": 0.03623041584863902,
+      "final_half_second_peak": 0
+    }
+  },
+  "matching": {
+    "method": "Candidate full-mix active-body RMS matched to the user-heard KOL-42 mix; common linear gain for full/foreground/dry files",
+    "gain": 1.7945610270300918,
+    "gain_db": 5.079164636519856,
+    "reference_path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-eight-bars.wav",
+    "reference_sha256": "5f12817f1dd1f5e0cd3b6bb017f3305ce78f814b528ca038b2df8c00e6760b20",
+    "reference_active_rms": 0.051999999999870324,
+    "raw_foreground_dry_rms_old": 0.009126975765156153,
+    "raw_foreground_dry_rms_new": 0.009062432444936649,
+    "raw_foreground_level_delta_db": -0.061642303342448926,
+    "separate_foreground_gain_adjustment": false
+  },
+  "control_verification": {
+    "events_equal": true,
+    "background_dry_null_peak": 1.4901161193847656e-08,
+    "background_dry_null_rms": 9.015231541713242e-10,
+    "background_null_method": "Subtract source-only diagnostic dry render from its full dry render, compare remaining floor/pads before export gains.",
+    "first_target_seconds": 1.1833333333333333,
+    "first_dry_audible_onsets": {
+      "old_piano": 1.18525,
+      "new_glass": 1.1830833333333333
+    },
+    "compiled_candidate_uses_no_piano": true
+  },
+  "samples": {
+    "source": "tracks/things-that-answer/samples/prepared-v1/glass.wav",
+    "file": "glass.wav",
+    "sha256": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "creator": "Eneasz",
+    "title": "spoon tapping glass.wav",
+    "page": "https://freesound.org/people/Eneasz/sounds/206066/",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "quality": "Existing derivative of public HQ MP3 preview, not original uploaded WAV",
+    "preparation": {
+      "path": "samples/prepared-v1/glass.wav",
+      "source": "household-source/glass-spoon-eneasz-206066.mp3",
+      "source_sha256": "1c8fcc6357a56bf5bfc19c35622b0ab50e8e979fa5ebf019654b9813b44a5902",
+      "start_seconds": 0.6255,
+      "duration_seconds": 0.45,
+      "highpass_hz": 80,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 1.131286644541952,
+      "peak": 0.75,
+      "sha256": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+      "measured_ring_hz": 2008.30078125
+    },
+    "vowel_sources": "Existing credited Hoshino Hanami UW/AA cycles in ../warm-corridor/credits.json",
+    "new_download": false,
+    "new_voice_generation": false
+  },
+  "inherited_vowel_credits": {
+    "files": [
+      {
+        "path": "vowel-uw.wav",
+        "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-uw.wav",
+        "sha256": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+        "license": "CC BY 4.0",
+        "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+        "processing": "Unmodified copy; playback/filtering in the score.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "path": "vowel-aa.wav",
+        "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-aa.wav",
+        "sha256": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+        "license": "CC BY 4.0",
+        "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+        "processing": "Unmodified copy; playback/filtering in the score.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "voice_provenance": "tracks/between-two-steps/samples/three-flashes-v1/credits.json",
+    "piano_provenance": "tracks/same-way-home/samples/same-way-home-angular.json",
+    "new_generation": false,
+    "voice_generation_provenance": {
+      "status": "Source take reused for chopped vocal synth experiments; the clear-singing V1 mix was rejected.",
+      "lyrics": "You went past. Then you came back. I went dark. You laughed at that.",
+      "engine": "OpenUtau 0.1.565 / DiffSinger English / ONNX Runtime CPU",
+      "singer": "Hoshino Hanami LoveSong Beta2, voice by Lotte V",
+      "voice_color": {
+        "Nectar": 80,
+        "Root": 20
+      },
+      "decoder": "Unmodified separately installed EZv 2.0",
+      "acoustic_steps": 20,
+      "pitch_steps": 10,
+      "depth": 0.6,
+      "seed": "No exposed seed selected; saved audio and source hashes identify this take",
+      "source_license_reference": "tracks/same-way-home/samples/same-way-home-diffsinger.json",
+      "voice_license": "CC BY 4.0; credit Hoshino Hanami / Lotte V",
+      "decoder_terms": "Rendered audio may be used commercially; decoder is not redistributed",
+      "tempo_bpm": 160,
+      "source_pickup_beats": 4,
+      "source_first_note_global_beat": 416.5,
+      "source_total_beats": 36.25,
+      "processing": "44100 to 48000 Hz via scipy resample_poly(160,147), silence padding, fixed level adjustment, 5 ms file-edge fades; no pitch shift/time stretch",
+      "gain_db": -2.9987554150492537,
+      "active_rms_before_gain": 0.11298681273988584,
+      "peak": 0.4091255737206233,
+      "seconds": 13.59375,
+      "raw_sha256": "894a6c866571f81edee4066b4dbeef5f77f95236669b7d5516d2bbd3fa838898",
+      "prepared_sha256": "d7bd64cd084e14d60f6ade0a9d86b7b3f496fff8360862305452fcb3228f00e0",
+      "cue_sha256": "80ab7eb47651bfbf0a592a7a621e4377aa495e77d0583989df3de26518c94382",
+      "ustx_sha256": "b20759403a6db5915b8dd69da19da2d59ebfc6a6fdedca9ed5bbae51f008e7d3"
+    }
+  },
+  "events": [
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        44.0,
+        26.666666666667,
+        5.5,
+        0.065,
+        0.0
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        60.0,
+        6.6666666666667,
+        3.5,
+        0.036,
+        -0.34
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        63.0,
+        13.333333333333,
+        3.5,
+        0.036,
+        -0.18
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        67.0,
+        20.0,
+        3.5,
+        0.036,
+        0.17
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        70.0,
+        26.666666666667,
+        5.5,
+        0.036,
+        0.31
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        74.0,
+        26.666666666667,
+        5.5,
+        0.027,
+        0.05
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "field",
+      "data": [
+        0.0
+      ]
+    },
+    {
+      "seconds": 1.1833333333333,
+      "kind": "melody",
+      "data": [
+        72.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 2.3533333333333,
+      "kind": "reflection",
+      "data": [
+        72.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 4.0133333333333,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 2.4333333333333,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 3.6033333333333,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 5.2633333333333,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 4.5166666666667,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 5.6866666666667,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 7.3466666666667,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "kind": "melody",
+      "data": [
+        79.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 7.77,
+      "kind": "reflection",
+      "data": [
+        79.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 9.43,
+      "kind": "reflection",
+      "data": [
+        91.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 7.0166666666667,
+      "kind": "vowel",
+      "data": [
+        65.0,
+        20.0,
+        5.5,
+        0.036,
+        -0.28
+      ]
+    },
+    {
+      "seconds": 7.0166666666667,
+      "kind": "field",
+      "data": [
+        1.0
+      ]
+    },
+    {
+      "seconds": 9.9333333333333,
+      "kind": "melody",
+      "data": [
+        77.0,
+        0.16,
+        0.16
+      ]
+    },
+    {
+      "seconds": 11.103333333333,
+      "kind": "reflection",
+      "data": [
+        77.0,
+        0.055,
+        -0.576
+      ]
+    },
+    {
+      "seconds": 12.763333333333,
+      "kind": "reflection",
+      "data": [
+        89.0,
+        0.028,
+        -0.76
+      ]
+    },
+    {
+      "seconds": 12.433333333333,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 13.603333333333,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 15.263333333333,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 13.683333333333,
+      "kind": "vowel",
+      "data": [
+        72.0,
+        13.333333333333,
+        5.5,
+        0.036,
+        0.23
+      ]
+    },
+    {
+      "seconds": 13.683333333333,
+      "kind": "field",
+      "data": [
+        2.0
+      ]
+    },
+    {
+      "seconds": 14.516666666667,
+      "kind": "melody",
+      "data": [
+        72.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 15.686666666667,
+      "kind": "reflection",
+      "data": [
+        72.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 17.346666666667,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 15.766666666667,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 16.936666666667,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 18.596666666667,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 17.85,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 19.02,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 20.68,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 19.933333333333,
+      "kind": "melody",
+      "data": [
+        86.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 21.103333333333,
+      "kind": "reflection",
+      "data": [
+        86.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 22.763333333333,
+      "kind": "reflection",
+      "data": [
+        98.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 20.35,
+      "kind": "vowel",
+      "data": [
+        79.0,
+        6.6666666666667,
+        5.5,
+        0.027,
+        0.36
+      ]
+    },
+    {
+      "seconds": 20.35,
+      "kind": "field",
+      "data": [
+        3.0
+      ]
+    },
+    {
+      "seconds": 23.266666666667,
+      "kind": "melody",
+      "data": [
+        84.0,
+        0.16,
+        0.16
+      ]
+    },
+    {
+      "seconds": 24.436666666667,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.055,
+        -0.576
+      ]
+    },
+    {
+      "seconds": 26.096666666667,
+      "kind": "reflection",
+      "data": [
+        96.0,
+        0.028,
+        -0.76
+      ]
+    },
+    {
+      "seconds": 25.766666666667,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 26.936666666667,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 28.596666666667,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    }
+  ],
+  "source_sha256": {
+    "tracks/lattice-bloom/sketches/warm-corridor.scd": "38ab243a38202bbc1b67e4f0fd4f5ecfeb031be9a6b514aec32cd0d654e703be",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/sketches/warm-corridor.orca": "b47c646c92f5fbd93f7d3a9917c4ec2ae8813aac9890692449d64729f127a0fe",
+    "tracks/lattice-bloom/sketches/make-warm-corridor-orca.py": "c3ef3fa43a8f43b4d9d062b9ef47ab1cce1662d0dbeb4b7592539eb1d3bbe6e7",
+    "tracks/lattice-bloom/docs/warm-corridor-trace.tsv": "07c4c4da5cbb2882d07e0690678ed5e46a42b7b892005e44ee8e88e0e5eceb8f",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+    "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass.scd": "5516230b927d21df198443a8c9af8829205c741a7fe70ee17b70be8a2b11f430",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+    "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb"
+  },
+  "base_git_revision": "61faa9551372cf65e10598577c7dec0d82ca688a",
+  "evidence_directory": "tracks/lattice-bloom/renders/.kol43-corridor-glass",
+  "render": {
+    "mode": "Existing corridor offline native scsynth harness; same six-channel layout and timing. NRT process completed naturally; groups/buffers freed by score.",
+    "raw_path": "tracks/lattice-bloom/renders/.kol43-corridor-glass/raw.wav",
+    "raw_sha256": "fcd231b8a6c738d74a0d71cdab12bfc6d7242ac06dd1f1aced5290f96e077b9e",
+    "score_sha256": "b1e62d84e777b8f9b9f75802a92abb2f81adcaa79c653f5b5a9e85d8417801bb",
+    "language_log_sha256": "936cb4d9ef46f67a6ec7351912edea49675d4d05767a365e5fb24dbac954729e",
+    "render_log_sha256": "b754d48029aa0626e5b7e57bb36877526c9014c9e908bbc2a093d168eb907e4c",
+    "diagnostics": [
+      "piano-solo",
+      "glass-solo"
+    ],
+    "commands_path": "tracks/lattice-bloom/renders/.kol43-corridor-glass/commands.json",
+    "commands_sha256": "832112ca4f5bfc30bb422c2d3a02075f5f24f6b3f22c0fbc23f497589f238060"
+  },
+  "workflow_scope": "Shared studio adapters currently cover the historical fixed Surge room, not this corridor contract. Existing named offline harness used; no shared audition/integration/runtime tier claimed. All checks listed here were actually run. No browser started.",
+  "verification": [
+    "Actual pinned FluCoMa processing successfully compiled/rendered, no language/server errors",
+    "All musical events equal accepted KOL-42; compiled OSC contains glass and no piano definition/sample",
+    "Both original and candidate foreground-only diagnostic renders completed; backing dry null below 5e-8 peak",
+    "Processing latency compensated; actual first dry onset within one 64-sample block of intended onset",
+    "Sample/source/OSC/raw/log/audio identities recorded",
+    "Full, source-only and dry exports finite/non-silent stereo 48k float; duration/headroom/zero ending and common level matching checked"
+  ],
+  "state": "Uncommitted sound-only listening sketch. Prior accepted corridor/piano reference, main song and other project work preserved. No live Emacs/Orca/lifecycle integration claim.",
+  "export_verification_script_sha256": "fc12ba7b69817583184849dd878fc830d9ba87b7fcdb797b64234fd2fa4e91ac"
+}

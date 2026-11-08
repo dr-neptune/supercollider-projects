@@ -1,0 +1,191 @@
+{
+  "experiment": "Lattice Bloom ecology support candidates v1",
+  "prepared_at_utc": "2026-11-08T20:49:56.589810+00:00",
+  "latest_direction_source": "Parent task: user accepts warm corridor / glass-to-vowel foreground and requests an approximately six-minute, 72 BPM warm solarpunk/ecological song; supports are optional additions, foreground stays accepted.",
+  "base_project_revision": "61faa9551372cf65e10598577c7dec0d82ca688a",
+  "integration_status": "Prepared supporting sources only. No score/plugin/runtime change by sourcing agent; integrator must judge rendered in-context mix. Musical acceptance is not inferred from technical checks.",
+  "rights_summary": "Both source works are offered under CC0-1.0 at their authoritative source pages. Source bytes and derivatives may be redistributed under those terms; authors credited voluntarily. No paid or account-gated download used.",
+  "license": {
+    "identifier": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "verified_utc_date": "2026-11-08",
+    "retained_legal_code": "string-cyborgs-CC0-LICENSE.txt"
+  },
+  "sources": [
+    {
+      "id": "ironface-warm-bowed-body",
+      "author": "Karoryfer Lecolds / Karoryfer Samples",
+      "library": "String Cyborgs — Ironface",
+      "official_page": "https://shop.karoryfer.com/pages/free-string-cyborgs",
+      "repository": "https://github.com/sfzinstruments/karoryfer.string-cyborgs",
+      "revision": "f2238b3e36ae64c6383356221dc89c9c476c7b11",
+      "download_url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.string-cyborgs/f2238b3e36ae64c6383356221dc89c9c476c7b11/Samples/ironface/c3_oscillator_tuned.wav",
+      "license_source": "https://github.com/sfzinstruments/karoryfer.string-cyborgs/blob/f2238b3e36ae64c6383356221dc89c9c476c7b11/LICENSE",
+      "official_description_summary": "Processed and looped bowed double-bass oscillator material; Ironface uses the quieter, warmer recordings.",
+      "download_kind": "Exact original upstream mono PCM16 WAV; no plugin or full library install",
+      "source_file": {
+        "filename": "ironface-c3-source.wav",
+        "sha256": "c6a4a9f42f61aca13ab320a49423f0b0eb1171f603119557683a7da2b778e6b9",
+        "bytes": 381138,
+        "sample_rate_hz": 44100,
+        "frames": 189000,
+        "channels": 1,
+        "seconds": 4.285714285714286,
+        "peak_linear": 0.233123779296875,
+        "peak_dbfs": -12.648268498640762,
+        "rms_linear": 0.07930399838769625,
+        "finite": true,
+        "first_sample": 0.087188720703125,
+        "last_sample": 0.087646484375,
+        "end_to_start_step": -0.000457763671875
+      },
+      "prepared_file": {
+        "filename": "ironface-c3-body-loop.wav",
+        "sha256": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+        "bytes": 822914,
+        "sample_rate_hz": 48000,
+        "frames": 205714,
+        "channels": 1,
+        "seconds": 4.285708333333333,
+        "peak_linear": 0.3498504161834717,
+        "peak_dbfs": -9.122352600097656,
+        "rms_linear": 0.12000000476837158,
+        "finite": true,
+        "first_sample": 0.1320410668849945,
+        "last_sample": 0.13415691256523132,
+        "end_to_start_step": -0.0021158456802368164
+      },
+      "processing": {
+        "resample": "scipy.signal.resample periodic Fourier method, 189000 frames at 44100 Hz to 205714 frames at 48000 Hz",
+        "filter": "scipy.signal.butter order 2 bandpass 38–2800 Hz, SOS, sosfiltfilt across three repeats then retain middle repeat",
+        "dc": "Remove mean",
+        "gain": "Set full-buffer RMS to 0.12",
+        "gain_db": 3.6313305316803146,
+        "edges": "No file-edge fade: this is a continuous oscillator loop. Use note attack/release envelopes in playback."
+      },
+      "pitch": {
+        "root_hz": 130.808230907031,
+        "nearest_midi": 48,
+        "nearest_note": "C3 (scientific pitch)",
+        "measured_midi": 47.999397591743694,
+        "method": "Hann-window, 1048576-bin FFT; logarithmic parabolic fundamental-peak interpolation in 128–133 Hz on 1.5-second source windows at 0.25, 1.25, 2.25 seconds",
+        "window_measurements_hz": [
+          130.81102023750626,
+          130.78173216411957,
+          130.808230907031
+        ],
+        "root_selection": "Median of three measurements; window-to-window drift below 0.03 Hz",
+        "mapping_caution": "Upstream c3_oscillator_tuned.wav SFZ region has pitch_keycenter=60 and WAV smpl unity note 65. Those metadata describe the original instrument voicing, not this measured direct-playback root. Use targetHz/130.808230907031 when playing the derivative."
+      },
+      "loop": {
+        "start_frame": 0,
+        "end_frame_exclusive": 205714,
+        "duration_seconds": 4.285708333333333,
+        "original_authored_loop": "RIFF smpl loop starts 0 and ends 188999 inclusive",
+        "boundary_sample_step_linear": 0.0021158456802368164,
+        "interior_sample_step_p99_linear": 0.011664395220577717
+      },
+      "suggested_playback": "Mono PlayBuf loop=1 or full-buffer BufRd, rate=BufRateScale*(targetHz/130.808230907031). Starting support amp .025–.06, attack .3–.9s, release 2–4s; shorter envelopes can suggest plucked body but are synthesized shaping, not a recorded pluck. Prefer target MIDI43–67 for this single sampled register.",
+      "limitations": [
+        "Oscillator body has no natural pluck/bow attack; the integrator supplies the envelope.",
+        "One source register, not a multi-sampled acoustic instrument; large transpositions alter body/formant character.",
+        "Authored loop and endpoint measurements were checked technically; no live sfizz/Sforzando or human source-only audition claimed."
+      ]
+    },
+    {
+      "id": "shallow-water-step",
+      "author": "Nox_Sound",
+      "title": "Footsteps_Walk.wav",
+      "source_page": "https://freesound.org/people/Nox_Sound/sounds/490951/",
+      "download_url": "https://cdn.freesound.org/previews/490/490951_9250976-hq.mp3",
+      "download_kind": "Existing local Freesound public HQ MP3 preview from Things That Answer, copied byte-for-byte; not a new download or original WAV",
+      "original_project_path": "tracks/things-that-answer/samples/street-source/nox-sound-490951-footsteps-walk-hq-preview.mp3",
+      "source_file": {
+        "filename": "water-steps-nox-sound-490951-hq-preview.mp3",
+        "sha256": "51cff806618c3c1b1a94fe1a9260eb4f1092385f3ca058a183037fdd3968c98c",
+        "bytes": 508176,
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "container_duration_seconds": 34.791604
+      },
+      "license_source": "https://freesound.org/people/Nox_Sound/sounds/490951/",
+      "official_description_summary": "Twenty-five steps in five groups: dirt, tile, barefoot water, deeper water, snow. Recorded with Rode NTG4+ / Tascam DR-05.",
+      "selection_evidence": "Decoded energy peaks identify group 3 as attacks at 11.525, 12.754, 14.189, 15.381 and 16.705 seconds. The selected crop contains only its first step, consistent with the author’s shallow-water group order. Exact material classification was not independently human-auditioned by the sourcing agent.",
+      "prepared_file": {
+        "filename": "water-step-soft.wav",
+        "sha256": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+        "bytes": 207418,
+        "sample_rate_hz": 48000,
+        "frames": 51840,
+        "channels": 1,
+        "seconds": 1.08,
+        "peak_linear": 0.44999998807907104,
+        "peak_dbfs": -6.9357500076293945,
+        "rms_linear": 0.015726502984762192,
+        "finite": true,
+        "first_sample": 0.0,
+        "last_sample": 0.0,
+        "end_to_start_step": 0.0
+      },
+      "processing": {
+        "decoder": "ffmpeg 9.0.1; mono 48000Hz pcm_f32le; retained full decoded WAV available for diagnostics",
+        "source_crop_seconds": [
+          11.38,
+          12.46
+        ],
+        "filter": "scipy.signal.butter order 2 bandpass 140–5500 Hz, SOS, sosfiltfilt",
+        "dc": "Remove crop mean",
+        "fades_seconds": {
+          "in": 0.008,
+          "out": 0.08
+        },
+        "fade_shapes": "sin² rise / cos² fall; set both endpoint samples exactly zero",
+        "gain": "Normalize peak to 0.45",
+        "gain_db": 5.976795960027154
+      },
+      "pitch": {
+        "root_hz": null,
+        "pitched": false
+      },
+      "loop": null,
+      "onset_seconds": 0.11972916666666666,
+      "onset_measurement": "First sample above -40dB relative to file peak; main energy lasts to about .499s",
+      "suggested_playback": "One-shot, not a continuous environmental bed. A quiet sparse water punctuation at amp .03–.08; compensate its .120s lead-in if aligning the splash attack. Slight 0.8–1.1 playback-rate changes remain unpitched choices for listening.",
+      "limitations": [
+        "Lossy public HQ MP3 preview; decoding to WAV does not restore original upload quality.",
+        "Shallow-water footstep gives a short splash/impact, not free-flowing creek or leaves.",
+        "Audible material fit must be judged in the song."
+      ]
+    }
+  ],
+  "other_research": [
+    {
+      "url": "https://freesound.org/people/SierraHWills/sounds/368453/",
+      "status": "Official page verified CC0, but container page requests returned 403; not downloaded or integrated."
+    },
+    {
+      "url": "https://freesound.org/people/Nox_Sound/sounds/511077/",
+      "status": "Official waterfall-loop page verified CC0; attempted public HQ preview returned 403; not downloaded or integrated."
+    }
+  ],
+  "verification": {
+    "command": "result-lb-python/bin/python3 tracks/lattice-bloom/samples/ecology-v1/prepare.py",
+    "scope": "Source identity assertions; exact derivative reconstruction; expected sample counts and channels; finite non-silent buffers; peaks below 1; water one-shot exact-zero endpoints; loop boundary measured against interior differences; FFT root measurements. No audio-server, full-song mix, live lifecycle, or musical acceptance claim.",
+    "file": "preparation-verification.json",
+    "sha256": "d14ff03fd825cb52e8b2b22f88d71bf93e18534cd1f324405806fab24af9ece5",
+    "preparation_script_sha256": "1ea75326e708deb2ba3da8f3dca4b0746fa787cfc7aea341acecdc0e70a44663"
+  },
+  "retained_file_hashes": {
+    "ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+    "ironface-c3-source.wav": "c6a4a9f42f61aca13ab320a49423f0b0eb1171f603119557683a7da2b778e6b9",
+    "ironface-clean-upstream.sfz": "fc1b1664b0372424f9e0fcedac9776254336aa2ab728a42d28a8af4a7b73d014",
+    "preparation-measurements.json": "739ad0c94b4ff165e7a857f48fc9f99ecd0bc7c2638945f95cf6635b3b742058",
+    "preparation-verification.json": "d14ff03fd825cb52e8b2b22f88d71bf93e18534cd1f324405806fab24af9ece5",
+    "prepare.py": "1ea75326e708deb2ba3da8f3dca4b0746fa787cfc7aea341acecdc0e70a44663",
+    "string-cyborgs-CC0-LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "string-cyborgs-upstream-readme.txt": "686176111e636acd6d76783848877411de2515436606cc357ec0bfd6d9c869c8",
+    "water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+    "water-steps-nox-sound-490951-hq-preview.mp3": "51cff806618c3c1b1a94fe1a9260eb4f1092385f3ca058a183037fdd3968c98c",
+    "water-steps-source-decoded.wav": "8c87b6f1e12f79e5b7985f62c78a7631ad8ba691dfb0ff9c2caa66bd24529d58"
+  }
+}

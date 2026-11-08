@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "path": "piano-d5.wav",
+      "source": "tracks/same-way-home/samples/angular/piano-74.wav",
+      "sha256": "8ecac0e102023046d47761c2d58f7ed809d973f9de2fefe971bfb3bde5c2dc10",
+      "license": "CC BY 3.0",
+      "credit": "Salamander Grand Piano V3 \u2014 Alexander Holm; retuning Markus Fiedler; mapping kinwie; existing sfizz-rendered D5 with prior project amp processing.",
+      "processing": "Unmodified copy; playback/filtering in the score.",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "path": "vowel-uw.wav",
+      "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-uw.wav",
+      "sha256": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+      "license": "CC BY 4.0",
+      "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+      "processing": "Unmodified copy; playback/filtering in the score.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "path": "vowel-aa.wav",
+      "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-aa.wav",
+      "sha256": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+      "license": "CC BY 4.0",
+      "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+      "processing": "Unmodified copy; playback/filtering in the score.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "voice_provenance": "tracks/between-two-steps/samples/three-flashes-v1/credits.json",
+  "piano_provenance": "tracks/same-way-home/samples/same-way-home-angular.json",
+  "new_generation": false,
+  "voice_generation_provenance": {
+    "status": "Source take reused for chopped vocal synth experiments; the clear-singing V1 mix was rejected.",
+    "lyrics": "You went past. Then you came back. I went dark. You laughed at that.",
+    "engine": "OpenUtau 0.1.565 / DiffSinger English / ONNX Runtime CPU",
+    "singer": "Hoshino Hanami LoveSong Beta2, voice by Lotte V",
+    "voice_color": {
+      "Nectar": 80,
+      "Root": 20
+    },
+    "decoder": "Unmodified separately installed EZv 2.0",
+    "acoustic_steps": 20,
+    "pitch_steps": 10,
+    "depth": 0.6,
+    "seed": "No exposed seed selected; saved audio and source hashes identify this take",
+    "source_license_reference": "tracks/same-way-home/samples/same-way-home-diffsinger.json",
+    "voice_license": "CC BY 4.0; credit Hoshino Hanami / Lotte V",
+    "decoder_terms": "Rendered audio may be used commercially; decoder is not redistributed",
+    "tempo_bpm": 160,
+    "source_pickup_beats": 4,
+    "source_first_note_global_beat": 416.5,
+    "source_total_beats": 36.25,
+    "processing": "44100 to 48000 Hz via scipy resample_poly(160,147), silence padding, fixed level adjustment, 5 ms file-edge fades; no pitch shift/time stretch",
+    "gain_db": -2.9987554150492537,
+    "active_rms_before_gain": 0.11298681273988584,
+    "peak": 0.4091255737206233,
+    "seconds": 13.59375,
+    "raw_sha256": "894a6c866571f81edee4066b4dbeef5f77f95236669b7d5516d2bbd3fa838898",
+    "prepared_sha256": "d7bd64cd084e14d60f6ade0a9d86b7b3f496fff8360862305452fcb3228f00e0",
+    "cue_sha256": "80ab7eb47651bfbf0a592a7a621e4377aa495e77d0583989df3de26518c94382",
+    "ustx_sha256": "b20759403a6db5915b8dd69da19da2d59ebfc6a6fdedca9ed5bbae51f008e7d3"
+  }
+}

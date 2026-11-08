@@ -1,0 +1,8 @@
+{
+  "source": "score.scd",
+  "source_sha256": "6faff78d60015b0e84d9509a9f3255de7a66ed1884411018767c5af82c98b5a1",
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "preserved_as": "tracks/lattice-bloom/sketches/native-fm-legacy.scd",
+  "only_change": "Resolve original track directory from sketches parent; old native FM protocol unchanged.",
+  "preserved_sha256": "cd4e4557ff4d2e53467a7412169380329797be229802959e6522d51e971497b6"
+}

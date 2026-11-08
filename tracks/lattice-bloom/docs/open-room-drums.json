@@ -1,0 +1,4287 @@
+{
+  "issue": "KOL-37",
+  "parent_issue": "KOL-18",
+  "previous_experiment": "KOL-34",
+  "status": "Rendered listening experiment; musical acceptance pending",
+  "feedback": "User likes the chords; rhythm/timbre combination feels off, suspects drums. Requested a substantial, wide open, reverberant, distorted drum rework referencing Autechre Tankakern.",
+  "reference": {
+    "title": "Autechre \u2014 Tankakern, Quaristice",
+    "official_listing": "https://autechre.warp.net/release/507622-autechre-quaristice",
+    "use": "Qualities supplied by the user; original composition and processing. No source-recording sampling, no claim of production-method reconstruction or direct listening analysis."
+  },
+  "question": "Does the more spacious physical drum groove make the existing chords feel coherent?",
+  "passage": {
+    "source_bars": [
+      9,
+      16
+    ],
+    "bpm": 96,
+    "body_seconds": 20,
+    "return_downbeat_seconds": 20.1,
+    "lead_in_seconds": 0.1,
+    "release_seconds": 8.62,
+    "first_main_snare_seconds": 1.35
+  },
+  "preserved_control": {
+    "chord_and_bass_events_equal_to_KOL34": true,
+    "lead_preset": "flawed-science-poly",
+    "lead_host_gain": 0.18,
+    "bass_preset": "dark-bass",
+    "bass_host_gain": 0.24,
+    "chord_attacks": 33,
+    "lead_note_ons": 132,
+    "bass_note_ons": 25
+  },
+  "choices": {
+    "author": "Assistant proposal implementing the user's requested qualities",
+    "rhythm": "Sparse broken half-time; 20 kicks, 8 main low snare/clap pairs, 16 hats, 6 toms, 3 rims and 1 additional snare splinter including return. 62 sample hits versus 123 previously; half-time anchors repeat with selected fractional-sixteenth pickups and a stripped third cell.",
+    "body": "24% filtered original + 76% tanh-driven sample, drive 2.5\u20135.5, 20 ms end fades, longer snare/clap/hat/tom gates; kick centered, snare rate .79, clap .91, open hat .71.",
+    "room": "Per-hit send; HPF 190 Hz/LPF 6.4 kHz; tanh input drive 2.6; 21/37 ms predelay; 71/113 ms allpass early reflections .53 s; JPverb t60 2.8 s, size 2.6, damp .42, modDepth .045/modFreq .47; 4.2x return saturation, HPF 210 Hz/LPF 5.7 kHz, M/S width 1.4, .58 gain, attack ducking. Dry sub weight retained.",
+    "routing": "Source group \u2192 stereo room return \u2192 master \u2192 disk recorder; dry hits and room sum on drum bus. Master/lead/bass paths retain the prior settings.",
+    "new_samples": false,
+    "credits": "Prepared Wave Alchemy Tanzbar sources, existing pinned package/license; no raw sample redistribution."
+  },
+  "audio": {
+    "mix": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-open-room-drums-96bpm-bars09-16.wav",
+      "sha256": "502acd87e5c3141626dfbc7a6a2e1f3b7bafe780c0404e5ea2f41e0c0d17f230",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "seconds": 29.345,
+      "frames": 1408560,
+      "finite": true,
+      "peak": 0.34843137860298157,
+      "peak_dbfs": -9.15765481493619,
+      "active_eight_bar_rms": 0.057452497552841784,
+      "final_half_second_peak": 2.12276086131169e-06,
+      "stereo_correlation": 0.6022175334514683
+    },
+    "drums_only": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-open-room-drums-96bpm-drums-only.wav",
+      "sha256": "58f1a32cd2cb97426eacf2f82eab1cd592ed8c1ef7b5aa28169a1d5150376936",
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "seconds": 29.345,
+      "frames": 1408560,
+      "finite": true,
+      "peak": 0.2964901328086853,
+      "peak_dbfs": -10.559795107582628,
+      "active_eight_bar_rms": 0.057169258995048995,
+      "final_half_second_peak": 2.1268290311127203e-06,
+      "stereo_correlation": 0.6699636230678694
+    }
+  },
+  "matching": {
+    "method": "One linear gain matches active 20-second eight-bar RMS to KOL-34; same gain on drums-only stem.",
+    "gain": 0.656579191091358,
+    "gain_db": -3.654257708935391,
+    "reference_path": "tracks/lattice-bloom/renders/lattice-bloom-slow-chords-96bpm-bars09-16.wav",
+    "reference_sha256": "c79047081831c65ce1a8ac13a03060fb4474c74b3dc20c078cafdf0e141e02be"
+  },
+  "capture": {
+    "raw_path": "tracks/lattice-bloom/renders/.kol37-room-drums/mix/raw.wav",
+    "raw_sha256": "0eb3fc73026993e66df4c41c4e4f63b3e12429a060d2a7e4f24dc49fc89751d2",
+    "channels": [
+      "mix L",
+      "mix R",
+      "chords L",
+      "chords R",
+      "bass L",
+      "bass R",
+      "markers",
+      "drums L",
+      "drums R"
+    ],
+    "trim_start_frame": 50305,
+    "drum_stem_trim_start_frame": 49345,
+    "marker_frames": [
+      55105,
+      175233,
+      295361,
+      415489,
+      535617,
+      655681,
+      775745,
+      895873
+    ],
+    "bar_error_ms": [
+      0.0,
+      2.666666666666817,
+      5.333333333333634,
+      8.000000000000007,
+      10.666666666667268,
+      12.000000000000455,
+      13.333333333333641,
+      15.999999999998238
+    ],
+    "max_bar_offset_error_ms": 15.999999999998238,
+    "command": {
+      "argv": [
+        "/home/neptune/Documents/supercollider/bin/sclang",
+        "-u",
+        "39074",
+        "-D",
+        "/home/neptune/Documents/supercollider/tracks/lattice-bloom/sketches/open-room-drums.scd"
+      ],
+      "server_port": 35532,
+      "language_port": 39074,
+      "environment": {
+        "PIPEWIRE_RUNTIME_DIR": "/dev/shm/lb37-r0epnatk",
+        "PIPEWIRE_REMOTE": "pipewire-0",
+        "PIPEWIRE_PROPS": "{ jack.default-as-system = true node.always-process = true }",
+        "QT_QPA_PLATFORM": "offscreen",
+        "XDG_DATA_HOME": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol37-room-drums/mix/data",
+        "XDG_CONFIG_HOME": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol37-room-drums/mix/config",
+        "XDG_CACHE_HOME": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol37-room-drums/mix/cache",
+        "LB_VST_TMP_DIR": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol37-room-drums/mix/vst-tmp",
+        "LB_SOUNDS": "/nix/store/pzcsz9phbc8x0xkbssqhjzxvmd00d881-lattice-bloom-surge-tanzbar-sounds-1",
+        "LB_TRACE": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/docs/slow-chord-flawed-science-trace.tsv",
+        "LB_RAW_PATH": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol37-room-drums/mix/raw.wav",
+        "LB_SERVER_PORT": "35532",
+        "LB_SURGE_MODE": "mix"
+      }
+    },
+    "run_result": {
+      "exit_code": 0,
+      "ready": 2,
+      "cleaned": true,
+      "events": 385,
+      "name": "mix",
+      "owned_server_port_released": true,
+      "private_audio_runtime_removed": true
+    }
+  },
+  "event_counts": {
+    "marker": 1,
+    "drum": 62,
+    "bassOn": 25,
+    "on": 132,
+    "barMarker": 8,
+    "off": 132,
+    "bassOff": 25
+  },
+  "drum_sample_counts": {
+    "0": 20,
+    "3": 12,
+    "1": 8,
+    "6": 8,
+    "7": 6,
+    "4": 4,
+    "5": 3,
+    "2": 1
+  },
+  "events": [
+    {
+      "seconds": 0.0,
+      "kind": "marker",
+      "data": [],
+      "queued_ahead_seconds": 0.799942452
+    },
+    {
+      "seconds": 0.0,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.68,
+        0.36,
+        0.94,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 0.799880125
+    },
+    {
+      "seconds": 0.0,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 0.799841022
+    },
+    {
+      "seconds": 0.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        79.0
+      ],
+      "queued_ahead_seconds": 0.799815404
+    },
+    {
+      "seconds": 0.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 0.799788874
+    },
+    {
+      "seconds": 0.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 0.799763416
+    },
+    {
+      "seconds": 0.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 0.799737778
+    },
+    {
+      "seconds": 0.0,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 0.799711168
+    },
+    {
+      "seconds": 0.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 1.004443224
+    },
+    {
+      "seconds": 0.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 1.00441958
+    },
+    {
+      "seconds": 0.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 1.004398651
+    },
+    {
+      "seconds": 0.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 1.004376169
+    },
+    {
+      "seconds": 0.26,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 1.059607343
+    },
+    {
+      "seconds": 0.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 1.285843347
+    },
+    {
+      "seconds": 0.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.285820955
+    },
+    {
+      "seconds": 0.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.285798383
+    },
+    {
+      "seconds": 0.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.285774408
+    },
+    {
+      "seconds": 0.546875,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        -0.62,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 1.346377116
+    },
+    {
+      "seconds": 0.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 1.544094394
+    },
+    {
+      "seconds": 0.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 1.544074908
+    },
+    {
+      "seconds": 0.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 1.544046605
+    },
+    {
+      "seconds": 0.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 1.544022199
+    },
+    {
+      "seconds": 0.9375,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 1.736872112
+    },
+    {
+      "seconds": 0.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 1.736846404
+    },
+    {
+      "seconds": 0.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.736820956
+    },
+    {
+      "seconds": 0.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.736792002
+    },
+    {
+      "seconds": 0.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 1.73675912
+    },
+    {
+      "seconds": 1.015625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 1.81484689
+    },
+    {
+      "seconds": 1.1175,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 1.916681484
+    },
+    {
+      "seconds": 1.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 2.017908311
+    },
+    {
+      "seconds": 1.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 2.017883013
+    },
+    {
+      "seconds": 1.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 2.01785977
+    },
+    {
+      "seconds": 1.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 2.017835083
+    },
+    {
+      "seconds": 1.25,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        -0.13,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 2.049059515
+    },
+    {
+      "seconds": 1.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        77.0,
+        79.0
+      ],
+      "queued_ahead_seconds": 2.049009231
+    },
+    {
+      "seconds": 1.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 2.048980337
+    },
+    {
+      "seconds": 1.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        59.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 2.04895002
+    },
+    {
+      "seconds": 1.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 2.048922839
+    },
+    {
+      "seconds": 1.2703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        0.13,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 2.069206485
+    },
+    {
+      "seconds": 1.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 2.253601335
+    },
+    {
+      "seconds": 1.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 2.253575146
+    },
+    {
+      "seconds": 1.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        59.0
+      ],
+      "queued_ahead_seconds": 2.253549357
+    },
+    {
+      "seconds": 1.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 2.25352411
+    },
+    {
+      "seconds": 1.5625,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 2.361250225
+    },
+    {
+      "seconds": 1.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        76.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 2.534973375
+    },
+    {
+      "seconds": 1.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.534945823
+    },
+    {
+      "seconds": 1.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.534916268
+    },
+    {
+      "seconds": 1.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.534889117
+    },
+    {
+      "seconds": 1.7425,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 2.541109912
+    },
+    {
+      "seconds": 1.796875,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.27,
+        0.44,
+        0.72,
+        -0.4,
+        110.0,
+        0.9,
+        3.8
+      ],
+      "queued_ahead_seconds": 2.595462991
+    },
+    {
+      "seconds": 1.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        76.0
+      ],
+      "queued_ahead_seconds": 2.79317503
+    },
+    {
+      "seconds": 1.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 2.793148039
+    },
+    {
+      "seconds": 1.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 2.793124886
+    },
+    {
+      "seconds": 1.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 2.793100329
+    },
+    {
+      "seconds": 2.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 2.985952076
+    },
+    {
+      "seconds": 2.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.985925496
+    },
+    {
+      "seconds": 2.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.985896021
+    },
+    {
+      "seconds": 2.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 2.985866575
+    },
+    {
+      "seconds": 2.265625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.32,
+        0.2,
+        1.13,
+        0.0,
+        38.0,
+        0.08,
+        3.5
+      ],
+      "queued_ahead_seconds": 3.063964835
+    },
+    {
+      "seconds": 2.34375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.54,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 3.14204959
+    },
+    {
+      "seconds": 2.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 3.266999075
+    },
+    {
+      "seconds": 2.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 3.266974609
+    },
+    {
+      "seconds": 2.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 3.266934243
+    },
+    {
+      "seconds": 2.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 3.266908315
+    },
+    {
+      "seconds": 2.5,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 3.298130633
+    },
+    {
+      "seconds": 2.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 3.298104814
+    },
+    {
+      "seconds": 2.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        63.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 3.298074778
+    },
+    {
+      "seconds": 2.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 3.298045794
+    },
+    {
+      "seconds": 2.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        54.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 3.298017591
+    },
+    {
+      "seconds": 2.5,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 3.297987955
+    },
+    {
+      "seconds": 2.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 3.502716825
+    },
+    {
+      "seconds": 2.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        63.0
+      ],
+      "queued_ahead_seconds": 3.502687871
+    },
+    {
+      "seconds": 2.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 3.502658496
+    },
+    {
+      "seconds": 2.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        54.0
+      ],
+      "queued_ahead_seconds": 3.50263399
+    },
+    {
+      "seconds": 2.76,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 3.557858592
+    },
+    {
+      "seconds": 2.8125,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 3.610333425
+    },
+    {
+      "seconds": 3.359375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.43,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 4.157167519
+    },
+    {
+      "seconds": 3.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 4.235249077
+    },
+    {
+      "seconds": 3.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 4.23521846
+    },
+    {
+      "seconds": 3.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 4.235189145
+    },
+    {
+      "seconds": 3.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 4.235158808
+    },
+    {
+      "seconds": 3.61125,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 4.408856419
+    },
+    {
+      "seconds": 3.75,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        0.14,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 4.547579569
+    },
+    {
+      "seconds": 3.7703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        -0.14,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 4.567847245
+    },
+    {
+      "seconds": 3.79125,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 4.588738919
+    },
+    {
+      "seconds": 4.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 4.966214323
+    },
+    {
+      "seconds": 4.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 4.96618642
+    },
+    {
+      "seconds": 4.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 4.966157677
+    },
+    {
+      "seconds": 4.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 4.966129724
+    },
+    {
+      "seconds": 4.21875,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 5.016103655
+    },
+    {
+      "seconds": 4.375,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 5.172311656
+    },
+    {
+      "seconds": 4.555,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 5.35228131
+    },
+    {
+      "seconds": 4.6875,
+      "kind": "drum",
+      "data": [
+        4.0,
+        0.12,
+        0.63,
+        0.71,
+        -0.48,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 5.484746855
+    },
+    {
+      "seconds": 5.0,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.68,
+        0.36,
+        0.94,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 5.797202361
+    },
+    {
+      "seconds": 5.0,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 5.797160914
+    },
+    {
+      "seconds": 5.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        83.0
+      ],
+      "queued_ahead_seconds": 5.797136157
+    },
+    {
+      "seconds": 5.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 5.797108846
+    },
+    {
+      "seconds": 5.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 5.797080172
+    },
+    {
+      "seconds": 5.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 5.797053452
+    },
+    {
+      "seconds": 5.0,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 5.797023826
+    },
+    {
+      "seconds": 5.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 6.001752246
+    },
+    {
+      "seconds": 5.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 6.001724374
+    },
+    {
+      "seconds": 5.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 6.001695089
+    },
+    {
+      "seconds": 5.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 6.001668319
+    },
+    {
+      "seconds": 5.26,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 6.05689234
+    },
+    {
+      "seconds": 5.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 6.283118625
+    },
+    {
+      "seconds": 5.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.283084281
+    },
+    {
+      "seconds": 5.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.283053072
+    },
+    {
+      "seconds": 5.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.283023026
+    },
+    {
+      "seconds": 5.546875,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        -0.62,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 6.343617218
+    },
+    {
+      "seconds": 5.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 6.541321412
+    },
+    {
+      "seconds": 5.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 6.541296245
+    },
+    {
+      "seconds": 5.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 6.541269074
+    },
+    {
+      "seconds": 5.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 6.541242905
+    },
+    {
+      "seconds": 5.9375,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 6.734090564
+    },
+    {
+      "seconds": 5.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 6.734049036
+    },
+    {
+      "seconds": 5.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.734003771
+    },
+    {
+      "seconds": 5.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.733958466
+    },
+    {
+      "seconds": 5.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 6.733916497
+    },
+    {
+      "seconds": 6.015625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 6.812001011
+    },
+    {
+      "seconds": 6.1175,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 6.913824424
+    },
+    {
+      "seconds": 6.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 7.015041563
+    },
+    {
+      "seconds": 6.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 7.014995747
+    },
+    {
+      "seconds": 6.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 7.014956904
+    },
+    {
+      "seconds": 6.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 7.014924363
+    },
+    {
+      "seconds": 6.25,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        -0.13,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 7.046143946
+    },
+    {
+      "seconds": 6.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        77.0,
+        83.0
+      ],
+      "queued_ahead_seconds": 7.046090245
+    },
+    {
+      "seconds": 6.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 7.046051723
+    },
+    {
+      "seconds": 6.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 7.046012099
+    },
+    {
+      "seconds": 6.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 7.045974288
+    },
+    {
+      "seconds": 6.2703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        0.13,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 7.066248546
+    },
+    {
+      "seconds": 6.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 7.250626895
+    },
+    {
+      "seconds": 6.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 7.250592601
+    },
+    {
+      "seconds": 6.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 7.250557835
+    },
+    {
+      "seconds": 6.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 7.250521627
+    },
+    {
+      "seconds": 6.5625,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 7.358233897
+    },
+    {
+      "seconds": 6.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        76.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 7.531951917
+    },
+    {
+      "seconds": 6.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.531914747
+    },
+    {
+      "seconds": 6.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.531875103
+    },
+    {
+      "seconds": 6.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.531828335
+    },
+    {
+      "seconds": 6.7425,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 7.538021789
+    },
+    {
+      "seconds": 6.796875,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.27,
+        0.44,
+        0.72,
+        -0.4,
+        110.0,
+        0.9,
+        3.8
+      ],
+      "queued_ahead_seconds": 7.592357315
+    },
+    {
+      "seconds": 6.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        76.0
+      ],
+      "queued_ahead_seconds": 7.790058954
+    },
+    {
+      "seconds": 6.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 7.790030461
+    },
+    {
+      "seconds": 6.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 7.790000104
+    },
+    {
+      "seconds": 6.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 7.789973694
+    },
+    {
+      "seconds": 7.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 7.982823767
+    },
+    {
+      "seconds": 7.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.982798009
+    },
+    {
+      "seconds": 7.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.982773002
+    },
+    {
+      "seconds": 7.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 7.982731274
+    },
+    {
+      "seconds": 7.265625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.32,
+        0.2,
+        1.13,
+        0.0,
+        38.0,
+        0.08,
+        3.5
+      ],
+      "queued_ahead_seconds": 8.060829223
+    },
+    {
+      "seconds": 7.34375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.54,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 8.138913547
+    },
+    {
+      "seconds": 7.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 8.263871308
+    },
+    {
+      "seconds": 7.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 8.263846882
+    },
+    {
+      "seconds": 7.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 8.263822536
+    },
+    {
+      "seconds": 7.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 8.26379819
+    },
+    {
+      "seconds": 7.5,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 8.295024746
+    },
+    {
+      "seconds": 7.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        63.0
+      ],
+      "queued_ahead_seconds": 8.294996834
+    },
+    {
+      "seconds": 7.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 8.29496265
+    },
+    {
+      "seconds": 7.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        60.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 8.294931231
+    },
+    {
+      "seconds": 7.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 8.294904741
+    },
+    {
+      "seconds": 7.5,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 8.294878232
+    },
+    {
+      "seconds": 7.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 8.499606601
+    },
+    {
+      "seconds": 7.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 8.499577737
+    },
+    {
+      "seconds": 7.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 8.49954768
+    },
+    {
+      "seconds": 7.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 8.499524076
+    },
+    {
+      "seconds": 7.76,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 8.554742297
+    },
+    {
+      "seconds": 7.8125,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 8.607219574
+    },
+    {
+      "seconds": 8.359375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.43,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 9.154052485
+    },
+    {
+      "seconds": 8.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        63.0
+      ],
+      "queued_ahead_seconds": 9.232113284
+    },
+    {
+      "seconds": 8.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 9.232046649
+    },
+    {
+      "seconds": 8.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        57.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 9.232015351
+    },
+    {
+      "seconds": 8.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 9.231986056
+    },
+    {
+      "seconds": 8.61125,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 9.405698616
+    },
+    {
+      "seconds": 8.75,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        0.14,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 9.544329262
+    },
+    {
+      "seconds": 8.7703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        -0.14,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 9.564540622
+    },
+    {
+      "seconds": 8.79125,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 9.585405686
+    },
+    {
+      "seconds": 9.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 9.962869218
+    },
+    {
+      "seconds": 9.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 9.962802533
+    },
+    {
+      "seconds": 9.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 9.962752589
+    },
+    {
+      "seconds": 9.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 9.962703887
+    },
+    {
+      "seconds": 9.21875,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 10.012653984
+    },
+    {
+      "seconds": 9.375,
+      "kind": "bassOn",
+      "data": [
+        34.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 10.168826418
+    },
+    {
+      "seconds": 9.53125,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.22,
+        0.38,
+        0.91,
+        0.46,
+        160.0,
+        0.85,
+        4.1
+      ],
+      "queued_ahead_seconds": 10.325029881
+    },
+    {
+      "seconds": 9.555,
+      "kind": "bassOff",
+      "data": [
+        34.0
+      ],
+      "queued_ahead_seconds": 10.348720069
+    },
+    {
+      "seconds": 9.6875,
+      "kind": "drum",
+      "data": [
+        4.0,
+        0.12,
+        0.63,
+        0.71,
+        -0.48,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 10.481185574
+    },
+    {
+      "seconds": 9.8828125,
+      "kind": "drum",
+      "data": [
+        5.0,
+        0.18,
+        0.15,
+        0.68,
+        -0.58,
+        850.0,
+        1.15,
+        5.0
+      ],
+      "queued_ahead_seconds": 10.676441959
+    },
+    {
+      "seconds": 10.0,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.68,
+        0.36,
+        0.94,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 10.793591067
+    },
+    {
+      "seconds": 10.0,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 10.793529672
+    },
+    {
+      "seconds": 10.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        79.0
+      ],
+      "queued_ahead_seconds": 10.793495107
+    },
+    {
+      "seconds": 10.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 10.793451836
+    },
+    {
+      "seconds": 10.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 10.793400119
+    },
+    {
+      "seconds": 10.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 10.793360995
+    },
+    {
+      "seconds": 10.0,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 10.793331109
+    },
+    {
+      "seconds": 10.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 10.99804951
+    },
+    {
+      "seconds": 10.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 10.998001219
+    },
+    {
+      "seconds": 10.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 10.997974659
+    },
+    {
+      "seconds": 10.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 10.997949662
+    },
+    {
+      "seconds": 10.26,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 11.053175026
+    },
+    {
+      "seconds": 10.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 11.279398496
+    },
+    {
+      "seconds": 10.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.279376165
+    },
+    {
+      "seconds": 10.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.279353833
+    },
+    {
+      "seconds": 10.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.279324217
+    },
+    {
+      "seconds": 10.546875,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        -0.62,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 11.33992959
+    },
+    {
+      "seconds": 10.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 11.537650786
+    },
+    {
+      "seconds": 10.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 11.537632412
+    },
+    {
+      "seconds": 10.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 11.537615771
+    },
+    {
+      "seconds": 10.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 11.537600021
+    },
+    {
+      "seconds": 10.9375,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 11.730454342
+    },
+    {
+      "seconds": 10.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 11.73043172
+    },
+    {
+      "seconds": 10.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.730402124
+    },
+    {
+      "seconds": 10.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.730350317
+    },
+    {
+      "seconds": 10.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 11.730317225
+    },
+    {
+      "seconds": 11.015625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 11.808410495
+    },
+    {
+      "seconds": 11.1175,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 11.910239168
+    },
+    {
+      "seconds": 11.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 12.011461116
+    },
+    {
+      "seconds": 11.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 12.01143119
+    },
+    {
+      "seconds": 11.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 12.011402135
+    },
+    {
+      "seconds": 11.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 12.01137281
+    },
+    {
+      "seconds": 11.25,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        -0.13,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 12.042593635
+    },
+    {
+      "seconds": 11.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        77.0,
+        79.0
+      ],
+      "queued_ahead_seconds": 12.042545655
+    },
+    {
+      "seconds": 11.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 12.042512453
+    },
+    {
+      "seconds": 11.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 12.042477838
+    },
+    {
+      "seconds": 11.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        51.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 12.04244697
+    },
+    {
+      "seconds": 11.2703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        0.13,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 12.062725877
+    },
+    {
+      "seconds": 11.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 12.247116479
+    },
+    {
+      "seconds": 11.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 12.247079941
+    },
+    {
+      "seconds": 11.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 12.247050475
+    },
+    {
+      "seconds": 11.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        51.0
+      ],
+      "queued_ahead_seconds": 12.246990934
+    },
+    {
+      "seconds": 11.5625,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 12.35471208
+    },
+    {
+      "seconds": 11.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        76.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 12.528435099
+    },
+    {
+      "seconds": 11.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.528406856
+    },
+    {
+      "seconds": 11.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.52837691
+    },
+    {
+      "seconds": 11.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.5283502
+    },
+    {
+      "seconds": 11.7425,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 12.534568981
+    },
+    {
+      "seconds": 11.796875,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.27,
+        0.44,
+        0.72,
+        -0.4,
+        110.0,
+        0.9,
+        3.8
+      ],
+      "queued_ahead_seconds": 12.588920547
+    },
+    {
+      "seconds": 11.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        76.0
+      ],
+      "queued_ahead_seconds": 12.786628118
+    },
+    {
+      "seconds": 11.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 12.786604543
+    },
+    {
+      "seconds": 11.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 12.786578775
+    },
+    {
+      "seconds": 11.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 12.786552696
+    },
+    {
+      "seconds": 12.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        67.0
+      ],
+      "queued_ahead_seconds": 12.979402509
+    },
+    {
+      "seconds": 12.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.97937666
+    },
+    {
+      "seconds": 12.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.979347926
+    },
+    {
+      "seconds": 12.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        48.0
+      ],
+      "queued_ahead_seconds": 12.979320866
+    },
+    {
+      "seconds": 12.34375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.54,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 13.135541761
+    },
+    {
+      "seconds": 12.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 13.260499412
+    },
+    {
+      "seconds": 12.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 13.260475056
+    },
+    {
+      "seconds": 12.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 13.26044528
+    },
+    {
+      "seconds": 12.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 13.260421796
+    },
+    {
+      "seconds": 12.5,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 13.29164722
+    },
+    {
+      "seconds": 12.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 13.291621281
+    },
+    {
+      "seconds": 12.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 13.29159403
+    },
+    {
+      "seconds": 12.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 13.291566899
+    },
+    {
+      "seconds": 12.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 13.29154075
+    },
+    {
+      "seconds": 12.5,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 13.291513048
+    },
+    {
+      "seconds": 12.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 13.496244063
+    },
+    {
+      "seconds": 12.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 13.496218926
+    },
+    {
+      "seconds": 12.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 13.496195001
+    },
+    {
+      "seconds": 12.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 13.496168882
+    },
+    {
+      "seconds": 12.76,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 13.551395638
+    },
+    {
+      "seconds": 12.8125,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 13.603871513
+    },
+    {
+      "seconds": 13.359375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.43,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 14.150707449
+    },
+    {
+      "seconds": 13.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 14.22878492
+    },
+    {
+      "seconds": 13.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 14.228741479
+    },
+    {
+      "seconds": 13.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 14.228710982
+    },
+    {
+      "seconds": 13.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 14.2286357
+    },
+    {
+      "seconds": 13.61125,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 14.402316551
+    },
+    {
+      "seconds": 13.75,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        0.14,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 14.541031154
+    },
+    {
+      "seconds": 13.7703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        -0.14,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 14.561287759
+    },
+    {
+      "seconds": 13.79125,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 14.582177921
+    },
+    {
+      "seconds": 14.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 14.95965092
+    },
+    {
+      "seconds": 14.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 14.959626154
+    },
+    {
+      "seconds": 14.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 14.959599634
+    },
+    {
+      "seconds": 14.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 14.959573044
+    },
+    {
+      "seconds": 14.21875,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 15.009548538
+    },
+    {
+      "seconds": 14.375,
+      "kind": "bassOn",
+      "data": [
+        31.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 15.165753734
+    },
+    {
+      "seconds": 14.555,
+      "kind": "bassOff",
+      "data": [
+        31.0
+      ],
+      "queued_ahead_seconds": 15.345727875
+    },
+    {
+      "seconds": 14.6875,
+      "kind": "drum",
+      "data": [
+        4.0,
+        0.12,
+        0.63,
+        0.71,
+        -0.48,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 15.478206345
+    },
+    {
+      "seconds": 15.0,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.68,
+        0.36,
+        0.94,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 15.790670638
+    },
+    {
+      "seconds": 15.0,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 15.790636033
+    },
+    {
+      "seconds": 15.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        83.0
+      ],
+      "queued_ahead_seconds": 15.790615234
+    },
+    {
+      "seconds": 15.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 15.79059175
+    },
+    {
+      "seconds": 15.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 15.790569438
+    },
+    {
+      "seconds": 15.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 15.790546385
+    },
+    {
+      "seconds": 15.0,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 15.79052233
+    },
+    {
+      "seconds": 15.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 15.995253735
+    },
+    {
+      "seconds": 15.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 15.995231253
+    },
+    {
+      "seconds": 15.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 15.995210404
+    },
+    {
+      "seconds": 15.20475,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 15.995189384
+    },
+    {
+      "seconds": 15.26,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 16.050416521
+    },
+    {
+      "seconds": 15.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 16.276645722
+    },
+    {
+      "seconds": 15.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.276620725
+    },
+    {
+      "seconds": 15.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.276594687
+    },
+    {
+      "seconds": 15.48625,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.27656985
+    },
+    {
+      "seconds": 15.546875,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        -0.62,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 16.337169713
+    },
+    {
+      "seconds": 15.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 16.53486489
+    },
+    {
+      "seconds": 15.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 16.534840584
+    },
+    {
+      "seconds": 15.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 16.534819946
+    },
+    {
+      "seconds": 15.744625,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 16.53479587
+    },
+    {
+      "seconds": 15.9375,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 16.727641375
+    },
+    {
+      "seconds": 15.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 16.72761738
+    },
+    {
+      "seconds": 15.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.72759052
+    },
+    {
+      "seconds": 15.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.727565603
+    },
+    {
+      "seconds": 15.9375,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 16.72754292
+    },
+    {
+      "seconds": 16.015625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 16.805643585
+    },
+    {
+      "seconds": 16.1175,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 16.907482818
+    },
+    {
+      "seconds": 16.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 17.00871283
+    },
+    {
+      "seconds": 16.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 17.008691781
+    },
+    {
+      "seconds": 16.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 17.00866988
+    },
+    {
+      "seconds": 16.21875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 17.008633121
+    },
+    {
+      "seconds": 16.25,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        -0.13,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 17.039862302
+    },
+    {
+      "seconds": 16.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        77.0,
+        83.0
+      ],
+      "queued_ahead_seconds": 17.039829801
+    },
+    {
+      "seconds": 16.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 17.039807078
+    },
+    {
+      "seconds": 16.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 17.039785347
+    },
+    {
+      "seconds": 16.25,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        60.0
+      ],
+      "queued_ahead_seconds": 17.039763647
+    },
+    {
+      "seconds": 16.2703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        0.13,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 17.060055257
+    },
+    {
+      "seconds": 16.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        77.0
+      ],
+      "queued_ahead_seconds": 17.244460306
+    },
+    {
+      "seconds": 16.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 17.244428697
+    },
+    {
+      "seconds": 16.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 17.244406556
+    },
+    {
+      "seconds": 16.45475,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 17.244385356
+    },
+    {
+      "seconds": 16.5625,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 17.352111391
+    },
+    {
+      "seconds": 16.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        76.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 17.525839941
+    },
+    {
+      "seconds": 16.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        70.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.525811688
+    },
+    {
+      "seconds": 16.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.52578087
+    },
+    {
+      "seconds": 16.73625,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.525752006
+    },
+    {
+      "seconds": 16.7425,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 17.531971048
+    },
+    {
+      "seconds": 16.796875,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.27,
+        0.44,
+        0.72,
+        -0.4,
+        110.0,
+        0.9,
+        3.8
+      ],
+      "queued_ahead_seconds": 17.586323666
+    },
+    {
+      "seconds": 16.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        76.0
+      ],
+      "queued_ahead_seconds": 17.784035033
+    },
+    {
+      "seconds": 16.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 17.784010387
+    },
+    {
+      "seconds": 16.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 17.783988306
+    },
+    {
+      "seconds": 16.994625,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 17.78396405
+    },
+    {
+      "seconds": 17.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        70.0
+      ],
+      "queued_ahead_seconds": 17.976805848
+    },
+    {
+      "seconds": 17.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.976773968
+    },
+    {
+      "seconds": 17.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.976731759
+    },
+    {
+      "seconds": 17.1875,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        50.0
+      ],
+      "queued_ahead_seconds": 17.976704397
+    },
+    {
+      "seconds": 17.265625,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.32,
+        0.2,
+        1.13,
+        0.0,
+        38.0,
+        0.08,
+        3.5
+      ],
+      "queued_ahead_seconds": 18.05479882
+    },
+    {
+      "seconds": 17.34375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.54,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 18.132881521
+    },
+    {
+      "seconds": 17.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 18.257837708
+    },
+    {
+      "seconds": 17.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 18.25781193
+    },
+    {
+      "seconds": 17.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 18.257786262
+    },
+    {
+      "seconds": 17.46875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 18.257759812
+    },
+    {
+      "seconds": 17.5,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 18.288984735
+    },
+    {
+      "seconds": 17.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        69.0,
+        63.0
+      ],
+      "queued_ahead_seconds": 18.288959378
+    },
+    {
+      "seconds": 17.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 18.288932056
+    },
+    {
+      "seconds": 17.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        58.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 18.288904485
+    },
+    {
+      "seconds": 17.5,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 18.288877965
+    },
+    {
+      "seconds": 17.5,
+      "kind": "barMarker",
+      "data": [],
+      "queued_ahead_seconds": 18.288851976
+    },
+    {
+      "seconds": 17.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        69.0
+      ],
+      "queued_ahead_seconds": 18.493584443
+    },
+    {
+      "seconds": 17.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 18.49356136
+    },
+    {
+      "seconds": 17.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        58.0
+      ],
+      "queued_ahead_seconds": 18.493537345
+    },
+    {
+      "seconds": 17.70475,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 18.493515975
+    },
+    {
+      "seconds": 17.76,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 18.548721542
+    },
+    {
+      "seconds": 17.8125,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 18.601198458
+    },
+    {
+      "seconds": 18.359375,
+      "kind": "drum",
+      "data": [
+        3.0,
+        0.095,
+        0.1,
+        0.86,
+        0.43,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 19.148029816
+    },
+    {
+      "seconds": 18.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        72.0,
+        63.0
+      ],
+      "queued_ahead_seconds": 19.226107498
+    },
+    {
+      "seconds": 18.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        65.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 19.226075988
+    },
+    {
+      "seconds": 18.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        61.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 19.226046673
+    },
+    {
+      "seconds": 18.4375,
+      "kind": "on",
+      "data": [
+        0.0,
+        55.0,
+        45.0
+      ],
+      "queued_ahead_seconds": 19.226016537
+    },
+    {
+      "seconds": 18.515625,
+      "kind": "drum",
+      "data": [
+        2.0,
+        0.16,
+        0.21,
+        1.23,
+        0.63,
+        700.0,
+        0.75,
+        5.5
+      ],
+      "queued_ahead_seconds": 19.304107593
+    },
+    {
+      "seconds": 18.61125,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 19.399679584
+    },
+    {
+      "seconds": 18.6328125,
+      "kind": "drum",
+      "data": [
+        5.0,
+        0.14,
+        0.12,
+        0.83,
+        -0.61,
+        950.0,
+        0.9,
+        5.0
+      ],
+      "queued_ahead_seconds": 19.421206968
+    },
+    {
+      "seconds": 18.75,
+      "kind": "drum",
+      "data": [
+        1.0,
+        0.57,
+        0.68,
+        0.79,
+        0.14,
+        145.0,
+        1.12,
+        4.8
+      ],
+      "queued_ahead_seconds": 19.538343552
+    },
+    {
+      "seconds": 18.7703125,
+      "kind": "drum",
+      "data": [
+        6.0,
+        0.22,
+        0.46,
+        0.91,
+        -0.14,
+        640.0,
+        1.35,
+        3.8
+      ],
+      "queued_ahead_seconds": 19.55859641
+    },
+    {
+      "seconds": 18.79125,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 19.5794697
+    },
+    {
+      "seconds": 19.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        72.0
+      ],
+      "queued_ahead_seconds": 19.956939744
+    },
+    {
+      "seconds": 19.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        65.0
+      ],
+      "queued_ahead_seconds": 19.956909868
+    },
+    {
+      "seconds": 19.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        61.0
+      ],
+      "queued_ahead_seconds": 19.956877978
+    },
+    {
+      "seconds": 19.16875,
+      "kind": "off",
+      "data": [
+        0.0,
+        55.0
+      ],
+      "queued_ahead_seconds": 19.956849094
+    },
+    {
+      "seconds": 19.21875,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.52,
+        0.36,
+        1.02,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 20.006821101
+    },
+    {
+      "seconds": 19.375,
+      "kind": "bassOn",
+      "data": [
+        33.0,
+        78.0
+      ],
+      "queued_ahead_seconds": 20.16301731
+    },
+    {
+      "seconds": 19.53125,
+      "kind": "drum",
+      "data": [
+        7.0,
+        0.22,
+        0.38,
+        0.91,
+        0.46,
+        160.0,
+        0.85,
+        4.1
+      ],
+      "queued_ahead_seconds": 20.319240189
+    },
+    {
+      "seconds": 19.555,
+      "kind": "bassOff",
+      "data": [
+        33.0
+      ],
+      "queued_ahead_seconds": 20.342943201
+    },
+    {
+      "seconds": 19.6875,
+      "kind": "drum",
+      "data": [
+        4.0,
+        0.12,
+        0.63,
+        0.71,
+        -0.48,
+        2200.0,
+        0.65,
+        2.5
+      ],
+      "queued_ahead_seconds": 20.475419036
+    },
+    {
+      "seconds": 19.8828125,
+      "kind": "drum",
+      "data": [
+        5.0,
+        0.18,
+        0.15,
+        0.68,
+        -0.58,
+        850.0,
+        1.15,
+        5.0
+      ],
+      "queued_ahead_seconds": 20.670685279
+    },
+    {
+      "seconds": 20.0,
+      "kind": "drum",
+      "data": [
+        0.0,
+        0.68,
+        0.36,
+        0.94,
+        0.0,
+        28.0,
+        0.13,
+        2.7
+      ],
+      "queued_ahead_seconds": 20.787823527
+    },
+    {
+      "seconds": 20.0,
+      "kind": "bassOn",
+      "data": [
+        38.0,
+        88.0
+      ],
+      "queued_ahead_seconds": 20.787775687
+    },
+    {
+      "seconds": 20.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        74.0,
+        79.0
+      ],
+      "queued_ahead_seconds": 20.787746783
+    },
+    {
+      "seconds": 20.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        64.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 20.787718249
+    },
+    {
+      "seconds": 20.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        62.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 20.78768688
+    },
+    {
+      "seconds": 20.0,
+      "kind": "on",
+      "data": [
+        0.0,
+        53.0,
+        57.0
+      ],
+      "queued_ahead_seconds": 20.787658497
+    },
+    {
+      "seconds": 20.4375,
+      "kind": "bassOff",
+      "data": [
+        38.0
+      ],
+      "queued_ahead_seconds": 21.225125034
+    },
+    {
+      "seconds": 20.4375,
+      "kind": "off",
+      "data": [
+        0.0,
+        74.0
+      ],
+      "queued_ahead_seconds": 21.225099136
+    },
+    {
+      "seconds": 20.4375,
+      "kind": "off",
+      "data": [
+        0.0,
+        64.0
+      ],
+      "queued_ahead_seconds": 21.225072075
+    },
+    {
+      "seconds": 20.4375,
+      "kind": "off",
+      "data": [
+        0.0,
+        62.0
+      ],
+      "queued_ahead_seconds": 21.225043561
+    },
+    {
+      "seconds": 20.4375,
+      "kind": "off",
+      "data": [
+        0.0,
+        53.0
+      ],
+      "queued_ahead_seconds": 21.225010139
+    }
+  ],
+  "source_sha256": {
+    "tracks/lattice-bloom/sketches/surge-tanzbar-eight-bars.scd": "c6d622455dc4ba0b18671f3d9ffcad8817601912902f947545cb141ac488a70c",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.scd": "35fc317072f9b9171fd550575bf32a2cd063468426bfdc6254798d96eef97e63",
+    "tracks/lattice-bloom/sketches/dark-physical-eight-bars.orca": "6b2975a4f987c6219d581b1e2a704904d68a4a312e27fc19acca45ce4b88ec13",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+    "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "flake.nix": "cf9c58051a8738948737b7e2d10a503be0d825250147c2d09e2d6d34fc4678aa",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/lattice-bloom-sounds.nix": "e658b428b029438559a148a92ac75e412497fe4f5cfa135824acd728d79f06ef",
+    "nix/make-lattice-bloom-sounds.py": "8e04c0cf3c7909009ad71b2bb2adfdf6e3e0e674aca03d3ab2b9624cb6feba54",
+    "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+    "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899",
+    "bin/sclang": "dbc5cf18f838b28c2a54fbd047b03c2d30de0328111601ed81b36284272ab6e4",
+    "tracks/lattice-bloom/samples/tanzbar/credits.json": "b042cdfbc59f4344ccab8dd5e1970a96bb2d958ecb233b3819e07421d4a436a1",
+    "tracks/lattice-bloom/sketches/surge-flawed-science-eight-bars.scd": "00b8cce54a56d642a8294d79c4a2e4e48a6852719c142280c0419fa36c48f076",
+    "tracks/lattice-bloom/sketches/slow-chord-flawed-science.scd": "d94d8a4cb85947325d5fdbf40b963b86067ef90182ce910b6479dfe85cbf2851",
+    "tracks/lattice-bloom/sketches/slow-chord-harmony.scd": "86c4645fd897700eee2c6dffc54a9418b0b72f59f36b6ddf8b8ab99f42b0835d",
+    "tracks/lattice-bloom/sketches/open-room-drums.scd": "aab9cf838e6e43cb678db068f4ddeb11576b9a0ebab20859435ea1ef4b024178",
+    "tracks/lattice-bloom/sketches/open-room-drum-plan.scd": "68273989a87bfd1925a7ae9fa5e4c2b9b460dc887311dc85267a4ee5e6d12a95",
+    "tracks/lattice-bloom/sketches/open-room-capture.py": "36cc06e1d912676604f996ab5e106d4defc59104986e8b89da897940265d0156"
+  },
+  "base_git_revision": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "sounds_output": "/nix/store/pzcsz9phbc8x0xkbssqhjzxvmd00d881-lattice-bloom-surge-tanzbar-sounds-1",
+  "sounds_manifest": {
+    "engine": "Surge XT 1.3.4",
+    "presets": {
+      "digital-lead": {
+        "source": "patches_3rdparty/Inigo Kennedy/Leads/Digital Lead.fxp",
+        "author": "Inigo Kennedy",
+        "source_sha256": "8c911fe6a8ea87916f848987e8de3b972caf7515baa64b3264d0da06ca338ba1",
+        "prepared_sha256": "f3b9ae30baa54f034a46875584b17c7e204dc74a80c4dcbd6dee40386580e7a6",
+        "changes": {
+          "a_env1_release": {
+            "from": "0.22321699559689",
+            "to": -2.473931188332412
+          }
+        }
+      },
+      "radon": {
+        "source": "patches_factory/Leads/Radon.fxp",
+        "author": "Claes",
+        "source_sha256": "f22e3d7a51740e3e2af75adbfc15ad37d9b2f6b986a6e4870400006a4398f5af",
+        "prepared_sha256": "059ebef1600a977d0630b2272e199c5f6247cbc460c7fb26fa5468e8df1b12e2",
+        "changes": {}
+      },
+      "flawed-science": {
+        "source": "patches_factory/Leads/Flawed Science.fxp",
+        "author": "Claes",
+        "source_sha256": "eabe9f94c884cab75be230e6bad31ad93544edb61a94d8074f8216e4e1f05b6a",
+        "prepared_sha256": "3d4ac3d9ae8f29e46aa47a6811c0f98b280242eae4bdd004e36bff3deb7166d5",
+        "changes": {}
+      },
+      "flawed-science-poly": {
+        "source": "patches_factory/Leads/Flawed Science.fxp",
+        "author": "Claes",
+        "source_sha256": "eabe9f94c884cab75be230e6bad31ad93544edb61a94d8074f8216e4e1f05b6a",
+        "prepared_sha256": "f90ece2c124b0ff5481ec0c77ee9cdf6af1e860cb080bfd75ae5c68a9419f8c5",
+        "changes": {
+          "a_polymode": {
+            "from": "4",
+            "to": 0
+          },
+          "a_env1_release": {
+            "from": "-5.00000000000000",
+            "to": -2.643856189774725
+          },
+          "b_polymode": {
+            "from": "0",
+            "to": 0
+          },
+          "b_env1_release": {
+            "from": "-5.00000000000000",
+            "to": -2.643856189774725
+          }
+        }
+      },
+      "dark-bass": {
+        "source": "patches_3rdparty/Inigo Kennedy/Basses/Dark Bass.fxp",
+        "author": "Inigo Kennedy",
+        "source_sha256": "022c49bc524fe9594190719334399e57fb594704474ae4a5ce71a6b41ea72291",
+        "prepared_sha256": "7217d54965f4225185165900e1a2afcd09ec3cd275269dff64c53aad9bac4d5a",
+        "changes": {
+          "a_env1_release": {
+            "from": "1.68449294567108",
+            "to": -3.321928094887362
+          }
+        }
+      }
+    },
+    "samples": {
+      "wa_tanzbar_kick_10.wav": "da597a439e907b08c9624ebd8e36bbc5b69791e04cd6fdcc05c8ee0e107d797b",
+      "wa_tanzbar_snare_02.wav": "744d4ce4feeab95c60c68034e469366bb01363604d19920e13946af8e1778adb",
+      "wa_tanzbar_snare_16.wav": "00293debdc87f29fe626902f5415855f6d164ade4779f0c4313fd5262036f788",
+      "wa_tanzbar_hihat_02.wav": "a0cdc062ffb17f94c9228c0cbe052eb7c1de389c5694276c82ad78092d1e9d8c",
+      "wa_tanzbar_hihat_05.wav": "28d855171d7f45ddd7b890d7e655e15b79a5356d6c417d07172e01f51c7fd3d0",
+      "wa_tanzbar_rimshot_04.wav": "5c8914beff86e2053cbe463ab93f28d3f71002acdc5d70ac836b84937379ec17",
+      "wa_tanzbar_clap_02.wav": "ee8497bcaf3855430c7c4fc0fe36ba24718c364f9d02d154a433a071b601943b",
+      "wa_tanzbar_tom_04.wav": "56641be4b9784e2b3663cd2e3a1f045bd0b3683f7c121dc239b0321e5b663c91"
+    },
+    "sample_source": {
+      "publisher": "Wave Alchemy",
+      "instrument": "MFB Tanzbar",
+      "page": "https://www.wavealchemy.co.uk/blog/free-mfb-tanzbar-drum-samples/",
+      "archive_url": "https://www.wavealchemy.co.uk/wp-content/uploads/2022/11/wa_free_tanzbar_drums.zip",
+      "archive_sha256": "3aeaa0826e3f125d7921e5ec25cfa4c10659a805f1ce38c8197e64441060dee5",
+      "usage": "Royalty-free for musical compositions. Raw samples are not public repository assets; retain the included license."
+    }
+  },
+  "trace_sha256": "140bb785efa40ad9dcfe76bd0ca5f197e4bc8eb65101a0e6dcf59be99cc64d3c",
+  "evidence_directory": "tracks/lattice-bloom/renders/.kol37-room-drums",
+  "verification": [
+    "Pinned actual Surge/VST programs initialized before recording; bounded real-time take through bin/sclang",
+    "All chord/bass notes, velocities, onsets and note-offs exactly match KOL-34 command events",
+    "62 drum sample events and eight 96 BPM audio markers checked; offsets within one 1024-frame audio period",
+    "Both exported previews verified stereo/48 kHz/float32, expected duration, finite/non-silent, headroom, full release; marker trim and common level matching",
+    "Source, trace, samples, programs, raw and export hashes recorded",
+    "Fresh interruption during loading (zero programs ready/events), actual-playback emergency stop, same-process re-evaluation/reload and natural completion checked on final source; owned ports/runtime released",
+    "Desktop Emacs launched the actual bin/sclang preview into a dedicated server/audio runtime; both presets loaded, non-silent audio recorded and manual stop cleaned resources. Existing editor interpreter/buffers preserved; C-c r helper keybinding not exercised."
+  ],
+  "state": "Uncommitted listening sketch; main song/live receiver unchanged; other chats' work preserved.",
+  "lifecycle": {
+    "loading": {
+      "exit_code": 0,
+      "ready": 0,
+      "cleaned": true,
+      "events": 0,
+      "name": "loading",
+      "owned_server_port_released": true,
+      "private_audio_runtime_removed": true,
+      "language_log_sha256": "cf0833f884a773c015e46ff289f198aa2d1c7b42f5c4c021a4ff34cd4c5bbc6d"
+    },
+    "emergency": {
+      "exit_code": 0,
+      "ready": 2,
+      "cleaned": true,
+      "events": 385,
+      "name": "emergency",
+      "owned_server_port_released": true,
+      "private_audio_runtime_removed": true,
+      "actual_non_silent_recording": true,
+      "raw_seconds": 1.8133333333333332,
+      "language_log_sha256": "07ba5b02ca21e63227704874a8ca463ceeb42df9f065626bc970e5ca960d0ac5"
+    },
+    "reload": {
+      "reload": true,
+      "cleaned": true,
+      "name": "reload",
+      "owned_server_port_released": true,
+      "private_audio_runtime_removed": true,
+      "actual_non_silent_recording": true,
+      "raw_seconds": 1.3653333333333333,
+      "language_log_sha256": "f72e182fa928c18c54cdb2e4bbbeb07fe99021f91e62bd93cd73f536b32452d4"
+    },
+    "emacs": {
+      "emacs_desktop_process": true,
+      "actual_playback_stopped_manually": true,
+      "exit_code": 0,
+      "presets_ready": 2,
+      "helper_keybinding_tested": false,
+      "owned_server_port_released": true,
+      "private_audio_runtime_removed": true,
+      "actual_non_silent_recording": true,
+      "raw_seconds": 3.3493333333333335,
+      "language_log_sha256": "f8daace58d896472c7048a22f71eb005bed2bd9c569774fb6df626895bcc86af"
+    }
+  },
+  "launcher_fix": {
+    "file": "bin/sclang",
+    "problem": "path flake imported the 3.8 GB checkout, including ignored recordings, on each launch; repeated Nix source snapshots exhausted the disk.",
+    "solution": "builtins.path whitelist of flake.nix, flake.lock and nix/ recipes before getFlake; launcher still runs the exact pinned sclang package.",
+    "filtered_source": "/nix/store/imzcalpyyjrdplhc64n4az1pnj7dkln9-supercollider-runtime-source",
+    "filtered_source_bytes": 48849,
+    "checks": [
+      "bin/sclang -v reports SuperCollider 3.14.1",
+      "Actual VST capture and lifecycle checks through updated launcher",
+      "Desktop Emacs playback capture; no C-c r keybinding claim"
+    ]
+  },
+  "temporary_evidence_incident": {
+    "failed_first_checks": "Disk full; log and VST temporary-file writes truncated. Not valid lifecycle results.",
+    "cleanup_mistake": "Attempted compression of an old temporary take verified the gzip in RAM but removed the raw before copying gzip back. That copy failed with ENOSPC and RAM staging was then deleted by finally cleanup. One old temporary raw take was lost; no further own cleanup attempted.",
+    "lost_file": "/tmp/lattice-bloom-surge-pass.yv_0tvit/clock-fixed-low-lead/mix/raw.wav",
+    "later_observation": "All /tmp/lattice-bloom* evidence directories and pointer files subsequently disappeared and disk space recovered; external cleanup cause unknown. Original listening previews and project sources remained intact.",
+    "recovery": "Fresh source snapshots and capture/check evidence retained under the ignored project render directory, with private audio socket directory in /dev/shm and separate VST/XDG temporary state. New final take and all lifecycle checks rerun.",
+    "root_cause": "Repeated whole-checkout Nix path-flake source snapshots consumed disk; filtered launcher fixes recurrence for bin/sclang. Nix garbage collection reclaimed unused store copies. Old shared /tmp evidence was observed cleared externally; cause not established."
+  },
+  "verification_scripts": {
+    "tracks/lattice-bloom/renders/.kol37-room-drums/export-and-verify.py": "7c20f26ea25227cc52c3bf1d870674866dd7783021c7c9340354814912378222",
+    "tracks/lattice-bloom/renders/.kol37-room-drums/check-emacs.py": "42a60be45660d59342a34ce86b7df6e90db1f00e1540914b95a4d96442e03b33"
+  }
+}

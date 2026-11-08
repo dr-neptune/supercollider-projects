@@ -19,9 +19,12 @@
         let
           pkgs = pkgsFor system;
           sc3Plugins = pkgs.supercolliderPlugins.sc3-plugins;
+          flucoma = if system == "x86_64-linux"
+            then pkgs.callPackage ./nix/flucoma.nix { } else null;
           vstPlugin = pkgs.callPackage ./nix/vstplugin.nix { };
           equationDrums = pkgs.callPackage ./nix/equation-drums { };
           instruments = pkgs.callPackage ./nix/instruments.nix { };
+          latticeBloomSounds = pkgs.callPackage ./nix/lattice-bloom-sounds.nix { };
           drums = pkgs.callPackage ./nix/drums.nix { };
           openutau = pkgs.callPackage ./nix/openutau.nix { };
           orca = pkgs.callPackage ./nix/orca { };
@@ -43,7 +46,7 @@
               for exe in "$out"/bin/*; do
                 wrapProgram "$exe" \
                   --prefix PATH : "$out/bin" \
-                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins:${equationDrums}/lib/SuperCollider/plugins" \
+                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins:${equationDrums}/lib/SuperCollider/plugins${pkgs.lib.optionalString (flucoma != null) ":${flucoma}/lib/SuperCollider/plugins"}" \
                   --set SWH_INSTRUMENTS "${instruments}/presets" \
                   --set SWH_DRUMS "${drums}" \
                   --set SWH_SURGE_VST "${pkgs.surge-xt}/lib/vst3" \
@@ -54,6 +57,7 @@
               done
               # The interpreter already loads SCEL. Add the instrument extensions.
               wrapProgram "$out/bin/sclang" \
+                --add-flags "${pkgs.lib.optionalString (flucoma != null) "--include-path ${flucoma}/share/SuperCollider/Extensions"}" \
                 --add-flags "--include-path ${equationDrums}/share/SuperCollider/Extensions" \
                 --add-flags "--include-path ${sc3Plugins}/share/SuperCollider/Extensions" \
                 --add-flags "--include-path ${vstPlugin}/share/SuperCollider/Extensions"
@@ -65,6 +69,7 @@
           '';
         in {
           inherit studio instruments drums vstPlugin openutau orca;
+          lattice-bloom-sounds = latticeBloomSounds;
           orca-session = orcaSession;
           inherit (pkgs) rubberband reaper chow-phaser sooperlooper;
           sclang = pkgs.writeShellScriptBin "sclang" ''
@@ -91,6 +96,7 @@
               -metadata title="Copper Current" "$out/copper-current.mp3"
           '';
         } // pkgs.lib.optionalAttrs (system == "x86_64-linux") {
+          inherit flucoma;
           inherit (pkgs) chow-tape-model;
         };
     in {

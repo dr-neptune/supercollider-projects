@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "id": 629051,
+      "title": "Crunchy Drum Break 1 [164bpm] by deadrobotmusic",
+      "author": "deadrobotmusic",
+      "page": "https://freesound.org/people/deadrobotmusic/sounds/629051/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview_url": "https://cdn.freesound.org/previews/629/629051_11532701-hq.mp3",
+      "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+      "source_sha256": "9606e958d61f073f2602fb822e7d794f31e1d954bbbc4336a443841f474ab728",
+      "prepared_path": "tracks/lattice-bloom/samples/breaks/break-164-fitted-160.wav",
+      "prepared_sha256": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+      "decoded_seconds": 11.707333333333333,
+      "prepared_seconds": 12.0,
+      "processing_filter": "atempo=0.9756111111111111,apad,atrim=duration=12,highpass=f=35,volume=0.776654223142015,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006",
+      "reused_from": "tracks/open-windows/samples/freesound/break-164-fitted-160.wav",
+      "reuse_processing": "Byte-identical copy; sliced, repitched, enveloped and filtered by the KOL-27 SuperCollider sketch during playback."
+    },
+    {
+      "id": 629052,
+      "title": "Crunchy Drum Break 2 [128bpm] by deadrobotmusic",
+      "author": "deadrobotmusic",
+      "page": "https://freesound.org/people/deadrobotmusic/sounds/629052/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview_url": "https://cdn.freesound.org/previews/629/629052_11532701-hq.mp3",
+      "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+      "source_sha256": "63d98d0d74a17f81a007e5820592d90430f85f522e78a2a83f00f62c05d0d0a7",
+      "prepared_path": "tracks/lattice-bloom/samples/breaks/break-128-fitted-160.wav",
+      "prepared_sha256": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "decoded_seconds": 15.0,
+      "prepared_seconds": 12.0,
+      "processing_filter": "atempo=1.25,apad,atrim=duration=12,highpass=f=35,volume=0.7871563755902118,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006",
+      "reused_from": "tracks/open-windows/samples/freesound/break-128-fitted-160.wav",
+      "reuse_processing": "Byte-identical copy; sliced, repitched, enveloped and filtered by the KOL-27 SuperCollider sketch during playback."
+    }
+  ],
+  "note": "Existing project samples reused for Lattice Bloom. Prepared WAVs are derivatives of the credited high-quality MP3 previews, not original lossless downloads. No historical Amen break recording added."
+}

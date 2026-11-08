@@ -1,0 +1,55 @@
+{
+  "prepared_at_utc": "2026-11-08T20:47:09.581419+00:00",
+  "ironface_gain_db": 3.6313305316803146,
+  "water_gain_db": 5.976795960027154,
+  "files": {
+    "ironface-c3-source.wav": {
+      "path": "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-source.wav",
+      "sha256": "c6a4a9f42f61aca13ab320a49423f0b0eb1171f603119557683a7da2b778e6b9",
+      "bytes": 381138,
+      "sample_rate_hz": 44100,
+      "frames": 189000,
+      "channels": 1,
+      "seconds": 4.285714285714286,
+      "peak_linear": 0.233123779296875,
+      "rms_linear": 0.07930399838769625,
+      "finite": true,
+      "first_sample": 0.087188720703125,
+      "last_sample": 0.087646484375,
+      "end_to_start_step": -0.000457763671875,
+      "peak_dbfs": -12.648268498640762
+    },
+    "ironface-c3-body-loop.wav": {
+      "path": "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav",
+      "sha256": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+      "bytes": 822914,
+      "sample_rate_hz": 48000,
+      "frames": 205714,
+      "channels": 1,
+      "seconds": 4.285708333333333,
+      "peak_linear": 0.3498504161834717,
+      "rms_linear": 0.12000000476837158,
+      "finite": true,
+      "first_sample": 0.1320410668849945,
+      "last_sample": 0.13415691256523132,
+      "end_to_start_step": -0.0021158456802368164,
+      "peak_dbfs": -9.122352600097656
+    },
+    "water-step-soft.wav": {
+      "path": "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav",
+      "sha256": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+      "bytes": 207418,
+      "sample_rate_hz": 48000,
+      "frames": 51840,
+      "channels": 1,
+      "seconds": 1.08,
+      "peak_linear": 0.44999998807907104,
+      "rms_linear": 0.015726502984762192,
+      "finite": true,
+      "first_sample": 0.0,
+      "last_sample": 0.0,
+      "end_to_start_step": 0.0,
+      "peak_dbfs": -6.9357500076293945
+    }
+  }
+}

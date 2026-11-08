@@ -1,0 +1,879 @@
+{
+  "issue": "KOL-42",
+  "parent_issue": "KOL-18",
+  "status": "Warm infinite-corridor short listening sketch rendered; musical response pending",
+  "user_brief": "Infinitely large corridor space expanding in every direction except downward; very warm; feelings of infinitude.",
+  "interpretation": "Fixed A-flat2 floor anchors the register; upper harmonic voices move only upward or remain held; stereo depth/width and softer octave-up reflections suggest space around/overhead. This is a musical/stereo interpretation, not literal vertical spatialization.",
+  "passage": {
+    "bars": 8,
+    "bpm": 72,
+    "body_seconds": 26.666666666666668,
+    "lead_in_seconds": 0.35,
+    "tail_seconds": 17.2,
+    "excerpt_fade": "Four-second master fade begins at 39.2167 s; last second silent.",
+    "first_piano_seconds": 1.1833333333333,
+    "harmonic_opening_seconds": [
+      0.35,
+      7.016666666666667,
+      13.683333333333334,
+      20.35
+    ]
+  },
+  "choices": {
+    "author": "Assistant musical choices implementing the supplied feeling",
+    "fresh_material": true,
+    "mode": "A-flat Lydian",
+    "floor_midi": 44,
+    "floor_note": "A-flat2, 103.826 Hz; same pitch throughout",
+    "initial_upper_voicing": [
+      60,
+      63,
+      67,
+      70,
+      74
+    ],
+    "upper_voice_changes": [
+      {
+        "seconds": 7.0166666667,
+        "from_midi": 60,
+        "to_midi": 65
+      },
+      {
+        "seconds": 13.6833333333,
+        "from_midi": 63,
+        "to_midi": 72
+      },
+      {
+        "seconds": 20.35,
+        "from_midi": 67,
+        "to_midi": 79
+      }
+    ],
+    "common_tones": [
+      70,
+      74
+    ],
+    "harmonic_fields": [
+      [
+        60,
+        63,
+        67,
+        70,
+        74
+      ],
+      [
+        63,
+        65,
+        67,
+        70,
+        74
+      ],
+      [
+        65,
+        67,
+        70,
+        72,
+        74
+      ],
+      [
+        65,
+        70,
+        72,
+        74,
+        79
+      ]
+    ],
+    "melody_midi": [
+      72,
+      75,
+      82,
+      79,
+      77,
+      75,
+      72,
+      75,
+      82,
+      86,
+      84,
+      82
+    ],
+    "phrase": "Six-note warm piano arch, repeated with a higher second ending; purposeful gaps and unresolved extension. Piano onset shapes use the existing sampled attack with a 9 ms envelope and filtering.",
+    "rhythm": "Sparse native Orca piano events and breath-like overlap; no drum or kick pattern.",
+    "vowel_engine": "Derived from existing Between Two Steps breathing-chord voice: sampled UW/AA cycles, .06\u2013.15 morph, slow breathing, \u00b10.12% detuning; existing recordings, no new inference.",
+    "space": "Existing project JPverb/early-reflection ideas retuned: T60 8.5 s, damp .64, size3.0; 81/137 ms predelay, 127/173 ms allpass; 1.17/1.83 s echoes; filtered warm return. M/S room width .70\u21921.45 over the body, steady centered floor kept out of the reverb feed. Gentle 1.22x saturation.",
+    "piano_reflections": "Each native note gets same-pitch reflection at +1.17 s (amp .055, LP2050) and octave-up at +2.83 s (amp .028, LP1700), wider panning. Main .16 / LP2600. No octave-down reflections.",
+    "scope": "New sketch under existing track work; no reuse of old hook/chord cycle/groove, no album placement or full-song integration."
+  },
+  "audio": {
+    "mix": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-eight-bars.wav",
+      "sha256": "5f12817f1dd1f5e0cd3b6bb017f3305ce78f814b528ca038b2df8c00e6760b20",
+      "seconds": 44.217333333333336,
+      "frames": 2122432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "finite": true,
+      "peak": 0.2607135772705078,
+      "peak_dbfs": -11.676727026796808,
+      "active_body_rms": 0.051999999999870324,
+      "final_half_second_peak": 0.0
+    },
+    "dry_reference": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-warm-corridor-dry-reference.wav",
+      "sha256": "fa0625011ce4ccf67838e09e44bf28e17763d58d3b992b2184815c5c59ed1922",
+      "seconds": 44.217333333333336,
+      "frames": 2122432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "float32 WAV",
+      "finite": true,
+      "peak": 0.20822623372077942,
+      "peak_dbfs": -13.629291121634413,
+      "active_body_rms": 0.03627353902636061,
+      "final_half_second_peak": 0.0
+    }
+  },
+  "matching": {
+    "method": "Comfortable fixed active-body RMS target .052; same linear gain on mix and diagnostic dry reference, no previous-song musical A/B claim",
+    "gain": 1.791175500551734,
+    "gain_db": 5.06276280784693
+  },
+  "orca": {
+    "pattern": "tracks/lattice-bloom/sketches/warm-corridor.orca",
+    "builder": "tracks/lattice-bloom/sketches/make-warm-corridor-orca.py",
+    "compiler": "tools/orca-session/compile.mjs",
+    "app": "/nix/store/bfpnj1k9imaa8nxhf4nxvlpdakb1vhcf-orca-livecoding-unstable-2025-11-16/share/orca",
+    "frames": 128,
+    "pattern_sha256": "b47c646c92f5fbd93f7d3a9917c4ec2ae8813aac9890692449d64729f127a0fe",
+    "core_sha256": {
+      "core/operator.js": "f9ce46da399453cd3b27d3261d3a9d6df4ba35e729b0190f6baf3401e27bb42f",
+      "core/library.js": "a0a20db009fcb090bfee81400cc791141ca2bccaaa62a2d06ac64140cabe8304",
+      "core/orca.js": "e1891f257680c3056bec3053fb50d8e26d5f1d5c7a3b1d09379314c1e8ef737f"
+    },
+    "trace_sha256": "07c4c4da5cbb2882d07e0690678ed5e46a42b7b892005e44ee8e88e0e5eceb8f",
+    "deterministic_repeat": true,
+    "native_melody_events": [
+      {
+        "frame": 4,
+        "path": "/p",
+        "args": [
+          19,
+          2
+        ]
+      },
+      {
+        "frame": 10,
+        "path": "/p",
+        "args": [
+          19,
+          4
+        ]
+      },
+      {
+        "frame": 20,
+        "path": "/p",
+        "args": [
+          19,
+          8
+        ]
+      },
+      {
+        "frame": 30,
+        "path": "/p",
+        "args": [
+          19,
+          6
+        ]
+      },
+      {
+        "frame": 46,
+        "path": "/p",
+        "args": [
+          19,
+          5
+        ]
+      },
+      {
+        "frame": 58,
+        "path": "/p",
+        "args": [
+          19,
+          4
+        ]
+      },
+      {
+        "frame": 68,
+        "path": "/p",
+        "args": [
+          19,
+          2
+        ]
+      },
+      {
+        "frame": 74,
+        "path": "/p",
+        "args": [
+          19,
+          4
+        ]
+      },
+      {
+        "frame": 84,
+        "path": "/p",
+        "args": [
+          19,
+          8
+        ]
+      },
+      {
+        "frame": 94,
+        "path": "/p",
+        "args": [
+          19,
+          10
+        ]
+      },
+      {
+        "frame": 110,
+        "path": "/p",
+        "args": [
+          19,
+          9
+        ]
+      },
+      {
+        "frame": 122,
+        "path": "/p",
+        "args": [
+          19,
+          8
+        ]
+      }
+    ],
+    "native_field_events": [
+      {
+        "frame": 0,
+        "path": "/c",
+        "args": [
+          0
+        ]
+      },
+      {
+        "frame": 32,
+        "path": "/c",
+        "args": [
+          1
+        ]
+      },
+      {
+        "frame": 64,
+        "path": "/c",
+        "args": [
+          2
+        ]
+      },
+      {
+        "frame": 96,
+        "path": "/c",
+        "args": [
+          3
+        ]
+      }
+    ],
+    "mechanism": "C/T sparse eighth-note gate times multiplied by frame-onset gate; bang-driven i12 advances theme only on actual notes; D/C supplies four slow harmonic field events. This is a fresh fixed-theme test, not the old memory/predictive drum program."
+  },
+  "render": {
+    "mode": "Offline native scsynth -N, pinned project runtime; no VST or live server",
+    "raw_path": "tracks/lattice-bloom/renders/.kol42-warm-corridor/raw.wav",
+    "raw_sha256": "ebbf83660208cdffe9c63b0c4226b8c18edb21594c261f0bfcb00e066f21fc20",
+    "raw_channels": [
+      "mix L",
+      "mix R",
+      "dry L",
+      "dry R",
+      "room L",
+      "room R"
+    ],
+    "language_log_sha256": "1fc3867c1fd73d837fbe999d960c66366fb98d4ab80654ea9153a87dea08c73c",
+    "render_log_sha256": "0685f290d3f74836ba1c56694472ee2246f44c69492a62ad5be425f2ce61f9dc",
+    "score_osc_sha256": "e3ff6373725375f4c114b6ef274c9f1757539bbf60a0029e097e013aff9fb1fe",
+    "command": [
+      "nix",
+      "--extra-experimental-features",
+      "nix-command flakes",
+      "develop",
+      "--impure",
+      "--file",
+      "nix/runtime.nix",
+      "--argstr",
+      "projectRoot",
+      "/home/neptune/Documents/supercollider",
+      "devShell",
+      "-c",
+      "scsynth",
+      "-N",
+      "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol42-warm-corridor/score.osc",
+      "_",
+      "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/.kol42-warm-corridor/raw.wav",
+      "48000",
+      "WAV",
+      "float",
+      "-i",
+      "0",
+      "-o",
+      "6",
+      "-D",
+      "0",
+      "-m",
+      "262144"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "path": "piano-d5.wav",
+        "source": "tracks/same-way-home/samples/angular/piano-74.wav",
+        "sha256": "8ecac0e102023046d47761c2d58f7ed809d973f9de2fefe971bfb3bde5c2dc10",
+        "license": "CC BY 3.0",
+        "credit": "Salamander Grand Piano V3 \u2014 Alexander Holm; retuning Markus Fiedler; mapping kinwie; existing sfizz-rendered D5 with prior project amp processing.",
+        "processing": "Unmodified copy; playback/filtering in the score.",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "path": "vowel-uw.wav",
+        "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-uw.wav",
+        "sha256": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+        "license": "CC BY 4.0",
+        "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+        "processing": "Unmodified copy; playback/filtering in the score.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "path": "vowel-aa.wav",
+        "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-aa.wav",
+        "sha256": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+        "license": "CC BY 4.0",
+        "credit": "Hoshino Hanami LoveSong / Lotte V; EZv 2.0/TABI; existing prepared vowel cycle.",
+        "processing": "Unmodified copy; playback/filtering in the score.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "voice_provenance": "tracks/between-two-steps/samples/three-flashes-v1/credits.json",
+    "piano_provenance": "tracks/same-way-home/samples/same-way-home-angular.json",
+    "new_generation": false,
+    "voice_generation_provenance": {
+      "status": "Source take reused for chopped vocal synth experiments; the clear-singing V1 mix was rejected.",
+      "lyrics": "You went past. Then you came back. I went dark. You laughed at that.",
+      "engine": "OpenUtau 0.1.565 / DiffSinger English / ONNX Runtime CPU",
+      "singer": "Hoshino Hanami LoveSong Beta2, voice by Lotte V",
+      "voice_color": {
+        "Nectar": 80,
+        "Root": 20
+      },
+      "decoder": "Unmodified separately installed EZv 2.0",
+      "acoustic_steps": 20,
+      "pitch_steps": 10,
+      "depth": 0.6,
+      "seed": "No exposed seed selected; saved audio and source hashes identify this take",
+      "source_license_reference": "tracks/same-way-home/samples/same-way-home-diffsinger.json",
+      "voice_license": "CC BY 4.0; credit Hoshino Hanami / Lotte V",
+      "decoder_terms": "Rendered audio may be used commercially; decoder is not redistributed",
+      "tempo_bpm": 160,
+      "source_pickup_beats": 4,
+      "source_first_note_global_beat": 416.5,
+      "source_total_beats": 36.25,
+      "processing": "44100 to 48000 Hz via scipy resample_poly(160,147), silence padding, fixed level adjustment, 5 ms file-edge fades; no pitch shift/time stretch",
+      "gain_db": -2.9987554150492537,
+      "active_rms_before_gain": 0.11298681273988584,
+      "peak": 0.4091255737206233,
+      "seconds": 13.59375,
+      "raw_sha256": "894a6c866571f81edee4066b4dbeef5f77f95236669b7d5516d2bbd3fa838898",
+      "prepared_sha256": "d7bd64cd084e14d60f6ade0a9d86b7b3f496fff8360862305452fcb3228f00e0",
+      "cue_sha256": "80ab7eb47651bfbf0a592a7a621e4377aa495e77d0583989df3de26518c94382",
+      "ustx_sha256": "b20759403a6db5915b8dd69da19da2d59ebfc6a6fdedca9ed5bbae51f008e7d3"
+    }
+  },
+  "events": [
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        44.0,
+        26.666666666667,
+        5.5,
+        0.065,
+        0.0
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        60.0,
+        6.6666666666667,
+        3.5,
+        0.036,
+        -0.34
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        63.0,
+        13.333333333333,
+        3.5,
+        0.036,
+        -0.18
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        67.0,
+        20.0,
+        3.5,
+        0.036,
+        0.17
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        70.0,
+        26.666666666667,
+        5.5,
+        0.036,
+        0.31
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "vowel",
+      "data": [
+        74.0,
+        26.666666666667,
+        5.5,
+        0.027,
+        0.05
+      ]
+    },
+    {
+      "seconds": 0.35,
+      "kind": "field",
+      "data": [
+        0.0
+      ]
+    },
+    {
+      "seconds": 1.1833333333333,
+      "kind": "melody",
+      "data": [
+        72.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 2.3533333333333,
+      "kind": "reflection",
+      "data": [
+        72.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 4.0133333333333,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 2.4333333333333,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 3.6033333333333,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 5.2633333333333,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 4.5166666666667,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 5.6866666666667,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 7.3466666666667,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "kind": "melody",
+      "data": [
+        79.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 7.77,
+      "kind": "reflection",
+      "data": [
+        79.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 9.43,
+      "kind": "reflection",
+      "data": [
+        91.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 7.0166666666667,
+      "kind": "vowel",
+      "data": [
+        65.0,
+        20.0,
+        5.5,
+        0.036,
+        -0.28
+      ]
+    },
+    {
+      "seconds": 7.0166666666667,
+      "kind": "field",
+      "data": [
+        1.0
+      ]
+    },
+    {
+      "seconds": 9.9333333333333,
+      "kind": "melody",
+      "data": [
+        77.0,
+        0.16,
+        0.16
+      ]
+    },
+    {
+      "seconds": 11.103333333333,
+      "kind": "reflection",
+      "data": [
+        77.0,
+        0.055,
+        -0.576
+      ]
+    },
+    {
+      "seconds": 12.763333333333,
+      "kind": "reflection",
+      "data": [
+        89.0,
+        0.028,
+        -0.76
+      ]
+    },
+    {
+      "seconds": 12.433333333333,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 13.603333333333,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 15.263333333333,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 13.683333333333,
+      "kind": "vowel",
+      "data": [
+        72.0,
+        13.333333333333,
+        5.5,
+        0.036,
+        0.23
+      ]
+    },
+    {
+      "seconds": 13.683333333333,
+      "kind": "field",
+      "data": [
+        2.0
+      ]
+    },
+    {
+      "seconds": 14.516666666667,
+      "kind": "melody",
+      "data": [
+        72.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 15.686666666667,
+      "kind": "reflection",
+      "data": [
+        72.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 17.346666666667,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 15.766666666667,
+      "kind": "melody",
+      "data": [
+        75.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 16.936666666667,
+      "kind": "reflection",
+      "data": [
+        75.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 18.596666666667,
+      "kind": "reflection",
+      "data": [
+        87.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 17.85,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 19.02,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 20.68,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 19.933333333333,
+      "kind": "melody",
+      "data": [
+        86.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 21.103333333333,
+      "kind": "reflection",
+      "data": [
+        86.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 22.763333333333,
+      "kind": "reflection",
+      "data": [
+        98.0,
+        0.028,
+        0.76
+      ]
+    },
+    {
+      "seconds": 20.35,
+      "kind": "vowel",
+      "data": [
+        79.0,
+        6.6666666666667,
+        5.5,
+        0.027,
+        0.36
+      ]
+    },
+    {
+      "seconds": 20.35,
+      "kind": "field",
+      "data": [
+        3.0
+      ]
+    },
+    {
+      "seconds": 23.266666666667,
+      "kind": "melody",
+      "data": [
+        84.0,
+        0.16,
+        0.16
+      ]
+    },
+    {
+      "seconds": 24.436666666667,
+      "kind": "reflection",
+      "data": [
+        84.0,
+        0.055,
+        -0.576
+      ]
+    },
+    {
+      "seconds": 26.096666666667,
+      "kind": "reflection",
+      "data": [
+        96.0,
+        0.028,
+        -0.76
+      ]
+    },
+    {
+      "seconds": 25.766666666667,
+      "kind": "melody",
+      "data": [
+        82.0,
+        0.16,
+        -0.16
+      ]
+    },
+    {
+      "seconds": 26.936666666667,
+      "kind": "reflection",
+      "data": [
+        82.0,
+        0.055,
+        0.576
+      ]
+    },
+    {
+      "seconds": 28.596666666667,
+      "kind": "reflection",
+      "data": [
+        94.0,
+        0.028,
+        0.76
+      ]
+    }
+  ],
+  "source_sha256": {
+    "tracks/lattice-bloom/sketches/warm-corridor.scd": "38ab243a38202bbc1b67e4f0fd4f5ecfeb031be9a6b514aec32cd0d654e703be",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/sketches/warm-corridor.orca": "b47c646c92f5fbd93f7d3a9917c4ec2ae8813aac9890692449d64729f127a0fe",
+    "tracks/lattice-bloom/sketches/make-warm-corridor-orca.py": "c3ef3fa43a8f43b4d9d062b9ef47ab1cce1662d0dbeb4b7592539eb1d3bbe6e7",
+    "tracks/lattice-bloom/docs/warm-corridor-trace.tsv": "07c4c4da5cbb2882d07e0690678ed5e46a42b7b892005e44ee8e88e0e5eceb8f",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tools/orca-session/compile.mjs": "f2314a0eb0d60ef9e0f5feeee586ed992461dbe0f7a46b3efc3c407932ba7928",
+    "nix/orca/project-protocol.js": "d51f166efd5211edd246a01f0064d01d1130edb194dedbee4392a2a5ab909899"
+  },
+  "base_git_revision": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "evidence_directory": "tracks/lattice-bloom/renders/.kol42-warm-corridor",
+  "verification": [
+    "Native Orca trace repeated identically; exact 12-note melody/4-field timings verified",
+    "Actual score export and offline synthesis completed with no language/server errors",
+    "All 49 score events, fixed lowest register and upward-only harmonic changes checked",
+    "Existing sample hashes/channels and license/creator provenance retained",
+    "48 kHz stereo float exports, finite/non-silent audio, expected duration within one 64-sample NRT block, level/headroom and zero ending checked",
+    "Frozen source/raw/OSC/trace/core/audio/log hashes retained"
+  ],
+  "limitations": "Offline listening prototype only. No fresh live desktop Orca/Emacs playback, reevaluation or emergency-stop result claimed. Source groups/buffers freed and NRT process completed naturally.",
+  "state": "Uncommitted new composition sketch; main entry point, earlier alternatives and other project work preserved.",
+  "development_notes": "Initial native layout trial produced no piano and excess chord packets; corrected clock/key alignment, D trigger semantics and overlapping operator inputs. Added cell-overlap guard. Final trace verified twice before audio. Envelope argument order reviewed and corrected before the rendered take.",
+  "export_script_sha256": "76fa34aa497fe5675d92638c05e231d7d3285569e96d9eec01ec571cbab7b8ce"
+}

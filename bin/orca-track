@@ -2,4 +2,5 @@
 set -euo pipefail
 project_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 exec nix --extra-experimental-features 'nix-command flakes' \
-  run "path:$project_root#orca-session" -- --project-root "$project_root" "$@"
+  run --impure --file "$project_root/nix/runtime.nix" \
+  --argstr projectRoot "$project_root" orca-session -- --project-root "$project_root" "$@"

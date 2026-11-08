@@ -1,0 +1,21 @@
+{
+  "source": {
+    "publisher": "Wave Alchemy",
+    "instrument": "MFB Tanzbar",
+    "page": "https://www.wavealchemy.co.uk/blog/free-mfb-tanzbar-drum-samples/",
+    "archive_url": "https://www.wavealchemy.co.uk/wp-content/uploads/2022/11/wa_free_tanzbar_drums.zip",
+    "archive_sha256": "3aeaa0826e3f125d7921e5ec25cfa4c10659a805f1ce38c8197e64441060dee5",
+    "usage": "Royalty-free for musical compositions. Raw samples are not public repository assets; retain the included license."
+  },
+  "sample_sha256": {
+    "wa_tanzbar_kick_10.wav": "da597a439e907b08c9624ebd8e36bbc5b69791e04cd6fdcc05c8ee0e107d797b",
+    "wa_tanzbar_snare_02.wav": "744d4ce4feeab95c60c68034e469366bb01363604d19920e13946af8e1778adb",
+    "wa_tanzbar_snare_16.wav": "00293debdc87f29fe626902f5415855f6d164ade4779f0c4313fd5262036f788",
+    "wa_tanzbar_hihat_02.wav": "a0cdc062ffb17f94c9228c0cbe052eb7c1de389c5694276c82ad78092d1e9d8c",
+    "wa_tanzbar_hihat_05.wav": "28d855171d7f45ddd7b890d7e655e15b79a5356d6c417d07172e01f51c7fd3d0",
+    "wa_tanzbar_rimshot_04.wav": "5c8914beff86e2053cbe463ab93f28d3f71002acdc5d70ac836b84937379ec17",
+    "wa_tanzbar_clap_02.wav": "ee8497bcaf3855430c7c4fc0fe36ba24718c364f9d02d154a433a071b601943b",
+    "wa_tanzbar_tom_04.wav": "56641be4b9784e2b3663cd2e3a1f045bd0b3683f7c121dc239b0321e5b663c91"
+  },
+  "reproduce": "nix build path:.#lattice-bloom-sounds; copy selected WAVs from result/samples. Keep WAVs and publisher documents local, outside Git."
+}

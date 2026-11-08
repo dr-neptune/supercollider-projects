@@ -1,0 +1,29 @@
+{
+  "source": "tracks/things-that-answer/samples/prepared-v1/glass.wav",
+  "file": "glass.wav",
+  "sha256": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+  "creator": "Eneasz",
+  "title": "spoon tapping glass.wav",
+  "page": "https://freesound.org/people/Eneasz/sounds/206066/",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "quality": "Existing derivative of public HQ MP3 preview, not original uploaded WAV",
+  "preparation": {
+    "path": "samples/prepared-v1/glass.wav",
+    "source": "household-source/glass-spoon-eneasz-206066.mp3",
+    "source_sha256": "1c8fcc6357a56bf5bfc19c35622b0ab50e8e979fa5ebf019654b9813b44a5902",
+    "start_seconds": 0.6255,
+    "duration_seconds": 0.45,
+    "highpass_hz": 80,
+    "filter": "second-order Butterworth, causal",
+    "fade_in_seconds": 0.001,
+    "fade_out_seconds": 0.025,
+    "gain": 1.131286644541952,
+    "peak": 0.75,
+    "sha256": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "measured_ring_hz": 2008.30078125
+  },
+  "vowel_sources": "Existing credited Hoshino Hanami UW/AA cycles in ../warm-corridor/credits.json",
+  "new_download": false,
+  "new_voice_generation": false
+}

@@ -1,0 +1,236 @@
+{
+  "issue": "https://linear.app/kolmogorov/issue/KOL-45",
+  "track_parent": "https://linear.app/kolmogorov/issue/KOL-18",
+  "status": "Accepted full-song checkpoint; committed-source publication requested, pad texture brainstorming next",
+  "user_request": "Scale accepted warm glass-to-vocal corridor into a full Lattice Bloom, combinatorics and solarpunk/ecological themes; relevant downloads authorized.",
+  "accepted_checkpoint": {
+    "issue": "KOL-43",
+    "mix_sha256": "9aff68cef00ce53c832d28f85440a63b5e8dadc3151ff111f2c8f0de45eeec19"
+  },
+  "assistant_composition_choices": {
+    "tempo": 72,
+    "bars": 104,
+    "floor": "Ab2/MIDI44 fixed",
+    "mode": "Ab Lydian with Dbmaj9/Ab clearing",
+    "form": [
+      {
+        "name": "Seed",
+        "first_bar": 1,
+        "last_bar": 8,
+        "start_seconds": 0.35,
+        "rms": 0.0499030109860254,
+        "peak": 0.2435602843761444
+      },
+      {
+        "name": "Roots",
+        "first_bar": 9,
+        "last_bar": 24,
+        "start_seconds": 27.01666666666667,
+        "rms": 0.05016304964588974,
+        "peak": 0.2718285024166107
+      },
+      {
+        "name": "Branches",
+        "first_bar": 25,
+        "last_bar": 40,
+        "start_seconds": 80.35,
+        "rms": 0.05068381747483408,
+        "peak": 0.275137335062027
+      },
+      {
+        "name": "Pollination",
+        "first_bar": 41,
+        "last_bar": 56,
+        "start_seconds": 133.68333333333334,
+        "rms": 0.04551844936185148,
+        "peak": 0.24129876494407654
+      },
+      {
+        "name": "Clearing",
+        "first_bar": 57,
+        "last_bar": 64,
+        "start_seconds": 187.01666666666665,
+        "rms": 0.03861713856738779,
+        "peak": 0.20428477227687836
+      },
+      {
+        "name": "Canopy",
+        "first_bar": 65,
+        "last_bar": 80,
+        "start_seconds": 213.68333333333334,
+        "rms": 0.054471227552664155,
+        "peak": 0.2833217978477478
+      },
+      {
+        "name": "Bloom",
+        "first_bar": 81,
+        "last_bar": 96,
+        "start_seconds": 267.0166666666667,
+        "rms": 0.06329463032592632,
+        "peak": 0.34719815850257874
+      },
+      {
+        "name": "Dispersal",
+        "first_bar": 97,
+        "last_bar": 104,
+        "start_seconds": 320.35,
+        "rms": 0.0520426918127967,
+        "peak": 0.27452805638313293
+      }
+    ],
+    "sources": "Accepted native glass-to-vowel, credited UW/AA choir, CC0 Ironface bowed-body loop and sparse CC0 water-step punctuation."
+  },
+  "native_orca": {
+    "program": "tracks/lattice-bloom/bloom.orca",
+    "pattern_sha256": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+    "trace": "tracks/lattice-bloom/docs/bloom-trace.json",
+    "frames": 1664,
+    "native_notes": 156,
+    "pairs": [
+      "AB",
+      "AC",
+      "BA",
+      "BC",
+      "CA",
+      "CB",
+      "AA",
+      "BB",
+      "CC"
+    ],
+    "p_payload": [
+      "degree",
+      "pairIndex",
+      "noteIndex"
+    ],
+    "execution": "Actual pinned upstream operators; compiled trace, SC reorchestrated reprises retain sourceFrame. No new live desktop-Orca transport claim."
+  },
+  "full_plan_event_counts": {
+    "pad": 74,
+    "floor": 1,
+    "lead": 145,
+    "reflection": 194,
+    "rootlet": 60,
+    "water": 12,
+    "pollen": 32
+  },
+  "audio": {
+    "name": "lattice-bloom-full-ecology-v2",
+    "start_bar": 1,
+    "bars": 104,
+    "sample_rate": 48000,
+    "channels": 2,
+    "format": "FLOAT",
+    "frames": 17482432,
+    "seconds": 364.21733333333333,
+    "peak": 0.34719815850257874,
+    "peak_dbfs": -9.188451738706386,
+    "rms": 0.050670843748091665,
+    "ending_half_second_peak": 0.0,
+    "finite": true,
+    "wav": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.wav",
+    "wav_sha256": "f713381773b560b3b609d6898ffc15310fd6225dab72f6d18bee096f83cb21a2",
+    "score_sha256": "de6ea2ec6bf1cb2e242af25efc7cd09d76ac1a89b2dd638ed0a162182eb4546e",
+    "frozen_runtime_source": "/nix/store/vzrx8jm3rry6cbrvamlp1zmp25cwd7gv-supercollider-runtime-source",
+    "timings_seconds": {
+      "language": 2.3689059159951285,
+      "render": 271.48789908899926
+    },
+    "musical_acceptance": "pending user listening",
+    "mp3": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.mp3",
+    "mp3_sha256": "94d507e034df5fe69c9c810f00b9db39063ef50c4512630d810a8ffe77f580dd"
+  },
+  "frozen_music_inputs": {
+    "tracks/lattice-bloom/score.scd": "50dcbd4361af45f6a8b690b2e03abd78a2fcadde1680fde3e9b9c89627c1b75f",
+    "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+    "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+    "tracks/lattice-bloom/docs/bloom-trace.json": "b2b9971d75befccc4a6bfed4862c921799299b9cab4f068cc5c2d60c3210a4f5",
+    "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+    "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+    "tracks/lattice-bloom/parts/bloom-voices.scd": "19e17b5adca1110dc938cb9d8e13b6910c765fa5bb60d6d36a72fe21b40abff9",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+    "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+    "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+    "tracks/lattice-bloom/samples/breaks/credits.json": "a02a3405da71e244872b448d81504f11fa1160530fc72b821e3f9623ba48122a",
+    "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+    "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+    "tracks/lattice-bloom/samples/tanzbar/credits.json": "b042cdfbc59f4344ccab8dd5e1970a96bb2d958ecb233b3819e07421d4a436a1",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tracks/lattice-bloom/parts/render-bloom.py": "b7aa888762be7280426e8937adfa7baf69f6e773710544a9e9595d2fed68d6bc"
+  },
+  "source_state": "The render was created from uncommitted music in the shared checkout; frozen input hashes identify its source. The publication commit is linked from KOL-45. Concurrent unrelated changes stay outside this checkpoint.",
+  "full_render_revision": "61faa9551372cf65e10598577c7dec0d82ca688a\nUncommitted music and shared runtime inputs; content hashes above are authoritative.\n",
+  "verification": {
+    "native_orca": "PASS: exact156attacks/1664clocks, first12degrees,9pairs,determinism,builder and livecelltablecausality. tests/lattice-bloom-orca.mjs executed exit0.",
+    "form_export": "PASS: eight regions, accepted opening/reprise, Ab2 floor, Db clearing, support identity, full/excerpt duration, bounds, late echo retention. tracks/lattice-bloom/renders/.lattice-bloom-full-ecology-v2/checks/full-form.log",
+    "python_suite": "76 tests, 4 skipped, exit0 using existing NumPy/SoundFile environment; earlier alternate-environment failures were missing dependencies. tracks/lattice-bloom/renders/.lattice-bloom-full-ecology-v2/checks/python-suite.log",
+    "live_lifecycle": {
+      "run": "tracks/lattice-bloom/renders/.bloom-lifecycle/canonical-20261108T155850/run.json",
+      "scope": "Private server actual bar104+17.2s release; load interruption, replacement/stale stop, validation/memory/wire guards, explicit stop, scoped/repeated emergency stop, natural end, unrelated sibling preservation. Zero fail replies or owned leaks. No full-song live/Emacs result inferred.",
+      "source_hashes_unchanged": true
+    },
+    "current_inputs_match_frozen_render": true,
+    "full_v1_v2_pcm_identical": true,
+    "opening_against_accepted": [
+      {
+        "start_seconds": 0,
+        "end_seconds": 5,
+        "sample_correlation": 0.9993687199275301,
+        "rms_difference_db": -0.33252501487731934
+      },
+      {
+        "start_seconds": 5,
+        "end_seconds": 10,
+        "sample_correlation": 0.9992938697887749,
+        "rms_difference_db": -0.2594752907752991
+      },
+      {
+        "start_seconds": 10,
+        "end_seconds": 20,
+        "sample_correlation": 0.9973299471332565,
+        "rms_difference_db": -0.29892194271087646
+      },
+      {
+        "start_seconds": 20,
+        "end_seconds": 26,
+        "sample_correlation": 0.9916542407301804,
+        "rms_difference_db": -0.4897468090057373
+      }
+    ],
+    "audio_checks": "Stereo48kFLOAT, expected17482432frames, finite/nonzero, peak-9.188dBFS, zero finalhalfsecond. MP3 hash equal across full renders.",
+    "runtime": "Both v2 phases use an exact copy of project bin/sclang and one frozen filtered recipe tree at /nix/store/vzrx8jm3rry6cbrvamlp1zmp25cwd7gv-supercollider-runtime-source. User-local SC extensions appear in logs; OS/user configuration is not wholly snapshotted."
+  },
+  "review": {
+    "scope": "Fresh read-only review of score/form/voices/player/native grid/render harness and compatibility. No critical finding.",
+    "fixed": [
+      "Legacy trace/engine/setup-only requests now dispatch preserved receiver; old export verified.",
+      "Selected-note echoes survive excerpt end; excerpt width starts at absolute position.",
+      "Independent reconstructions documented as empty-room; delivered full song has continuous context.",
+      "Language/server share frozen runtime recipes; inherited legacy flags cleared.",
+      "Strict integer passage validation, absolute duration assertion, full-plan log labeling, accurate Bloom-density description."
+    ],
+    "not_claimed": [
+      "Musical acceptance",
+      "Independent reviewer full-song listening",
+      "Full-song live desktop/Emacs playback",
+      "Shared studio adapter integration/runtime tiers"
+    ]
+  },
+  "historical_take": "Canopy-to-bloom check was an isolated10bar reconstruction before excerpt fixes, not an exactcrop of fullperformance. Its earlier sources remain frozen with that take.",
+  "listening_feedback": {
+    "date": "2026-11-08",
+    "quote": "this is beautiful! Can you commit and push what we have to github? Once that is done, can you brainstorm on how we can make the blooming pads feel fuller / more beautifully textured?",
+    "source": "chat:2026-11-08:user:beautiful-commit-push-brainstorm-fuller-blooming-pads",
+    "decision": "Preserve v2 as accepted full-song checkpoint; future pad texture alternatives remain open."
+  }
+}
