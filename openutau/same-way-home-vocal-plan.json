@@ -1,5 +1,5 @@
 {
-  "status": "120-bar score implemented and language-checked; full render and listening feedback pending",
+  "status": "120-bar score rendered and technically verified; musical listening acceptance pending",
   "tempo_bpm": 116,
   "bar_numbering": "1-based; beat numbers are 1-based quarter notes",
   "score": "pieces/same-way-home.scd",
@@ -244,7 +244,7 @@
       ]
     ],
     "focus": "Does the spacious F-E-D middle make the final hook and high vocal feel earned, and does the D-centred arrival settle without losing the final E colour?",
-    "work": "Render the ordinary 120-bar main score, extract comparable in-context previews, check the complete singer pickups and effect tails, and use listening feedback before calling the musical fit accepted."
+    "work": "Use the verified full capture and the breakdown-to-middle, final-vocal-crest and aftermath-to-arrival previews. Gather listening feedback on transitions, vocal presence and effect tails before accepting the musical fit; no repeat full render is pending."
   },
   "implementation_notes": [
     "All intro and later vocal WAV sources, levels, pickups and internal phrasing are unchanged.",
@@ -252,7 +252,7 @@
     "The full song preloads all four vocal buffers before playback and owns their interruption cleanup.",
     "The high vocal now spans written bars 97–100; its 1.5 dB pad reduction follows those bars.",
     "The last vocal spans written bars 117–118. A final lamp E is placed in bar 118 over the D foundation; bars 119–120 allow release.",
-    "Form and pitched-event checks run through the same pure helper consumed by the scheduler. Audio and lifecycle checks for this revision belong to the next render milestone.",
+    "Form and pitched-event checks use the same pure helper as playback. The full 120-bar audio capture, scheduled-event audit and batch Emacs lifecycle checks are complete; see samples/same-way-home-120-bars.json. Musical fit still requires listening feedback.",
     "Historical sample and prior 72-bar render measurements are retained at the reference below and do not verify this 120-bar score."
   ],
   "implementation_base_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
@@ -267,5 +267,18 @@
     "spec": "docs/superpowers/specs/2026-11-07-same-way-home-120-bars-design.md"
   },
   "historical_sample_verification": "samples/same-way-home-singer-returns.json",
-  "language_verification": "tests/same-way-home-form.scd"
+  "language_verification": "tests/same-way-home-form.scd",
+  "verification_reference": {
+    "metadata": "samples/same-way-home-120-bars.json",
+    "captured_source_revision": "e3d8ab19cc871d49b4ea1dcd4118919698455021",
+    "full_wav": "renders/same-way-home-120-bars-full.wav",
+    "full_mp3": "renders/same-way-home-120-bars-full.mp3",
+    "previews": [
+      "renders/same-way-home-120-bars-breakdown-to-middle.wav",
+      "renders/same-way-home-120-bars-final-vocal-crest.wav",
+      "renders/same-way-home-120-bars-aftermath-to-arrival.wav"
+    ],
+    "status_only_update_after_capture": true,
+    "provenance_note": "The historical capture metadata retains the prior vocal-plan hash. This update records completed verification and pending listening; it does not change notes, cues, samples, levels or phrasing."
+  }
 }

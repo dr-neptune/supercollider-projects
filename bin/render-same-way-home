@@ -14,7 +14,7 @@ Outputs are float WAV, MP3, three unnormalized excerpts, and checked metadata.
 The ffmpeg path below belongs to the existing pinned project environment.
 """
 from pathlib import Path
-import argparse, hashlib, json, os, re, shutil, signal, socket, subprocess, tempfile, time
+import argparse, fcntl, hashlib, json, os, re, shutil, signal, socket, subprocess, tempfile, time
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ['pieces/same-way-home' + x + '.scd' for x in ['', '-form', '-electronic-voice-am', '-round-bass', '-synthetic-drums', '-synthetic-rushes', '-singer-returns', '-diffsinger-vocal']]
@@ -286,8 +286,81 @@ def main():
     elif args.mode in ['capture','lifecycle']: run(w,args.mode)
     else: finish(w)
 
+PUBLICATION_METADATA = 'samples/same-way-home-120-bars.json'
+
+
+def publication_assets(metadata):
+    return [metadata['capture'], metadata['mp3'], *metadata['excerpts'],
+            metadata['audit']['event_trace'], metadata['nix_runtime_closure']]
+
+
+def publish_outputs(stage, destination):
+    """Publish a validated set under one destination lock, with rollback."""
+    metadata = json.loads((stage/PUBLICATION_METADATA).read_text())
+    assets = publication_assets(metadata)
+    paths = [item['path'] for item in assets] + [PUBLICATION_METADATA]
+    if len(paths) != len(set(paths)):
+        raise ValueError('duplicate publication path')
+    for relative in paths:
+        path = Path(relative)
+        if path.is_absolute() or '..' in path.parts:
+            raise ValueError('publication path must stay inside the destination')
+    for item in assets:
+        if sha(stage/item['path']) != item['sha256']:
+            raise ValueError('staged publication hash mismatch: ' + item['path'])
+
+    # Stable per-destination lock lives outside the published artifact tree.
+    # Separate file descriptions also serialize concurrent threads in one process.
+    key = hashlib.sha256(os.fsencode(str(destination.resolve()))).hexdigest()
+    lock_path = Path(tempfile.gettempdir())/('swh-publication-' + key + '.lock')
+    with lock_path.open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        with tempfile.TemporaryDirectory(prefix='publication-backup-', dir=stage) as backup_dir:
+            backups, incoming, replaced = {}, {}, []
+            try:
+                # Prepare every replacement and backup before altering any output.
+                for index, relative in enumerate(paths):
+                    source, target = stage/relative, destination/relative
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    fd, filename = tempfile.mkstemp(prefix='.swh-publish-', dir=target.parent)
+                    os.close(fd)
+                    incoming[relative] = Path(filename)
+                    shutil.copy2(source, incoming[relative])
+                    backups[relative] = None
+                    if target.exists():
+                        backup = Path(backup_dir)/str(index)
+                        shutil.copy2(target, backup)
+                        backups[relative] = backup
+                # Metadata is the final commit marker. Writers hold the same lock
+                # across the complete set, so one finisher cannot mix with another.
+                for relative in paths:
+                    os.replace(incoming[relative], destination/relative)
+                    replaced.append(relative)
+            except BaseException:
+                for relative in reversed(replaced):
+                    target, backup = destination/relative, backups[relative]
+                    if backup is None:
+                        target.unlink()
+                    else:
+                        # The owned stage may be on another filesystem.
+                        shutil.copy2(backup, incoming[relative])
+                        os.replace(incoming[relative], target)
+                raise
+            finally:
+                for temporary in incoming.values():
+                    temporary.unlink(missing_ok=True)
+
+
 # Verification/export is kept here so the source manifest also identifies it.
 def finish(w):
+    with tempfile.TemporaryDirectory(prefix='finish-stage-', dir=w) as directory:
+        stage = Path(directory)
+        metadata = stage_finish(w, stage)
+        publish_outputs(stage, ROOT)
+    print(json.dumps({k:metadata[k] for k in ['capture','mp3','excerpts','lifecycle','warnings']}, indent=2))
+
+
+def stage_finish(w, stage):
     binding = verify_capture_binding(w)
     from scipy.io import wavfile
     import numpy as np
@@ -332,10 +405,10 @@ def finish(w):
     def metrics(x):
         return {'seconds':len(x)/sr,'sample_rate':sr,'channels':x.shape[1],'finite':bool(np.isfinite(x).all()),'peak':float(np.max(np.abs(x))),'rms_dbfs':float(20*np.log10(np.sqrt(np.mean(x.astype(float)**2)))),'final_half_second_peak':float(np.max(np.abs(x[-24000:]))),'last_sample_peak':float(np.max(np.abs(x[-1])))}
     assert .01<metrics(x)['peak']<.94 and music_seconds>240
-    out=ROOT/'renders'; out.mkdir(exist_ok=True)
+    out=stage/'renders'; out.mkdir(exist_ok=True)
     wav=out/'same-way-home-120-bars-full.wav'; wavfile.write(wav,sr,x)
     mp3=wav.with_suffix('.mp3'); subprocess.run([FFMPEG,'-v','error','-y','-i',str(wav),'-c:a','libmp3lame','-q:a','2',str(mp3)],check=True)
-    decoded=w/'mp3-decoded.wav'; subprocess.run([FFMPEG,'-v','error','-y','-i',str(mp3),'-c:a','pcm_f32le',str(decoded)],check=True)
+    decoded=stage/'mp3-decoded.wav'; subprocess.run([FFMPEG,'-v','error','-y','-i',str(mp3),'-c:a','pcm_f32le',str(decoded)],check=True)
     ds,y=wavfile.read(decoded); assert np.max(np.abs(y[-24000:])) < 1e-6
     assert ds==sr and y.shape==x.shape and np.isfinite(y).all() and np.max(np.abs(y))<.94
     excerpts=[]
@@ -344,7 +417,7 @@ def finish(w):
         t0=(first-2)*4*60/116; t1=last*4*60/116+1
         clip=x[round(t0*sr):round(t1*sr)].copy(); n=round(.35*sr); clip[-n:]*=np.linspace(1,0,n)[:,None]
         p=out/('same-way-home-120-bars-'+title+'.wav'); wavfile.write(p,sr,clip)
-        excerpts.append({'path':str(p.relative_to(ROOT)), 'sha256':sha(p),'focus_bars':[first,last],'source_start_seconds':t0,'source_end_seconds':t1,'focus_entry_seconds':.02+4*60/116,'transition_bar':first+4,'transition_entry_seconds':.02+5*4*60/116,'fade_out_seconds':.35,'gain':1,'metrics':metrics(clip)})
+        excerpts.append({'path':str(p.relative_to(stage)), 'sha256':sha(p),'focus_bars':[first,last],'source_start_seconds':t0,'source_end_seconds':t1,'focus_entry_seconds':.02+4*60/116,'transition_bar':first+4,'transition_entry_seconds':.02+5*4*60/116,'fade_out_seconds':.35,'gain':1,'metrics':metrics(clip)})
     reverse=[r for r in rows if r[0]=='AUDIT_REVERSE']
     assert any(int(r[1])==84 and int(r[2])==12 for r in reverse)
     def note_position(r): return round((float(r[-1])-start)/tick, 3)
@@ -364,12 +437,15 @@ def finish(w):
         pp=Path(path)
         external[key]={'path':path,'files':{str(p.relative_to(pp)):sha(p) for p in sorted(pp.rglob('*')) if p.is_file()}}
     warnings=[l for l in (log+'\n'+life).splitlines() if re.search("warn|ignored|could not|couldn't|failed|Cannot|unavailable",l,re.I)]
-    trace=ROOT/'samples/same-way-home-120-bars-events.tsv'
+    (stage/'samples').mkdir(exist_ok=True)
+    trace=stage/'samples/same-way-home-120-bars-events.tsv'
     trace.write_text('\n'.join('\t'.join(r) for r in rows)+'\n')
-    runtime_manifest=ROOT/'samples/same-way-home-120-bars-runtime.json'
+    runtime_manifest=stage/'samples/same-way-home-120-bars-runtime.json'
     runtime_manifest.write_text(json.dumps({path:{k:info[k] for k in ['narHash','narSize','references']} for path,info in json.loads((w/'nix-closure.json').read_text()).items()}, separators=(',',':'))+'\n')
-    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'capture_harness_sha256':binding['capture_harness_sha256'],'capture_binding_sha256':sha(w/'capture-binding.json'),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(ROOT)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(ROOT)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(ROOT)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(ROOT)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
-    target=ROOT/'samples/same-way-home-120-bars.json'; target.write_text(json.dumps(metadata,indent=2)+'\n'); print(json.dumps({k:metadata[k] for k in ['capture','mp3','excerpts','lifecycle','warnings']},indent=2))
+    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'capture_harness_sha256':binding['capture_harness_sha256'],'capture_binding_sha256':sha(w/'capture-binding.json'),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(stage)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(stage)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(stage)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(stage)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
+    target=stage/PUBLICATION_METADATA
+    target.write_text(json.dumps(metadata,indent=2)+'\n')
+    return metadata
 
 def terminate_requested(signum, _frame):
     # Let finally blocks clean up owned sessions on ordinary external stop.

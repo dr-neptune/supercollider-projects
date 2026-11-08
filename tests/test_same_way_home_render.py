@@ -11,6 +11,9 @@ import sys
 import tempfile
 import time
 import unittest
+import contextlib
+import hashlib
+import threading
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -241,6 +244,179 @@ class ProvenanceTests(unittest.TestCase):
                 render.finish(w)
             with self.assertRaisesRegex(ValueError, 'already initialized'):
                 render.begin_capture(w)
+
+
+class PublicationTests(unittest.TestCase):
+    """Replay the recorded schedule with a controlled codec boundary, not music."""
+    @classmethod
+    def setUpClass(cls):
+        import numpy as np
+        from scipy.io import wavfile
+        cls.np, cls.wavfile = np, wavfile
+        cls.frames = round((120*4*60/116+9.1)*48000)
+        cls.audio = np.zeros((cls.frames, 3), dtype=np.float32)
+        cls.audio[:-24000, :2] = .01
+        cls.audio[:480, :2] = .1
+        cls.audio[960, 2] = 1
+
+    def fixture(self, w, destination, late_failure=False):
+        evidence = json.loads((ROOT/'samples/same-way-home-120-bars.json').read_text())
+        trace = (ROOT/evidence['audit']['event_trace']['path']).read_text().replace('\t', '|')
+        lines = trace.splitlines()
+        start = float(next(line.split('|')[1] for line in lines if line.startswith('AUDIT_START|')))
+        if late_failure:
+            # Keep helper/actual note agreement and scale validity, but remove
+            # the final E so the real late validation rejects the staged take.
+            lines = [line.replace('AUDIT_NOTE|lamp|76|1.4|', 'AUDIT_NOTE|lamp|74|1.4|') for line in lines]
+        expected=[]
+        for line in lines:
+            row=line.split('|')
+            if row[0]=='AUDIT_NOTE':
+                step=round((float(row[-1])-start)/(60/116/4)*4)/4
+                expected.append(f'EXPECTED|{row[1]}|{step}|{row[2]}|{row[3]}')
+        (w/'expected.log').write_text('\n'.join(expected)+'\n')
+        log = '\n'.join(line for line in evidence['capture_log_without_event_rows'] if not line.startswith('RUNTIME|'))
+        (w/'capture.log').write_text(log+'\n'+'\n'.join(lines)+'\n')
+        (w/'lifecycle.log').write_text('\n'.join(evidence['lifecycle_log']))
+        for name in ['raw.wav','capture.scd','lifecycle.scd','check.el','instrumentation.diff']:
+            (w/name).write_bytes(b'controlled test fixture')
+        (w/'frozen/pieces').mkdir(parents=True)
+        (w/'frozen/pieces/capture-score.scd').write_text('// controlled test fixture')
+        (w/'capture-binding.json').write_text('{}')
+        (w/'capture-command.json').write_text('{}')
+        (w/'lifecycle-command.json').write_text('{}')
+        (w/'sources.json').write_text('{}')
+        (w/'nix-closure.json').write_text('{}')
+        (w/'revision.txt').write_text('publication-test')
+        names = [evidence['capture']['path'],evidence['mp3']['path']]
+        names += [item['path'] for item in evidence['excerpts']]
+        names += ['samples/same-way-home-120-bars.json', 'samples/same-way-home-120-bars-events.tsv', 'samples/same-way-home-120-bars-runtime.json']
+        before={}
+        for name in names:
+            p=destination/name; p.parent.mkdir(parents=True,exist_ok=True)
+            before[name]=('previous verified '+name).encode(); p.write_bytes(before[name])
+        return before
+
+    @contextlib.contextmanager
+    def codecs(self, destination, encoder_failure=False):
+        def read(path):
+            path=Path(path)
+            if path.name=='raw.wav': return 48000,self.audio
+            if path.name=='mp3-decoded.wav': return 48000,self.audio[:,:2]
+            return 48000,self.np.zeros((48000,2), dtype=self.np.float32)
+        def write(path, rate, samples):
+            Path(path).write_bytes(('staged '+Path(path).name).encode())
+        def command(argv, **kwargs):
+            if encoder_failure: raise subprocess.CalledProcessError(1, argv)
+            Path(argv[-1]).write_bytes(('codec '+Path(argv[-1]).name).encode())
+            return subprocess.CompletedProcess(argv,0)
+        with contextlib.ExitStack() as stack:
+            stack.enter_context(mock.patch.object(render,'ROOT',destination))
+            stack.enter_context(mock.patch.object(render,'verify_capture_binding',return_value={'capture_harness_sha256':'fixture'}))
+            stack.enter_context(mock.patch.object(render,'expected_schedule',return_value=None))
+            stack.enter_context(mock.patch.object(self.wavfile,'read',side_effect=read))
+            stack.enter_context(mock.patch.object(self.wavfile,'write',side_effect=write))
+            stack.enter_context(mock.patch.object(render.subprocess,'run',side_effect=command))
+            stack.enter_context(contextlib.redirect_stdout(__import__('io').StringIO()))
+            yield
+
+    def assert_published_unchanged(self, destination, before):
+        self.assertEqual({str(p.relative_to(destination)):p.read_bytes() for p in destination.rglob('*') if p.is_file()},before)
+
+    def test_encoder_failure_preserves_every_prior_published_byte(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); w=root/'work'; w.mkdir(); dest=root/'published'
+            before=self.fixture(w,dest)
+            with self.codecs(dest,encoder_failure=True):
+                with self.assertRaises(subprocess.CalledProcessError): render.finish(w)
+            self.assert_published_unchanged(dest,before)
+            self.assertFalse(list(w.glob('finish-stage-*')))
+
+    def test_late_final_e_failure_preserves_every_prior_published_byte(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); w=root/'work'; w.mkdir(); dest=root/'published'
+            before=self.fixture(w,dest,late_failure=True)
+            with self.codecs(dest):
+                with self.assertRaises(AssertionError): render.finish(w)
+            self.assert_published_unchanged(dest,before)
+            self.assertFalse(list(w.glob('finish-stage-*')))
+
+    def test_success_publishes_complete_matching_audio_and_evidence(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); w=root/'work'; w.mkdir(); dest=root/'published'
+            before=self.fixture(w,dest)
+            with self.codecs(dest): render.finish(w)
+            self.assertTrue(all((dest/name).read_bytes()!=old for name,old in before.items()))
+            metadata=json.loads((dest/'samples/same-way-home-120-bars.json').read_text())
+            assets=[metadata['capture'],metadata['mp3'],*metadata['excerpts'],metadata['audit']['event_trace'],metadata['nix_runtime_closure']]
+            for item in assets:
+                self.assertEqual(hashlib.sha256((dest/item['path']).read_bytes()).hexdigest(),item['sha256'])
+            self.assertEqual(set(before),{str(p.relative_to(dest)) for p in dest.rglob('*') if p.is_file()})
+            self.assertFalse(list(w.glob('finish-stage-*')))
+
+
+    def stage_bundle(self, stage, tag):
+        names = ['renders/full.wav', 'renders/full.mp3', 'renders/one.wav',
+                 'renders/two.wav', 'renders/three.wav', 'samples/events.tsv', 'samples/runtime.json']
+        assets=[]
+        for name in names:
+            p=stage/name; p.parent.mkdir(parents=True,exist_ok=True)
+            p.write_bytes((tag+':'+name).encode())
+            assets.append({'path':name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+        metadata={'capture':assets[0], 'mp3':assets[1], 'excerpts':assets[2:5],
+                  'audit':{'event_trace':assets[5]}, 'nix_runtime_closure':assets[6]}
+        (stage/render.PUBLICATION_METADATA).write_text(json.dumps(metadata))
+        return metadata
+
+    def test_publication_error_rolls_back_complete_prior_set(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); old=root/'old'; new=root/'new'; dest=root/'published'
+            self.stage_bundle(old,'old'); self.stage_bundle(new,'new')
+            render.publish_outputs(old,dest)
+            before={str(p.relative_to(dest)):p.read_bytes() for p in dest.rglob('*') if p.is_file()}
+            real_replace=os.replace
+            count=0
+            def fail_third(source,target):
+                nonlocal count
+                count+=1
+                if count==3: raise OSError('injected publication failure')
+                return real_replace(source,target)
+            with mock.patch.object(render.os,'replace',side_effect=fail_third):
+                with self.assertRaisesRegex(OSError,'injected'): render.publish_outputs(new,dest)
+            self.assert_published_unchanged(dest,before)
+
+    def test_concurrent_publishers_serialize_and_leave_matching_complete_set(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); first=root/'first'; second=root/'second'; dest=root/'published'
+            self.stage_bundle(first,'first'); expected=self.stage_bundle(second,'second')
+            entered=threading.Event(); release=threading.Event(); second_write=threading.Event()
+            order=[]; errors=[]; real_replace=os.replace
+            def observed_replace(source,target):
+                name=threading.current_thread().name
+                if name=='first' and not entered.is_set():
+                    entered.set()
+                    if not release.wait(3): raise RuntimeError('publication test timed out')
+                if name=='second': second_write.set()
+                order.append(name)
+                return real_replace(source,target)
+            def publish(stage):
+                try: render.publish_outputs(stage,dest)
+                except BaseException as error: errors.append(error)
+            a=threading.Thread(target=publish,args=(first,),name='first')
+            b=threading.Thread(target=publish,args=(second,),name='second')
+            with mock.patch.object(render.os,'replace',side_effect=observed_replace):
+                try:
+                    a.start(); self.assertTrue(entered.wait(3)); b.start()
+                    self.assertFalse(second_write.wait(.1),'second writer entered the locked publication')
+                finally:
+                    release.set(); a.join(5)
+                    if b.ident is not None: b.join(5)
+            self.assertFalse(a.is_alive() or b.is_alive())
+            self.assertEqual(errors,[])
+            self.assertEqual(order,['first']*8+['second']*8)
+            self.assertEqual(json.loads((dest/render.PUBLICATION_METADATA).read_text()),expected)
+            for item in render.publication_assets(expected):
+                self.assertEqual(hashlib.sha256((dest/item['path']).read_bytes()).hexdigest(),item['sha256'])
 
 
 if __name__ == '__main__':
