@@ -35,11 +35,11 @@
 
 **Interfaces:** Form helper defines named sections, per-bar role/gains and event selection used directly by the main playback scheduler. Expose pure form decisions for language-only tests; keep rendering/engine code out of the helper. Renderer in Task 2 loads the ordinary main score from a frozen snapshot.
 
-- [ ] Read the spec and existing scheduler; create meaningful failing behavioral checks before helper implementation. Assert 120-bar total and boundaries 1,13,29,37,53,61,77,85,109; cue starts 118,380,462; intro/culmination/arrival role behavior; hook/bass invariants.
-- [ ] Implement the spec table and coordinate map. Compose a distinct related middle and gradual build. Preserve the actual bass/kick event relation wherever the pulse plays, using sparse paired accents elsewhere.
-- [ ] Remove old bar-index assumptions from harmony, singer space, arrival final note and pad envelope. Reserve high register for the relocated vocal; ensure a staged aftermath/arrival.
-- [ ] Run language-only checks with `QT_QPA_PLATFORM=offscreen bin/sclang -D tests/same-way-home-form.scd` and compile the main score without starting playback via Interpreter.compile. Verify changed pitches/event gates against D natural minor. Inspect complete diff and document results.
-- [ ] Update the vocal plan with current coordinates, leaving source samples and historical measured results clearly distinguished. Commit only Task 1 files, report changes/checks/concerns to controller.
+- [x] Read the spec and existing scheduler; create meaningful failing behavioral checks before helper implementation. Assert 120-bar total and boundaries 1,13,29,37,53,61,77,85,109; cue starts 118,380,462; intro/culmination/arrival role behavior; hook/bass invariants.
+- [x] Implement the spec table and coordinate map. Compose a distinct related middle and gradual build. Preserve the actual bass/kick event relation wherever the pulse plays, using sparse paired accents elsewhere.
+- [x] Remove old bar-index assumptions from harmony, singer space, arrival final note and pad envelope. Reserve high register for the relocated vocal; ensure a staged aftermath/arrival.
+- [x] Run language-only checks with `QT_QPA_PLATFORM=offscreen bin/sclang -D tests/same-way-home-form.scd` and compile the main score without starting playback via Interpreter.compile. Verify changed pitches/event gates against D natural minor. Inspect complete diff and document results.
+- [x] Update the vocal plan with current coordinates, leaving source samples and historical measured results clearly distinguished. Commit only Task 1 files, report changes/checks/concerns to controller.
 
 ### Task 2: Render, verify and prepare listening exports
 
@@ -47,12 +47,12 @@
 
 **Interfaces:** Consume frozen Task 1 score and its real form helper/cues. No musical edits. Existing `/tmp/swh-am-full/run-sc.py`, `capture.scd`, `lifecycle.scd` demonstrate private PipeWire and timing-impulse capture; adapt deliberately, not by assuming old duration. Keep recorded beginning aligned to musical playback using a separate timing channel.
 
-- [ ] Freeze all score/helper/sample hashes. Render the actual full performance through bin/sclang with private PipeWire/ports and a bounded timeout long enough for loading + 120 bars + tail. Record log of section boundaries and natural cleanup.
-- [ ] Audit actual scheduled bass/kick/pitched events (test-only instrumentation or equivalent); check pitch set, bass alignment, cue starts, whole phrases and all section boundaries.
-- [ ] Verify float capture and final exports: stereo 48000 Hz, finite/non-silent, peak below 0.94, more than 240 seconds of music, expected approximately 256.8-second full file, silent final half-second. Decode/check MP3 too. No loudness normalization of excerpts.
-- [ ] Extract breakdown into middle (bars 57–64), final crest (93–100) and aftermath/arrival (105–112), with context/release fades as needed; document exact entry times and any excerpt-only fade.
-- [ ] Exercise load interruption, reevaluation during AM/vocals, natural completion and emergency stop with the project launcher, preferably through Emacs batch. Verify zero synths/buffers and no runtime errors. Log any known harmless startup warnings explicitly.
-- [ ] Save reproducible paths, source hashes, durations/peaks/cue checks and commands in metadata. Commit only Task 2 tooling/metadata (render audio remains ignored); report results.
+- [x] Freeze all score/helper/sample hashes. Render the actual full performance through bin/sclang with private PipeWire/ports and a bounded timeout long enough for loading + 120 bars + tail. Record log of section boundaries and natural cleanup.
+- [x] Audit actual scheduled bass/kick/pitched events (test-only instrumentation or equivalent); check pitch set, bass alignment, cue starts, whole phrases and all section boundaries.
+- [x] Verify float capture and final exports: stereo 48000 Hz, finite/non-silent, peak below 0.94, more than 240 seconds of music, expected approximately 256.8-second full file, silent final half-second. Decode/check MP3 too. No loudness normalization of excerpts.
+- [x] Extract breakdown into middle (bars 57–64), final crest (93–100) and aftermath/arrival (105–112), with context/release fades as needed; document exact entry times and any excerpt-only fade.
+- [x] Exercise load interruption, reevaluation during AM/vocals, natural completion and emergency stop with the project launcher, preferably through Emacs batch. Verify zero synths/buffers and no runtime errors. Log any known harmless startup warnings explicitly.
+- [x] Save reproducible paths, source hashes, durations/peaks/cue checks and commands in metadata. Commit only Task 2 tooling/metadata (render audio remains ignored); report results.
 
 ## Controller completion
 
@@ -60,3 +60,16 @@
 - [ ] Full-branch review against spec and final source hashes. No redundant full render unless source changed.
 - [ ] Update KOL-13 description and handoff document with actual 120-bar status, previews, verified metrics and commit links. Preserve historical references as historical.
 - [ ] Push the scoped feature branch if possible; do not merge to main. Deliver inline previews and full render, source link and concise verification.
+
+
+## Execution record
+
+- Plan checkpoint: `a80b01c`; composition: `e3d8ab1`; full capture and evidence: `c7f5bd1`; runner safety fixes: `3ab20a5`.
+- Task reviews approved the composition and the final render helper. The render review found two defects, fixed with regression tests: cleanup of descendant sessions and reuse of stale capture data. Real Emacs child-session behavior is covered.
+- 120 bars at 116 BPM: 248.276 seconds of music. Full listening file is 257.376 seconds including the 8.5-second release and 0.6-second capture allowance.
+- Main score SHA-256: `55a8bd61d5647f581a0534bbbd2c61e402d61c50240d44173c5fa5ecc065407d`.
+- 2,136 SC form checks and 10 Python render-helper tests pass. Actual playback matched 872 pitched calls and 217 bass/kick pairs. The three singer cues and final E over held D were checked. Stereo 48 kHz WAV peak 0.329106; decoded MP3 peak 0.329788; silent final half-second.
+- Full playback, loading interruption, reevaluation during AM/vocals, emergency stop and resource cleanup passed. Emacs was exercised in batch through the project launcher; interactive keypresses were not simulated.
+- Current evidence and listening paths: `samples/same-way-home-120-bars.json`. All five exports and source hashes were checked again after runner fixes. The original capture stays tied to its historical runner at `c7f5bd1`; no provenance was restamped.
+- Known environment notices (realtime scheduling priority, normal-priority sfizz loading and VST parameter metadata) are retained with the evidence. No audio errors or xruns were found.
+- Full MP3 and all three previews are attached to KOL-13. Musical acceptance awaits listening feedback, particularly the new middle and final return.
