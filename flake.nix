@@ -10,12 +10,18 @@
   outputs = { nixpkgs, bjorklund, ... }:
     let
       systems = [ "x86_64-linux" "aarch64-linux" ];
+      pkgsFor = system: import nixpkgs {
+        inherit system;
+        config.allowUnfreePredicate = package:
+          nixpkgs.lib.getName package == "reaper";
+      };
       packagesFor = system:
         let
-          pkgs = nixpkgs.legacyPackages.${system};
+          pkgs = pkgsFor system;
           sc3Plugins = pkgs.supercolliderPlugins.sc3-plugins;
           vstPlugin = pkgs.callPackage ./nix/vstplugin.nix { };
           instruments = pkgs.callPackage ./nix/instruments.nix { };
+          openutau = pkgs.callPackage ./nix/openutau.nix { };
           sfizz = pkgs.sfizz-ui.overrideAttrs (old: {
             patches = (old.patches or [ ]) ++ [ ./nix/sfizz-thread-priority.patch ];
           });
@@ -30,7 +36,8 @@
                   --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins" \
                   --set SWH_INSTRUMENTS "${instruments}/presets" \
                   --set SWH_SURGE_VST "${pkgs.surge-xt}/lib/vst3" \
-                  --set SWH_SFIZZ_VST "${sfizz}/lib/vst3"
+                  --set SWH_SFIZZ_VST "${sfizz}/lib/vst3" \
+                  --set SWH_CHOWPHASER_VST "${pkgs.chow-phaser}/lib/vst3"
               done
               # The interpreter already loads SCEL. Add the instrument extensions.
               wrapProgram "$out/bin/sclang" \
@@ -43,7 +50,8 @@
               - ${bjorklund}
           '';
         in {
-          inherit studio instruments vstPlugin;
+          inherit studio instruments vstPlugin openutau;
+          inherit (pkgs) rubberband reaper chow-phaser;
           sclang = pkgs.writeShellScriptBin "sclang" ''
             export PATH="${studio}/bin:$PATH"
             if [ -z "''${PIPEWIRE_PROPS:-}" ]; then
@@ -71,10 +79,17 @@
     in {
       packages = nixpkgs.lib.genAttrs systems packagesFor;
       devShells = nixpkgs.lib.genAttrs systems (system:
-        let pkgs = nixpkgs.legacyPackages.${system};
+        let pkgs = pkgsFor system;
         in {
           default = pkgs.mkShell {
-            packages = [ (packagesFor system).studio pkgs.pipewire.jack ];
+            packages = [
+              (packagesFor system).studio
+              pkgs.pipewire.jack
+              pkgs.rubberband
+              pkgs.reaper
+              pkgs.chow-phaser
+              (packagesFor system).openutau
+            ];
             PIPEWIRE_PROPS = "{ jack.default-as-system = true }";
           };
         });

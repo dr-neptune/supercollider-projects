@@ -1,0 +1,179 @@
+{
+  "voice": {
+    "name": "Callum - Husky Trickster",
+    "id": "N2lVS1w4EtoT3dr4eOWO"
+  },
+  "generation": [
+    {
+      "source": "male-vocals/scream-time-source.wav",
+      "sha256": "06a8d863fc53e08a148f666a1b92300dbdd03d8230d676d5f5c4a088a8a50e4a",
+      "request": {
+        "text": "[screaming] [strained] Tiiiime!",
+        "model_id": "eleven_v4",
+        "seed": 347,
+        "voice_settings": {
+          "stability": 0.0,
+          "similarity_boost": 0.75,
+          "style": 0.0,
+          "use_speaker_boost": false,
+          "speed": 0.9
+        }
+      },
+      "request_id": "uYLdhnRY7nUgnn2Oy0us",
+      "transcript": "Ah! Time"
+    },
+    {
+      "source": "male-vocals/scream-light-source.wav",
+      "sha256": "cac9487d6a9b0d1f48f31b34a6de9b94a35040a425117732d6ea53beac0f082b",
+      "request": {
+        "text": "[screaming] [angry] Liiiight!",
+        "model_id": "eleven_v4",
+        "seed": 347,
+        "voice_settings": {
+          "stability": 0.0,
+          "similarity_boost": 0.75,
+          "style": 0.0,
+          "use_speaker_boost": false,
+          "speed": 0.9
+        }
+      },
+      "request_id": "qpNKUl3MNtr3bBkQoNnT",
+      "transcript": "Light!"
+    },
+    {
+      "source": "male-vocals/scream-on-source.wav",
+      "sha256": "58724f7013d3b7b26ed79269292d9d2a3153c99ab7244f010ea677e22522126d",
+      "request": {
+        "text": "[screaming] [strained] Oooon!",
+        "model_id": "eleven_v4",
+        "seed": 347,
+        "voice_settings": {
+          "stability": 0.0,
+          "similarity_boost": 0.75,
+          "style": 0.0,
+          "use_speaker_boost": false,
+          "speed": 0.9
+        }
+      },
+      "request_id": "Pa5gVNlRKDVAElbj7urB",
+      "transcript": "Ah! On!"
+    }
+  ],
+  "processing": {
+    "engine": "Rubber Band 4.0.0, R3",
+    "sample_rate": 48000,
+    "tempo_bpm": 116,
+    "pickup_beats": 4,
+    "comp_length_beats": 36,
+    "method": "Crossfade screamed attacks into words, then apply constant formant-preserved pitch shifts and time stretching. Retain original pitch variation and noisy phonation.",
+    "fade_in_seconds": 0.015,
+    "fade_out_seconds": 0.18
+  },
+  "notes": [
+    {
+      "word": "time",
+      "source": "male-vocals/scream-time-source.wav",
+      "source_regions_seconds": [
+        [
+          0.16,
+          0.82
+        ],
+        [
+          1.32,
+          2.24
+        ]
+      ],
+      "crossfade_seconds": 0.035,
+      "source_median_midi": 62.04013732093764,
+      "pitch_shift_semitones": -0.040137320937638776,
+      "target_midi_center": 62,
+      "comp_onset_beats": 10.5,
+      "length_beats": 3.5
+    },
+    {
+      "word": "light",
+      "source": "male-vocals/scream-light-source.wav",
+      "source_regions_seconds": [
+        [
+          0.44,
+          1.17
+        ]
+      ],
+      "crossfade_seconds": 0.035,
+      "source_median_midi": 68.34061747677528,
+      "pitch_shift_semitones": -4.340617476775279,
+      "target_midi_center": 64,
+      "comp_onset_beats": 23.5,
+      "length_beats": 2
+    },
+    {
+      "word": "on",
+      "source": "male-vocals/scream-on-source.wav",
+      "source_regions_seconds": [
+        [
+          0.14,
+          0.82
+        ],
+        [
+          1.48,
+          2.24
+        ]
+      ],
+      "crossfade_seconds": 0.035,
+      "source_median_midi": 63.16320161472269,
+      "pitch_shift_semitones": -1.1632016147226878,
+      "target_midi_center": 62,
+      "comp_onset_beats": 26.5,
+      "length_beats": 4
+    }
+  ],
+  "sample": "same-way-home-male-raw.wav",
+  "sample_sha256": "2a03bde5153a0a5102221d385fecf2a9de4a4bd6d303322565d0f71055687dfd",
+  "effect": {
+    "instrument": "swhVocalRasp",
+    "level": 0.34,
+    "pan": -0.12,
+    "highpass_hz": 140,
+    "pre_distortion_lowpass_hz": 6200,
+    "drive": 11,
+    "parallel_distortion_mix": 0.75,
+    "saturation_output_scale": 0.45,
+    "post_distortion_lowpass_hz": 5000,
+    "direct_level": 0.3,
+    "effects_send": 0.6,
+    "routing": "Reduced direct output blended into shared swhVocalSungSpace reverb and delay, wetLevel 0.45"
+  },
+  "validation": {
+    "raw_mix_peak": 0.49683886766433716,
+    "raw_mix_rms_dbfs": -26.831386820374824,
+    "preview_gain_db": -1.3714370347537728,
+    "preview": "renders/same-way-home-male-blended.wav",
+    "seconds": 26.5,
+    "peak": 0.4242713451385498,
+    "rms_dbfs": -28.202823373794217,
+    "rms_difference_from_accepted_db": 4.81334379032125e-07,
+    "first_musical_audio_seconds": 3.9520208333333335,
+    "capture_trim_start_seconds": 11.193400143678161,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "first_male_note_in_preview_seconds": 4.396551724137931,
+    "preview_sha256": "cb1312d5ba2ab36225cb2b673719cc293d98d043dec854962607e29942ea9410",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-lamplit-intro.scd": "8e189028f90fc29a84e9e80afec8db7685d1de00d2f05cdb53f21c7523685100",
+      "pieces/same-way-home-vocal-melody.scd": "1e35ecc961e6e5172dcad3ce920db35e886b2836201c303b45b9a3fd8a7b05e5",
+      "samples/same-way-home-vocal-comp.wav": "2454a58076ac271ff585a278b8c8177c03d63cc5c7808e5d00a798278415e29d",
+      "samples/same-way-home-male-raw.wav": "2a03bde5153a0a5102221d385fecf2a9de4a4bd6d303322565d0f71055687dfd",
+      "flake.nix": "431c7a76c7e42917dee5ebdf2c827e831106c401050671aff210745344014d8b"
+    },
+    "checks_passed": [
+      "Stereo 48 kHz real-time intro render through natural completion with zero remaining synths",
+      "Finite audio, headroom and silent ending",
+      "Source hashes match final files",
+      "git diff --check"
+    ]
+  },
+  "previous_listening_feedback": {
+    "preview": "renders/same-way-home-male-raw.wav",
+    "feedback": "User found the scream still a little too much and requested more distortion and blending."
+  }
+}

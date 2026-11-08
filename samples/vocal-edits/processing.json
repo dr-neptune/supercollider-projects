@@ -1,0 +1,352 @@
+{
+  "tempo_bpm": 116,
+  "rubberband_version": "4.0.0",
+  "engine": "R3",
+  "formant_preservation": true,
+  "sources": [
+    {
+      "file": "take-d4.wav",
+      "source": "samples/same-way-home-sung-a.wav",
+      "source_start_beats": 0,
+      "source_length_beats": 2.5,
+      "target_length_beats": 1.75,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "0.9051724137931035"
+      ],
+      "source_sha256": "961f75f4eea39fcebf303dde199e69857ed7ee35446def4741540e434053b16c",
+      "sha256": "c4464651066ede1a5ee98cdcdc7cc86704caae823bca9c5c8e6f4f6765970017"
+    },
+    {
+      "file": "your-f4.wav",
+      "source": "samples/same-way-home-sung-a.wav",
+      "source_start_beats": 3,
+      "source_length_beats": 2.5,
+      "target_length_beats": 2.5,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "1.293103448275862"
+      ],
+      "source_sha256": "961f75f4eea39fcebf303dde199e69857ed7ee35446def4741540e434053b16c",
+      "sha256": "0914255b6c0a1e9486e8afbacd86a6b9699a6379973a484c364455f2442b4b1c"
+    },
+    {
+      "file": "time-d4.wav",
+      "source": "samples/same-way-home-sung-a.wav",
+      "source_start_beats": 6,
+      "source_length_beats": 4.5,
+      "target_length_beats": 5.25,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "2.7155172413793105"
+      ],
+      "source_sha256": "961f75f4eea39fcebf303dde199e69857ed7ee35446def4741540e434053b16c",
+      "sha256": "ea2938f1ad11b8c7b6be430abfb1e0b255df5a575dd712c99df05d054d29df5b"
+    },
+    {
+      "file": "i-left-a3.wav",
+      "source": "samples/same-way-home-sung-b.wav",
+      "source_start_beats": 0,
+      "source_length_beats": 2.5,
+      "target_length_beats": 2,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "1.0344827586206897"
+      ],
+      "source_sha256": "fe0d9522adc106871397fd345a880c75bfa4dc939805517e3f44f6df28911bf3",
+      "sha256": "71d8fe7e2672859a58bc52f96e2d2fc5214bbb707ffe43b6b3fce0447d04f9da"
+    },
+    {
+      "file": "the-light-e4.wav",
+      "source": "samples/same-way-home-sung-b.wav",
+      "source_start_beats": 3,
+      "source_length_beats": 2.5,
+      "target_length_beats": 2.75,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "1.4224137931034484"
+      ],
+      "source_sha256": "fe0d9522adc106871397fd345a880c75bfa4dc939805517e3f44f6df28911bf3",
+      "sha256": "7b0af6d3181cf2000957a54735644dd9e10e55f983ffa165f8184506813bad43"
+    },
+    {
+      "file": "on-d4.wav",
+      "source": "samples/same-way-home-sung-b.wav",
+      "source_start_beats": 6,
+      "source_length_beats": 4.5,
+      "target_length_beats": 4.5,
+      "rubberband_flags": [
+        "-3",
+        "-F",
+        "-D",
+        "2.327586206896552"
+      ],
+      "source_sha256": "fe0d9522adc106871397fd345a880c75bfa4dc939805517e3f44f6df28911bf3",
+      "sha256": "1744cf610100e21d2cc1185cbe45753587f8e2144c78618ec005d35d05c17d57"
+    },
+    {
+      "file": "reverse-d4.wav",
+      "source": "samples/vocal-edits/time-d4.wav",
+      "source_start_seconds": 0.2,
+      "source_length_seconds": 0.24,
+      "reverse": true,
+      "target_length_beats": 0.75,
+      "source_sha256": "ea2938f1ad11b8c7b6be430abfb1e0b255df5a575dd712c99df05d054d29df5b",
+      "sha256": "93226ecf836eb985716b960223d9643ee2f308508842da27305c2121540c6c89"
+    },
+    {
+      "file": "reverse-a3.wav",
+      "source": "samples/vocal-edits/i-left-a3.wav",
+      "source_start_seconds": 0.2,
+      "source_length_seconds": 0.24,
+      "reverse": true,
+      "target_length_beats": 0.75,
+      "source_sha256": "71d8fe7e2672859a58bc52f96e2d2fc5214bbb707ffe43b6b3fce0447d04f9da",
+      "sha256": "d8ab4e9f1fe67500ec7d0b1b63ef81e76a87ffa71329a7c99176bfe6bc6c5a1b"
+    }
+  ],
+  "reaper_project": "../../reaper/same-way-home-vocals.rpp",
+  "reaper_version": "7.83",
+  "sample_rate": 48000,
+  "render": {
+    "file": "samples/same-way-home-vocal-comp.wav",
+    "channels": 2,
+    "encoding": "24-bit PCM WAV",
+    "pickup_beats": 4,
+    "range_beats": [
+      0,
+      36
+    ],
+    "actual_seconds": 18.62,
+    "mode": "master mix, riff reference muted",
+    "sha256": "2454a58076ac271ff585a278b8c8177c03d63cc5c7808e5d00a798278415e29d"
+  },
+  "clips": [
+    {
+      "track": "Lead",
+      "file": "take-d4.wav",
+      "start_beats": 4,
+      "length_beats": 1.75,
+      "midi": 62,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.08
+    },
+    {
+      "track": "Lead",
+      "file": "your-f4.wav",
+      "start_beats": 7,
+      "length_beats": 2.5,
+      "midi": 65,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.08
+    },
+    {
+      "track": "Lead",
+      "file": "time-d4.wav",
+      "start_beats": 10,
+      "length_beats": 5.25,
+      "midi": 62,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.18
+    },
+    {
+      "track": "Lead",
+      "file": "i-left-a3.wav",
+      "start_beats": 20,
+      "length_beats": 2,
+      "midi": 57,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.08
+    },
+    {
+      "track": "Lead",
+      "file": "the-light-e4.wav",
+      "start_beats": 23,
+      "length_beats": 2.75,
+      "midi": 64,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.08
+    },
+    {
+      "track": "Lead",
+      "file": "on-d4.wav",
+      "start_beats": 26,
+      "length_beats": 4.5,
+      "midi": 62,
+      "gain": 1,
+      "pan": 0,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.018,
+      "fade_out_seconds": 0.18
+    },
+    {
+      "track": "Reverse pickups",
+      "file": "reverse-d4.wav",
+      "start_beats": 3.25,
+      "length_beats": 0.75,
+      "gain": 0.22,
+      "pan": -0.3,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.28,
+      "fade_out_seconds": 0.045
+    },
+    {
+      "track": "Reverse pickups",
+      "file": "reverse-a3.wav",
+      "start_beats": 19.25,
+      "length_beats": 0.75,
+      "gain": 0.22,
+      "pan": 0.3,
+      "source_offset_seconds": 0,
+      "fade_in_seconds": 0.28,
+      "fade_out_seconds": 0.045
+    },
+    {
+      "track": "Quiet vowel answers",
+      "file": "time-d4.wav",
+      "start_beats": 16.5,
+      "length_beats": 0.5,
+      "gain": 0.16,
+      "pan": 0.45,
+      "source_offset_seconds": 0.7,
+      "fade_in_seconds": 0.025,
+      "fade_out_seconds": 0.14
+    },
+    {
+      "track": "Quiet vowel answers",
+      "file": "time-d4.wav",
+      "start_beats": 17.25,
+      "length_beats": 0.75,
+      "gain": 0.11,
+      "pan": -0.35,
+      "source_offset_seconds": 0.95,
+      "fade_in_seconds": 0.035,
+      "fade_out_seconds": 0.18
+    },
+    {
+      "track": "Quiet vowel answers",
+      "file": "on-d4.wav",
+      "start_beats": 32.5,
+      "length_beats": 0.5,
+      "gain": 0.16,
+      "pan": -0.45,
+      "source_offset_seconds": 0.65,
+      "fade_in_seconds": 0.025,
+      "fade_out_seconds": 0.14
+    },
+    {
+      "track": "Quiet vowel answers",
+      "file": "on-d4.wav",
+      "start_beats": 33.25,
+      "length_beats": 0.75,
+      "gain": 0.11,
+      "pan": 0.35,
+      "source_offset_seconds": 0.9,
+      "fade_in_seconds": 0.035,
+      "fade_out_seconds": 0.18
+    }
+  ],
+  "track_pan_law_db": -3.01029995664,
+  "reference": {
+    "file": "riff-reference.wav",
+    "sha256": "53ef68ef450c9ad90e86c919e834b42dbc10d502df94d92840e30a7879418b45",
+    "source": "Prior approved lamplit intro capture, /tmp/swh-vocal-fit/stems.wav, music-only channels 3 and 4",
+    "capture_start_seconds": 12.207882902298852,
+    "project_start_beats": 4,
+    "source_hash_record": [
+      "cf98872d88c53385fee4ef5286f3a5bae41b2f8284bbea9fd5eb5e1ff98aa943  /home/neptune/Documents/supercollider/pieces/same-way-home-lamplit-intro.scd",
+      "c661396ef6164897425d89dd23f912db471c7a731bc62e6809956ea8a1188b40  /home/neptune/Documents/supercollider/pieces/same-way-home-vocal-melody.scd",
+      "961f75f4eea39fcebf303dde199e69857ed7ee35446def4741540e434053b16c  /home/neptune/Documents/supercollider/samples/same-way-home-sung-a.wav",
+      "fe0d9522adc106871397fd345a880c75bfa4dc939805517e3f44f6df28911bf3  /home/neptune/Documents/supercollider/samples/same-way-home-sung-b.wav"
+    ],
+    "muted_for_export": true
+  },
+  "validation": {
+    "preview": "renders/same-way-home-vocal-edits.wav",
+    "seconds": 26.5,
+    "peak": 0.44011637568473816,
+    "rms_dbfs": -28.16167449951172,
+    "first_musical_audio_seconds": 4.0186875,
+    "capture_trim_start_seconds": 11.260066810344828,
+    "first_lead_in_preview_seconds": 1.0344827586206897,
+    "preview_sha256": "89bd898fd054c1fc8e8c4dbec93b95bbe0b3edb96bcf5fe2e01a9117106b270f",
+    "solo_seconds": 32.010666666666665,
+    "solo_peak": 0.1647498905658722,
+    "full_capture_peak": 0.44011637568473816,
+    "full_capture_final_peak": 0.0,
+    "source_sha256": {
+      "flake.nix": "431c7a76c7e42917dee5ebdf2c827e831106c401050671aff210745344014d8b",
+      "pieces/same-way-home-lamplit-intro.scd": "cf98872d88c53385fee4ef5286f3a5bae41b2f8284bbea9fd5eb5e1ff98aa943",
+      "pieces/same-way-home-vocal-melody.scd": "67692940e4072f107cc44269886b5f4fe53c9ce5077881961791f253f8c65728",
+      "samples/same-way-home-vocal-comp.wav": "2454a58076ac271ff585a278b8c8177c03d63cc5c7808e5d00a798278415e29d",
+      "reaper/same-way-home-vocals.rpp": "fb8991c653c3637b6ae22943fdf9e32b92602129164cd6ef6563492de79cf6f1"
+    },
+    "pitch_checks": [
+      {
+        "onset_beats": 4,
+        "target_midi": 62,
+        "median_error_cents": -0.69
+      },
+      {
+        "onset_beats": 7,
+        "target_midi": 65,
+        "median_error_cents": 0.04
+      },
+      {
+        "onset_beats": 10,
+        "target_midi": 62,
+        "median_error_cents": -0.68
+      },
+      {
+        "onset_beats": 20,
+        "target_midi": 57,
+        "median_error_cents": -0.44
+      },
+      {
+        "onset_beats": 23,
+        "target_midi": 64,
+        "median_error_cents": -0.55
+      },
+      {
+        "onset_beats": 26,
+        "target_midi": 62,
+        "median_error_cents": 0.15
+      }
+    ],
+    "checks_passed": [
+      "Flake evaluation for x86_64-linux and aarch64-linux",
+      "Rubber Band and REAPER built on x86_64-linux",
+      "REAPER project reopened with 5 tracks and 13 valid media items; PipeWire playback advanced with nonzero level",
+      "SuperCollider NRT solo render, 48 kHz stereo",
+      "Real-time lamplit intro recording through natural completion; zero remaining synths",
+      "Emacs class startup and SCEL handshake",
+      "Emacs loading interruption, restart during vocals, emergency stop",
+      "Finite audio, headroom and silent final second"
+    ]
+  }
+}

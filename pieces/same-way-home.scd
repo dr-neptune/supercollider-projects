@@ -2,34 +2,56 @@
 // In Emacs, use this project's bin/sclang. Evaluate the whole file to play.
 // In Emacs, C-c C-s stops. Re-evaluating restarts. Use the flake's VST3-enabled interpreter.
 (
+var file = thisProcess.nowExecutingPath ?? { \Document.asClass.tryPerform(\current).tryPerform(\path) };
+var vocalFile = if(file.isNil) { "pieces/same-way-home-diffsinger-vocal.scd".absolutePath } {
+    file.absolutePath.dirname +/+ "same-way-home-diffsinger-vocal.scd"
+};
+var previousSpace = ~sameWayHomeSpace;
 ~sameWayHomeLoading.stop;
 ~sameWayHome.stop;
-s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
+~swhVocalLoading.stop;
+~swhVocalDemo.stop;
+s.bind { previousSpace.tryPerform(\release, 0.05) };
 ~sameWayHomeSpace = nil;
 ~sameWayHomeLoading = Routine({
     var bpm = 116, tick = 60 / bpm / 4;
     var masterLevel = 0.82, lampLevel = 1.0, swellLevel = 1.0;
-    var bus, group, space, play, sections, mainHarmony, lampHarmony;
-    var lead, walkingLeads, response, introPhrases, introBars, lamp, drums;
+    var bus, group, space, play, sections, mainHarmony, lampHarmony, vocalIntroHarmony, vocalIntroLamp;
+    var lead, walkingLeads, response, walkingResponse, walkingBass, introPhrases, introBars, lamp, drums;
+    var vocalPlayer, previousSetupOnly = ~swhVocalSetupOnly;
     var presets = "SWH_INSTRUMENTS".getenv;
+    var phaserPath = "SWH_CHOWPHASER_VST".getenv;
     var voices = IdentityDictionary.new, makeVoice, sendNote, alive = true;
 
     if(presets.isNil) { Error("Start Emacs sclang with this project's bin/sclang launcher.").throw };
+    if(phaserPath.isNil) { Error("Reload this project's bin/sclang launcher for CHOWPhaser.").throw };
     s.bootSync;
+    // Finish the old reverb and its vocal cleanup before allocating another pair.
+    while { previousSpace.notNil and: { previousSpace.isPlaying } } { 0.02.wait };
+    ~swhVocalSetupOnly = true;
+    { vocalFile.load }.protect { ~swhVocalSetupOnly = previousSetupOnly };
 
     // Plugin voices feed the shared room and a separate long string-effect chain.
     // Drive and cabinet filtering give the recorded guitar and bass some weight.
     SynthDef(\swhInstrument, { |out = 0, amp = 0, pan = 0, send = 0.3, drive = 1, cutoff = 6000, stringSend = 0,
-        tremRate = 4, tremDepth = 0, tremPhase = 0|
-        var raw = VSTPlugin.ar(nil, 2);
+        tremRate = 4, tremDepth = 0, tremPhase = 0, lowBoost = 0, midBoost = 0, midFreq = 700,
+        phaserMix = 0, reverseSend = 0, shaped = 0, t_note = 0|
+        var raw = VSTPlugin.ar(nil, 2, id: \instrument);
         var body = HPF.ar(LeakDC.ar(raw), 35);
-        var driven = (body * drive).tanh / drive.sqrt;
+        var lows = BLowShelf.ar(body, 130, 0.7, lowBoost);
+        var voiced = BPeakEQ.ar(lows, midFreq, 0.9, midBoost);
+        var driven = (voiced * drive).tanh / drive.sqrt;
         var signal = LPF.ar(driven, cutoff);
+        var phased = VSTPlugin.ar(signal, 2, id: \phaser);
         var tremolo = SinOsc.kr(tremRate, tremPhase).range(1 - Lag.kr(tremDepth.clip(0, 1), 0.08), 1);
+        var noteEnvelope = EnvGen.kr(Env.perc(0.06, 0.72, 1, -3), t_note);
+        signal = signal.blend(phased, Lag.kr(phaserMix, 0.1));
+        signal = signal * Select.kr(shaped, [1, noteEnvelope]);
         signal = Balance2.ar(signal[0], signal[1], pan) * Lag.kr(amp, 0.08) * tremolo;
         Out.ar(out, signal);
         Out.ar(out + 2, signal * send);
         Out.ar(out + 4, signal * stringSend);
+        Out.ar(out + 6, signal * reverseSend);
     }).add;
 
     SynthDef(\swhKick, { |out = 0, amp = 0.52|
@@ -60,7 +82,8 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         var env = EnvGen.ar(Env.perc(0.001, tail), doneAction: 2);
         Out.ar(out, Pan2.ar(edge * env * amp, 0.35));
     }).add;
-    SynthDef(\swhSpace, { |in, out = 0, tick = 0.13, amp = 0.82, wash = 0.4, gate = 1, echoCutoff = 3300|
+    SynthDef(\swhSpace, { |in, out = 0, tick = 0.13, amp = 0.82, wash = 0.4, gate = 1, echoCutoff = 3300,
+        t_reverse = 0, reverseLevel = 0.18|
         var dry = In.ar(in, 2);
         var send = LPF.ar(HPF.ar(In.ar(in + 2, 2), 200), Lag.kr(echoCutoff, 0.8));
         var times = tick * [2, 3];
@@ -76,8 +99,16 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
             low: 0.5, mid: 1, high: 0.55);
         var bloom = LPF.ar((cloud * 2.2).tanh / 2.2, 4800);
         var stringEffects = (chorus - strings) * 0.18 + tape + (bloom * 0.85);
+        // A rolling stereo buffer supplies short backwards answers to the lead.
+        var reverseBuffer = LocalBuf(SampleRate.ir * 2, 2).clear;
+        var reverseHead = Phasor.ar(0, 1, 0, BufFrames.ir(reverseBuffer));
+        var reverseStart = (reverseHead - (BlockSize.ir * 2)).wrap(0, BufFrames.ir(reverseBuffer));
+        var reverse = PlayBuf.ar(2, reverseBuffer, -1, t_reverse, reverseStart, loop: 1);
+        var reverseEnv = EnvGen.kr(Env.linen(0.025, (tick * 6) - 0.105, 0.08), t_reverse);
+        var reverseAnswer = LPF.ar(HPF.ar(reverse, 220), 2500) * reverseEnv * reverseLevel;
         var fade = EnvGen.kr(Env.asr(0.005, 1, 8.5, -3), gate, doneAction: Done.freeGroup);
-        var signal = LeakDC.ar(dry + echo + ((room + stringEffects) * Lag.kr(wash, 0.8)));
+        var signal = LeakDC.ar(dry + echo + reverseAnswer + ((room + stringEffects) * Lag.kr(wash, 0.8)));
+        RecordBuf.ar(In.ar(in + 6, 2), reverseBuffer, loop: 1);
         Out.ar(out, Limiter.ar(signal * amp, 0.94, 0.01) * fade);
     }).add;
     s.sync;
@@ -89,15 +120,41 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         [14,-1,1.6], [17,26,1.0], [20,14,2.2], [24,19,1.8], [29,14,1.0]];
     response = [[2,26,1.5], [8,19,1.4], [12,24,1.5],
         [16,31,1.1], [22,26,1.5], [27,-1,1.5]];
-    // The walking lead sits an octave above these offsets. Rows add pick velocity.
-    // Held chord tones connect the rests. Six-pick flourishes settle into a held fifth.
+    // Walking rows are [sixteenth, chord offset, hold, velocity, register shift].
+    // Four two-bar shapes develop the intro's A-E-D motif across the main harmony.
+    // The octave figures rise to F4 over Bb, then D5 over Gm before the D-minor return.
     walkingLeads = [
-        [[0,7,8.0,89], [4,14,2.8,77], [7,12,7.0,83], [11,-1,5.5,80],
-            [16,19,8.0,88], [21,14,4.5,79], [27,12,7.0,84]],
-        [[1,12,7.5,85], [5,7,5.0,76], [9,14,7.0,81],
-            [14,19,0.8,82], [15,19,0.8,70], [16,19,0.8,78],
-            [17,19,0.8,72], [18,19,0.8,80], [19,19,7.0,76],
-            [21,-1,5.5,83], [24,14,5.0,78], [28,12,6.0,85]]
+        // Dm9: a low A-E-D question, answered one register higher on A.
+        [[0,7,8.0,91,0], [5,14,3.5,78,0], [8,12,7.0,85,0], [15,15,2.0,75,0],
+            [18,19,5.5,85,0], [23,14,3.0,79,0], [27,12,6.5,87,0]],
+        // Bbmaj7(#11): A-E-D becomes major seventh, sharp eleven, and third.
+        [[0,7,7.5,88,0], [6,23,5.5,82,0], [11,18,4.5,80,0], [16,16,8.0,89,0],
+            [24,7,0.8,76,0], [25,7,0.8,82,12], [26,7,0.8,86,24],
+            [27,7,0.8,78,0], [28,7,0.8,83,12], [29,7,4.5,87,24]],
+        // Gm9: ninth and third lead into the high D, shared with the next chord.
+        [[0,0,7.5,90,0], [6,7,5.5,81,0], [11,14,6.0,83,0], [16,15,5.0,87,0],
+            [22,7,0.8,78,0], [23,7,0.8,83,12], [24,7,0.8,88,24],
+            [25,7,0.8,79,0], [26,7,0.8,85,12], [27,7,6.0,90,24]],
+        // Dm(add9): descend through C-A-E-D and leave the cadence ringing.
+        [[0,19,7.0,85,0], [7,22,4.0,80,0], [12,19,6.0,84,0],
+            [19,14,6.0,78,0], [26,12,7.5,91,0]]
+    ];
+    // Five-sixteenth entries cross the bar lines, resolving at the eight-bar cadence.
+    // Rows are [sixteenth in the eight-bar cycle, chord-root offset, hold, velocity].
+    walkingResponse = [
+        [1,31,5.5,77], [6,26,2.5,70], [11,24,5.5,76], [16,19,4.0,72],
+        [21,-1,3.0,75], [26,26,3.5,71], [31,24,5.5,77], [36,31,4.0,75],
+        [41,26,2.5,70], [46,24,5.5,77], [51,19,4.0,72], [56,-1,3.0,75],
+        [61,26,3.5,71], [66,31,5.5,78], [71,26,2.5,71], [76,24,5.5,76],
+        [81,19,4.0,72], [86,-1,3.0,75], [91,26,3.5,71], [96,24,6.0,79],
+        [101,19,4.0,72], [106,26,2.5,71], [111,27,4.0,76], [116,31,4.0,78],
+        [121,26,3.5,72], [126,24,6.0,79]
+    ];
+    // Root-fifth and octave double-stops anchor the two-bar guitar conversation.
+    // Rows are [sixteenth, intervals above the bass root, hold, root velocity].
+    walkingBass = [
+        [0,[0,7],5.0,103], [6,[0],1.8,86], [10,[0],3.8,91],
+        [16,[0,12],5.0,102], [22,[0],1.8,87], [26,[0,7],5.4,97]
     ];
     // Two-bar conversations. Rows are [sixteenth, MIDI pitch, hold, velocity].
     // D natural minor throughout. The opening A-E-D figure returns over new bass notes.
@@ -183,6 +240,14 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         (root: 34, bass: 22, third: 4, fourth: 6, chord: [53,57,62,64]), // Bbmaj7(#11)
         (root: 38, bass: 26, third: 3, fourth: 5, chord: [53,57,60,64])  // Dm9
     ];
+    // Preserve the accepted lamp-backed vocal opening before the latest guitar arrangement.
+    vocalIntroHarmony = [
+        (root: 38, bass: 26, third: 3, fourth: 5, chord: [50,57,60,64]),
+        (root: 34, bass: 22, third: 4, fourth: 6, chord: [46,53,57,60]),
+        (root: 43, bass: 31, third: 3, fourth: 5, chord: [43,50,53,57]),
+        (root: 38, bass: 26, third: 3, fourth: 5, chord: [50,57,62,64])
+    ];
+    vocalIntroLamp = [[0,69,74], [12,76,77], [24,74,74]];
     lamp = [[0,69], [12,76], [24,74]];
     drums = (
         walk: [["X..x..X...x.....","X.....x.X.....x."],
@@ -193,7 +258,7 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
             ["........X.......","........X.....g."], ["o.......x.......","o.......x...x..."]]
     );
     sections = [
-        (name: "Leaving", bars: 12, style: \intro, guitar: 0, counter: 0, bass: 0.11, piano: 0, bed: 0.045, lamp: 0, wash: 0.48),
+        (name: "Leaving", bars: 12, style: \vocalIntro, guitar: 0.10, counter: 0.035, bass: 0.13, piano: 0, bed: 0.085, lamp: 0.13, wash: 0.52),
         (name: "The familiar route", bars: 16, style: \walk, guitar: 0.15, counter: 0.065, bass: 0.16, piano: 0.025, bed: 0.035, lamp: 0, wash: 0.40),
         (name: "The lamp comes on", bars: 8, style: \notice, guitar: 0.10, counter: 0.035, bass: 0.13, piano: 0, bed: 0.085, lamp: 0.13, wash: 0.52),
         (name: "Continuing home", bars: 16, style: \walk, guitar: 0.15, counter: 0.080, bass: 0.16, piano: 0.03, bed: 0.12, lamp: 0.10, wash: 0.57),
@@ -201,12 +266,13 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         (name: "At the door", bars: 8, style: \arrival, guitar: 0.08, counter: 0, bass: 0.11, piano: 0, bed: 0.075, lamp: 0.12, wash: 0.60)
     ];
 
-    bus = Bus.audio(s, 6);
+    bus = Bus.audio(s, 8);
     group = Group.head(s.defaultGroup);
     space = Synth.tail(group, \swhSpace, [\in, bus, \tick, tick, \amp, masterLevel]);
     ~sameWayHomeSpace = space;
     space.onFree {
         alive = false;
+        vocalPlayer.tryPerform(\stop);
         bus.free;
         if(~sameWayHomeSpace === space) {
             ~sameWayHomeLoading.stop;
@@ -216,10 +282,10 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
     };
     play = { |instrument, args| Synth.head(group, instrument, [\out, bus] ++ args) };
     makeVoice = { |name, engine, preset, pan, drive, cutoff, send, stringSend = 0|
-        var ready = Condition.new(false), loaded = false;
+        var ready = Condition.new(false), loaded = false, phaser;
         var node = Synth.head(group, \swhInstrument,
             [\out, bus, \pan, pan, \drive, drive, \cutoff, cutoff, \send, send, \stringSend, stringSend]);
-        var plugin = VSTPluginController(node);
+        var plugin = VSTPluginController(node, \instrument);
         plugin.open(engine, editor: false, action: { |controller, success|
             loaded = success;
             ready.test = true;
@@ -235,6 +301,21 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         });
         ready.wait;
         if(loaded.not) { Error("Could not load instrument preset " ++ preset).throw };
+        if([\guitar, \counter].includes(name)) {
+            phaser = VSTPluginController(node, \phaser);
+            ready.test = false;
+            phaser.open("ChowPhaserStereo.vst3", editor: false, action: { |controller, success|
+                loaded = success;
+                ready.test = true;
+                ready.signal;
+            });
+            ready.wait;
+            if(loaded.not) { Error("Could not load CHOWPhaser Stereo").throw };
+            // Feedback, modulation, LFO Hz, depth, multiplier, skew, stages.
+            // CHOWPhaser exposes the right channel as the second group of ten parameters.
+            phaser.setn(0, [0.16, 0.6, "0.12", 0.45, 0, 0.5, "4"]);
+            phaser.setn(10, [0.16, 0.6, "0.13", 0.45, 0, 0.5, "4"]);
+        };
         voices[name] = (node: node, plugin: plugin, notes: Array.fill(128, 0));
     };
     sendNote = { |name, pitch, hold, velocity = 80|
@@ -251,7 +332,7 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         });
     };
     try {
-        VSTPlugin.search(s, ["SWH_SURGE_VST".getenv, "SWH_SFIZZ_VST".getenv],
+        VSTPlugin.search(s, ["SWH_SURGE_VST".getenv, "SWH_SFIZZ_VST".getenv, phaserPath],
             options: (save: false), verbose: false);
         [
             [\guitar, "sfizz.vst3", "guitar", -0.32, 2.6, 5000, 0.32, 0.75],
@@ -265,29 +346,42 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
         0.2.wait;
         ~sameWayHome = Routine({
             var barNumber = 0;
+            vocalPlayer = ~swhDiffSingerPhrase.(16 * 60 / bpm, 0.58).play(SystemClock);
             sections.do { |section, sectionIndex|
                 var opening = section.style == \intro;
                 var walking = section.style == \walk;
                 ("Same Way Home — " ++ section.name ++ " (bar " ++ (barNumber + 1) ++ ")").postln;
                 s.bind {
                     space.set(\wash, section.wash, \echoCutoff, if(opening, 2500, 3300));
-                    voices[\guitar][\node].set(\drive, if(opening, 1.35, if(walking, 1.65, 2.6)),
-                        \cutoff, if(opening, 3600, if(walking, 6200, 5000)),
+                    // Thick, saturated guitar mids and a rounded cabinet top for the main riff.
+                    voices[\guitar][\node].set(\drive, if(opening, 1.35, if(walking, 9, 2.6)),
+                        \lowBoost, if(walking, 3.5, 0), \midBoost, if(walking, 6.5, 0),
+                        \midFreq, if(walking, 420, 700),
+                        \cutoff, if(opening, 3600, if(walking, 2600, 5000)),
+                        \phaserMix, if(walking, 0.4, 0), \reverseSend, if(walking, 1, 0),
                         \tremRate, bpm / 60 * 2, \tremDepth, if(walking, 0.40, 0), \tremPhase, 0);
-                    voices[\counter][\node].set(\drive, if(opening, 1.25, if(walking, 1.45, 1.8)),
-                        \cutoff, if(opening, 3900, if(walking, 6000, 5600)),
+                    voices[\counter][\node].set(\drive, if(opening, 1.25, if(walking, 5.5, 1.8)),
+                        \lowBoost, if(walking, 2, 0), \midBoost, if(walking, 4, 0),
+                        \cutoff, if(opening, 3900, if(walking, 3000, 5600)),
+                        \phaserMix, if(walking, 0.25, 0),
                         \tremRate, bpm / 60 * 2, \tremDepth, if(walking, 0.26, 0), \tremPhase, pi);
                     voices[\bass][\node].set(\cutoff, if(opening, 1800, 2200));
+                    voices[\lamp][\node].set(\shaped, 0, \cutoff, 3400, \send, 0.8, \pan, 0.12);
                 };
                 section.bars.do { |bar|
                     var style = section.style, isIntro = style == \intro;
+                    var isVocalIntro = style == \vocalIntro;
                     var isArrival = style == \arrival;
-                    var harmony = if(isArrival and: { bar >= 4 }, mainHarmony.last, {
-                        if(sectionIndex == 2, lampHarmony, mainHarmony).wrapAt(bar.div(2))
+                    var harmony = if(isVocalIntro, {
+                        vocalIntroHarmony.wrapAt(bar.div(2))
+                    }, {
+                        if(isArrival and: { bar >= 4 }, mainHarmony.last, {
+                            if(sectionIndex == 2, lampHarmony, mainHarmony).wrapAt(bar.div(2))
+                        })
                     });
                     var root = harmony.root, third = harmony.third;
                     var chord = harmony.chord;
-                    var part = drums[if(style == \arrival, \notice, style)];
+                    var part = drums[if(isArrival or: { isVocalIntro }, \notice, style)];
                     var intro = introBars.wrapAt(bar);
                     var phrase = introPhrases.wrapAt(bar.div(2));
                     var guitar = if(isIntro, intro[0], section.guitar);
@@ -299,26 +393,38 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
                     var lampBars = if(sectionIndex == 3, 8, 4);
                     var grid = if(isIntro, intro.copyRange(2,4), part.collect { |p| p.wrapAt(bar) });
                     s.bind {
-                        voices[\guitar][\node].set(\amp, guitar * if(walking, 3.2, 2.6) * fade);
-                        voices[\counter][\node].set(\amp, counterLevel * 2.5 * fade);
+                        voices[\guitar][\node].set(\amp, guitar * if(walking, 2.0, 2.6) * fade);
+                        voices[\counter][\node].set(\amp, counterLevel * if(walking, 1.7, 2.5) * fade);
                         voices[\bass][\node].set(\amp, section.bass * 3.2 * fade);
                         voices[\piano][\node].set(\amp, piano * 3);
-                        voices[\lamp][\node].set(\amp, section.lamp * lampLevel * 3);
+                        voices[\lamp][\node].set(\amp, if(isVocalIntro and: { bar >= 4 }, 0.30,
+                            section.lamp * lampLevel * 3));
+                        if(isVocalIntro and: { bar == 4 }) {
+                            voices[\lamp][\node].set(\shaped, 1, \cutoff, 6200, \send, 0.12, \pan, 0.02);
+                        };
                         voices[\swell][\node].set(\amp, section.bed * swellLevel * swell);
                     };
                     16.do { |step|
                         var pairStep = (bar % 2 * 16) + step;
                         var notes = if(isIntro, phrase.lead, if(walking, walkingLeads.wrapAt(bar.div(2)), lead));
                         var note = notes.detect { |hit| hit[0] == pairStep };
-                        var counter = if(isIntro, phrase.counter, response).detect { |hit| hit[0] == pairStep };
-                        var bassNote = phrase.bass.detect { |hit| hit[0] == pairStep };
-                        var lampNote = lamp.detect { |hit| hit[0] == ((bar % lampBars * 16) + step) };
+                        var counter = if(walking, walkingResponse, if(isIntro, phrase.counter, response)).detect { |hit|
+                            hit[0] == if(walking, (bar % 8 * 16) + step, pairStep)
+                        };
+                        var bassNote = if(walking, walkingBass, phrase.bass).detect { |hit| hit[0] == pairStep };
+                        var lampNote = if(isVocalIntro, vocalIntroLamp, lamp).detect { |hit|
+                            hit[0] == ((bar % lampBars * 16) + step)
+                        };
                         s.bind {
+                            if(walking and: { (bar % 4 == 3) and: { step == 12 } }) {
+                                space.set(\t_reverse, 1);
+                            };
                             if(note.notNil) {
                                 var pitch = if(isIntro, note[1],
                                     root + if(note[1] == -1, third + 12, note[1]) + if(walking, 12, 0));
+                                var guitarPitch = pitch + if(walking, { note[4] - 12 }, 0);
                                 if((guitar * fade) > 0) {
-                                    sendNote.(\guitar, pitch, (note[2] * tick) + 0.32,
+                                    sendNote.(\guitar, guitarPitch, (note[2] * tick) + 0.32,
                                         if(isIntro or: { walking }, note[3], if([0,14].includes(pairStep), 99, 84)));
                                 };
                                 if(piano > 0) {
@@ -338,11 +444,15 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
                                 var counterPitch = root + if(counter[1] == -1,
                                     harmony.fourth + 24, counter[1]);
                                 sendNote.(\counter, if(isIntro, counter[1], counterPitch),
-                                    (counter[2] * tick) + 0.42, if(isIntro, counter[3], 78));
+                                    (counter[2] * tick) + 0.42, if(isIntro or: { walking }, counter[3], 78));
                             };
-                            if(isIntro) {
+                            if(isIntro or: { walking }) {
                                 if(bassNote.notNil) {
-                                    sendNote.(\bass, bassNote[1], bassNote[2] * tick, bassNote[3]);
+                                    var pitches = bassNote[1].asArray + if(walking, harmony.bass, 0);
+                                    pitches.do { |pitch, voiceIndex|
+                                        sendNote.(\bass, pitch, (bassNote[2] * tick) + if(walking, 0.12, 0),
+                                            bassNote[3] - (voiceIndex * 16));
+                                    };
                                 };
                             } {
                                 if([0,6,10].includes(step) and: { fade > 0 }) {
@@ -357,7 +467,9 @@ s.bind { ~sameWayHomeSpace.tryPerform(\release, 0.05) };
                                 };
                             };
                             if(lampNote.notNil and: { section.lamp > 0 }) {
-                                sendNote.(\lamp, lampNote[1], 1.1, 72);
+                                var pitch = if(isVocalIntro and: { root == 43 }, lampNote[2], lampNote[1]);
+                                if(isVocalIntro) { voices[\lamp][\node].set(\t_note, 1) };
+                                sendNote.(\lamp, pitch, 1.1, 72);
                             };
                             if(isArrival and: { (bar == 7) and: { step == 2 } }) {
                                 sendNote.(\lamp, 76, 1.4, 56);

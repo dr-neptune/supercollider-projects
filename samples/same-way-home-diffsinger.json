@@ -1,0 +1,155 @@
+{
+  "voicebank": {
+    "name": "Hoshino Hanami – LoveSong AI for DiffSinger Beta2",
+    "voice_provider": "Lotte V",
+    "release": "https://github.com/lottev1991/LotteV-Voicebank-Update-Repo/releases/tag/v0.0.2b",
+    "archive_sha256": "130ac04ebbf43c3ad13d80a3a9ae87c9d7b245f88bf3ff895a9e98fd78415a74",
+    "license": "Voice model: CC BY 4.0; original creator terms allow commercial songs with credit.",
+    "terms": "https://lottev.moe/utau/voicebank-license/",
+    "configuration_change": "Original non-commercial TitaniaGAN decoder omitted. dsconfig.yaml points to separately installed EZv; acoustic, duration and pitch models unchanged."
+  },
+  "decoder": {
+    "name": "EZv for DiffSinger",
+    "version": "2.0.0",
+    "author": "TABI",
+    "release": "https://github.com/matax2bi/ezv-for-diffsinger/releases/tag/v2.0.0",
+    "archive_sha256": "02305b5814e8cc832b20b1c84daa95505b6fa7445c496269227ce5ec49ff9129",
+    "license": "Freeware. Rendered audio may be used commercially, royalty-free. No redistribution or modification of the decoder. Downloaded directly to the user dependency directory; not bundled with the flake.",
+    "license_url": "https://github.com/matax2bi/ezv-for-diffsinger/blob/v2.0.0/LICENSE.txt"
+  },
+  "engine": {
+    "application": "OpenUtau",
+    "version": "0.1.565",
+    "renderer": "DiffSinger",
+    "phonemizer": "DiffSinger English",
+    "runtime": "ONNX Runtime CPU",
+    "steps": 20,
+    "pitch_steps": 10,
+    "depth": 0.6,
+    "pitch": "OpenUtau LoadRenderedPitch, using the voicebank neural pitch model; curves saved in the score.",
+    "voice_color": {
+      "Nectar": 80,
+      "Root": 20
+    },
+    "formant_shift": 0
+  },
+  "score": "openutau/same-way-home-diffsinger.ustx",
+  "tempo_bpm": 116,
+  "pickup_beats": 4,
+  "sample_total_beats": 36,
+  "lyrics": "Take your time. I left the light on.",
+  "main_midi_notes": [
+    62,
+    65,
+    62,
+    57,
+    64,
+    62
+  ],
+  "phoneme_edits": {
+    "method": "Shorten final consonants using per-note timing offsets; retain neural onset timing.",
+    "final_consonant_ticks_before_note_end": {
+      "take:k": 85,
+      "your:r": 135,
+      "time:m": 200,
+      "left:f": 170,
+      "left:t": 80,
+      "light:t": 85,
+      "on:n": 190
+    }
+  },
+  "processing": {
+    "method": "44.1 kHz output resampled to 48 kHz with scipy.signal.resample_poly(160,147), padded to 36 beats, RMS-matched to the accepted ROT source. No extra pitch shifting or time stretching.",
+    "mix": "Accepted intro: vocal level 0.58, dry gain 0.30, wet gain 0.40, 6.5 kHz source low-pass; glassy doubles, lamp-section backing, dark echoes, drifting doubles and 12-second JPverb."
+  },
+  "source_checks": {
+    "pitch_checks": [
+      {
+        "midi": 62,
+        "voiced_frames": 196,
+        "median_cents": -6.0547983376440175,
+        "p10_cents": -28.121716180191353,
+        "p90_cents": 14.609264045979195
+      },
+      {
+        "midi": 65,
+        "voiced_frames": 197,
+        "median_cents": -8.042065538404671,
+        "p10_cents": -17.872774230541825,
+        "p90_cents": 8.627599376074135
+      },
+      {
+        "midi": 62,
+        "voiced_frames": 404,
+        "median_cents": -1.9621170980017792,
+        "p10_cents": -18.308571213699786,
+        "p90_cents": 9.717301113518323
+      },
+      {
+        "midi": 57,
+        "voiced_frames": 196,
+        "median_cents": -2.3767995814285574,
+        "p10_cents": -18.905789652725126,
+        "p90_cents": 17.293171217963184
+      },
+      {
+        "midi": 64,
+        "voiced_frames": 197,
+        "median_cents": -9.177576877445794,
+        "p10_cents": -75.39545672586537,
+        "p90_cents": 10.512292921873616
+      },
+      {
+        "midi": 62,
+        "voiced_frames": 403,
+        "median_cents": -3.882128791420875,
+        "p10_cents": -18.449713287328468,
+        "p90_cents": 9.540914010353562
+      }
+    ],
+    "sample_rate": 48000,
+    "frames": 893793,
+    "seconds": 18.6206875,
+    "peak": 0.26237791776657104,
+    "rms_dbfs": -27.428043365478516,
+    "gain_db": -3.3739025758983643,
+    "sha256": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e"
+  },
+  "pitch_check_method": "pyworld.harvest on sustained note interiors; omit near-silent/unvoiced frames and frames below 15% of local maximum RMS. Natural pitch movement retained.",
+  "score_sha256": "059148083b4daa2ec034de781c3e6b433c22345f02721e798c9d7b2277e17d9c",
+  "status": "Accepted by the user as the intro; promoted into the standalone intro and full 72-bar arrangement.",
+  "verification": {
+    "application": "OpenUtau GUI loaded and phonemized the saved neural score. The same renderer rendered the exported source through the application assemblies.",
+    "dependency_install": "Fresh isolated EZv installation downloaded and verified the archive, extracted all four files, and matched the unmodified upstream file bytes.",
+    "nix": "OpenUtau and voicebank packages built on x86_64-linux; flake check --no-build --all-systems passed for x86_64-linux and aarch64-linux.",
+    "lifecycle": "New preview passed interruption during loading, reevaluation during vocals, and emergency stop with zero remaining synths.",
+    "natural_completion": "Full 12-bar intro and release completed with zero remaining synths; capture ended in silence."
+  },
+  "dry_excerpt": {
+    "path": "renders/same-way-home-diffsinger-dry.wav",
+    "seconds": 5.948270833333333,
+    "peak": 0.360809326171875,
+    "sha256": "0da3f6b0b1cb276ef4b36f398b1a3de46da236bcb8e7d08e019f8d2cad8c7fba"
+  },
+  "preview_checks": {
+    "raw_mix_peak": 0.45235443115234375,
+    "raw_mix_rms_dbfs": -27.493624652025673,
+    "preview_gain_db": -0.7091992031029261,
+    "preview": "renders/same-way-home-diffsinger.wav",
+    "seconds": 26.5,
+    "peak": 0.4168875217437744,
+    "rms_dbfs": -28.20282420577945,
+    "rms_difference_from_accepted_db": -3.506508540209536e-07,
+    "first_musical_audio_seconds": 3.8893541666666667,
+    "capture_trim_start_seconds": 11.130733477011495,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "preview_sha256": "e61a1b70544fdb73a1cffa6522397ec983f6cbc5d7f0e48dcaa012f76d31d365",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-diffsinger-preview.scd": "4406addc9b3286ca9719f2ec12f964f5bea5bedd45b1836e6034040018bc4f2a",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "openutau/same-way-home-diffsinger.ustx": "059148083b4daa2ec034de781c3e6b433c22345f02721e798c9d7b2277e17d9c",
+      "samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e"
+    }
+  }
+}

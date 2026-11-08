@@ -1,0 +1,118 @@
+{
+  "voice": {
+    "name": "Lily",
+    "id": "pFZP5JQG7iQjIQuC4Bku"
+  },
+  "generation": {
+    "model_id": "eleven_v4",
+    "seed": 117,
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.0,
+      "use_speaker_boost": false,
+      "speed": 0.88
+    }
+  },
+  "processing": {
+    "engine": "WORLD / pyworld 0.3.6",
+    "sample_rate": 48000,
+    "frame_period_ms": 5,
+    "tempo_bpm": 116,
+    "note_onsets_beats": [
+      0,
+      3,
+      6
+    ],
+    "note_durations_beats": [
+      2.5,
+      2.5,
+      4.5
+    ],
+    "method": "Time-warp spectral envelope and aperiodicity through consonant/vowel anchors, then resynthesize voiced frames at target MIDI pitches.",
+    "vibrato_hz": 4.6,
+    "vibrato_semitones": 0.13,
+    "peak_amplitude": 0.67
+  },
+  "phrases": [
+    {
+      "sample": "same-way-home-sung-a.wav",
+      "sha256": "961f75f4eea39fcebf303dde199e69857ed7ee35446def4741540e434053b16c",
+      "prompt": "[sings softly, slow sustained notes, breathy and tender] Take... your... time...",
+      "source_request_id": "0Ir2Ob6NgUS58rpiXxAS",
+      "target_midi": [
+        62,
+        65,
+        62
+      ],
+      "source_anchor_seconds": [
+        [
+          0.15,
+          0.29,
+          0.53,
+          0.9
+        ],
+        [
+          1.29,
+          1.45,
+          1.73,
+          1.91
+        ],
+        [
+          2.23,
+          2.42,
+          2.71,
+          3.02
+        ]
+      ],
+      "anchor_order": [
+        "start",
+        "vowel_start",
+        "vowel_end",
+        "end"
+      ]
+    },
+    {
+      "sample": "same-way-home-sung-b.wav",
+      "sha256": "fe0d9522adc106871397fd345a880c75bfa4dc939805517e3f44f6df28911bf3",
+      "prompt": "[sings softly, slow sustained notes, breathy and tender] I left... the light... on...",
+      "source_request_id": "mzIWP8YVjoBUsBF8OYzK",
+      "target_midi": [
+        57,
+        64,
+        62
+      ],
+      "source_anchor_seconds": [
+        [
+          0.28,
+          0.58,
+          0.72,
+          1.19
+        ],
+        [
+          1.53,
+          1.93,
+          2.15,
+          2.43
+        ],
+        [
+          2.91,
+          3.09,
+          3.28,
+          3.47
+        ]
+      ],
+      "anchor_order": [
+        "start",
+        "vowel_start",
+        "vowel_end",
+        "end"
+      ]
+    }
+  ],
+  "edited_arrangement": {
+    "sample": "same-way-home-vocal-comp.wav",
+    "processing_notes": "vocal-edits/processing.json",
+    "project": "../reaper/same-way-home-vocals.rpp"
+  }
+}

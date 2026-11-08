@@ -1,0 +1,172 @@
+{
+  "voicebank": {
+    "name": "Hoshino Hanami – Dancing Fae English X-SAMPA CVVC",
+    "version": "3.0 final, distributed in v0.0.1b-hnmu prerelease",
+    "voice_provider": "Lotte V",
+    "page": "https://lottev.moe/utau/voicebank-license/",
+    "release": "https://github.com/lottev1991/LotteV-Voicebank-Update-Repo/releases/tag/v0.0.1b-hnmu",
+    "archive_sha256": "55173cd3ea97240f0ec33c4ad602a468f96737249aa9d7a0e5d0a6a23951634b",
+    "terms": "Commercial creative use without prior approval, with attribution. Original recordings may not be modified or redistributed. Current creator terms and June 2025 notice supersede commercial-permission wording in the old readme.",
+    "updated_terms_notice": "https://lottev.moe/permission-for-commercial-use-is-no-longer-necessary/",
+    "configuration_changes": [
+      "Correct bonus phrase mapping 4_Four.wav to the existing 4_Fou+r.wav; original audio unchanged.",
+      "Supply OpenUtau-generated default en-xsampa.yaml to avoid its misleading first-load error message."
+    ]
+  },
+  "engine": {
+    "application": "OpenUtau",
+    "version": "0.1.565",
+    "renderer": "WORLDLINE-R",
+    "phonemizer": "English X-SAMPA",
+    "render_method": "OpenUtau.Core RenderEngine.RenderTracks, using the installed application assemblies; same renderer as GUI export."
+  },
+  "score": "openutau/same-way-home-hanami.ustx",
+  "tempo_bpm": 116,
+  "beats_per_bar": 4,
+  "pickup_beats": 4,
+  "sample_total_beats": 36,
+  "lyrics": "Take your time. I left the light on.",
+  "notes": [
+    {
+      "beat": 4,
+      "duration_beats": 2.7,
+      "midi": 62,
+      "lyric": "take"
+    },
+    {
+      "beat": 7,
+      "duration_beats": 2.7,
+      "midi": 65,
+      "lyric": "your"
+    },
+    {
+      "beat": 10,
+      "duration_beats": 4.7,
+      "midi": 62,
+      "lyric": "time"
+    },
+    {
+      "beat": 20,
+      "duration_beats": 0.8,
+      "midi": 57,
+      "lyric": "I"
+    },
+    {
+      "beat": 20.8,
+      "duration_beats": 1.9,
+      "midi": 57,
+      "lyric": "left"
+    },
+    {
+      "beat": 23,
+      "duration_beats": 0.65,
+      "midi": 64,
+      "lyric": "the"
+    },
+    {
+      "beat": 23.65,
+      "duration_beats": 2.05,
+      "midi": 64,
+      "lyric": "light"
+    },
+    {
+      "beat": 26,
+      "duration_beats": 4.7,
+      "midi": 62,
+      "lyric": "on"
+    }
+  ],
+  "expressions": {
+    "tension": -30,
+    "breathiness": 25,
+    "gender": 12,
+    "voicing": 90,
+    "vibrato_depth_cents": 10,
+    "vibrato_period_ms": 220,
+    "vibrato_note_percentage": 45
+  },
+  "postprocessing": {
+    "resample": "44100 to 48000 Hz using scipy.signal.resample_poly(160,147)",
+    "pad": "To 36 beats, preserving time zero",
+    "gain": "Dry source RMS matched to the accepted ROT comp; active intro voiceLevel 0.40 instead of 0.65 (−4.217 dB), including its effects send.",
+    "format": "32-bit PCM stereo",
+    "effects": "SuperCollider de-essing, 4.8 kHz lowpass, slight saturation, detuned doubles, modulated stereo delay, 3/4- and 5/4-beat dark echoes, 12-second JPverb. The glassy piano doubles use the previously accepted treatment."
+  },
+  "pitch_checks": {
+    "method": "pyworld.harvest median of the sustained portion of each main note",
+    "main_note_midi": [
+      62,
+      65,
+      62,
+      57,
+      64,
+      62
+    ],
+    "median_error_cents": [
+      -0.1849,
+      0.1655,
+      0.0055,
+      -0.0489,
+      0.1284,
+      0.0047
+    ]
+  },
+  "sample_checks": {
+    "sample_rate": 48000,
+    "frames": 893793,
+    "seconds": 18.6206875,
+    "rms_dbfs": -27.428043365478516,
+    "peak": 0.23750054836273193,
+    "gain_db": -8.77451567945485,
+    "sha256": "27af78b15737b03f0a481e2b845f4013fa03c9a960a44bf1ffccb180536db93a"
+  },
+  "score_sha256": "75c7011ac5a546b363a1e869b861f649e43833d87dab20b1092c3431ae66b62d",
+  "preview_checks": {
+    "raw_mix_peak": 0.4323606789112091,
+    "raw_mix_rms_dbfs": -28.06152885041783,
+    "preview_gain_db": -0.1412950047107696,
+    "preview": "renders/same-way-home-hanami-intro.wav",
+    "seconds": 26.5,
+    "peak": 0.4253842830657959,
+    "rms_dbfs": -28.20282420577945,
+    "rms_difference_from_accepted_db": -3.506508540209536e-07,
+    "first_musical_audio_seconds": 4.060020833333334,
+    "capture_trim_start_seconds": 11.301400143678162,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "preview_sha256": "cc340a614cb24ae8703b5e22564582caf9a193bd99266e9a4708583d7b6c1b61",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-lamplit-intro.scd": "fa2de51e3648ae1ac3abca4d47f257e3c46bb7e6fbd77c92ae6157a8980ac939",
+      "pieces/same-way-home-openutau-vocal.scd": "b6b0bfd2cd846e88f3b089cf723da79502970bd1c900671a93eed91aca24cb4b",
+      "openutau/same-way-home-hanami.ustx": "75c7011ac5a546b363a1e869b861f649e43833d87dab20b1092c3431ae66b62d",
+      "samples/same-way-home-hanami.wav": "27af78b15737b03f0a481e2b845f4013fa03c9a960a44bf1ffccb180536db93a"
+    }
+  },
+  "comparison_checks": {
+    "raw_mix_peak": 0.4259493052959442,
+    "raw_mix_rms_dbfs": -28.30997991584505,
+    "preview_gain_db": 0.1071560607164545,
+    "preview": "renders/same-way-home-openutau-tucked.wav",
+    "seconds": 26.5,
+    "peak": 0.43123671412467957,
+    "rms_dbfs": -28.202823373794217,
+    "rms_difference_from_accepted_db": 4.81334379032125e-07,
+    "first_musical_audio_seconds": 4.104020833333333,
+    "capture_trim_start_seconds": 11.34540014367816,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "preview_sha256": "0b3b96fdc758ebdfa0f04775808b24ea82948edb080bf1d8f1ffbf00e7d854e2",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-lamplit-intro.scd": "fa2de51e3648ae1ac3abca4d47f257e3c46bb7e6fbd77c92ae6157a8980ac939",
+      "pieces/same-way-home-openutau-vocal.scd": "e741dae69d352df7ee0ac90c294b573735f832e6dad15c8962543357733763f6",
+      "openutau/same-way-home.ustx": "12b2e14b89ae9dc9b367281ab747f25b98665b69d8fc5b0a94aa145a27462c0d",
+      "samples/same-way-home-openutau.wav": "8e418400cb6851894a2b4b6a69cb14f440e7c058f161d4f4d634d7754b4a55cb"
+    }
+  },
+  "verification": {
+    "flake": "x86_64-linux and aarch64-linux evaluated with flake check --no-build --all-systems; x86_64 OpenUtau and Hanami bank built successfully.",
+    "render": "Actual lamplit intro played to natural completion on private server 59034; zero synths remained.",
+    "gui": "OpenUtau loaded, phonemized and pre-rendered the saved Hanami score with the installed voicebank; no missing-sample errors.",
+    "lifecycle": "Passed interruption during loading, reevaluation during vocals, and emergency stop with zero remaining synths on private server 59044."
+  }
+}

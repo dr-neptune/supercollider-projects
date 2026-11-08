@@ -1,0 +1,218 @@
+{
+  "status": "Proposed later entries; intro approved and implemented",
+  "tempo_bpm": 116,
+  "bar_numbering": "1-based; beat numbers are 1-based quarter notes",
+  "score": "pieces/same-way-home.scd",
+  "score_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+  "baseline_arrangement_sha256": "42050948df4deb84535cd39956d2d12a3ae65be493a993665ff82b5b4c2b2722",
+  "voice": {
+    "bank": "Hoshino Hanami LoveSong DiffSinger Beta2",
+    "decoder": "EZv 2.0",
+    "colors": {
+      "Nectar": 80,
+      "Root": 20
+    },
+    "formants": "natural",
+    "reference": "samples/same-way-home-diffsinger.json"
+  },
+  "cues": [
+    {
+      "id": "intro",
+      "status": "implemented",
+      "bars": [
+        1,
+        12
+      ],
+      "voice_entry_bars": [
+        5,
+        9
+      ],
+      "lyrics": "Take your time. I left the light on.",
+      "melody_midi": [
+        [
+          62,
+          65,
+          62
+        ],
+        [
+          57,
+          64,
+          62
+        ]
+      ],
+      "sample": "samples/same-way-home-diffsinger.wav",
+      "voice_level": 0.58,
+      "backing": "Approved lamp-backed intro; latest guitar arrangement enters at bar 13"
+    },
+    {
+      "id": "lamp_answer",
+      "status": "proposed",
+      "bars": [
+        31,
+        34
+      ],
+      "phrase": "I left the light on",
+      "intent": "A brief, brighter reply as the actual lamp section arrives; retain audible consonants",
+      "harmony": [
+        "Cadd9/E, bars 31–32",
+        "Bbmaj7(#11), bars 33–34"
+      ],
+      "notes": [
+        {
+          "bar": 31,
+          "beat": 3,
+          "midi": 64,
+          "duration_beats": 0.5,
+          "lyric": "I"
+        },
+        {
+          "bar": 31,
+          "beat": 3.5,
+          "midi": 64,
+          "duration_beats": 1.5,
+          "lyric": "left"
+        },
+        {
+          "bar": 32,
+          "beat": 1,
+          "midi": 67,
+          "duration_beats": 0.5,
+          "lyric": "the"
+        },
+        {
+          "bar": 32,
+          "beat": 1.5,
+          "midi": 67,
+          "duration_beats": 2.5,
+          "lyric": "light"
+        },
+        {
+          "bar": 33,
+          "beat": 1,
+          "midi": 62,
+          "duration_beats": 5,
+          "lyric": "on"
+        }
+      ],
+      "mix": "One central lead at approximately the accepted presence, with a drifting tail; avoid adding another keyboard double"
+    },
+    {
+      "id": "swell_return",
+      "status": "proposed",
+      "bars": [
+        57,
+        60
+      ],
+      "phrase": "Take your time",
+      "intent": "The strongest vocal return; expand the familiar phrase into the swell",
+      "harmony": [
+        "Gm9, bars 57–58",
+        "Dm(add9), bars 59–60"
+      ],
+      "notes": [
+        {
+          "bar": 57,
+          "beat": 1,
+          "midi": 74,
+          "duration_beats": 3,
+          "lyric": "take"
+        },
+        {
+          "bar": 58,
+          "beat": 1,
+          "midi": 69,
+          "duration_beats": 3,
+          "lyric": "your"
+        },
+        {
+          "bar": 59,
+          "beat": 1,
+          "midi": 65,
+          "duration_beats": 3,
+          "lyric": "time"
+        },
+        {
+          "bar": 59,
+          "beat": 4,
+          "midi": 64,
+          "duration_beats": 1,
+          "lyric": "+"
+        },
+        {
+          "bar": 60,
+          "beat": 1,
+          "midi": 62,
+          "duration_beats": 3.5,
+          "lyric": "+"
+        }
+      ],
+      "mix": "Central lead plus a quiet wide unison; ease the pad by roughly 1–2 dB during the line to maintain vocal identity"
+    },
+    {
+      "id": "door_echo",
+      "status": "proposed",
+      "bars": [
+        69,
+        70
+      ],
+      "phrase": "time",
+      "intent": "A final small reassurance before the last lamp note",
+      "harmony": [
+        "Dm(add9) foundation, bars 69–72"
+      ],
+      "notes": [
+        {
+          "bar": 69,
+          "beat": 3,
+          "midi": 64,
+          "duration_beats": 2,
+          "lyric": "time"
+        },
+        {
+          "bar": 70,
+          "beat": 1,
+          "midi": 62,
+          "duration_beats": 1.5,
+          "lyric": "+"
+        }
+      ],
+      "mix": "Single soft voice, natural formants; let the effects decay beneath the final instrumental bars"
+    }
+  ],
+  "instrumental_windows": [
+    [
+      13,
+      28
+    ],
+    [
+      37,
+      52
+    ],
+    [
+      53,
+      56
+    ],
+    [
+      61,
+      68
+    ],
+    [
+      71,
+      72
+    ]
+  ],
+  "next_listening_pass": {
+    "bars": [
+      29,
+      36
+    ],
+    "focus": "Does the short lamp response feel like the same presence returning?",
+    "work": "Render the new phrase through the approved DiffSinger setup, compare in context, then refine the other planned entries."
+  },
+  "implementation_notes": [
+    "The later cues are a plan only; no later vocal samples or notes have been inserted.",
+    "Use separate phrase samples and a cue-based scheduler when implementing later entries.",
+    "Preserve the approved dry/wet balance; make space in the accompaniment before lowering the singer.",
+    "Verify pitches against each local chord and keep the current 72-bar, 116 BPM structure."
+  ]
+}

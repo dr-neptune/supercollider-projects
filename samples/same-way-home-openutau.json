@@ -1,0 +1,145 @@
+{
+  "voicebank": {
+    "name": "ROT VCV",
+    "version": "3.0",
+    "voice_provider": "Asher Mortis",
+    "configuration": "IrunaBara / Kaishikuon",
+    "page": "https://cwd.moe/projects/utau",
+    "archive_url": "https://cwd.moe/projects/utau/Rot%20VCV.zip",
+    "archive_sha256": "a5a6ce8d3ea746ebb9d310b532098ec5465953ce732c41373a2bee62e3120475",
+    "terms": "Original-song vocals and private previews permitted. Bundled readme requires author permission for commercial voicebank/character use. No AI/LLM training."
+  },
+  "engine": {
+    "application": "OpenUtau",
+    "version": "0.1.565",
+    "renderer": "WORLDLINE-R",
+    "phonemizer": "English to Japanese",
+    "render_method": "OpenUtau.Core RenderEngine.RenderTracks, using the installed application assemblies; same renderer as GUI export."
+  },
+  "score": "openutau/same-way-home.ustx",
+  "tempo_bpm": 116,
+  "beats_per_bar": 4,
+  "pickup_beats": 4,
+  "sample_total_beats": 36,
+  "lyrics": "Take your time. I left the light on.",
+  "notes": [
+    {
+      "beat": 4,
+      "duration_beats": 2.7,
+      "midi": 62,
+      "lyric": "take"
+    },
+    {
+      "beat": 7,
+      "duration_beats": 2.7,
+      "midi": 65,
+      "lyric": "your"
+    },
+    {
+      "beat": 10,
+      "duration_beats": 4.7,
+      "midi": 62,
+      "lyric": "time"
+    },
+    {
+      "beat": 20,
+      "duration_beats": 0.8,
+      "midi": 57,
+      "lyric": "I"
+    },
+    {
+      "beat": 20.8,
+      "duration_beats": 1.9,
+      "midi": 57,
+      "lyric": "left"
+    },
+    {
+      "beat": 23,
+      "duration_beats": 0.65,
+      "midi": 64,
+      "lyric": "the"
+    },
+    {
+      "beat": 23.65,
+      "duration_beats": 2.05,
+      "midi": 64,
+      "lyric": "light"
+    },
+    {
+      "beat": 26,
+      "duration_beats": 4.7,
+      "midi": 62,
+      "lyric": "on"
+    }
+  ],
+  "expressions": {
+    "tension": -30,
+    "breathiness": 25,
+    "gender": -3,
+    "voicing": 90,
+    "vibrato_depth_cents": 10,
+    "vibrato_period_ms": 220,
+    "vibrato_note_percentage": 45
+  },
+  "postprocessing": {
+    "resample": "44100 to 48000 Hz using scipy.signal.resample_poly(160,147)",
+    "pad": "To 36 beats, preserving time zero",
+    "gain": "RMS matched to samples/same-way-home-vocal-comp.wav",
+    "format": "32-bit PCM stereo",
+    "effects": "SuperCollider de-essing, 4.8 kHz lowpass, slight saturation, detuned doubles, modulated stereo delay, 3/4- and 5/4-beat dark echoes, 12-second JPverb. The glassy piano doubles use the previously accepted treatment."
+  },
+  "pitch_checks": {
+    "method": "pyworld.harvest median of the sustained portion of each main note",
+    "main_note_midi": [
+      62,
+      65,
+      62,
+      57,
+      64,
+      62
+    ],
+    "median_error_cents": [
+      0.1314,
+      -0.312,
+      -0.1246,
+      -0.0601,
+      0.2127,
+      -0.0289
+    ]
+  },
+  "sample_checks": {
+    "frames": 893793,
+    "seconds": 18.6206875,
+    "gain_db": -7.816352564383658,
+    "rms_dbfs": -27.428043365478516,
+    "peak": 0.26981261372566223,
+    "sha256": "8e418400cb6851894a2b4b6a69cb14f440e7c058f161d4f4d634d7754b4a55cb"
+  },
+  "score_sha256": "12b2e14b89ae9dc9b367281ab747f25b98665b69d8fc5b0a94aa145a27462c0d",
+  "preview_checks": {
+    "raw_mix_peak": 0.4701361358165741,
+    "raw_mix_rms_dbfs": -27.330035387071185,
+    "preview_gain_db": -0.8727884680574117,
+    "preview": "renders/same-way-home-openutau.wav",
+    "seconds": 26.5,
+    "peak": 0.42519113421440125,
+    "rms_dbfs": -28.20282420577945,
+    "rms_difference_from_accepted_db": -3.506508540209536e-07,
+    "first_musical_audio_seconds": 4.3586875,
+    "capture_trim_start_seconds": 11.600066810344828,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "preview_sha256": "c60d8cc363f3d09372b22ba35df101aefd6e6bcae7d1a095a2d33ea7f86ba500",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-openutau-preview.scd": "e2c6c0fcbcfaf976f79f58f6b153e479fa8190da93884e9bb83d406654e153b8",
+      "pieces/same-way-home-openutau-vocal.scd": "f72ff7973a7424235d51b8cdc6aced031051dc2d2f66d3643a3949cba51003fc",
+      "openutau/same-way-home.ustx": "12b2e14b89ae9dc9b367281ab747f25b98665b69d8fc5b0a94aa145a27462c0d",
+      "samples/same-way-home-openutau.wav": "8e418400cb6851894a2b4b6a69cb14f440e7c058f161d4f4d634d7754b4a55cb"
+    }
+  },
+  "verification": {
+    "flake": "x86_64-linux and aarch64-linux evaluated with flake check --no-build --all-systems; x86_64 OpenUtau package built",
+    "render": "Actual SuperCollider intro played to completion on private server 59014; zero synths remained",
+    "gui": "The wrapped OpenUtau GUI loaded the saved project, attached Rot VCV, phonemized it and pre-rendered the part successfully, confirmed in log20261107.txt at 18:44 on 2026-11-07."
+  }
+}

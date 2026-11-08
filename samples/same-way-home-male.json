@@ -1,0 +1,166 @@
+{
+  "voice": {
+    "name": "Callum - Husky Trickster",
+    "id": "N2lVS1w4EtoT3dr4eOWO"
+  },
+  "generation": [
+    {
+      "source": "male-vocals/time-source.wav",
+      "sha256": "cc95bf38ae4013ab5e27fdacd404062cae5337831a81658a3d8cfbfaf4c64ab3",
+      "request": {
+        "text": "[sings with a high, strained rasp, raw and emotional, sustaining the vowel] Time...",
+        "model_id": "eleven_v4",
+        "seed": 239,
+        "voice_settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.75,
+          "style": 0.0,
+          "use_speaker_boost": false,
+          "speed": 0.82
+        }
+      },
+      "request_id": "oSrU6P5ROtE4mjBeeVNU",
+      "transcript": "Time"
+    },
+    {
+      "source": "male-vocals/light-on-source.wav",
+      "sha256": "95c06125edd2a74c4c266574b90214173e340b9c60241a792047d4413a7cb318",
+      "request": {
+        "text": "[sings with a high, strained rasp, raw and emotional, sustaining each vowel] Light... on...",
+        "model_id": "eleven_v4",
+        "seed": 239,
+        "voice_settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.75,
+          "style": 0.0,
+          "use_speaker_boost": false,
+          "speed": 0.82
+        }
+      },
+      "request_id": "TdC51R5sjEjxj5NyxEha",
+      "transcript": "Light on, on"
+    }
+  ],
+  "processing": {
+    "engine": "WORLD / pyworld 0.3.6",
+    "sample_rate": 48000,
+    "frame_period_ms": 5,
+    "tempo_bpm": 116,
+    "pickup_beats": 4,
+    "comp_length_beats": 36,
+    "method": "Vowel-anchored spectral time warping with pitch set on voiced frames and original aperiodicity retained.",
+    "vibrato_semitones": 0.1,
+    "vibrato_hz": 4.2,
+    "fade_in_seconds": 0.04,
+    "fade_out_seconds": 0.18
+  },
+  "notes": [
+    {
+      "source": "male-vocals/time-source.wav",
+      "source_anchors_seconds": [
+        0.16,
+        0.32,
+        1.08,
+        1.35
+      ],
+      "midi": 62,
+      "comp_onset_beats": 10.5,
+      "length_beats": 3.5,
+      "voiced_fraction": 0.9696969696969697
+    },
+    {
+      "source": "male-vocals/light-on-source.wav",
+      "source_anchors_seconds": [
+        0.34,
+        0.46,
+        0.8,
+        0.99
+      ],
+      "midi": 64,
+      "comp_onset_beats": 23.5,
+      "length_beats": 2,
+      "voiced_fraction": 0.9178743961352657
+    },
+    {
+      "source": "male-vocals/light-on-source.wav",
+      "source_anchors_seconds": [
+        1.68,
+        1.86,
+        2.24,
+        2.43
+      ],
+      "midi": 62,
+      "comp_onset_beats": 26.5,
+      "length_beats": 4,
+      "voiced_fraction": 1.0
+    }
+  ],
+  "sample": "same-way-home-male.wav",
+  "sample_sha256": "40de1055f0f195b15156654c49922b5f624a779d8587fa2b5a74abfa8680bda8",
+  "effect": {
+    "instrument": "swhVocalRasp",
+    "level": 0.75,
+    "pan": -0.12,
+    "highpass_hz": 140,
+    "pre_distortion_lowpass_hz": 5200,
+    "drive": 12,
+    "parallel_distortion_mix": 0.8,
+    "presence_eq": {
+      "frequency_hz": 2200,
+      "bandwidth_rq": 1,
+      "gain_db": 3
+    },
+    "post_distortion_lowpass_hz": 6800,
+    "direct_level": 0.75,
+    "effects_send": 0.5,
+    "routing": "Direct output plus shared swhVocalSungSpace reverb and delay, wetLevel 0.45"
+  },
+  "pitch_checks": [
+    {
+      "target_midi": 62,
+      "median_error_cents": -0.0032565764685264986
+    },
+    {
+      "target_midi": 64,
+      "median_error_cents": 0.3037189338270135
+    },
+    {
+      "target_midi": 62,
+      "median_error_cents": -0.2735226996711544
+    }
+  ],
+  "validation": {
+    "raw_mix_peak": 0.7678250670433044,
+    "raw_mix_rms_dbfs": -21.69758961547412,
+    "preview_gain_db": -5.6801896864033115,
+    "preview": "renders/same-way-home-male-forward.wav",
+    "seconds": 26.5,
+    "peak": 0.39925727248191833,
+    "rms_dbfs": -27.37777898254032,
+    "rms_difference_from_accepted_db": 3.1933710989644196e-07,
+    "first_musical_audio_seconds": 4.168020833333333,
+    "capture_trim_start_seconds": 11.40940014367816,
+    "first_vocal_note_in_preview_seconds": 1.0344827586206897,
+    "first_male_note_in_preview_seconds": 4.396551724137931,
+    "preview_sha256": "59eba78e7523785ddc6bb42795550f91fef7860d5d13cc29fac447f8b13cd6ae",
+    "full_capture_final_second_peak": 0.0,
+    "source_sha256": {
+      "pieces/same-way-home-lamplit-intro.scd": "8e189028f90fc29a84e9e80afec8db7685d1de00d2f05cdb53f21c7523685100",
+      "pieces/same-way-home-vocal-melody.scd": "a11b8bfcd02696de1929fa91644f14627945c9e13f43d6c96aab76ac34e22f68",
+      "samples/same-way-home-vocal-comp.wav": "2454a58076ac271ff585a278b8c8177c03d63cc5c7808e5d00a798278415e29d",
+      "samples/same-way-home-male.wav": "40de1055f0f195b15156654c49922b5f624a779d8587fa2b5a74abfa8680bda8",
+      "flake.nix": "431c7a76c7e42917dee5ebdf2c827e831106c401050671aff210745344014d8b"
+    },
+    "checks_passed": [
+      "Stereo 48 kHz real-time intro render through natural completion with zero remaining synths",
+      "Finite audio, headroom and silent ending",
+      "Emacs class startup, loading interruption, restart during male phrase and emergency stop",
+      "Source hashes match final files",
+      "git diff --check"
+    ]
+  },
+  "previous_listening_feedback": {
+    "preview": "renders/same-way-home-male-vocals.wav",
+    "feedback": "User could not hear the male layer and requested a stronger treatment."
+  }
+}
