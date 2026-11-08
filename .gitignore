@@ -13,8 +13,13 @@
 !/samples/same-way-home-openutau.wav
 !/samples/same-way-home-hanami.wav
 !/samples/same-way-home-diffsinger.wav
+!/samples/same-way-home-lamp-answer.wav
+!/samples/same-way-home-swell-return.wav
+!/samples/same-way-home-door-echo.wav
 !/samples/male-vocals/*.wav
 !/samples/vocal-edits/*.wav
+!/samples/angular/*.wav
+!/samples/tape/*.wav
 *.reapeaks
 *.rpp-bak
 .env.local

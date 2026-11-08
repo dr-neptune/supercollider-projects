@@ -1,0 +1,1074 @@
+﻿name: Same Way Home - swell_return
+comment: Hanami LoveSong, 80% Nectar / 20% Root. First sung note at local beat 4 = global beat 224.
+output_dir: Vocal
+cache_dir: UCache
+ustx_version: "0.7"
+resolution: 480
+bpm: 116
+beat_per_bar: 4
+beat_unit: 4
+expressions:
+  dyn:
+    name: dynamics (curve)
+    abbr: dyn
+    type: Curve
+    min: -240
+    max: 120
+    default_value: 0
+    is_flag: false
+    flag: ""
+  pitd:
+    name: pitch deviation (curve)
+    abbr: pitd
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+  clr:
+    name: voice color
+    abbr: clr
+    type: Options
+    min: 0
+    max: -1
+    default_value: 0
+    is_flag: false
+    options: []
+  eng:
+    name: resampler engine
+    abbr: eng
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - ""
+    - worldline
+  vel:
+    name: velocity
+    abbr: vel
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  vol:
+    name: volume
+    abbr: vol
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  atk:
+    name: attack
+    abbr: atk
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  dec:
+    name: decay
+    abbr: dec
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  gen:
+    name: gender
+    abbr: gen
+    type: Numerical
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: g
+  genc:
+    name: gender (curve)
+    abbr: genc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  bre:
+    name: breath
+    abbr: bre
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: B
+  brec:
+    name: breathiness (curve)
+    abbr: brec
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  lpf:
+    name: lowpass
+    abbr: lpf
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: H
+  norm:
+    name: normalize
+    abbr: norm
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 86
+    is_flag: true
+    flag: P
+  mod:
+    name: modulation
+    abbr: mod
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  mod+:
+    name: modulation plus
+    abbr: mod+
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  alt:
+    name: alternate
+    abbr: alt
+    type: Numerical
+    min: 0
+    max: 16
+    default_value: 0
+    is_flag: false
+    flag: ""
+  dir:
+    name: direct
+    abbr: dir
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - off
+    - on
+  shft:
+    name: tone shift
+    abbr: shft
+    type: Numerical
+    min: -36
+    max: 36
+    default_value: 0
+    is_flag: false
+    flag: ""
+  shfc:
+    name: tone shift (curve)
+    abbr: shfc
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+  tenc:
+    name: tension (curve)
+    abbr: tenc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  voic:
+    name: voicing (curve)
+    abbr: voic
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: false
+    flag: ""
+  velc:
+    name: velocity (curve)
+    abbr: velc
+    type: Curve
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+  ene:
+    name: energy (curve)
+    abbr: ene
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+  pexp:
+    name: pitch expressiveness (curve)
+    abbr: pexp
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: false
+  cl01:
+    name: 'voice color 01: Root'
+    abbr: cl01
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+  cl02:
+    name: 'voice color 02: Fragrance'
+    abbr: cl02
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+  cl03:
+    name: 'voice color 03: Nectar'
+    abbr: cl03
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+exp_selectors:
+- dyn
+- pitd
+- clr
+- eng
+- vel
+- vol
+- atk
+- dec
+- gen
+- bre
+exp_primary: 0
+exp_secondary: 1
+key: 0
+time_signatures:
+- bar_position: 0
+  beat_per_bar: 4
+  beat_unit: 4
+tempos:
+- position: 0
+  bpm: 116
+tracks:
+- singer: Hoshino Hanami -LoveSong- AI For DiffSinger [Beta2]
+  phonemizer: OpenUtau.Core.DiffSinger.DiffSingerEnglishPhonemizer
+  renderer_settings:
+    renderer: DIFFSINGER
+  track_name: Hanami DiffSinger / soft lead
+  track_color: Blue
+  mute: false
+  solo: false
+  volume: 0
+  pan: 0
+  track_expressions: []
+  voice_color_names:
+  - '01: Root'
+  - '02: Fragrance'
+  - '03: Nectar'
+voice_parts:
+- duration: 10320
+  name: Take your time
+  comment: ""
+  track_no: 0
+  position: 0
+  notes:
+  - position: 1920
+    duration: 1440
+    tone: 74
+    lyric: take
+    pitch:
+      data:
+      - {x: -40, y: 0, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides:
+    - index: 2
+      offset: 639
+  - position: 3840
+    duration: 1440
+    tone: 69
+    lyric: your
+    pitch:
+      data:
+      - {x: -40, y: 0, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides:
+    - index: 2
+      offset: 570
+  - position: 5760
+    duration: 1440
+    tone: 65
+    lyric: time
+    pitch:
+      data:
+      - {x: -40, y: 0, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides:
+    - index: 2
+      offset: 1475
+  - position: 7200
+    duration: 480
+    tone: 64
+    lyric: +
+    pitch:
+      data:
+      - {x: -40, y: 10, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 7680
+    duration: 1680
+    tone: 62
+    lyric: +
+    pitch:
+      data:
+      - {x: -40, y: 20, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides: []
+  curves:
+  - xs:
+    - -5
+    - 0
+    - 10320
+    - 10325
+    ys:
+    - 0
+    - 80
+    - 80
+    - 0
+    abbr: cl03
+  - xs:
+    - 1765
+    - 1770
+    - 1815
+    - 1825
+    - 1835
+    - 1845
+    - 1855
+    - 1880
+    - 1900
+    - 1910
+    - 1920
+    - 1930
+    - 1945
+    - 1955
+    - 1965
+    - 1975
+    - 1995
+    - 2005
+    - 2020
+    - 2030
+    - 2050
+    - 2070
+    - 2085
+    - 2095
+    - 2115
+    - 2125
+    - 2135
+    - 2145
+    - 2180
+    - 2190
+    - 2225
+    - 2235
+    - 2265
+    - 2275
+    - 2320
+    - 2330
+    - 2340
+    - 2350
+    - 2365
+    - 2385
+    - 2395
+    - 2430
+    - 2450
+    - 2460
+    - 2470
+    - 2505
+    - 2545
+    - 2555
+    - 2610
+    - 2620
+    - 2645
+    - 2675
+    - 2710
+    - 2730
+    - 2760
+    - 2785
+    - 2795
+    - 2835
+    - 2850
+    - 2890
+    - 2900
+    - 2925
+    - 2945
+    - 2955
+    - 2965
+    - 2975
+    - 2990
+    - 3000
+    - 3030
+    - 3040
+    - 3055
+    - 3065
+    - 3075
+    - 3105
+    - 3115
+    - 3140
+    - 3160
+    - 3180
+    - 3205
+    - 3215
+    - 3225
+    - 3235
+    - 3245
+    - 3270
+    - 3280
+    - 3290
+    - 3300
+    - 3310
+    - 3320
+    - 3335
+    - 3345
+    - 3355
+    - 3365
+    - 3370
+    - 3745
+    - 3750
+    - 3760
+    - 3770
+    - 3780
+    - 3790
+    - 3805
+    - 3815
+    - 3825
+    - 3835
+    - 3855
+    - 3870
+    - 3880
+    - 3890
+    - 3900
+    - 3920
+    - 3945
+    - 3955
+    - 3965
+    - 3975
+    - 4010
+    - 4040
+    - 4050
+    - 4105
+    - 4115
+    - 4135
+    - 4150
+    - 4170
+    - 4225
+    - 4245
+    - 4300
+    - 4340
+    - 4385
+    - 4405
+    - 4460
+    - 4470
+    - 4495
+    - 4535
+    - 4555
+    - 4570
+    - 4580
+    - 4645
+    - 4665
+    - 4675
+    - 4730
+    - 4740
+    - 4750
+    - 4760
+    - 4795
+    - 4840
+    - 4860
+    - 4880
+    - 4945
+    - 4955
+    - 4980
+    - 5010
+    - 5020
+    - 5040
+    - 5055
+    - 5065
+    - 5075
+    - 5095
+    - 5105
+    - 5120
+    - 5140
+    - 5160
+    - 5180
+    - 5195
+    - 5215
+    - 5225
+    - 5235
+    - 5245
+    - 5260
+    - 5270
+    - 5280
+    - 5290
+    - 5295
+    - 5620
+    - 5625
+    - 5660
+    - 5670
+    - 5680
+    - 5690
+    - 5705
+    - 5715
+    - 5725
+    - 5745
+    - 5755
+    - 5765
+    - 5790
+    - 5800
+    - 5810
+    - 5830
+    - 5845
+    - 5855
+    - 5865
+    - 5885
+    - 5895
+    - 5910
+    - 5930
+    - 5940
+    - 5950
+    - 5985
+    - 5995
+    - 6005
+    - 6060
+    - 6070
+    - 6100
+    - 6125
+    - 6135
+    - 6190
+    - 6200
+    - 6210
+    - 6220
+    - 6240
+    - 6285
+    - 6315
+    - 6380
+    - 6390
+    - 6405
+    - 6415
+    - 6455
+    - 6470
+    - 6480
+    - 6520
+    - 6545
+    - 6555
+    - 6575
+    - 6620
+    - 6640
+    - 6695
+    - 6705
+    - 6750
+    - 6770
+    - 6780
+    - 6790
+    - 6825
+    - 6865
+    - 6875
+    - 6900
+    - 6910
+    - 6940
+    - 6955
+    - 6995
+    - 7005
+    - 7015
+    - 7050
+    - 7080
+    - 7135
+    - 7145
+    - 7155
+    - 7170
+    - 7180
+    - 7200
+    - 7210
+    - 7220
+    - 7235
+    - 7310
+    - 7320
+    - 7330
+    - 7375
+    - 7385
+    - 7425
+    - 7450
+    - 7460
+    - 7490
+    - 7500
+    - 7515
+    - 7525
+    - 7545
+    - 7555
+    - 7565
+    - 7575
+    - 7600
+    - 7610
+    - 7630
+    - 7655
+    - 7665
+    - 7675
+    - 7685
+    - 7695
+    - 7705
+    - 7720
+    - 7730
+    - 7740
+    - 7815
+    - 7835
+    - 7890
+    - 7910
+    - 7935
+    - 7965
+    - 7975
+    - 8000
+    - 8050
+    - 8060
+    - 8125
+    - 8140
+    - 8180
+    - 8215
+    - 8245
+    - 8255
+    - 8280
+    - 8320
+    - 8340
+    - 8355
+    - 8420
+    - 8440
+    - 8450
+    - 8495
+    - 8515
+    - 8580
+    - 8590
+    - 8600
+    - 8665
+    - 8675
+    - 8685
+    - 8700
+    - 8740
+    - 8765
+    - 8775
+    - 8785
+    - 8805
+    - 8870
+    - 8880
+    - 8890
+    - 8935
+    - 8955
+    - 8965
+    - 8980
+    - 9010
+    - 9065
+    - 9085
+    - 9095
+    - 9105
+    - 9130
+    - 9160
+    - 9170
+    - 9185
+    - 9205
+    - 9225
+    - 9235
+    - 9270
+    - 9300
+    - 9310
+    - 9325
+    - 9335
+    - 9345
+    - 9355
+    - 9365
+    - 9370
+    ys:
+    - 0
+    - -721
+    - -715
+    - -712
+    - -703
+    - -713
+    - -725
+    - -724
+    - -192
+    - -46
+    - -17
+    - -20
+    - -9
+    - 0
+    - 0
+    - -12
+    - -46
+    - -58
+    - -68
+    - -69
+    - -49
+    - -20
+    - -8
+    - -2
+    - -9
+    - -17
+    - -26
+    - -30
+    - -33
+    - -33
+    - -19
+    - -17
+    - -6
+    - -7
+    - -20
+    - -20
+    - -19
+    - -16
+    - -10
+    - 9
+    - 14
+    - -4
+    - -18
+    - -22
+    - -23
+    - -17
+    - 4
+    - 5
+    - -10
+    - -11
+    - -11
+    - -8
+    - -2
+    - -4
+    - -9
+    - 0
+    - 1
+    - 18
+    - 19
+    - -10
+    - -14
+    - -12
+    - 6
+    - 12
+    - 17
+    - 17
+    - 9
+    - 3
+    - -23
+    - -29
+    - -32
+    - -28
+    - -18
+    - 20
+    - 27
+    - 22
+    - -2
+    - -18
+    - -28
+    - -26
+    - -32
+    - -45
+    - -65
+    - -94
+    - -170
+    - -214
+    - -198
+    - -205
+    - -204
+    - -229
+    - -252
+    - -248
+    - -260
+    - 0
+    - 0
+    - -187
+    - -241
+    - -280
+    - -295
+    - -258
+    - -230
+    - -201
+    - -187
+    - -180
+    - -199
+    - -201
+    - -195
+    - -182
+    - -155
+    - -77
+    - -14
+    - 1
+    - 6
+    - 7
+    - -11
+    - -21
+    - -21
+    - -3
+    - -4
+    - -7
+    - -11
+    - -19
+    - -6
+    - -6
+    - -13
+    - -13
+    - -2
+    - -2
+    - -9
+    - -9
+    - -7
+    - 2
+    - 2
+    - 1
+    - 0
+    - -10
+    - -10
+    - -9
+    - 4
+    - 5
+    - 5
+    - 4
+    - 0
+    - 10
+    - 12
+    - 11
+    - -8
+    - -10
+    - -11
+    - 1
+    - 1
+    - 0
+    - -1
+    - -2
+    - 0
+    - -8
+    - -9
+    - -7
+    - 5
+    - 10
+    - 23
+    - 23
+    - 14
+    - 3
+    - -11
+    - -27
+    - -21
+    - 0
+    - 0
+    - -23
+    - 0
+    - 0
+    - -300
+    - -305
+    - -288
+    - -289
+    - -301
+    - -322
+    - -303
+    - -305
+    - -285
+    - -261
+    - -174
+    - -132
+    - -127
+    - -131
+    - -151
+    - -156
+    - -151
+    - -136
+    - -83
+    - -64
+    - -50
+    - -19
+    - -8
+    - -4
+    - -17
+    - -18
+    - -16
+    - 12
+    - 14
+    - 1
+    - -20
+    - -22
+    - -6
+    - -2
+    - 0
+    - 1
+    - 2
+    - -15
+    - -15
+    - 2
+    - 2
+    - 1
+    - -1
+    - -15
+    - -17
+    - -20
+    - -8
+    - -5
+    - -5
+    - -6
+    - -10
+    - -12
+    - 8
+    - 10
+    - -2
+    - -10
+    - -17
+    - -19
+    - -16
+    - -5
+    - -4
+    - -3
+    - -5
+    - -13
+    - -12
+    - -1
+    - 4
+    - 5
+    - 0
+    - -5
+    - 0
+    - 1
+    - 4
+    - 3
+    - 12
+    - -25
+    - -33
+    - -18
+    - -9
+    - 0
+    - 3
+    - 4
+    - -4
+    - -7
+    - -10
+    - -11
+    - -13
+    - -11
+    - -12
+    - -15
+    - -21
+    - -23
+    - -23
+    - -21
+    - -14
+    - 8
+    - 12
+    - 5
+    - -17
+    - 6
+    - -18
+    - -56
+    - -69
+    - -32
+    - -10
+    - -4
+    - 0
+    - -26
+    - -26
+    - -9
+    - -7
+    - -8
+    - -15
+    - -15
+    - -13
+    - -2
+    - -1
+    - -11
+    - -12
+    - -4
+    - -3
+    - -11
+    - -11
+    - -9
+    - 6
+    - 7
+    - 7
+    - -6
+    - -7
+    - -7
+    - -1
+    - -1
+    - -15
+    - -14
+    - -11
+    - 26
+    - 26
+    - 24
+    - 18
+    - -12
+    - -25
+    - -29
+    - -30
+    - -27
+    - 5
+    - 7
+    - 8
+    - 0
+    - 4
+    - 8
+    - 7
+    - 4
+    - -10
+    - -10
+    - -5
+    - 9
+    - 26
+    - 1
+    - 1
+    - 2
+    - -14
+    - -2
+    - 0
+    - 2
+    - 13
+    - 24
+    - 27
+    - 21
+    - 24
+    - 34
+    - 25
+    - 0
+    abbr: pitd
+wave_parts: []

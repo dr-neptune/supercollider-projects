@@ -1,0 +1,106 @@
+{
+  "status": "Preferred over the first FM version, then superseded by the selected AM audition; retained as a comparison.",
+  "question": "Keep the FM character while trying a different operator algorithm.",
+  "passage": {
+    "bars": [
+      13,
+      20
+    ],
+    "bpm": 116,
+    "beats": 32
+  },
+  "score": "pieces/same-way-home-fm-parallel-motif.scd",
+  "voice": "pieces/same-way-home-electronic-voice-parallel.scd",
+  "algorithm": {
+    "previous": "One modulator/carrier pair: 2.002:1 modulator-to-carrier ratio.",
+    "new": "Two parallel pairs: (M1 -> C1) + (M2 -> C2).",
+    "modulator_ratios": [
+      1.001,
+      3.001
+    ],
+    "carrier_ratios": [
+      1,
+      1
+    ],
+    "pair_weights": [
+      0.7,
+      0.3
+    ],
+    "index_multipliers": [
+      1.15,
+      0.78
+    ],
+    "carrier_stereo_detune": [
+      0.9985,
+      1.0015
+    ],
+    "no_feedback": true
+  },
+  "preserved": "Same pitches, entrances, holds, velocity response, 8 ms attack, 0.72 s release, filter trajectory, analog/body blend, saturation, spatial processing and backing as the first FM version.",
+  "level_compensation": 1.6972,
+  "previous_level_compensation": 1.5254,
+  "initial_level_measurements": {
+    "marker_frame": 92416,
+    "rms_dry": 0.03457937563121438,
+    "previous_fm_rms_dry": 0.03847318014369121,
+    "dry_delta_db": -0.9268187734486945,
+    "suggested_gain_factor": 1.112604824158882,
+    "peak": 0.23444393277168274,
+    "seconds": 26.051729166666668,
+    "last_half_second_peak": 0.0
+  },
+  "previous_experiment": "samples/same-way-home-electronic-motif.json",
+  "previous_preview": "renders/same-way-home-electronic-motif.wav",
+  "previous_preview_sha256": "f851c908912e0054b5196a1d1ffda8526c1b06906f72136cd6e46701a7b2c48b",
+  "source_hashes": {
+    "pieces/same-way-home-fm-parallel-motif.scd": "7b466d79864935b4d3de077d797527f35e00490c0933babaa338e725a3cdfdec",
+    "pieces/same-way-home-electronic-voice-parallel.scd": "f6a7397dff25238cbf94af7cdb84465608f1ec4f6bd1fba8d40cf7ff6bac6b7b",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d"
+  },
+  "preserved_source_hashes": {
+    "previous_score_sha256": "dd964ba32b5258feda2f97d08798c059b9f26f915902d747338407d36ab899c8",
+    "previous_voice_sha256": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "main_sha256": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c"
+  },
+  "logs": "/tmp/swh-fm-parallel",
+  "measurements": {
+    "marker_frame": 97600,
+    "rms_dry": 0.03891022054083572,
+    "previous_fm_rms_dry": 0.03847318014369121,
+    "dry_delta_db": 0.09811212702439065,
+    "suggested_gain_factor": 0.9887679794390822,
+    "peak": 0.24076597392559052,
+    "seconds": 26.051729166666668,
+    "last_half_second_peak": 0.0
+  },
+  "renders": {
+    "mix": {
+      "path": "renders/same-way-home-fm-parallel-motif.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.24076597392559052,
+      "last_half_second_peak": 0.0,
+      "sha256": "ee2e7d41a8db708eed8aa452b9eca9b432406fc8a4dc2a586db437cfa66e319b"
+    },
+    "isolated": {
+      "path": "renders/same-way-home-fm-parallel-motif-dry.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.1613733470439911,
+      "last_half_second_peak": 0.0,
+      "sha256": "a889769afc9089dc6021270778687b7795ad72f4c07677c2f863cf78a37ee799"
+    }
+  },
+  "checks": {
+    "actual_pinned_server_render": true,
+    "natural_completion_zero_score_synths_and_buffers": true,
+    "finite_stereo_48khz": true,
+    "silent_ending": true,
+    "source_hashes_match": true
+  }
+}

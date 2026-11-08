@@ -1,0 +1,90 @@
+{
+  "status": "Accepted AM lead direction; applied to the full song.",
+  "user_feedback": "AM feels like the right move",
+  "passage": {
+    "bars": [
+      13,
+      20
+    ],
+    "beats": 32,
+    "tempo_bpm": 116
+  },
+  "score": "pieces/same-way-home-am-motif.scd",
+  "voice": "pieces/same-way-home-electronic-voice-am.scd",
+  "algorithm": {
+    "type": "Audio-rate amplitude modulation with retained carrier",
+    "gain_expression": "1 + depth * sin(modulator_phase)",
+    "modulator_ratios": [
+      1.501,
+      3.001
+    ],
+    "pair_weights": [
+      0.7,
+      0.3
+    ],
+    "depth": "(movement/2.5 * 0.37 + 0.50), limited 0.45\u20130.92, reduced for the counterline",
+    "second_pair_relative_depth": 0.75,
+    "minimum_possible_gain": 0.08,
+    "carrier_stereo_detune": [
+      0.9985,
+      1.0015
+    ]
+  },
+  "preserved": "Same pitch/entrance/hold/velocity data, note envelope (8 ms attack, 0.72 s release), filter motion, analog/body layer, drive, spatial effects and backing as the FM audition.",
+  "level_comparison": "Used existing synth-channel gain of 1.6972; isolated AM RMS is +0.465 dB relative to the selected FM, within the half-decibel comparison target. No whole-mix normalization.",
+  "comparison": "renders/same-way-home-fm-parallel-motif.wav",
+  "measurement": {
+    "marker_frame": 92480,
+    "rms_dry": 0.04104992909147494,
+    "previous_fm_rms_dry": 0.03891022054083572,
+    "dry_delta_db": 0.46497437802920866,
+    "suggested_gain_factor": 0.9478754629302494,
+    "peak": 0.24638649821281433,
+    "seconds": 26.051729166666668,
+    "last_half_second_peak": 0.0
+  },
+  "renders": {
+    "mix": {
+      "path": "renders/same-way-home-am-motif.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.24638649821281433,
+      "finite": true,
+      "final_half_second_peak": 0.0,
+      "sha256": "1a0cef0a2e27e50df0803564729e0e979d3e1eb5dccde9b0ae131016107d29a6"
+    },
+    "isolated": {
+      "path": "renders/same-way-home-am-motif-dry.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.1633131355047226,
+      "finite": true,
+      "final_half_second_peak": 0.0,
+      "sha256": "4c2e176a58e0b73730662fcfd2c739c05890a815cfe87492d8afe5f385ca35f2"
+    }
+  },
+  "preserved_source_hashes": {
+    "pieces/same-way-home-fm-parallel-motif.scd": "7b466d79864935b4d3de077d797527f35e00490c0933babaa338e725a3cdfdec",
+    "pieces/same-way-home-electronic-voice-parallel.scd": "f6a7397dff25238cbf94af7cdb84465608f1ec4f6bd1fba8d40cf7ff6bac6b7b",
+    "pieces/same-way-home.scd": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c",
+    "renders/same-way-home-fm-parallel-motif.wav": "ee2e7d41a8db708eed8aa452b9eca9b432406fc8a4dc2a586db437cfa66e319b"
+  },
+  "source_hashes": {
+    "pieces/same-way-home-am-motif.scd": "eed09a53de0f6879716309e731a515fbad6e917086e7646e4039cf6f1e0fbfc8",
+    "pieces/same-way-home-electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d"
+  },
+  "checks": {
+    "actual_bin_sclang_and_pinned_server_capture": true,
+    "finite_stereo_48khz_with_headroom": true,
+    "silent_ending": true,
+    "natural_completion_zero_score_synths_and_buffers": true
+  },
+  "check_note": "One monitoring synth was owned by the capture wrapper; the musical score completed with no remaining nodes/buffers. No lifecycle/routing changes were made relative to the previous FM audition.",
+  "logs": "/tmp/swh-am-motif",
+  "credits_reference": "samples/same-way-home-electronic-motif.json",
+  "full_song": "samples/same-way-home-am-full.json"
+}

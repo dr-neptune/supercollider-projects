@@ -1,0 +1,532 @@
+﻿name: Same Way Home - door_echo
+comment: Hanami LoveSong, 80% Nectar / 20% Root. First sung note at local beat 4 = global beat 274.
+output_dir: Vocal
+cache_dir: UCache
+ustx_version: "0.7"
+resolution: 480
+bpm: 116
+beat_per_bar: 4
+beat_unit: 4
+expressions:
+  dyn:
+    name: dynamics (curve)
+    abbr: dyn
+    type: Curve
+    min: -240
+    max: 120
+    default_value: 0
+    is_flag: false
+    flag: ""
+  pitd:
+    name: pitch deviation (curve)
+    abbr: pitd
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+  clr:
+    name: voice color
+    abbr: clr
+    type: Options
+    min: 0
+    max: -1
+    default_value: 0
+    is_flag: false
+    options: []
+  eng:
+    name: resampler engine
+    abbr: eng
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - ""
+    - worldline
+  vel:
+    name: velocity
+    abbr: vel
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  vol:
+    name: volume
+    abbr: vol
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  atk:
+    name: attack
+    abbr: atk
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+  dec:
+    name: decay
+    abbr: dec
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  gen:
+    name: gender
+    abbr: gen
+    type: Numerical
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: g
+  genc:
+    name: gender (curve)
+    abbr: genc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  bre:
+    name: breath
+    abbr: bre
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: B
+  brec:
+    name: breathiness (curve)
+    abbr: brec
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  lpf:
+    name: lowpass
+    abbr: lpf
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: H
+  norm:
+    name: normalize
+    abbr: norm
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 86
+    is_flag: true
+    flag: P
+  mod:
+    name: modulation
+    abbr: mod
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  mod+:
+    name: modulation plus
+    abbr: mod+
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  alt:
+    name: alternate
+    abbr: alt
+    type: Numerical
+    min: 0
+    max: 16
+    default_value: 0
+    is_flag: false
+    flag: ""
+  dir:
+    name: direct
+    abbr: dir
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - off
+    - on
+  shft:
+    name: tone shift
+    abbr: shft
+    type: Numerical
+    min: -36
+    max: 36
+    default_value: 0
+    is_flag: false
+    flag: ""
+  shfc:
+    name: tone shift (curve)
+    abbr: shfc
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+  tenc:
+    name: tension (curve)
+    abbr: tenc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+  voic:
+    name: voicing (curve)
+    abbr: voic
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: false
+    flag: ""
+  velc:
+    name: velocity (curve)
+    abbr: velc
+    type: Curve
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+  ene:
+    name: energy (curve)
+    abbr: ene
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+  pexp:
+    name: pitch expressiveness (curve)
+    abbr: pexp
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: false
+  cl01:
+    name: 'voice color 01: Root'
+    abbr: cl01
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+  cl02:
+    name: 'voice color 02: Fragrance'
+    abbr: cl02
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+  cl03:
+    name: 'voice color 03: Nectar'
+    abbr: cl03
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+exp_selectors:
+- dyn
+- pitd
+- clr
+- eng
+- vel
+- vol
+- atk
+- dec
+- gen
+- bre
+exp_primary: 0
+exp_secondary: 1
+key: 0
+time_signatures:
+- bar_position: 0
+  beat_per_bar: 4
+  beat_unit: 4
+tempos:
+- position: 0
+  bpm: 116
+tracks:
+- singer: Hoshino Hanami -LoveSong- AI For DiffSinger [Beta2]
+  phonemizer: OpenUtau.Core.DiffSinger.DiffSingerEnglishPhonemizer
+  renderer_settings:
+    renderer: DIFFSINGER
+  track_name: Hanami DiffSinger / soft lead
+  track_color: Blue
+  mute: false
+  solo: false
+  volume: 0
+  pan: 0
+  track_expressions: []
+  voice_color_names:
+  - '01: Root'
+  - '02: Fragrance'
+  - '03: Nectar'
+voice_parts:
+- duration: 4560
+  name: time
+  comment: ""
+  track_no: 0
+  position: 0
+  notes:
+  - position: 1920
+    duration: 960
+    tone: 64
+    lyric: time
+    pitch:
+      data:
+      - {x: -40, y: 0, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides:
+    - index: 2
+      offset: 661
+  - position: 2880
+    duration: 720
+    tone: 62
+    lyric: +
+    pitch:
+      data:
+      - {x: -40, y: 20, shape: io}
+      - {x: 40, y: 0, shape: io}
+      snap_first: true
+    vibrato: {length: 0, period: 220, depth: 10, in: 40, out: 30, shift: 0, drift: 0, vol_link: 0}
+    phoneme_expressions: []
+    phoneme_overrides: []
+  curves:
+  - xs:
+    - -5
+    - 0
+    - 4560
+    - 4565
+    ys:
+    - 0
+    - 80
+    - 80
+    - 0
+    abbr: cl03
+  - xs:
+    - 1755
+    - 1760
+    - 1770
+    - 1780
+    - 1795
+    - 1815
+    - 1825
+    - 1835
+    - 1845
+    - 1855
+    - 1870
+    - 1880
+    - 1890
+    - 1900
+    - 1910
+    - 1920
+    - 1945
+    - 1955
+    - 1965
+    - 1975
+    - 2010
+    - 2020
+    - 2050
+    - 2105
+    - 2115
+    - 2135
+    - 2160
+    - 2190
+    - 2200
+    - 2215
+    - 2255
+    - 2290
+    - 2310
+    - 2375
+    - 2395
+    - 2420
+    - 2480
+    - 2505
+    - 2515
+    - 2545
+    - 2580
+    - 2635
+    - 2645
+    - 2655
+    - 2665
+    - 2740
+    - 2750
+    - 2785
+    - 2825
+    - 2840
+    - 2850
+    - 2860
+    - 2880
+    - 2890
+    - 2900
+    - 2915
+    - 2925
+    - 2935
+    - 2945
+    - 3000
+    - 3010
+    - 3020
+    - 3065
+    - 3075
+    - 3095
+    - 3140
+    - 3150
+    - 3160
+    - 3215
+    - 3225
+    - 3235
+    - 3245
+    - 3290
+    - 3300
+    - 3310
+    - 3325
+    - 3355
+    - 3365
+    - 3375
+    - 3400
+    - 3410
+    - 3420
+    - 3440
+    - 3485
+    - 3495
+    - 3505
+    - 3540
+    - 3550
+    - 3560
+    - 3580
+    - 3590
+    - 3605
+    - 3610
+    ys:
+    - 0
+    - -333
+    - -333
+    - -339
+    - -337
+    - -328
+    - -315
+    - -316
+    - -308
+    - -286
+    - -282
+    - -312
+    - -306
+    - -277
+    - -223
+    - -99
+    - -27
+    - -7
+    - -2
+    - 0
+    - -22
+    - -26
+    - -28
+    - -5
+    - -4
+    - -6
+    - 0
+    - -9
+    - -10
+    - -10
+    - -1
+    - -4
+    - -1
+    - -2
+    - 0
+    - -1
+    - -15
+    - -14
+    - -12
+    - 0
+    - 3
+    - -2
+    - -4
+    - -4
+    - -7
+    - -3
+    - -4
+    - -8
+    - -1
+    - -2
+    - -3
+    - 12
+    - -57
+    - -52
+    - -15
+    - 4
+    - 7
+    - 9
+    - 9
+    - -21
+    - -22
+    - -20
+    - 9
+    - 13
+    - 9
+    - -15
+    - -18
+    - -18
+    - 11
+    - 11
+    - 10
+    - 7
+    - -16
+    - -16
+    - -15
+    - -10
+    - 21
+    - 24
+    - 23
+    - -1
+    - -14
+    - -12
+    - -22
+    - 1
+    - 13
+    - 14
+    - 7
+    - 8
+    - 14
+    - 12
+    - 24
+    - -14
+    - 0
+    abbr: pitd
+wave_parts: []

@@ -1,9 +1,9 @@
 {
-  "status": "Proposed later entries; intro approved and implemented",
+  "status": "Implemented in the full song; later entries awaiting listening feedback",
   "tempo_bpm": 116,
   "bar_numbering": "1-based; beat numbers are 1-based quarter notes",
   "score": "pieces/same-way-home.scd",
-  "score_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+  "score_sha256": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
   "baseline_arrangement_sha256": "42050948df4deb84535cd39956d2d12a3ae65be493a993665ff82b5b4c2b2722",
   "voice": {
     "bank": "Hoshino Hanami LoveSong DiffSinger Beta2",
@@ -46,7 +46,7 @@
     },
     {
       "id": "lamp_answer",
-      "status": "proposed",
+      "status": "implemented",
       "bars": [
         31,
         34
@@ -94,11 +94,18 @@
           "lyric": "on"
         }
       ],
-      "mix": "One central lead at approximately the accepted presence, with a drifting tail; avoid adding another keyboard double"
+      "mix": "One central lead at approximately the accepted presence, with a drifting tail; avoid adding another keyboard double",
+      "sample": "samples/same-way-home-lamp-answer.wav",
+      "score": "openutau/same-way-home-lamp-answer.ustx",
+      "voice_level": 0.58,
+      "unison_gain": 0,
+      "sample_start_global_beat": 118,
+      "sample_pickup_beats": 4,
+      "sample_beats": 17
     },
     {
       "id": "swell_return",
-      "status": "proposed",
+      "status": "implemented",
       "bars": [
         57,
         60
@@ -146,11 +153,18 @@
           "lyric": "+"
         }
       ],
-      "mix": "Central lead plus a quiet wide unison; ease the pad by roughly 1–2 dB during the line to maintain vocal identity"
+      "mix": "Central lead plus a quiet wide unison; ease the pad by roughly 1–2 dB during the line to maintain vocal identity",
+      "sample": "samples/same-way-home-swell-return.wav",
+      "score": "openutau/same-way-home-swell-return.ustx",
+      "voice_level": 0.62,
+      "unison_gain": 0.045,
+      "sample_start_global_beat": 220,
+      "sample_pickup_beats": 4,
+      "sample_beats": 21.5
     },
     {
       "id": "door_echo",
-      "status": "proposed",
+      "status": "implemented",
       "bars": [
         69,
         70
@@ -176,7 +190,14 @@
           "lyric": "+"
         }
       ],
-      "mix": "Single soft voice, natural formants; let the effects decay beneath the final instrumental bars"
+      "mix": "Single soft voice, natural formants; let the effects decay beneath the final instrumental bars",
+      "sample": "samples/same-way-home-door-echo.wav",
+      "score": "openutau/same-way-home-door-echo.ustx",
+      "voice_level": 0.43,
+      "unison_gain": 0,
+      "sample_start_global_beat": 270,
+      "sample_pickup_beats": 4,
+      "sample_beats": 9.5
     }
   ],
   "instrumental_windows": [
@@ -207,12 +228,16 @@
       36
     ],
     "focus": "Does the short lamp response feel like the same presence returning?",
-    "work": "Render the new phrase through the approved DiffSinger setup, compare in context, then refine the other planned entries."
+    "work": "Listen for the lamp reply's presence and the swell phrase's width; adjust balance after feedback."
   },
   "implementation_notes": [
-    "The later cues are a plan only; no later vocal samples or notes have been inserted.",
-    "Use separate phrase samples and a cue-based scheduler when implementing later entries.",
-    "Preserve the approved dry/wet balance; make space in the accompaniment before lowering the singer.",
-    "Verify pitches against each local chord and keep the current 72-bar, 116 BPM structure."
-  ]
+    "All three later entries now play from separate, freshly synthesized phrase samples.",
+    "The full song preloads the three buffers before playback and frees them with the song group; each phrase owns its effect tail.",
+    "The accepted intro source and processing are unchanged.",
+    "The swell pad is reduced by 1.5 dB during bars 57–60; the other instrumental sections are unchanged.",
+    "Vocal effects are allowed to decay into following instrumental passages.",
+    "Exact source and render checks are recorded in samples/same-way-home-singer-returns.json."
+  ],
+  "implementation_base_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+  "verification": "samples/same-way-home-singer-returns.json"
 }

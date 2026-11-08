@@ -1,0 +1,119 @@
+{
+  "status": "Rendered eight-bar electronic motif and matched guitar comparison; awaiting listening feedback.",
+  "question": "Does a warm electronic lead fit the main motif while retaining its pitches, rhythm and backing?",
+  "passage": {
+    "bars": [
+      13,
+      20
+    ],
+    "bpm": 116,
+    "beats": 32
+  },
+  "score": "pieces/same-way-home-electronic-motif.scd",
+  "voice": "pieces/same-way-home-electronic-voice.scd",
+  "design": {
+    "engine": "SuperCollider native synthesis",
+    "core": "Stereo sine FM, ratio 2.002, with 0.9985/1.0015 carrier detune, low-level detuned antialiased saws and a sub sine",
+    "filter": "Resonant low-pass follows a falling modulation envelope, limited to 450-7800 Hz",
+    "note_attack_seconds": 0.008,
+    "note_release_seconds": 0.72,
+    "velocity_exponent": 1.3,
+    "level_compensation": 1.5254,
+    "channel_drive": [
+      1.8,
+      1.4
+    ],
+    "channel_send": [
+      0.28,
+      0.3
+    ],
+    "string_send": 0.4,
+    "tremolo_depth": [
+      0.08,
+      0.05
+    ]
+  },
+  "preserved": "Original main motif, upper counterline, bass, piano, pad, synthetic kit and rushes. Both guitar voices are replaced in this independent eight-bar audition.",
+  "arrangement_context": "No vocals in this passage. The printed guitar-based tape return is omitted so the replacement can be heard on its own; the full-song scores were not modified.",
+  "comparison": "Set SWH_ELECTRONIC_REFERENCE=1 to restore the original guitars with the same backing. SWH_ELECTRONIC_LEVEL controls only the synth voices.",
+  "source_hashes": {
+    "pieces/same-way-home-electronic-motif.scd": "dd964ba32b5258feda2f97d08798c059b9f26f915902d747338407d36ab899c8",
+    "pieces/same-way-home-electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "pieces/same-way-home-synthetic-rushes-preview.scd": "d53fc03d832b283cd01d023e1d882c93e8f09ac017d3bfc78a2ef0c48af2876c",
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa"
+  },
+  "main_source_sha256": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c",
+  "credits": {
+    "synth": "New native SuperCollider sound design for this project",
+    "bass": "Fashionbass \u2014 D. Smolken / Karoryfer, CC0",
+    "piano": "Salamander Grand Piano V3 \u2014 Alexander Holm, Markus Fiedler, kinwie, CC BY 3.0",
+    "pad": "Existing Surge XT swell preset",
+    "drums": "Existing native synthetic kit and rush pattern"
+  },
+  "initial_level_measurements": {
+    "electronic": {
+      "marker_frame": 95552,
+      "rms_dry": 0.025113779953668074,
+      "rms_mix": 0.030552358255490235,
+      "peak": 0.2150370180606842,
+      "last_half_second_peak": 0.0
+    },
+    "guitar": {
+      "marker_frame": 208320,
+      "rms_dry": 0.038308357800369876,
+      "rms_mix": 0.04132761418607666,
+      "peak": 0.24116435647010803,
+      "last_half_second_peak": 0.0
+    }
+  },
+  "checks": {
+    "initial_render_finite_48khz_stereo_and_clean_end": true,
+    "loading_interruption": true,
+    "reevaluation_during_synth_playback": true,
+    "normal_CmdPeriod_stop_zero_synths": true,
+    "lifecycle_log": "/tmp/swh-electronic-motif/lifecycle.log",
+    "final_matched_render": true,
+    "source_hashes_preserved": true
+  },
+  "logs": "/tmp/swh-electronic-motif",
+  "final_measurements": {
+    "electronic": {
+      "marker_frame": 93568,
+      "rms_dry": 0.03847318014369121,
+      "rms_mix": 0.038471718036676254,
+      "peak": 0.2579101026058197,
+      "last_half_second_peak": 0.0
+    },
+    "guitar": {
+      "marker_frame": 208320,
+      "rms_dry": 0.038308357800369876,
+      "rms_mix": 0.04132761418607666,
+      "peak": 0.24116435647010803,
+      "last_half_second_peak": 0.0
+    }
+  },
+  "dry_level_difference_db": 0.03729101868310956,
+  "renders": {
+    "electronic": {
+      "path": "renders/same-way-home-electronic-motif.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.2579101026058197,
+      "finite": true,
+      "last_half_second_peak": 0.0,
+      "sha256": "f851c908912e0054b5196a1d1ffda8526c1b06906f72136cd6e46701a7b2c48b"
+    },
+    "guitar": {
+      "path": "renders/same-way-home-guitar-motif.wav",
+      "seconds": 26.051729166666668,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.24116435647010803,
+      "finite": true,
+      "last_half_second_peak": 0.0,
+      "sha256": "c29ee089b544aca3278d4176feeba786f239080182cc4c66eab84e35cf2634a8"
+    }
+  }
+}

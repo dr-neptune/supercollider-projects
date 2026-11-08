@@ -1,0 +1,132 @@
+{
+  "status": "AM lead applied throughout the full song; complete playback and cleanup verified.",
+  "score": "pieces/same-way-home.scd",
+  "voice": "pieces/same-way-home-electronic-voice-am.scd",
+  "audition": "samples/same-way-home-am-motif.json",
+  "source_before_am": {
+    "main_sha256": "0e75fed9537d0f55917957a0ba72eb16cc9947018753a93a2dc1c7b16f97b09f",
+    "head": "a8af587"
+  },
+  "arrangement": {
+    "bars": 72,
+    "tempo_bpm": 116,
+    "lead_and_counter": "AM voice throughout all six sections",
+    "bass": "Accepted native round monophonic synth, with the latest linked kick/bass pattern",
+    "vocals": "Original lamp-backed DiffSinger intro plus lamp, swell and door returns",
+    "guitar_reference": "Set SWH_LEAD_VOICE=guitar before loading the score"
+  },
+  "mix": {
+    "am_channel_gain": 1.6972,
+    "intro_lamp_arrival_trim_db": -3,
+    "higher_vocal_bars_57_60_trim_db": -1.5,
+    "other_sections_trim_db": 0,
+    "reason": "Preserve the selected AM tone and leave space for the singer."
+  },
+  "runtime": "The song preloads the intro sample and owns it until voices stop; all AM source buses are freed with the song group.",
+  "notes_harmony_and_rhythm_checks": {
+    "walkingLeads": true,
+    "walkingResponse": true,
+    "linkedBass": true,
+    "introPhrases": true,
+    "introBars": true,
+    "mainHarmony": true,
+    "lampHarmony": true,
+    "vocalIntroHarmony": true,
+    "vocalIntroLamp": true,
+    "lamp": true,
+    "drums": true,
+    "sections": true
+  },
+  "source_hashes": {
+    "pieces/same-way-home.scd": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
+    "pieces/same-way-home-electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+    "pieces/same-way-home-round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+    "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+    "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f"
+  },
+  "log_directory": "/tmp/swh-am-full",
+  "commit_scope": "Current playable song and its required native synth/vocal dependencies, AM/FM audition alternatives and their provenance. Other work-in-progress experiments are excluded.",
+  "renders": {
+    "full": {
+      "path": "renders/same-way-home-am-full.wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "seconds": 158.46552083333333,
+      "peak": 0.38824883103370667,
+      "finite": true,
+      "last_half_second_peak": 0.0,
+      "sha256": "fdba3e1532556fc3edf88d5b39051455f5c95b0dc2dbfeaeab72e1ead8f780e3"
+    },
+    "marker_frame": 91392,
+    "previews": [
+      {
+        "path": "renders/same-way-home-am-opening.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "seconds": 25.327583333333333,
+        "peak": 0.23063544929027557,
+        "finite": true,
+        "last_half_second_peak": 0.0,
+        "sha256": "bfd19705acbf428b777734c9de1e722d2b448a4a4fa08337fb33f456fbe1be2a",
+        "bars": [
+          1,
+          12
+        ],
+        "end": "250 ms excerpt fade and half-second silence"
+      },
+      {
+        "path": "renders/same-way-home-am-swell.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "seconds": 25.327583333333333,
+        "peak": 0.38824883103370667,
+        "finite": true,
+        "last_half_second_peak": 0.0,
+        "sha256": "06b0a2764891c43433dc69fdece991b7b974ae899ce2a44a548c4a67baaf0af6",
+        "bars": [
+          53,
+          64
+        ],
+        "end": "250 ms excerpt fade and half-second silence"
+      },
+      {
+        "path": "renders/same-way-home-am-main-riff.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "seconds": 17.051729166666668,
+        "peak": 0.25590234994888306,
+        "finite": true,
+        "last_half_second_peak": 0.0,
+        "sha256": "50ea370d72aa32c04218ef2cf23a7be81bfef38a910d1ad5bd04a973cc62ba0b",
+        "bars": [
+          13,
+          20
+        ],
+        "end": "250 ms excerpt fade and half-second silence"
+      }
+    ],
+    "source_hashes": {
+      "pieces/same-way-home.scd": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
+      "pieces/same-way-home-electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+      "pieces/same-way-home-round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+      "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f"
+    }
+  },
+  "checks": {
+    "all_six_sections": true,
+    "full_finite_stereo_48khz": true,
+    "silent_ending": true,
+    "natural_completion_zero_synths_and_buffers": true,
+    "loading_interruption": true,
+    "reevaluation_during_AM": true,
+    "CmdPeriod_stop": true,
+    "guitar_reference_load_and_stop": true,
+    "notes_harmony_rhythm_tables_preserved": true,
+    "source_hashes_match_capture": true
+  }
+}

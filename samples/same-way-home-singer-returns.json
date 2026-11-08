@@ -1,0 +1,301 @@
+{
+  "voice_reference": "samples/same-way-home-diffsinger.json",
+  "reference_active_rms_dbfs": -24.65911535120145,
+  "tempo_bpm": 116,
+  "pickup_beats": 4,
+  "processing": "OpenUtau neural synthesis with sustained consonant timing; resample_poly 160/147 to 48 kHz; match active-voice RMS to the approved intro; pad two beats after the final note. No pitch shifting or formant processing.",
+  "cues": [
+    {
+      "id": "lamp_answer",
+      "score": "openutau/same-way-home-lamp-answer.ustx",
+      "score_sha256": "17a2c4d86310a8af52b5aa522540afa664a980cfa04cb820ae0365a766bbf34b",
+      "sample": "samples/same-way-home-lamp-answer.wav",
+      "sample_sha256": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+      "first_note_global_beat": 122,
+      "sample_start_global_beat": 118,
+      "sample_beats": 17,
+      "sample_rate": 48000,
+      "frames": 422069,
+      "seconds": 8.793104166666666,
+      "gain_db": -4.552230046897535,
+      "peak": 0.2530300900558135,
+      "pitch_checks": [
+        {
+          "lyric": "I",
+          "midi": 64,
+          "voiced_frames": 29,
+          "median_cents": -34.53939390270147,
+          "p10_cents": -268.8555551839392,
+          "p90_cents": 9.137483382723497
+        },
+        {
+          "lyric": "left",
+          "midi": 64,
+          "voiced_frames": 87,
+          "median_cents": -5.4362794134697525,
+          "p10_cents": -18.67299131965539,
+          "p90_cents": 9.542426435577607
+        },
+        {
+          "lyric": "the",
+          "midi": 67,
+          "voiced_frames": 29,
+          "median_cents": -5.032751954182622,
+          "p10_cents": -8.340814448766968,
+          "p90_cents": -1.2641058594908718
+        },
+        {
+          "lyric": "light",
+          "midi": 67,
+          "voiced_frames": 187,
+          "median_cents": -0.9742738660496004,
+          "p10_cents": -20.14078510540592,
+          "p90_cents": 19.148657061721316
+        },
+        {
+          "lyric": "on",
+          "midi": 62,
+          "voiced_frames": 445,
+          "median_cents": -4.149202492872451,
+          "p10_cents": -15.916984264125158,
+          "p90_cents": 9.033084669392421
+        }
+      ]
+    },
+    {
+      "id": "swell_return",
+      "score": "openutau/same-way-home-swell-return.ustx",
+      "score_sha256": "f12540c20dc9940d21770563d683911ee9e9425e249874631f99965ee063cc41",
+      "sample": "samples/same-way-home-swell-return.wav",
+      "sample_sha256": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+      "first_note_global_beat": 224,
+      "sample_start_global_beat": 220,
+      "sample_beats": 21.5,
+      "sample_rate": 48000,
+      "frames": 533793,
+      "seconds": 11.1206875,
+      "gain_db": -7.148269138744565,
+      "peak": 0.23404616031353184,
+      "pitch_checks": [
+        {
+          "lyric": "take",
+          "midi": 74,
+          "voiced_frames": 239,
+          "median_cents": -7.753144907003584,
+          "p10_cents": -25.178889818144206,
+          "p90_cents": 14.74060191178216
+        },
+        {
+          "lyric": "your",
+          "midi": 69,
+          "voiced_frames": 238,
+          "median_cents": -5.680018798725021,
+          "p10_cents": -13.137181685985137,
+          "p90_cents": 4.367910496755851
+        },
+        {
+          "lyric": "time",
+          "midi": 65,
+          "voiced_frames": 238,
+          "median_cents": -7.591365473521064,
+          "p10_cents": -16.951217970905496,
+          "p90_cents": 4.1077928015421
+        },
+        {
+          "lyric": "+",
+          "midi": 64,
+          "voiced_frames": 58,
+          "median_cents": -10.274905251855786,
+          "p10_cents": -21.857715663626895,
+          "p90_cents": 2.1456995464660182
+        },
+        {
+          "lyric": "+",
+          "midi": 62,
+          "voiced_frames": 290,
+          "median_cents": -5.137317974963164,
+          "p10_cents": -14.305686113055717,
+          "p90_cents": 6.965810218582625
+        }
+      ]
+    },
+    {
+      "id": "door_echo",
+      "score": "openutau/same-way-home-door-echo.ustx",
+      "score_sha256": "68a1fc09fc07d04607743f93be93ead2a3429f0987e51d739508b4ca97795ddb",
+      "sample": "samples/same-way-home-door-echo.wav",
+      "sample_sha256": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+      "first_note_global_beat": 274,
+      "sample_start_global_beat": 270,
+      "sample_beats": 9.5,
+      "sample_rate": 48000,
+      "frames": 235862,
+      "seconds": 4.913791666666667,
+      "gain_db": -0.49198229760565626,
+      "peak": 0.22982735721972744,
+      "pitch_checks": [
+        {
+          "lyric": "time",
+          "midi": 64,
+          "voiced_frames": 135,
+          "median_cents": -3.322289720840656,
+          "p10_cents": -11.735207899200269,
+          "p90_cents": 0.5352002278256208
+        },
+        {
+          "lyric": "+",
+          "midi": 62,
+          "voiced_frames": 87,
+          "median_cents": -2.572623022189839,
+          "p10_cents": -14.903795677106189,
+          "p90_cents": 11.201640676398124
+        }
+      ]
+    }
+  ],
+  "voicebank": {
+    "name": "Hoshino Hanami – LoveSong AI for DiffSinger Beta2",
+    "voice_provider": "Lotte V",
+    "release": "https://github.com/lottev1991/LotteV-Voicebank-Update-Repo/releases/tag/v0.0.2b",
+    "archive_sha256": "130ac04ebbf43c3ad13d80a3a9ae87c9d7b245f88bf3ff895a9e98fd78415a74",
+    "license": "Voice model: CC BY 4.0; original creator terms allow commercial songs with credit.",
+    "terms": "https://lottev.moe/utau/voicebank-license/",
+    "configuration_change": "Original non-commercial TitaniaGAN decoder omitted. dsconfig.yaml points to separately installed EZv; acoustic, duration and pitch models unchanged."
+  },
+  "decoder": {
+    "name": "EZv for DiffSinger",
+    "version": "2.0.0",
+    "author": "TABI",
+    "release": "https://github.com/matax2bi/ezv-for-diffsinger/releases/tag/v2.0.0",
+    "archive_sha256": "02305b5814e8cc832b20b1c84daa95505b6fa7445c496269227ce5ec49ff9129",
+    "license": "Freeware. Rendered audio may be used commercially, royalty-free. No redistribution or modification of the decoder. Downloaded directly to the user dependency directory; not bundled with the flake.",
+    "license_url": "https://github.com/matax2bi/ezv-for-diffsinger/blob/v2.0.0/LICENSE.txt"
+  },
+  "engine": {
+    "application": "OpenUtau",
+    "version": "0.1.565",
+    "renderer": "DiffSinger",
+    "phonemizer": "DiffSinger English",
+    "runtime": "ONNX Runtime CPU",
+    "steps": 20,
+    "pitch_steps": 10,
+    "depth": 1.0,
+    "pitch": "OpenUtau LoadRenderedPitch, using the voicebank neural pitch model; curves saved in the score.",
+    "voice_color": {
+      "Nectar": 80,
+      "Root": 20
+    },
+    "formant_shift": 0,
+    "variance_steps": 20,
+    "settings_note": "20 acoustic steps, 20 variance steps, 10 pitch steps; default full-depth rendering. Voice color and natural formants match the accepted instrument."
+  },
+  "status": "Implemented and rendered with the latest breakbeat drums; awaiting musical feedback",
+  "implementation": {
+    "source": "pieces/same-way-home-singer-returns.scd",
+    "score": "pieces/same-way-home.scd",
+    "score_sha256": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+    "source_sha256": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+    "voice_levels": [
+      0.58,
+      0.62,
+      0.43
+    ],
+    "swell_unison_gain": 0.045,
+    "swell_pad_reduction_db": 1.5,
+    "swell_pad_reduction_bars": [
+      57,
+      60
+    ],
+    "cleanup": "Buffers remain allocated for server latency plus 100 ms after pattern stop, so no active PlayBuf can read a freed sample."
+  },
+  "synthesis_program_sha256": "a04f85f96943bbca5630dff088c188fd25a8c91c6b9ba63881bc3ea4ca3b16b0",
+  "synthesis_program": "/tmp/swh-vocal-returns/harness/Program.cs",
+  "diagnostic_history": "The initial full render completed, but the reload test exposed immediate buffer release before latency-scheduled pattern cleanup. Buffer release now waits for that cleanup; the same reload test then completed without the buffer warning and with zero remaining synths and buffers.",
+  "render_snapshot_note": "The main score and drum layer were frozen when the render began. Separate drum edits continued afterward; the singer source and all three vocal samples were unchanged.",
+  "current_source_sha256": {
+    "pieces/same-way-home.scd": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+    "pieces/same-way-home-breaks.scd": "f369926bd1363fdcb7463b029d4d052a710878cc048be08e06c92364b4ae85d6",
+    "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+    "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+    "samples/same-way-home-lamp-answer.wav": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+    "samples/same-way-home-swell-return.wav": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+    "samples/same-way-home-door-echo.wav": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+    "flake.nix": "dd9ed071b7acc709d66bc730fd79f983b918ae1b22d80293389fe5fd7df161c0"
+  },
+  "verification": {
+    "source_sha256": {
+      "pieces/same-way-home.scd": "833190f197c284073badf12e91b3aad9988f7aac637d9b7a8a5e4ae8939152ec",
+      "pieces/same-way-home-breaks.scd": "7f2a02c1c82394ecae35174ca35a8c3c126f478c46e9413d2ef890e3c163fb1b",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "samples/same-way-home-lamp-answer.wav": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+      "samples/same-way-home-swell-return.wav": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+      "samples/same-way-home-door-echo.wav": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+      "flake.nix": "dd9ed071b7acc709d66bc730fd79f983b918ae1b22d80293389fe5fd7df161c0"
+    },
+    "full_capture_trim_seconds": 4.597354166666666,
+    "lamp_capture_trim_seconds": 57.93103448275862,
+    "section_start_bars": [
+      1,
+      13,
+      29,
+      37,
+      53,
+      65
+    ],
+    "natural_completion_synths": 0,
+    "loading_interruption": true,
+    "reevaluation_during_new_vocal": true,
+    "emergency_stop_synths": 0,
+    "emergency_stop_cached_buffers": 0,
+    "finite_audio": true,
+    "headroom": true,
+    "silent_ending": true,
+    "logs": {
+      "full": "/tmp/swh-vocal-returns/latest/full/capture.log",
+      "lifecycle": "/tmp/swh-vocal-returns/latest/lifecycle/check.log"
+    }
+  },
+  "renders": {
+    "full": {
+      "path": "renders/same-way-home-singer-returns-full.wav",
+      "seconds": 158.02995833333333,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.460174560546875,
+      "rms_dbfs": -25.686063928690253,
+      "final_half_second_peak": 0,
+      "sha256": "797f7249916af562f68bc0fafadc76ef69ae48556408f8d443a611664d78272d"
+    },
+    "lamp": {
+      "path": "renders/same-way-home-lamp-answer-preview.wav",
+      "seconds": 25.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.409332275390625,
+      "rms_dbfs": -26.865647560223906,
+      "final_half_second_peak": 0,
+      "sha256": "afc561871cc10020cb992651df038c92272a484a1a989afee64c45aee1f3f09d"
+    },
+    "swell": {
+      "path": "renders/same-way-home-swell-return-preview.wav",
+      "seconds": 22.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.423858642578125,
+      "rms_dbfs": -23.78995112163271,
+      "final_half_second_peak": 0,
+      "sha256": "050e603c3e548a3ade9935ea1f1949ec49ba67f084d2a45ede89fdc202c643a7"
+    },
+    "door": {
+      "path": "renders/same-way-home-door-echo-preview.wav",
+      "seconds": 21.478229166666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.1029052734375,
+      "rms_dbfs": -38.88527792348225,
+      "final_half_second_peak": 0,
+      "sha256": "8a3eada5a7ecda94fcad1114240b0ccae06267b81622e958193e4c69b7a1ea8c"
+    }
+  }
+}
