@@ -1,4 +1,4 @@
-// Same Way Home | Around the Usual Time | AM lead, round synth bass | 72 bars at 116 BPM
+// Same Way Home | Around the Usual Time | AM lead, round synth bass | 120 bars at 116 BPM
 // SWH_LEAD_VOICE=guitar restores the preceding guitar version for comparison.
 // SWH_AM_LEVEL adjusts only the AM channels (default 1.6972, as in the approved audition).
 // In Emacs, use this project's bin/sclang. Evaluate the whole file to play.
@@ -11,6 +11,7 @@ var vocalFile = if(file.isNil) { "pieces/same-way-home-diffsinger-vocal.scd".abs
 var returnsFile = if(file.isNil) { "pieces/same-way-home-singer-returns.scd".absolutePath } {
     file.absolutePath.dirname +/+ "same-way-home-singer-returns.scd"
 };
+var formFile = vocalFile.dirname +/+ "same-way-home-form.scd";
 var useAM = ("SWH_LEAD_VOICE".getenv ? "am") != "guitar";
 var amLevel = ("SWH_AM_LEVEL".getenv ? "1.6972").asFloat.clip(0, 4);
 var previousSpace = ~sameWayHomeSpace;
@@ -23,8 +24,7 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
 ~sameWayHomeLoading = Routine({
     var bpm = 116, tick = 60 / bpm / 4;
     var masterLevel = 0.82, lampLevel = 1.0, swellLevel = 1.0;
-    var bus, group, space, play, sections, mainHarmony, lampHarmony, vocalIntroHarmony, vocalIntroLamp;
-    var lead, walkingLeads, response, walkingResponse, linkedBass, introPhrases, introBars, lamp, drums;
+    var bus, group, space, play, sections, introBars;
     var vocalPlayer, vocalReturns = List.new, singerCues = [], previousSetupOnly = ~swhVocalSetupOnly;
     var breakCounts = IdentityDictionary.new, breakRoom, bassSynth;
     var presets = "SWH_INSTRUMENTS".getenv;
@@ -40,6 +40,8 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
     ~swhVocalSetupOnly = true;
     { vocalFile.load }.protect { ~swhVocalSetupOnly = previousSetupOnly };
     returnsFile.load;
+    formFile.load;
+    sections = ~swhFormSections;
     (vocalFile.dirname +/+ "same-way-home-synthetic-rushes.scd").load;
     (vocalFile.dirname +/+ "same-way-home-round-bass.scd").load;
     (vocalFile.dirname +/+ "same-way-home-electronic-voice-am.scd").load;
@@ -98,105 +100,6 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
     }).add;
     s.sync;
 
-    // Phrases occupy 32 sixteenths. The answer begins at step 14 (seven eighths).
-    // Notes are offsets from the chord root. -1 selects its third in the lead,
-    // or its diatonic fourth in the response. Bass inversions have separate pitches.
-    lead = [[0,12,1.7], [3,19,1.0], [6,14,2.4], [10,24,1.6],
-        [14,-1,1.6], [17,26,1.0], [20,14,2.2], [24,19,1.8], [29,14,1.0]];
-    response = [[2,26,1.5], [8,19,1.4], [12,24,1.5],
-        [16,31,1.1], [22,26,1.5], [27,-1,1.5]];
-    // Walking rows are [sixteenth, chord offset, hold, velocity, register shift].
-    // Four two-bar shapes develop the intro's A-E-D motif across the main harmony.
-    // The octave figures rise to F4 over Bb, then D5 over Gm before the D-minor return.
-    walkingLeads = [
-        // Dm9: a low A-E-D question, answered one register higher on A.
-        [[0,7,8.0,91,0], [5,14,3.5,78,0], [8,12,7.0,85,0], [15,15,2.0,75,0],
-            [18,19,5.5,85,0], [23,14,3.0,79,0], [27,12,6.5,87,0]],
-        // Bbmaj7(#11): A-E-D becomes major seventh, sharp eleven, and third.
-        [[0,7,7.5,88,0], [6,23,5.5,82,0], [11,18,4.5,80,0], [16,16,8.0,89,0],
-            [24,7,0.8,76,0], [25,7,0.8,82,12], [26,7,0.8,86,24],
-            [27,7,0.8,78,0], [28,7,0.8,83,12], [29,7,4.5,87,24]],
-        // Gm9: ninth and third lead into the high D, shared with the next chord.
-        [[0,0,7.5,90,0], [6,7,5.5,81,0], [11,14,6.0,83,0], [16,15,5.0,87,0],
-            [22,7,0.8,78,0], [23,7,0.8,83,12], [24,7,0.8,88,24],
-            [25,7,0.8,79,0], [26,7,0.8,85,12], [27,7,6.0,90,24]],
-        // Dm(add9): descend through C-A-E-D and leave the cadence ringing.
-        [[0,19,7.0,85,0], [7,22,4.0,80,0], [12,19,6.0,84,0],
-            [19,14,6.0,78,0], [26,12,7.5,91,0]]
-    ];
-    // Five-sixteenth entries cross the bar lines, resolving at the eight-bar cadence.
-    // Rows are [sixteenth in the eight-bar cycle, chord-root offset, hold, velocity].
-    walkingResponse = [
-        [1,31,5.5,77], [6,26,2.5,70], [11,24,5.5,76], [16,19,4.0,72],
-        [21,-1,3.0,75], [26,26,3.5,71], [31,24,5.5,77], [36,31,4.0,75],
-        [41,26,2.5,70], [46,24,5.5,77], [51,19,4.0,72], [56,-1,3.0,75],
-        [61,26,3.5,71], [66,31,5.5,78], [71,26,2.5,71], [76,24,5.5,76],
-        [81,19,4.0,72], [86,-1,3.0,75], [91,26,3.5,71], [96,24,6.0,79],
-        [101,19,4.0,72], [106,26,2.5,71], [111,27,4.0,76], [116,31,4.0,78],
-        [121,26,3.5,72], [126,24,6.0,79]
-    ];
-    // Accepted two-bar kick/bass hook: step, interval, reference hold, velocity.
-    // The synth's own slow decay continues between these monophonic attacks.
-    linkedBass = [
-        [0,0,2.5,107], [5.5,0,1.0,85], [10,7,2.25,96],
-        [16,0,2.5,107], [22,12,1.5,88], [25.5,7,1.0,94], [30,0,1.0,82]
-    ];
-    // Two-bar conversations. Rows are [sixteenth, MIDI pitch, hold, velocity].
-    // D natural minor throughout. The opening A-E-D figure returns over new bass notes.
-    introPhrases = [
-        // Dm9
-        (chord: [53,57,60,64],
-            lead: [[0,69,2.6,86], [3,64,1.8,73], [6,62,2.5,80], [10,65,2.5,86],
-                [13,60,2,72], [16,62,2.7,84], [19,69,1.8,78], [22,67,2.7,81],
-                [26,64,2.8,86], [29,62,2.6,74]],
-            counter: [[2,53,2.4,73], [5,57,2.2,76], [8,60,1.6,70], [10,65,2.7,78],
-                [14,57,2,71], [17,53,2.4,75], [20,58,2.2,72], [23,62,2.5,78],
-                [26,64,2.7,80], [30,57,1.5,70]],
-            bass: [[0,38,7,86], [10,33,4,77], [18,36,5,80], [27,38,3,82]]),
-        // Dm9/C
-        (chord: [53,57,62,64],
-            lead: [[0,65,2.5,88], [3,60,2,75], [6,64,2.8,82], [10,69,2.5,85],
-                [13,62,2.2,73], [16,65,2.6,84], [19,64,2,77], [22,62,2.6,80],
-                [26,57,2.6,85], [29,60,2.3,77]],
-            counter: [[1,50,2.5,76], [5,53,2.4,78], [8,57,1.7,74], [10,62,2.8,81],
-                [14,55,2.4,73], [17,53,2.3,77], [20,57,2.3,75], [23,62,2.5,79],
-                [26,57,2.8,82], [30,64,1.6,73]],
-            bass: [[0,36,7,88], [9,33,5,79], [18,38,5,82], [28,36,2,77]]),
-        // Bbmaj7(#11)
-        (chord: [53,57,62,64],
-            lead: [[0,69,2.6,88], [3,64,1.8,77], [5,62,2.2,80], [9,65,2.7,85],
-                [12,72,2.5,79], [16,69,2.6,87], [19,64,2.4,79], [23,62,2,77],
-                [26,58,3.2,85], [30,62,1.4,75]],
-            counter: [[2,53,2.5,76], [6,57,2.2,78], [8,62,2.5,75], [12,64,2.8,80],
-                [15,60,1.7,74], [18,62,2.6,79], [21,53,2.7,75], [25,57,2.2,79],
-                [28,64,2.5,82]],
-            bass: [[0,34,7,88], [10,41,4,79], [18,38,5,82], [27,36,3,80]]),
-        // Gm9
-        (chord: [53,58,62,69],
-            lead: [[0,67,2.5,88], [3,62,2,76], [6,69,2.6,83], [10,70,2.8,86],
-                [14,65,1.8,78], [16,67,2.5,85], [19,62,2.4,78], [22,58,2.5,80],
-                [26,69,2.8,85], [29,67,2.4,76]],
-            counter: [[2,58,2.3,76], [5,53,2.4,77], [8,57,2.1,75], [10,62,2.8,81],
-                [14,60,2.4,75], [17,58,2.3,78], [20,53,2.4,75], [23,55,2.4,78],
-                [26,62,2.8,82], [30,57,1.6,74]],
-            bass: [[0,31,7,88], [10,38,4,79], [18,41,5,81], [27,33,3,78]]),
-        // Dm(add9)/A
-        (chord: [53,57,62,64],
-            lead: [[0,69,5,81], [7,64,3.5,75], [12,62,4,80], [18,65,3.5,78],
-                [23,64,3,76], [28,62,3.5,82]],
-            counter: [[3,53,4,71], [10,57,4.5,74], [16,62,4,77], [22,57,3.5,73],
-                [28,64,3.5,78]],
-            bass: [[0,33,10,81], [14,38,7,74], [25,40,4,77]]),
-        // Cadd9
-        (chord: [52,55,60,62],
-            lead: [[0,67,2.5,86], [3,72,2,78], [6,64,2.5,82], [10,62,2.8,87],
-                [13,67,2,77], [16,65,2.4,85], [19,64,2,79], [22,62,2.5,82],
-                [26,60,1.7,80], [28,64,1.5,84], [30,62,1.4,88]],
-            counter: [[2,55,2.5,75], [5,52,2.3,77], [8,60,1.8,73], [10,62,2.8,82],
-                [14,57,2,75], [17,55,2.4,78], [20,64,2.3,76], [23,60,2.1,79],
-                [26,55,1.8,78], [28,52,1.5,80], [30,62,1.4,84]],
-            bass: [[0,36,7,86], [10,43,4,79], [18,40,5,81], [28,36,2,84]])
-    ];
     // Guitar, piano, kick grid, snare grid, hat grid.
     introBars = [
         [0.125,0,"................","................","................"],
@@ -211,44 +114,6 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
         [0.120,0,"................","........g.......","............x..."],
         [0.150,0,"x.........x.....","........x.......","....x.......x..."],
         [0.165,0,"x...........x...","....x.......x...","....x.....x....."]
-    ];
-    // Each harmony lasts two bars. Extensions sit above the independent bass.
-    mainHarmony = [
-        (root: 38, bass: 26, third: 3, fourth: 5, chord: [53,57,60,64]), // Dm9
-        (root: 34, bass: 22, third: 4, fourth: 6, chord: [53,57,62,64]), // Bbmaj7(#11)
-        (root: 43, bass: 31, third: 3, fourth: 5, chord: [53,58,62,69]), // Gm9
-        (root: 38, bass: 26, third: 3, fourth: 5, chord: [50,57,62,64])  // Dm(add9)
-    ];
-    lampHarmony = [
-        (root: 41, bass: 29, third: 4, fourth: 5, chord: [57,60,64,67]), // Fmaj9
-        (root: 36, bass: 28, third: 4, fourth: 5, chord: [55,60,62,64]), // Cadd9/E
-        (root: 34, bass: 22, third: 4, fourth: 6, chord: [53,57,62,64]), // Bbmaj7(#11)
-        (root: 38, bass: 26, third: 3, fourth: 5, chord: [53,57,60,64])  // Dm9
-    ];
-    // Preserve the accepted lamp-backed vocal opening before the latest guitar arrangement.
-    vocalIntroHarmony = [
-        (root: 38, bass: 26, third: 3, fourth: 5, chord: [50,57,60,64]),
-        (root: 34, bass: 22, third: 4, fourth: 6, chord: [46,53,57,60]),
-        (root: 43, bass: 31, third: 3, fourth: 5, chord: [43,50,53,57]),
-        (root: 38, bass: 26, third: 3, fourth: 5, chord: [50,57,62,64])
-    ];
-    vocalIntroLamp = [[0,69,74], [12,76,77], [24,74,74]];
-    lamp = [[0,69], [12,76], [24,74]];
-    drums = (
-        walk: [["X..x..X...x.....","X.....x.X.....x."],
-            ["....X.......X...","....X....g..X..."], ["X.x.x.x.X.x.x.o.","x.x.X.x.x.x.X.x."]],
-        notice: [["X.......x.......","X..............."],
-            ["........X.......","........X......."], ["..x...x...x...x.","..x...x...x...x."]],
-        bloom: [["X.....x.X.......","X.......X...x..."],
-            ["........X.......","........X.....g."], ["o.......x.......","o.......x...x..."]]
-    );
-    sections = [
-        (name: "Leaving", bars: 12, style: \vocalIntro, guitar: 0.10, counter: 0.035, bass: 0.13, piano: 0, bed: 0.085, lamp: 0.13, wash: 0.52),
-        (name: "The familiar route", bars: 16, style: \walk, guitar: 0.15, counter: 0.065, bass: 0.16, piano: 0.025, bed: 0.035, lamp: 0, wash: 0.40),
-        (name: "The lamp comes on", bars: 8, style: \notice, guitar: 0.10, counter: 0.035, bass: 0.13, piano: 0, bed: 0.085, lamp: 0.13, wash: 0.52),
-        (name: "Continuing home", bars: 16, style: \walk, guitar: 0.15, counter: 0.080, bass: 0.16, piano: 0.03, bed: 0.12, lamp: 0.10, wash: 0.57),
-        (name: "The light upstairs", bars: 12, style: \bloom, guitar: 0.14, counter: 0.060, bass: 0.17, piano: 0, bed: 0.65, lamp: 0.12, wash: 0.72),
-        (name: "At the door", bars: 8, style: \arrival, guitar: 0.08, counter: 0, bass: 0.11, piano: 0, bed: 0.075, lamp: 0.12, wash: 0.60)
     ];
 
     bus = Bus.audio(s, 12);
@@ -348,7 +213,7 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
     try {
         introBuffer = Buffer.read(s, vocalFile.dirname.dirname +/+ "samples/same-way-home-diffsinger.wav");
         singerCues = ~swhSingerReturnCues.collect { |cue|
-            cue.copy.put(\buffer, Buffer.read(s, cue.sample))
+            cue.copy.put(\startBeat, ~swhFormCueStarts[cue.name]).put(\buffer, Buffer.read(s, cue.sample))
         };
         s.sync;
         VSTPlugin.search(s, ["SWH_SURGE_VST".getenv, "SWH_SFIZZ_VST".getenv, phaserPath],
@@ -378,7 +243,7 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
                     \amp, 0.58, \dur, Pseq([36]) * (60 / bpm)),
                 (type: \rest, dur: 12)
             ])).play(SystemClock);
-            sections.do { |section, sectionIndex|
+            sections.do { |section|
                 var opening = section.style == \intro;
                 var walking = section.style == \walk;
                 ("Same Way Home — " ++ section.name ++ " (bar " ++ (barNumber + 1) ++ ")").postln;
@@ -409,79 +274,38 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
                     voices[\lamp][\node].set(\shaped, 0, \cutoff, 3400, \send, 0.8, \pan, 0.12);
                 };
                 section.bars.do { |bar|
-                    var style = section.style, isIntro = style == \intro;
-                    var isVocalIntro = style == \vocalIntro;
-                    var isArrival = style == \arrival;
-                    var harmony = if(isVocalIntro, {
-                        vocalIntroHarmony.wrapAt(bar.div(2))
-                    }, {
-                        if(isArrival and: { bar >= 4 }, mainHarmony.last, {
-                            if(sectionIndex == 2, lampHarmony, mainHarmony).wrapAt(bar.div(2))
-                        })
-                    });
-                    var root = harmony.root, third = harmony.third;
-                    var chord = harmony.chord;
-                    var part = drums[if(isArrival or: { isVocalIntro }, \notice, style)];
+                    var config = ~swhFormBar.(barNumber + 1);
+                    var events = ~swhFormEvents.(barNumber + 1);
+                    var isVocalIntro = config.role == \leaving;
+                    var guitar = config.leadGain, counterLevel = config.counterGain;
+                    var piano = config.pianoGain, fade = 1, drumLevel = config.drumGain;
+                    var leadVocalSpace = if(useAM, config.leadSpace, 1);
                     var intro = introBars.wrapAt(bar);
-                    var phrase = introPhrases.wrapAt(bar.div(2));
-                    var guitar = if(isIntro, intro[0], section.guitar);
-                    var counterLevel = if(isIntro, guitar * 0.65, section.counter);
-                    var piano = if(isIntro, intro[1], section.piano);
-                    var fade = if(isArrival, (1 - (bar / 5)).max(0), 1);
-                    var drumLevel = fade * if(isIntro, 0.65, 1);
-                    var swell = if(style == \bloom, bar.linlin(0, 7, 0.65, 1), 1);
-                    var singerSpace = if((barNumber >= 56) and: { barNumber < 60 }, -1.5.dbamp, 1);
-                    var leadVocalSpace = if(useAM, {
-                        if(isVocalIntro or: { (sectionIndex == 2) or: { isArrival } }, -3.dbamp, singerSpace)
-                    }, 1);
-                    var lampBars = if(sectionIndex == 3, 8, 4);
-                    var grid = if(isIntro, intro.copyRange(2,4), part.collect { |p| p.wrapAt(bar) });
-                    var breakHits = if(isVocalIntro or: { isIntro }, [], { ~swhBreakEvents.(style, bar) });
-                    var bassHits;
-                    if(walking) {
-                        bassHits = linkedBass.select { |hit| hit[0].div(16) == (bar % 2) }.collect { |hit|
-                            [hit[0] % 16, harmony.bass + hit[1], hit[3]]
-                        };
-                        breakHits = breakHits.reject { |hit| hit[1] == \kick };
-                        bassHits.do { |hit|
-                            breakHits = breakHits.add([hit[0], \kick,
-                                if(hit[0] == 0, 0.55, 0.43), 0.33, 1, 0, 0, 0.1]);
-                        };
-                        breakHits = breakHits.sort { |a, b| a[0] < b[0] };
-                    } {
-                        // The sparse passages keep their drum rhythms; bass follows each kick.
-                        bassHits = if(isVocalIntro or: { isIntro }, {
-                            (0..15).select { |step| grid[0][step] != $. }.collect { |step|
-                                [step, harmony.bass, if(grid[0][step] == $X, 104, 83)]
-                            }
-                        }, {
-                            breakHits.select { |hit| hit[1] == \kick }.collect { |hit|
-                                [hit[0], harmony.bass, if(hit[2] >= 0.5, 104, 83)]
-                            }
-                        });
-                    };
+                    var grid = intro.copyRange(2,4);
+                    var sourceDrums = if(isVocalIntro, {
+                        (0..15).select { |step| grid[0][step] != $. }.collect { |step|
+                            [step, \kick, if(grid[0][step] == $X, 0.50, 0.32), 0.30, 1, 0, 0, 0.1]
+                        }
+                    }, { ~swhBreakEvents.(config.style, bar) });
+                    var rhythm = ~swhFormRhythm.(barNumber + 1, sourceDrums);
+                    var bassHits = rhythm.bass, breakHits = if(isVocalIntro, [], rhythm.drums);
                     s.bind {
                         voices[\guitar][\node].set(\amp, guitar * if(walking, 2.0, 2.6) * fade * leadVocalSpace);
                         voices[\counter][\node].set(\amp, counterLevel * if(walking, 1.7, 2.5) * fade * leadVocalSpace);
-                        bassSynth.set(\level, section.bass / 0.16 * fade);
+                        bassSynth.set(\level, config.bassGain / 0.16);
                         voices[\piano][\node].set(\amp, piano * 3);
                         voices[\lamp][\node].set(\amp, if(isVocalIntro and: { bar >= 4 }, 0.30,
-                            section.lamp * lampLevel * 3));
+                            config.lampGain * lampLevel * 3));
                         if(isVocalIntro and: { bar == 4 }) {
                             voices[\lamp][\node].set(\shaped, 1, \cutoff, 6200, \send, 0.12, \pan, 0.02);
                         };
-                        voices[\swell][\node].set(\amp, section.bed * swellLevel * swell * singerSpace);
+                        voices[\swell][\node].set(\amp, config.padGain * swellLevel * config.singerSpace);
                     };
                     16.do { |step|
-                        var pairStep = (bar % 2 * 16) + step;
-                        var notes = if(isIntro, phrase.lead, if(walking, walkingLeads.wrapAt(bar.div(2)), lead));
-                        var note = notes.detect { |hit| hit[0] == pairStep };
-                        var counter = if(walking, walkingResponse, if(isIntro, phrase.counter, response)).detect { |hit|
-                            hit[0] == if(walking, (bar % 8 * 16) + step, pairStep)
-                        };
-                        var lampNote = if(isVocalIntro, vocalIntroLamp, lamp).detect { |hit|
-                            hit[0] == ((bar % lampBars * 16) + step)
-                        };
+                        var note = events.lead.detect { |hit| hit[0] == step };
+                        var counter = events.counter.detect { |hit| hit[0] == step };
+                        var lampNote = events.lamp.detect { |hit| hit[0] == step };
+                        var pianoNote = events.piano.detect { |hit| hit[0] == step };
                         singerCues.do { |cue|
                             if((cue.startBeat * 4) == ((barNumber * 16) + step)) {
                                 vocalReturns.add(~swhSingerReturn.(cue).play(SystemClock));
@@ -492,47 +316,31 @@ s.bind { previousSpace.tryPerform(\release, 0.05) };
                                 space.set(\t_reverse, 1);
                             };
                             if(note.notNil) {
-                                var pitch = if(isIntro, note[1],
-                                    root + if(note[1] == -1, third + 12, note[1]) + if(walking, 12, 0));
-                                var guitarPitch = pitch + if(walking, { note[4] - 12 }, 0);
-                                if((guitar * fade) > 0) {
-                                    sendNote.(\guitar, guitarPitch, (note[2] * tick) + 0.32,
-                                        if(isIntro or: { walking }, note[3], if([0,14].includes(pairStep), 99, 84)));
-                                };
-                                if(piano > 0) {
-                                    var key = pitch + if(isIntro, 12, 0);
-                                    sendNote.(\piano, key, 0.30, 74);
-                                    if(step == 6) {
-                                        SystemClock.sched(tick * 1.75, {
-                                            if(alive and: { ~sameWayHomeSpace === space }) {
-                                                s.bind { sendNote.(\piano, key, 0.16, 48) };
-                                            };
-                                            nil;
-                                        });
-                                    };
+                                if(guitar > 0) { sendNote.(\guitar, note[1], (note[2] * tick) + 0.32, note[3]) };
+                            };
+                            if(pianoNote.notNil) {
+                                var key = pianoNote[1];
+                                sendNote.(\piano, key, pianoNote[2] * tick, pianoNote[3]);
+                                if(step == 6) {
+                                    SystemClock.sched(tick * 1.75, {
+                                        if(alive and: { ~sameWayHomeSpace === space }) {
+                                            s.bind { sendNote.(\piano, key, 0.16, 48) };
+                                        };
+                                        nil;
+                                    });
                                 };
                             };
-                            if(counter.notNil and: { (counterLevel * fade) > 0 }) {
-                                var counterPitch = root + if(counter[1] == -1,
-                                    harmony.fourth + 24, counter[1]);
-                                sendNote.(\counter, if(isIntro, counter[1], counterPitch),
-                                    (counter[2] * tick) + 0.42, if(isIntro or: { walking }, counter[3], 78));
+                            if(counter.notNil and: { counterLevel > 0 }) {
+                                sendNote.(\counter, counter[1], (counter[2] * tick) + 0.42, counter[3]);
                             };
-                            if((step == 0) and: { bar % 2 == 0 }) {
-                                var voicing = if(isIntro, phrase.chord, chord);
-                                voicing.do { |pitch|
-                                    sendNote.(\swell, pitch, tick * 30, 78);
-                                };
+                            events.pad.select { |hit| hit[0] == step }.do { |hit|
+                                sendNote.(\swell, hit[1], tick * hit[2], hit[3]);
                             };
-                            if(lampNote.notNil and: { section.lamp > 0 }) {
-                                var pitch = if(isVocalIntro and: { root == 43 }, lampNote[2], lampNote[1]);
+                            if(lampNote.notNil) {
                                 if(isVocalIntro) { voices[\lamp][\node].set(\t_note, 1) };
-                                sendNote.(\lamp, pitch, 1.1, 72);
+                                sendNote.(\lamp, lampNote[1], lampNote[2] * tick, lampNote[3]);
                             };
-                            if(isArrival and: { (bar == 7) and: { step == 2 } }) {
-                                sendNote.(\lamp, 76, 1.4, 56);
-                            };
-                            if((fade > 0) and: { isVocalIntro or: { isIntro } }) {
+                            if(isVocalIntro) {
                                 var kick = grid[0][step], snare = grid[1][step], hat = grid[2][step];
                                 // Keep the approved intro rhythm with the same synthetic kit as the rest of the song.
                                 if(kick != $.) {

@@ -1,9 +1,9 @@
 {
-  "status": "Implemented in the full song; later entries awaiting listening feedback",
+  "status": "120-bar score implemented and language-checked; full render and listening feedback pending",
   "tempo_bpm": 116,
   "bar_numbering": "1-based; beat numbers are 1-based quarter notes",
   "score": "pieces/same-way-home.scd",
-  "score_sha256": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
+  "score_sha256": "55a8bd61d5647f581a0534bbbd2c61e402d61c50240d44173c5fa5ecc065407d",
   "baseline_arrangement_sha256": "42050948df4deb84535cd39956d2d12a3ae65be493a993665ff82b5b4c2b2722",
   "voice": {
     "bank": "Hoshino Hanami LoveSong DiffSinger Beta2",
@@ -42,7 +42,7 @@
       ],
       "sample": "samples/same-way-home-diffsinger.wav",
       "voice_level": 0.58,
-      "backing": "Approved lamp-backed intro; latest guitar arrangement enters at bar 13"
+      "backing": "Accepted twelve-bar lamp-backed intro and original vocal sample; AM hook enters at bar 13"
     },
     {
       "id": "lamp_answer",
@@ -107,46 +107,46 @@
       "id": "swell_return",
       "status": "implemented",
       "bars": [
-        57,
-        60
+        97,
+        100
       ],
       "phrase": "Take your time",
       "intent": "The strongest vocal return; expand the familiar phrase into the swell",
       "harmony": [
-        "Gm9, bars 57–58",
-        "Dm(add9), bars 59–60"
+        "Gm9, bars 97–98",
+        "Dm(add9), bars 99–100"
       ],
       "notes": [
         {
-          "bar": 57,
+          "bar": 97,
           "beat": 1,
           "midi": 74,
           "duration_beats": 3,
           "lyric": "take"
         },
         {
-          "bar": 58,
+          "bar": 98,
           "beat": 1,
           "midi": 69,
           "duration_beats": 3,
           "lyric": "your"
         },
         {
-          "bar": 59,
+          "bar": 99,
           "beat": 1,
           "midi": 65,
           "duration_beats": 3,
           "lyric": "time"
         },
         {
-          "bar": 59,
+          "bar": 99,
           "beat": 4,
           "midi": 64,
           "duration_beats": 1,
           "lyric": "+"
         },
         {
-          "bar": 60,
+          "bar": 100,
           "beat": 1,
           "midi": 62,
           "duration_beats": 3.5,
@@ -158,32 +158,37 @@
       "score": "openutau/same-way-home-swell-return.ustx",
       "voice_level": 0.62,
       "unison_gain": 0.045,
-      "sample_start_global_beat": 220,
+      "sample_start_global_beat": 380,
       "sample_pickup_beats": 4,
-      "sample_beats": 21.5
+      "sample_beats": 21.5,
+      "source_notation_bars": [
+        57,
+        60
+      ],
+      "notation_note": "Source USTX and WAV retain their historical coordinates and internal timing; the main score relocates the complete sample including its four-beat pickup."
     },
     {
       "id": "door_echo",
       "status": "implemented",
       "bars": [
-        69,
-        70
+        117,
+        118
       ],
       "phrase": "time",
       "intent": "A final small reassurance before the last lamp note",
       "harmony": [
-        "Dm(add9) foundation, bars 69–72"
+        "Dm(add9) foundation, bars 117–120"
       ],
       "notes": [
         {
-          "bar": 69,
+          "bar": 117,
           "beat": 3,
           "midi": 64,
           "duration_beats": 2,
           "lyric": "time"
         },
         {
-          "bar": 70,
+          "bar": 118,
           "beat": 1,
           "midi": 62,
           "duration_beats": 1.5,
@@ -195,49 +200,72 @@
       "score": "openutau/same-way-home-door-echo.ustx",
       "voice_level": 0.43,
       "unison_gain": 0,
-      "sample_start_global_beat": 270,
+      "sample_start_global_beat": 462,
       "sample_pickup_beats": 4,
-      "sample_beats": 9.5
+      "sample_beats": 9.5,
+      "source_notation_bars": [
+        69,
+        70
+      ],
+      "notation_note": "Source USTX and WAV retain their historical coordinates and internal timing; the main score relocates the complete sample including its four-beat pickup."
     }
   ],
   "instrumental_windows": [
     [
       13,
-      28
+      29
     ],
     [
-      37,
-      52
+      35,
+      95
     ],
     [
-      53,
-      56
+      102,
+      115
     ],
     [
-      61,
-      68
-    ],
-    [
-      71,
-      72
+      119,
+      120
     ]
   ],
   "next_listening_pass": {
-    "bars": [
-      29,
-      36
+    "passages": [
+      [
+        49,
+        68
+      ],
+      [
+        91,
+        104
+      ],
+      [
+        107,
+        120
+      ]
     ],
-    "focus": "Does the short lamp response feel like the same presence returning?",
-    "work": "Listen for the lamp reply's presence and the swell phrase's width; adjust balance after feedback."
+    "focus": "Does the spacious F-E-D middle make the final hook and high vocal feel earned, and does the D-centred arrival settle without losing the final E colour?",
+    "work": "Render the ordinary 120-bar main score, extract comparable in-context previews, check the complete singer pickups and effect tails, and use listening feedback before calling the musical fit accepted."
   },
   "implementation_notes": [
-    "All three later entries now play from separate, freshly synthesized phrase samples.",
-    "The full song preloads the three buffers before playback and frees them with the song group; each phrase owns its effect tail.",
-    "The accepted intro source and processing are unchanged.",
-    "The swell pad is reduced by 1.5 dB during bars 57–60; the other instrumental sections are unchanged.",
-    "Vocal effects are allowed to decay into following instrumental passages.",
-    "Exact source and render checks are recorded in samples/same-way-home-singer-returns.json."
+    "All intro and later vocal WAV sources, levels, pickups and internal phrasing are unchanged.",
+    "The main score remaps copies of the later cue definitions to beats 118, 380 and 462; older sketches keep the singer-return defaults at 118, 220 and 270.",
+    "The full song preloads all four vocal buffers before playback and owns their interruption cleanup.",
+    "The high vocal now spans written bars 97–100; its 1.5 dB pad reduction follows those bars.",
+    "The last vocal spans written bars 117–118. A final lamp E is placed in bar 118 over the D foundation; bars 119–120 allow release.",
+    "Form and pitched-event checks run through the same pure helper consumed by the scheduler. Audio and lifecycle checks for this revision belong to the next render milestone.",
+    "Historical sample and prior 72-bar render measurements are retained at the reference below and do not verify this 120-bar score."
   ],
   "implementation_base_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
-  "verification": "samples/same-way-home-singer-returns.json"
+  "previous_72_bar_score_sha256": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
+  "form_helper": "pieces/same-way-home-form.scd",
+  "form_helper_sha256": "7980013b89785fbc72ebc484d95c9cc88095b9a50cdfed8e5645860d71cbcbee",
+  "form": {
+    "bars": 120,
+    "beats_per_bar": 4,
+    "music_seconds": 248.27586206896552,
+    "final_release_seconds": 8.5,
+    "spec": "docs/superpowers/specs/2026-11-07-same-way-home-120-bars-design.md"
+  },
+  "historical_sample_verification": "samples/same-way-home-singer-returns.json",
+  "language_verification": "tests/same-way-home-form.scd"
 }
