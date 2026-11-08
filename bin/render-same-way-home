@@ -1,0 +1,255 @@
+#!/usr/bin/env python3
+"""Capture/audit the 120-bar score without editing musical sources.
+Requires Linux, the project's Nix environment, PipeWire, Emacs, and a Python
+with numpy/scipy. From the repository root, run each stage in order:
+  python bin/render-same-way-home prepare --work /tmp/unique-swh-capture
+  python bin/render-same-way-home capture --work /tmp/unique-swh-capture
+  python bin/render-same-way-home lifecycle --work /tmp/unique-swh-capture
+  python bin/render-same-way-home finish --work /tmp/unique-swh-capture
+Capture and lifecycle may run concurrently. Capture takes about 4.5 minutes.
+Each process uses a private PipeWire runtime and randomly allocated UDP ports.
+The musical sources stay unchanged; only the frozen copy receives logging.
+Outputs are float WAV, MP3, three unnormalized excerpts, and checked metadata.
+The ffmpeg path below belongs to the existing pinned project environment.
+"""
+from pathlib import Path
+import argparse, hashlib, json, os, re, shutil, socket, subprocess, tempfile, time
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES = ['pieces/same-way-home' + x + '.scd' for x in ['', '-form', '-electronic-voice-am', '-round-bass', '-synthetic-drums', '-synthetic-rushes', '-singer-returns', '-diffsinger-vocal']]
+SAMPLES = ['samples/same-way-home' + x + '.wav' for x in ['-diffsinger', '-lamp-answer', '-swell-return', '-door-echo']]
+CONFIG = ['bin/sclang', 'flake.nix', 'flake.lock', 'nix/instruments.nix', 'nix/make-presets.py', 'emacs/supercollider-project.el', 'openutau/same-way-home-vocal-plan.json']
+FFMPEG = '/nix/store/gjzf3dca4v804mx46z1xnr2vqmi8r90n-ffmpeg-7.1.1-bin/bin/ffmpeg'
+def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def scstr(p): return json.dumps(str(p))
+def replace_once(s, old, new):
+    assert s.count(old) == 1, (old, s.count(old))
+    return s.replace(old, new)
+def port():
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        s.bind(('127.0.0.1',0)); return s.getsockname()[1]
+def freeze(w):
+    manifest = {p: sha(ROOT/p) for p in SOURCES + SAMPLES + CONFIG}
+    for p in SOURCES + SAMPLES:
+        target = w/'frozen'/p; target.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(ROOT/p,target)
+    (w/'sources.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    (w/'revision.txt').write_text(subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True))
+    return manifest
+
+def instrument(w):
+    src = (w/'frozen'/SOURCES[0]).read_text()
+    src = replace_once(src, 'var voice = voices[name];', 'var voice = voices[name];\n        ["AUDIT_NOTE", name, pitch, hold, Main.elapsedTime].join("|").postln;')
+    src = replace_once(src, 'var barNumber = 0;', 'var barNumber = 0;\n            s.bind { Synth(\\swhMeasureStart) };\n            ["AUDIT_START", Main.elapsedTime].join("|").postln;')
+    src = replace_once(src, 'var bassHits = rhythm.bass, breakHits = if(isVocalIntro, [], rhythm.drums);', 'var bassHits = rhythm.bass, breakHits = if(isVocalIntro, [], rhythm.drums);\n                    ["AUDIT_BAR", barNumber+1, Main.elapsedTime].join("|").postln;')
+    src = replace_once(src, 'vocalReturns.add(~swhSingerReturn.(cue).play(SystemClock));', '["AUDIT_CUE", cue.name, cue.startBeat, cue.sampleBeats, Main.elapsedTime].join("|").postln;\n                                vocalReturns.add(~swhSingerReturn.(cue).play(SystemClock));')
+    src = replace_once(src, 'space.set(\\t_reverse, 1);', '["AUDIT_REVERSE", barNumber+1, step, Main.elapsedTime].join("|").postln;\n                                space.set(\\t_reverse, 1);')
+    src = replace_once(src, 'bassSynth.set(\\freq, hit[1].midicps,', '["AUDIT_BASS", barNumber+1, hit[0], hit[1], Main.elapsedTime].join("|").postln;\n                                        bassSynth.set(\\freq, hit[1].midicps,')
+    src = replace_once(src, 'play.(\\swhCircuitKick, [', '["AUDIT_KICK", barNumber+1, step, Main.elapsedTime].join("|").postln;\n                                    play.(\\swhCircuitKick, [')
+    src = replace_once(src, 'Synth.head(group, ~swhCircuitInstruments[hit[1]],', 'if(hit[1] == \\kick) { ["AUDIT_KICK", barNumber+1, hit[0], Main.elapsedTime].join("|").postln };\n                                        ["AUDIT_DRUM", barNumber+1, hit[0], hit[1], Main.elapsedTime].join("|").postln;\n                                        Synth.head(group, ~swhCircuitInstruments[hit[1]],')
+    (w/'frozen/pieces/capture-score.scd').write_text(src)
+    (w/'instrumentation.diff').write_text(subprocess.run(['diff','-u',str(w/'frozen'/SOURCES[0]),str(w/'frozen/pieces/capture-score.scd')],capture_output=True,text=True).stdout)
+
+def header():
+    return f'''Server.local.stopAliveThread;
+Server.local.addr = NetAddr("127.0.0.1", {port()});
+s = Server(\\swhPrivate, NetAddr("127.0.0.1", {port()}));
+Server.default = s;
+s.options.numInputBusChannels = 0;
+'''
+
+def write_capture(w):
+    (w/'capture.scd').write_text('('+header()+f'''
+s.options.numOutputBusChannels = 3;
+s.recHeaderFormat = "wav"; s.recSampleFormat = "float";
+s.waitForBoot {{
+    var deadline;
+    ["SWH_INSTRUMENTS", "SWH_SURGE_VST", "SWH_SFIZZ_VST", "SWH_CHOWPHASER_VST"].do {{ |key| ["RUNTIME", key, key.getenv].join("|").postln }};
+    SynthDef(\\swhMeasureStart, {{ Out.ar(2, Impulse.ar(0)); Line.kr(0,1,0.1,doneAction:2) }}).add;
+    s.sync; s.prepareForRecord({scstr(w/'raw.wav')}, 3); s.sync; s.record;
+    {scstr(w/'frozen/pieces/capture-score.scd')}.load;
+    deadline = Main.elapsedTime + 90;
+    while {{ (~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) and: {{ Main.elapsedTime < deadline }} }} {{ 0.05.wait }};
+    if(~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) {{ Error("Loading timed out").throw }};
+    "CAPTURE_PLAYING".postln;
+    (120 * 4 * 60 / 116 + 10).wait;
+    s.stopRecording; s.sync; 0.5.wait; s.addr.sendMsg('/status'); 0.5.wait;
+    ["FINAL_SYNTH_COUNT", s.numSynths].postln;
+    ["FINAL_BUFFER_COUNT", s.bufferAllocator.blocks.size].postln;
+    ["FINAL_SPACE", ~sameWayHomeSpace].postln;
+    s.quit; 0.3.wait; 0.exit;
+}};
+)''')
+
+def write_lifecycle(w):
+    (w/'lifecycle.scd').write_text('('+header()+f'''
+s.waitForBoot {{
+    var failed = false, score = {scstr(w/'frozen'/SOURCES[0])};
+    var awaitPlaying = {{
+        var deadline = Main.elapsedTime + 90;
+        while {{ (~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) and: {{ Main.elapsedTime < deadline }} }} {{ 0.05.wait }};
+        if(~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) {{ "ERROR: loading timed out".postln; 1.exit }};
+    }};
+    var checkStopped = {{ |name|
+        s.addr.sendMsg('/status'); 0.4.wait;
+        [name, s.numSynths, s.bufferAllocator.blocks.size, ~sameWayHomeSpace].postln;
+        if(s.numSynths != 0 or: {{ s.bufferAllocator.blocks.size != 0 or: {{ ~sameWayHomeSpace.notNil }} }}) {{ failed = true }};
+    }};
+    score.load; 0.15.wait; score.load; awaitPlaying.value;
+    "LOADING_INTERRUPTION_RECOVERED".postln;
+    28.wait; // intro vocal is active and AM hook has begun
+    score.load; 0.2.wait; awaitPlaying.value;
+    "REEVALUATION_DURING_AM_AND_VOCAL_RECOVERED".postln;
+    28.wait; CmdPeriod.run;
+    Routine({{
+        1.wait; checkStopped.("CMD_PERIOD_STOP");
+        s.quit; 0.3.wait;
+        if(failed) {{ 1.exit }} {{ "LIFECYCLE_PASSED".postln; 0.exit }};
+    }}).play(AppClock);
+}};
+)''')
+    (w/'check.el').write_text(f''';;; -*- lexical-binding: t; -*-\n(let ((status (call-process {scstr(ROOT/'bin/sclang')} nil t nil "-u" "{port()}" "-D" {scstr(w/'lifecycle.scd')})))
+  (princ (buffer-string))
+  (kill-emacs (if (numberp status) status 1)))\n''')
+
+def run(w, mode):
+    runtime=Path(tempfile.mkdtemp(prefix='swh-120-pw-')); procs=[]
+    env=os.environ.copy(); env.update(PIPEWIRE_RUNTIME_DIR=str(runtime),PIPEWIRE_REMOTE='pipewire-0',QT_QPA_PLATFORM='offscreen')
+    # Make the accepted voice explicit and exclude caller overrides.
+    env.update(SWH_LEAD_VOICE='am', SWH_AM_LEVEL='1.6972')
+    try:
+        with (w/(mode+'-pipewire.log')).open('w') as pl, (w/(mode+'.log')).open('w') as sl:
+            p=subprocess.Popen(['/run/current-system/sw/bin/pipewire'],env=env,stdout=pl,stderr=pl); procs.append(p)
+            for _ in range(100):
+                if (runtime/'pipewire-0').exists(): break
+                time.sleep(.05)
+            assert (runtime/'pipewire-0').exists(), 'private PipeWire did not start'
+            cmd=([str(ROOT/'bin/sclang'),'-u',str(port()),'-D',str(w/'capture.scd')] if mode=='capture' else ['/home/neptune/.nix-profile/bin/emacs','--quick','--batch','--load',str(w/'check.el')])
+            (w/(mode+'-command.json')).write_text(json.dumps({'argv':cmd,'runtime':str(runtime),'environment':{k:env[k] for k in ['PIPEWIRE_RUNTIME_DIR','PIPEWIRE_REMOTE','QT_QPA_PLATFORM','SWH_LEAD_VOICE','SWH_AM_LEVEL']}},indent=2))
+            p=subprocess.Popen(cmd,env=env,stdout=sl,stderr=sl); procs.append(p)
+            # Freeze immutable Nix dependency identities while the child is alive.
+            if mode == 'capture':
+                for _ in range(100):
+                    try:
+                        exe = Path('/proc') / str(p.pid) / 'exe'
+                        resolved = str(exe.resolve())
+                        if '/nix/store/' in resolved and 'sclang' in resolved:
+                            store_path = '/'.join(resolved.split('/')[:4])
+                            closure = subprocess.check_output(['nix','--extra-experimental-features','nix-command flakes','path-info','--json','--json-format','1','--recursive',store_path], text=True)
+                            (w/'nix-closure.json').write_text(closure)
+                            break
+                    except (OSError, subprocess.CalledProcessError):
+                        pass
+                    time.sleep(.1)
+                assert (w/'nix-closure.json').exists(), 'cannot freeze pinned runtime closure'
+            code=p.wait(timeout=430 if mode=='capture' else 260)
+            assert code==0, (mode,code)
+    finally:
+        for p in reversed(procs):
+            if p.poll() is None:
+                p.terminate()
+                try: p.wait(timeout=5)
+                except subprocess.TimeoutExpired: p.kill(); p.wait()
+        shutil.rmtree(runtime)
+
+def expected_schedule(w):
+    script = '(\nvar tick = 60/116/4;\n"/tmp/swh-120-bars-20261107/frozen/pieces/same-way-home-form.scd".load;\n(1..120).do { |bar|\n    var config = ~swhFormBar.(bar), events = ~swhFormEvents.(bar);\n    [ [\\lead, \\guitar, 0.32], [\\counter, \\counter, 0.42], [\\piano, \\piano, 0], [\\lamp, \\lamp, 0], [\\pad, \\swell, 0] ].do { |spec|\n        var allowed = (spec[0] != \\lead or: {config.leadGain > 0}) and: {spec[0] != \\counter or: {config.counterGain > 0}};\n        if(allowed) { events[spec[0]].do { |row|\n            ["EXPECTED", spec[1], (bar-1)*16+row[0], row[1], row[2]*tick+spec[2]].join("|").postln;\n            if(spec[0] == \\piano and: {row[0] == 6}) {\n                ["EXPECTED", \\piano, (bar-1)*16+row[0]+1.75, row[1], 0.16].join("|").postln;\n            };\n        } };\n    };\n};\n0.exit;\n)\n'
+    script = script.replace("/tmp/swh-120-bars-20261107", str(w))
+    (w/"expected.scd").write_text(script)
+    env=os.environ.copy(); env["QT_QPA_PLATFORM"]="offscreen"
+    with (w/"expected.log").open("w") as output:
+        subprocess.run([str(ROOT/"bin/sclang"), "-u", str(port()), "-D", str(w/"expected.scd")],env=env,stdout=output,stderr=subprocess.STDOUT,timeout=100,check=True)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('mode',choices=['prepare','capture','lifecycle','finish'])
+    parser.add_argument('--work',type=Path,required=True,help='unique absolute scratch directory, reused by the four stages')
+    args=parser.parse_args(); w=args.work.resolve(); w.mkdir(parents=True,exist_ok=True)
+    if args.mode=='prepare': freeze(w); instrument(w); write_capture(w); write_lifecycle(w)
+    elif args.mode in ['capture','lifecycle']: run(w,args.mode)
+    else: finish(w)
+
+# Verification/export is kept here so the source manifest also identifies it.
+def finish(w):
+    from scipy.io import wavfile
+    import numpy as np
+    hashes=json.loads((w/'sources.json').read_text())
+    assert all(sha(ROOT/p)==h for p,h in hashes.items()), 'source changed since capture preparation'
+    log=(w/'capture.log').read_text(); life=(w/'lifecycle.log').read_text()
+    for label,txt in [('capture',log),('lifecycle',life)]:
+        cleaned='\n'.join(l for l in txt.splitlines() if not re.fullmatch(r"error \(ignored\): SQLite database '.+' is busy",l))
+        assert not re.search(r'ERROR|FAILURE|alloc failed|no buffer data',cleaned,re.I), label+' contains errors'
+    for marker in ['[FINAL_SYNTH_COUNT, 0]','[FINAL_BUFFER_COUNT, 0]','[FINAL_SPACE, nil]']:
+        assert marker in log,marker
+    assert 'Same Way Home — final resonance' in log
+    assert 'LIFECYCLE_PASSED' in life and '[CMD_PERIOD_STOP, 0, 0, nil]' in life
+    rows=[l.split('|') for l in log.splitlines() if l.startswith('AUDIT_')]
+    start=float(next(r[1] for r in rows if r[0]=='AUDIT_START')); tick=60/116/4
+    bars=[r for r in rows if r[0]=='AUDIT_BAR']; assert [int(r[1]) for r in bars]==list(range(1,121))
+    assert max(abs(float(r[2])-start-(int(r[1])-1)*16*tick) for r in bars)<.04
+    expected_boundaries=[1,13,21,29,37,45,53,61,77,85,93,97,101,109]
+    assert list(map(int,re.findall(r'Same Way Home — .*\(bar (\d+)\)',log)))==expected_boundaries
+    expected_schedule(w)
+    expected=[r.split('|') for r in (w/'expected.log').read_text().splitlines() if r.startswith('EXPECTED|')]
+    notes=[r for r in rows if r[0]=='AUDIT_NOTE']; assert all(round(float(r[2]))%12 in [0,2,4,5,7,9,10] for r in notes)
+    def canonical_actual(r):
+        return (r[1], round((float(r[-1])-start)/tick*4)/4, int(r[2]), round(float(r[3]),6))
+    def canonical_expected(r):
+        return (r[1], float(r[2]), int(r[3]), round(float(r[4]),6))
+    assert sorted(map(canonical_actual,notes))==sorted(map(canonical_expected,expected)), 'actual pitched schedule differs from helper'
+    bass=[r for r in rows if r[0]=='AUDIT_BASS']; kicks=[r for r in rows if r[0]=='AUDIT_KICK']
+    assert [(r[1],float(r[2])) for r in bass]==[(r[1],float(r[2])) for r in kicks]
+    assert all(int(r[3])%12 in [0,2,4,5,7,9,10] for r in bass)
+    cues=[r for r in rows if r[0]=='AUDIT_CUE']; assert [(r[1],float(r[2]),float(r[3])) for r in cues]==[('lamp_answer',118,17),('swell_return',380,21.5),('door_echo',462,9.5)]
+    cue_samples={c: wavfile.read(ROOT/p)[1].shape[0]/wavfile.read(ROOT/p)[0] for c,p in zip(['intro','lamp_answer','swell_return','door_echo'],SAMPLES)}
+    assert max(abs(float(r[-1])-start-float(r[2])*4*tick) for r in cues)<.04
+    for r in cues: assert cue_samples[r[1]] <= float(r[3])*60/116 + .001, 'phrase exceeds scheduled buffer window'
+    schedule_errors=[abs((float(r[-1])-start)-((int(r[1])-1)*16+float(r[2]))*tick) for r in bass]
+    assert max(schedule_errors)<.04, max(schedule_errors)
+    sr,a=wavfile.read(w/'raw.wav'); assert sr==48000 and a.ndim==2 and a.shape[1]==3 and a.dtype==np.float32 and np.isfinite(a).all()
+    markers=np.flatnonzero(np.abs(a[:,2])>.5); assert len(markers)==1
+    begin=max(0,int(markers[0])-960); music_seconds=120*4*60/116
+    end=begin+round((music_seconds+9.1)*sr); x=a[begin:end,:2]
+    assert len(x)==end-begin and np.max(np.abs(x[-24000:]))==0
+    def metrics(x):
+        return {'seconds':len(x)/sr,'sample_rate':sr,'channels':x.shape[1],'finite':bool(np.isfinite(x).all()),'peak':float(np.max(np.abs(x))),'rms_dbfs':float(20*np.log10(np.sqrt(np.mean(x.astype(float)**2)))),'final_half_second_peak':float(np.max(np.abs(x[-24000:]))),'last_sample_peak':float(np.max(np.abs(x[-1])))}
+    assert .01<metrics(x)['peak']<.94 and music_seconds>240
+    out=ROOT/'renders'; out.mkdir(exist_ok=True)
+    wav=out/'same-way-home-120-bars-full.wav'; wavfile.write(wav,sr,x)
+    mp3=wav.with_suffix('.mp3'); subprocess.run([FFMPEG,'-v','error','-y','-i',str(wav),'-c:a','libmp3lame','-q:a','2',str(mp3)],check=True)
+    decoded=w/'mp3-decoded.wav'; subprocess.run([FFMPEG,'-v','error','-y','-i',str(mp3),'-c:a','pcm_f32le',str(decoded)],check=True)
+    ds,y=wavfile.read(decoded); assert np.max(np.abs(y[-24000:])) < 1e-6
+    assert ds==sr and y.shape==x.shape and np.isfinite(y).all() and np.max(np.abs(y))<.94
+    excerpts=[]
+    for title,first,last in [('breakdown-to-middle',57,64),('final-vocal-crest',93,100),('aftermath-to-arrival',105,112)]:
+        # One bar of lead-in, one second of release. Only the final 0.35 s is faded.
+        t0=(first-2)*4*60/116; t1=last*4*60/116+1
+        clip=x[round(t0*sr):round(t1*sr)].copy(); n=round(.35*sr); clip[-n:]*=np.linspace(1,0,n)[:,None]
+        p=out/('same-way-home-120-bars-'+title+'.wav'); wavfile.write(p,sr,clip)
+        excerpts.append({'path':str(p.relative_to(ROOT)), 'sha256':sha(p),'focus_bars':[first,last],'source_start_seconds':t0,'source_end_seconds':t1,'focus_entry_seconds':.02+4*60/116,'transition_bar':first+4,'transition_entry_seconds':.02+5*4*60/116,'fade_out_seconds':.35,'gain':1,'metrics':metrics(clip)})
+    reverse=[r for r in rows if r[0]=='AUDIT_REVERSE']
+    assert any(int(r[1])==84 and int(r[2])==12 for r in reverse)
+    def note_position(r): return round((float(r[-1])-start)/tick, 3)
+    final_e=[r for r in notes if r[1]=='lamp' and int(r[2])==76 and abs(note_position(r)-(117*16+2))<.1]
+    assert len(final_e)==1
+    e_time=float(final_e[0][-1])-start
+    sustaining_d=[r for r in notes if r[1]=='swell' and int(r[2])%12==2 and float(r[-1])-start <= e_time and e_time+float(final_e[0][3]) <= float(r[-1])-start+float(r[3])+.001]
+    assert sustaining_d, 'final E must enter over held D'
+    assert not [r for r in notes if (float(r[-1])-start)/tick >= 118*16-.1], 'new pitched attack in final two bars'
+    assert not [r for r in rows if r[0] in ['AUDIT_BASS','AUDIT_KICK','AUDIT_DRUM'] and int(r[1])>=119]
+    bar84_rest=[r for r in notes if 83*16+8-.1 <= (float(r[-1])-start)/tick <84*16-.1 and r[1] in ['guitar','counter','piano']]
+    assert not bar84_rest
+    assert not [r for r in rows if r[0] in ['AUDIT_BASS','AUDIT_KICK','AUDIT_DRUM'] and int(r[1])==84 and float(r[2])>=8]
+    runtime={r[1]:r[2] for r in (l.split('|') for l in log.splitlines() if l.startswith('RUNTIME|'))}
+    external={}
+    for key,path in runtime.items():
+        pp=Path(path)
+        external[key]={'path':path,'files':{str(p.relative_to(pp)):sha(p) for p in sorted(pp.rglob('*')) if p.is_file()}}
+    warnings=[l for l in (log+'\n'+life).splitlines() if re.search("warn|ignored|could not|couldn't|failed|Cannot|unavailable",l,re.I)]
+    trace=ROOT/'samples/same-way-home-120-bars-events.tsv'
+    trace.write_text('\n'.join('\t'.join(r) for r in rows)+'\n')
+    runtime_manifest=ROOT/'samples/same-way-home-120-bars-runtime.json'
+    runtime_manifest.write_text(json.dumps({path:{k:info[k] for k in ['narHash','narSize','references']} for path,info in json.loads((w/'nix-closure.json').read_text()).items()}, separators=(',',':'))+'\n')
+    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(ROOT)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(ROOT)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(ROOT)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(ROOT)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
+    target=ROOT/'samples/same-way-home-120-bars.json'; target.write_text(json.dumps(metadata,indent=2)+'\n'); print(json.dumps({k:metadata[k] for k in ['capture','mp3','excerpts','lifecycle','warnings']},indent=2))
+
+if __name__=='__main__': main()
