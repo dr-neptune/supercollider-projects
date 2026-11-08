@@ -1,0 +1,62 @@
+# Same Way Home 120-bar Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development. Steps use checkbox syntax for tracking.
+
+**Goal:** Implement the approved structural handoff as a catchy song with more than four minutes of written music.
+
+**Architecture:** One score integrator owns the form helper and main score. A separate worker owns capture/verification tooling and rendered metadata after the score is frozen. The controller owns Linear and branch integration. Review each task before proceeding and review the full change before delivery.
+
+**Tech Stack:** Existing pinned SuperCollider via bin/sclang, native AM/bass, VST piano/pad, DiffSinger WAVs, private PipeWire, Python audio checks, Git/Linear.
+
+**Spec:** `docs/superpowers/specs/2026-11-07-same-way-home-120-bars-design.md`.
+
+## Global Constraints
+
+- Reuse existing engines and samples; no new packages or voice generation.
+- Preserve AM timbre, native round mono bass, linked kick hook, and D-natural-minor pitch set.
+- Preserve the twelve-bar lamp-backed intro, all vocal samples, levels, pickups, and internal phrasing; only later cue positions move.
+- Keep earlier alternatives and unrelated dirty files intact; one owner edits shared score files.
+- Preserve the 8.5-second ending release and final E-over-D colour.
+- Avoid constant exposed segmentation; use omissions, register, dialogue and contrast.
+- Use bin/sclang, private audio runtime/ports, frozen source hashes, actual audio captures.
+- Deliver short in-context previews, verified full WAV/MP3, lifecycle evidence and scoped Git/Linear updates.
+
+## Review Focus
+
+- Section boundaries must remain correct after the expansion; no old section-index or hardcoded bar assumptions.
+- Whole vocal pickups must play at 118/380/462 quarter-note cue starts, with the final phrase surviving the taper.
+- All sounding bass attacks must coincide with kicks; hook pitches/groove remain recognizable.
+- Selective note gates cannot create out-of-scale pitches or remove the closing D cadence and E-over-D ending.
+- Async load, notes and cleanup must survive reevaluation and emergency stop without leaked nodes or buffers.
+
+### Task 1: Compose and integrate the 120-bar form
+
+**Files:** Modify `pieces/same-way-home.scd`, `openutau/same-way-home-vocal-plan.json`; create `pieces/same-way-home-form.scd`, `tests/same-way-home-form.scd` and optional closely scoped test runner. Do not modify singer-return defaults used by older sketches; remap copies in the main score.
+
+**Interfaces:** Form helper defines named sections, per-bar role/gains and event selection used directly by the main playback scheduler. Expose pure form decisions for language-only tests; keep rendering/engine code out of the helper. Renderer in Task 2 loads the ordinary main score from a frozen snapshot.
+
+- [ ] Read the spec and existing scheduler; create meaningful failing behavioral checks before helper implementation. Assert 120-bar total and boundaries 1,13,29,37,53,61,77,85,109; cue starts 118,380,462; intro/culmination/arrival role behavior; hook/bass invariants.
+- [ ] Implement the spec table and coordinate map. Compose a distinct related middle and gradual build. Preserve the actual bass/kick event relation wherever the pulse plays, using sparse paired accents elsewhere.
+- [ ] Remove old bar-index assumptions from harmony, singer space, arrival final note and pad envelope. Reserve high register for the relocated vocal; ensure a staged aftermath/arrival.
+- [ ] Run language-only checks with `QT_QPA_PLATFORM=offscreen bin/sclang -D tests/same-way-home-form.scd` and compile the main score without starting playback via Interpreter.compile. Verify changed pitches/event gates against D natural minor. Inspect complete diff and document results.
+- [ ] Update the vocal plan with current coordinates, leaving source samples and historical measured results clearly distinguished. Commit only Task 1 files, report changes/checks/concerns to controller.
+
+### Task 2: Render, verify and prepare listening exports
+
+**Files:** Create a reusable `bin/render-same-way-home` tool (or scoped Python runner), `samples/same-way-home-120-bars.json`; outputs `renders/same-way-home-120-bars-full.wav`/`.mp3` and three descriptively named excerpts. Capture scripts/logs/frozen copies live under this plan's scratch directory or a unique /tmp directory.
+
+**Interfaces:** Consume frozen Task 1 score and its real form helper/cues. No musical edits. Existing `/tmp/swh-am-full/run-sc.py`, `capture.scd`, `lifecycle.scd` demonstrate private PipeWire and timing-impulse capture; adapt deliberately, not by assuming old duration. Keep recorded beginning aligned to musical playback using a separate timing channel.
+
+- [ ] Freeze all score/helper/sample hashes. Render the actual full performance through bin/sclang with private PipeWire/ports and a bounded timeout long enough for loading + 120 bars + tail. Record log of section boundaries and natural cleanup.
+- [ ] Audit actual scheduled bass/kick/pitched events (test-only instrumentation or equivalent); check pitch set, bass alignment, cue starts, whole phrases and all section boundaries.
+- [ ] Verify float capture and final exports: stereo 48000 Hz, finite/non-silent, peak below 0.94, more than 240 seconds of music, expected approximately 256.8-second full file, silent final half-second. Decode/check MP3 too. No loudness normalization of excerpts.
+- [ ] Extract breakdown into middle (bars 57–64), final crest (93–100) and aftermath/arrival (105–112), with context/release fades as needed; document exact entry times and any excerpt-only fade.
+- [ ] Exercise load interruption, reevaluation during AM/vocals, natural completion and emergency stop with the project launcher, preferably through Emacs batch. Verify zero synths/buffers and no runtime errors. Log any known harmless startup warnings explicitly.
+- [ ] Save reproducible paths, source hashes, durations/peaks/cue checks and commands in metadata. Commit only Task 2 tooling/metadata (render audio remains ignored); report results.
+
+## Controller completion
+
+- [ ] Review each task's exact diff and evidence; route fixes to its implementer.
+- [ ] Full-branch review against spec and final source hashes. No redundant full render unless source changed.
+- [ ] Update KOL-13 description and handoff document with actual 120-bar status, previews, verified metrics and commit links. Preserve historical references as historical.
+- [ ] Push the scoped feature branch if possible; do not merge to main. Deliver inline previews and full render, source link and concise verification.

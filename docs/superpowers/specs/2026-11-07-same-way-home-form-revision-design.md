@@ -1,5 +1,7 @@
 # Same Way Home — form and foreground revision
 
+> Historical 72-bar coordinates. The active main-chat spec is `2026-11-07-same-way-home-120-bars-design.md`, which maps these roles into the authorized >4-minute arrangement.
+
 ## User request and handoff
 
 The user accepted the AM lead, asked for an academic critique of the current

@@ -1,5 +1,7 @@
 # Same Way Home Form Revision Implementation Plan
 
+> Superseded for execution by `2026-11-07-same-way-home-120-bars.md` after the main chat authorized the full >4-minute update. This file preserves the original 72-bar handoff.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development when permitted, or superpowers:executing-plans otherwise. Steps use checkbox syntax for tracking.
 
 **Goal:** Make the existing AM song develop through distinct phrase roles,
