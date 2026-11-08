@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "id": 629051,
+      "title": "Crunchy Drum Break 1 [164bpm] by deadrobotmusic",
+      "author": "deadrobotmusic",
+      "page": "https://freesound.org/people/deadrobotmusic/sounds/629051/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview_url": "https://cdn.freesound.org/previews/629/629051_11532701-hq.mp3",
+      "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+      "source_sha256": "9606e958d61f073f2602fb822e7d794f31e1d954bbbc4336a443841f474ab728",
+      "prepared_path": "tracks/open-windows/samples/freesound/break-164-fitted-160.wav",
+      "prepared_sha256": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+      "decoded_seconds": 11.707333333333333,
+      "prepared_seconds": 12.0,
+      "processing_filter": "atempo=0.9756111111111111,apad,atrim=duration=12,highpass=f=35,volume=0.776654223142015,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006"
+    },
+    {
+      "id": 629052,
+      "title": "Crunchy Drum Break 2 [128bpm] by deadrobotmusic",
+      "author": "deadrobotmusic",
+      "page": "https://freesound.org/people/deadrobotmusic/sounds/629052/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview_url": "https://cdn.freesound.org/previews/629/629052_11532701-hq.mp3",
+      "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+      "source_sha256": "63d98d0d74a17f81a007e5820592d90430f85f522e78a2a83f00f62c05d0d0a7",
+      "prepared_path": "tracks/open-windows/samples/freesound/break-128-fitted-160.wav",
+      "prepared_sha256": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "decoded_seconds": 15.0,
+      "prepared_seconds": 12.0,
+      "processing_filter": "atempo=1.25,apad,atrim=duration=12,highpass=f=35,volume=0.7871563755902118,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006"
+    },
+    {
+      "id": 236932,
+      "title": "Mag Reese Bass 2 by magnesium1",
+      "author": "magnesium1",
+      "page": "https://freesound.org/people/magnesium1/sounds/236932/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview_url": "https://cdn.freesound.org/previews/236/236932_4212462-lq.mp3",
+      "source_quality": "User-linked low-quality MP3 preview",
+      "source_sha256": "1851a7d822b1e6486ddfb7b8ef25a9f23c277e5f4f3be3037db2d22410c7317c",
+      "prepared_path": "tracks/open-windows/samples/freesound/mag-reese-c.wav",
+      "prepared_sha256": "6959eec761b6ac03c60d2e05bfeb3a56515e892d6ff778eeee5f9bc790b7aed8",
+      "decoded_seconds": 8.470583333333334,
+      "prepared_seconds": 8.470583333333334,
+      "processing_filter": "highpass=f=25,volume=0.9865738249241338,afade=t=in:d=0.002,afade=t=out:st=8.464583333333334:d=0.006"
+    }
+  ],
+  "note": "Original sound files are served by Freesound; the checked-in WAVs are processed excerpts/derivatives of the stated previews. No source recording from the historic Amen/Sesame breaks was added.",
+  "reference": "User-supplied Strudel roller reese with scrub() example by mestela; original SuperCollider arrangement and slice patterns."
+}

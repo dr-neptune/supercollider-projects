@@ -1,0 +1,46 @@
+{
+  "authorization": "User explicitly asks to implement the theory changes and add IDM / John Zorn flair.",
+  "constraints": [
+    "Approximately six minutes: 232 bars / 928 quarter notes at 160 BPM plus release.",
+    "Foreground synth chords and spacious effects",
+    "Sparse recurring melody; preserve the existing AM attack",
+    "Original arrangement; two deadrobotmusic break previews and magnesium1 Reese preview, all marked CC0, prepared as credited WAVs. No new instrument plugins.",
+    "Keep previous drafts and a level-matched short comparison between first liquid and restless break variants.",
+    "Integrate into the normal track entry point after checks"
+  ],
+  "tasks": [
+    {
+      "step": 1,
+      "work": "Add failing checks for varied harmonic durations, held-E common tone, motif recurrence, hard-cut/reset windows, contrasting middle and sparse melodic density.",
+      "status": "complete"
+    },
+    {
+      "step": 2,
+      "work": "Compose a pure form helper supplying harmony spans, events and cut windows; build the approved eight-bar harmonic question/answer and develop it across the full form.",
+      "status": "complete"
+    },
+    {
+      "step": 3,
+      "work": "Add written micro-edits, short dissonant reed-like FM stabs and ensemble changes. Cut the outgoing sound including effects, then restart the same sound engines to avoid old tails reappearing.",
+      "status": "complete"
+    },
+    {
+      "step": 4,
+      "work": "Render matched eight-bar before/after previews; present the new passage while independent full-length/lifecycle checks continue.",
+      "status": "complete"
+    },
+    {
+      "step": 5,
+      "work": "Verify six-minute full render, audio endings/headroom, real playback and lifecycle behavior, then integrate the exact checked sources and update Linear/evidence.",
+      "status": "complete"
+    }
+  ],
+  "rulings": [
+    "Execute locally with an isolated worktree; no commit/push requested.",
+    "Interpret the added flair as abrupt written ensemble changes, displaced electronic percussion and short abrasive episodes; preserve a strong major-key home and spacious stretches.",
+    "The latest liquid-jungle request replaces the 116 BPM synthetic-drum approach; retain major-oriented harmony, sparse recurring motif and selected collage cuts.",
+    "Keep the groove in 4/4; create asymmetry through harmonic durations, five-plus-three-bar phrasing and displaced break subdivisions.",
+    "Only sampled break events change in the restless iteration; all non-break events and cuts compare equal to the first liquid preview."
+  ],
+  "latest_direction": "Liquid jungle / DnB at 160 BPM, using Freesound breaks and the Reese sample in the supplied Strudel example. Latest feedback: make the breaks more restless."
+}

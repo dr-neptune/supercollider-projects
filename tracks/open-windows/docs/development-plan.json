@@ -1,0 +1,43 @@
+{
+  "authorization": "User asks to implement all five theory proposals and permits bass synth changes.",
+  "constraints": [
+    "Preserve 160 BPM liquid-jungle direction and credited sample assets",
+    "Keep 232 bars / 928 quarter notes and approximately six minutes",
+    "Keep sparse lead and accepted restless drum vocabulary",
+    "Reuse pinned runtime and native synths; no new libraries or samples",
+    "Preserve earlier source/audio and unrelated concurrent changes"
+  ],
+  "tasks": [
+    {
+      "step": 1,
+      "work": "Test bass-answer/approach behavior, motif transformations, chromatic inner line, 16-bar drum roles and A-major bridge/coda reallocation; watch checks fail.",
+      "status": "complete"
+    },
+    {
+      "step": 2,
+      "work": "Implement all five musical changes in the pure form; retain an eight-bar first statement and build deliberate later transformations.",
+      "status": "complete"
+    },
+    {
+      "step": 3,
+      "work": "Refine mono Reese articulation for short answers and sustained roots, keeping the sample and mono low end.",
+      "status": "complete"
+    },
+    {
+      "step": 4,
+      "work": "Render matched eight-bar mix and bass solo, then A-major return and full six-minute song; present listening preview while independent checks continue.",
+      "status": "complete"
+    },
+    {
+      "step": 5,
+      "work": "Verify integrated source, full audio, buffer/reset lifecycles and independent review; save provenance and Linear milestones.",
+      "status": "complete"
+    }
+  ],
+  "rulings": [
+    "Use the existing isolated codex/open-windows-idm worktree, refreshed with current owned score/form/tests.",
+    "Insert the 16-bar A-major bridge after the build and before the final return, so Amaj7-A7-D and G#-G-F# lead directly into that return. Reduce coda 40 to 24 bars.",
+    "Musical settings beyond explicit notes/structure remain assistant choices for listening."
+  ],
+  "feedback": "User asks to bring the bass answer forward; short answer and approach levels raised about 2.5 dB."
+}

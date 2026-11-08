@@ -1,365 +1,1619 @@
 {
   "title": "Open Windows",
   "track_number": 2,
-  "status": "Rendered instrumental draft; latest chord/space revision awaiting listening feedback",
+  "status": "User accepted the developed six-minute liquid-jungle version with the bass answer brought forward; saved as the approved composition checkpoint.",
   "requests": [
     "Make a second song based on song 1, more major oriented, with advanced harmonics and rhythms, as an scd file.",
     "Make this one more expansive and run approximately six minutes.",
-    "Use more synth chords and effects and have less busyness in the melody."
+    "Use more synth chords and effects and have less busyness in the melody.",
+    "Implement the theory changes and add IDM / John Zorn flair.",
+    "Use Freesound samples for a liquid jungle DnB track, following the supplied Strudel roller reese with scrub() example by mestela.",
+    "Make the breaks more restless.",
+    "Implement all five theory refinements; bass synth changes are permitted.",
+    "Bring the bass answer forward."
   ],
   "composition": {
-    "key": "D major",
-    "bpm": 116,
-    "bars": 168,
-    "quarter_notes": 672,
-    "music_seconds": 347.58620689655174,
-    "render_seconds": 360.18666666666667,
+    "key": "D-major home with an A-major contrasting passage and modal mixture",
+    "bpm": 160,
+    "bars": 232,
+    "quarter_notes": 928,
+    "music_seconds": 348,
+    "render_seconds": 360.60133333333334,
     "sections": [
       {
-        "name": "Air through the curtains",
-        "start_bar": 1,
-        "start_quarter_note": 0.0,
-        "start_seconds_in_full_render": 0.08
+        "start_beat": 0.0,
+        "bars": 16,
+        "style": "intro",
+        "name": "Mist / the held E",
+        "start_seconds": 0.08
       },
       {
-        "name": "Windows open / theme",
-        "start_bar": 17,
-        "start_quarter_note": 64.0,
-        "start_seconds_in_full_render": 33.18344827586207
+        "start_beat": 64.0,
+        "bars": 32,
+        "style": "theme",
+        "name": "First current / the question",
+        "start_seconds": 24.08
       },
       {
-        "name": "The room gets wider",
-        "start_bar": 41,
-        "start_quarter_note": 160.0,
-        "start_seconds_in_full_render": 82.83862068965517
+        "start_beat": 192.0,
+        "bars": 16,
+        "style": "lift",
+        "name": "Open water",
+        "start_seconds": 72.08
       },
       {
-        "name": "Across the courtyard / reply",
-        "start_bar": 57,
-        "start_quarter_note": 224.0,
-        "start_seconds_in_full_render": 115.94206896551724
+        "start_beat": 256.0,
+        "bars": 32,
+        "style": "reply",
+        "name": "Second current / a different answer",
+        "start_seconds": 96.08
       },
       {
-        "name": "Everything suspended",
-        "start_bar": 81,
-        "start_quarter_note": 320.0,
-        "start_seconds_in_full_render": 165.59724137931036
+        "start_beat": 384.0,
+        "bars": 24,
+        "style": "quiet",
+        "name": "Under the surface",
+        "start_seconds": 144.08
       },
       {
-        "name": "Seven steps / nine steps",
-        "start_bar": 97,
-        "start_quarter_note": 384.0,
-        "start_seconds_in_full_render": 198.70068965517243
+        "start_beat": 480.0,
+        "bars": 16,
+        "style": "montage",
+        "name": "Radio cuts / four ensembles",
+        "start_seconds": 180.08
       },
       {
-        "name": "Gathering light",
-        "start_bar": 113,
-        "start_quarter_note": 448.0,
-        "start_seconds_in_full_render": 231.8041379310345
+        "start_beat": 544.0,
+        "bars": 8,
+        "style": "build",
+        "name": "The intake of breath",
+        "start_seconds": 204.08
       },
       {
-        "name": "Windows open / full return",
-        "start_bar": 121,
-        "start_quarter_note": 480.0,
-        "start_seconds_in_full_render": 248.35586206896554
+        "start_beat": 576.0,
+        "bars": 16,
+        "style": "bridge",
+        "name": "A window facing east",
+        "start_seconds": 216.08
       },
       {
-        "name": "Daylight stays",
-        "start_bar": 153,
-        "start_quarter_note": 608.0,
-        "start_seconds_in_full_render": 314.56275862068964
+        "start_beat": 640.0,
+        "bars": 48,
+        "style": "final",
+        "name": "Wide current / the earned return",
+        "start_seconds": 240.08
+      },
+      {
+        "start_beat": 832.0,
+        "bars": 24,
+        "style": "coda",
+        "name": "Daylight on the water",
+        "start_seconds": 312.08
       }
     ],
-    "harmonic_colours": [
-      "Dmaj9 and D6/9 tonic",
-      "Gmaj9(#11) Lydian colour",
-      "A13/C# and Dmaj9/F# inversions",
-      "B7(b9) to Em9",
-      "F#7(b9) to Bm11",
-      "Gm6(add9) borrowed iv resolving to D6/9"
-    ],
-    "rhythm": [
-      "Shared bass/kick accents",
-      "Sparse five-against-four counterline",
-      "Rotating seven-in-sixteen hi-hats",
-      "Alternating 7/8 and 9/8 in bars 97\u2013112",
-      "Short triplet and quintuplet fills"
-    ],
-    "current_attack_counts": {
-      "key": 122,
-      "pad": 820,
-      "kick": 458,
-      "bass": 458,
-      "hat": 1176,
-      "rim": 275,
-      "lead": 174,
-      "crash": 30,
-      "snare": 307,
-      "counter": 104
+    "harmony_span_count": 192,
+    "event_count": 3495,
+    "cut_count": 18,
+    "attack_counts": {
+      "pad": 964,
+      "key": 43,
+      "kick": 92,
+      "break": 1920,
+      "bass": 316,
+      "lead": 151,
+      "reed": 9
     },
-    "lead_attacks_before": 522,
-    "lead_attacks_after": 174,
-    "maximum_lead_attacks_per_bar": 2,
-    "final_no_attack_bars": [
-      165,
-      166,
-      167,
-      168
+    "role_counts": {
+      "normal": 1159,
+      "roll": 1885,
+      "innerLine": 49,
+      "commonTone": 10,
+      "motif": 95,
+      "bassAnswer": 83,
+      "approach": 11,
+      "answer": 27,
+      "intrusion": 44,
+      "resume": 78,
+      "augmentation": 6,
+      "anticipation": 40,
+      "registerLift": 8
+    },
+    "harmony": [
+      {
+        "start_beat": 0.0,
+        "end_beat": 12.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 12.0,
+        "end_beat": 16.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 16.0,
+        "end_beat": 24.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 24.0,
+        "end_beat": 32.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 32.0,
+        "end_beat": 40.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 40.0,
+        "end_beat": 48.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 48.0,
+        "end_beat": 56.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 56.0,
+        "end_beat": 64.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 64.0,
+        "end_beat": 70.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 70.0,
+        "end_beat": 72.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 72.0,
+        "end_beat": 76.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 76.0,
+        "end_beat": 79.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 79.0,
+        "end_beat": 80.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 80.0,
+        "end_beat": 84.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 84.0,
+        "end_beat": 88.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 88.0,
+        "end_beat": 92.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 92.0,
+        "end_beat": 96.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 96.0,
+        "end_beat": 100.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 100.0,
+        "end_beat": 102.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 102.0,
+        "end_beat": 108.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 108.0,
+        "end_beat": 111.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 111.0,
+        "end_beat": 112.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 112.0,
+        "end_beat": 116.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 116.0,
+        "end_beat": 120.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 120.0,
+        "end_beat": 124.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 124.0,
+        "end_beat": 128.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 128.0,
+        "end_beat": 134.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 134.0,
+        "end_beat": 136.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 136.0,
+        "end_beat": 140.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 140.0,
+        "end_beat": 143.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 143.0,
+        "end_beat": 144.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 144.0,
+        "end_beat": 148.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 148.0,
+        "end_beat": 152.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 152.0,
+        "end_beat": 156.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 156.0,
+        "end_beat": 160.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 160.0,
+        "end_beat": 166.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 166.0,
+        "end_beat": 168.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 168.0,
+        "end_beat": 172.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 172.0,
+        "end_beat": 175.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 175.0,
+        "end_beat": 176.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 176.0,
+        "end_beat": 180.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 180.0,
+        "end_beat": 184.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 184.0,
+        "end_beat": 188.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 188.0,
+        "end_beat": 192.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 192.0,
+        "end_beat": 200.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 200.0,
+        "end_beat": 206.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 206.0,
+        "end_beat": 208.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 208.0,
+        "end_beat": 216.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 216.0,
+        "end_beat": 224.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 224.0,
+        "end_beat": 232.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 232.0,
+        "end_beat": 236.0,
+        "chord": "Cmaj7/D"
+      },
+      {
+        "start_beat": 236.0,
+        "end_beat": 240.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 240.0,
+        "end_beat": 246.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 246.0,
+        "end_beat": 248.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 248.0,
+        "end_beat": 256.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 256.0,
+        "end_beat": 262.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 262.0,
+        "end_beat": 266.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 266.0,
+        "end_beat": 268.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 268.0,
+        "end_beat": 271.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 271.0,
+        "end_beat": 272.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 272.0,
+        "end_beat": 276.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 276.0,
+        "end_beat": 280.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 280.0,
+        "end_beat": 284.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 284.0,
+        "end_beat": 288.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 288.0,
+        "end_beat": 294.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 294.0,
+        "end_beat": 298.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 298.0,
+        "end_beat": 300.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 300.0,
+        "end_beat": 303.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 303.0,
+        "end_beat": 304.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 304.0,
+        "end_beat": 308.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 308.0,
+        "end_beat": 312.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 312.0,
+        "end_beat": 316.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 316.0,
+        "end_beat": 320.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 320.0,
+        "end_beat": 326.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 326.0,
+        "end_beat": 330.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 330.0,
+        "end_beat": 332.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 332.0,
+        "end_beat": 335.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 335.0,
+        "end_beat": 336.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 336.0,
+        "end_beat": 340.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 340.0,
+        "end_beat": 344.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 344.0,
+        "end_beat": 348.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 348.0,
+        "end_beat": 352.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 352.0,
+        "end_beat": 358.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 358.0,
+        "end_beat": 362.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 362.0,
+        "end_beat": 364.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 364.0,
+        "end_beat": 367.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 367.0,
+        "end_beat": 368.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 368.0,
+        "end_beat": 372.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 372.0,
+        "end_beat": 376.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 376.0,
+        "end_beat": 380.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 380.0,
+        "end_beat": 384.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 384.0,
+        "end_beat": 400.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 400.0,
+        "end_beat": 408.0,
+        "chord": "Cmaj7/D"
+      },
+      {
+        "start_beat": 408.0,
+        "end_beat": 416.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 416.0,
+        "end_beat": 428.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 428.0,
+        "end_beat": 432.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 432.0,
+        "end_beat": 448.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 448.0,
+        "end_beat": 456.0,
+        "chord": "Ebmaj7(#11)/D"
+      },
+      {
+        "start_beat": 456.0,
+        "end_beat": 464.0,
+        "chord": "D quartal"
+      },
+      {
+        "start_beat": 464.0,
+        "end_beat": 472.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 472.0,
+        "end_beat": 480.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 480.0,
+        "end_beat": 487.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 487.0,
+        "end_beat": 492.0,
+        "chord": "D quartal"
+      },
+      {
+        "start_beat": 492.0,
+        "end_beat": 496.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 496.0,
+        "end_beat": 504.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 504.0,
+        "end_beat": 510.0,
+        "chord": "Cmaj7/D"
+      },
+      {
+        "start_beat": 510.0,
+        "end_beat": 512.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 512.0,
+        "end_beat": 517.0,
+        "chord": "Ebmaj7(#11)/D"
+      },
+      {
+        "start_beat": 517.0,
+        "end_beat": 520.0,
+        "chord": "D quartal"
+      },
+      {
+        "start_beat": 520.0,
+        "end_beat": 524.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 524.0,
+        "end_beat": 528.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 528.0,
+        "end_beat": 536.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 536.0,
+        "end_beat": 544.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 544.0,
+        "end_beat": 552.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 552.0,
+        "end_beat": 558.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 558.0,
+        "end_beat": 560.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 560.0,
+        "end_beat": 564.0,
+        "chord": "Em9"
+      },
+      {
+        "start_beat": 564.0,
+        "end_beat": 568.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 568.0,
+        "end_beat": 572.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 572.0,
+        "end_beat": 576.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 576.0,
+        "end_beat": 584.0,
+        "chord": "Amaj9"
+      },
+      {
+        "start_beat": 584.0,
+        "end_beat": 592.0,
+        "chord": "E6/G#"
+      },
+      {
+        "start_beat": 592.0,
+        "end_beat": 600.0,
+        "chord": "F#m9"
+      },
+      {
+        "start_beat": 600.0,
+        "end_beat": 608.0,
+        "chord": "Dmaj9"
+      },
+      {
+        "start_beat": 608.0,
+        "end_beat": 616.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 616.0,
+        "end_beat": 624.0,
+        "chord": "E13"
+      },
+      {
+        "start_beat": 624.0,
+        "end_beat": 632.0,
+        "chord": "Amaj9"
+      },
+      {
+        "start_beat": 632.0,
+        "end_beat": 640.0,
+        "chord": "A13"
+      },
+      {
+        "start_beat": 640.0,
+        "end_beat": 644.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 644.0,
+        "end_beat": 646.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 646.0,
+        "end_beat": 652.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 652.0,
+        "end_beat": 655.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 655.0,
+        "end_beat": 656.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 656.0,
+        "end_beat": 660.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 660.0,
+        "end_beat": 664.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 664.0,
+        "end_beat": 668.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 668.0,
+        "end_beat": 672.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 672.0,
+        "end_beat": 678.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 678.0,
+        "end_beat": 680.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 680.0,
+        "end_beat": 684.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 684.0,
+        "end_beat": 687.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 687.0,
+        "end_beat": 688.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 688.0,
+        "end_beat": 692.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 692.0,
+        "end_beat": 696.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 696.0,
+        "end_beat": 700.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 700.0,
+        "end_beat": 704.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 704.0,
+        "end_beat": 710.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 710.0,
+        "end_beat": 712.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 712.0,
+        "end_beat": 716.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 716.0,
+        "end_beat": 719.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 719.0,
+        "end_beat": 720.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 720.0,
+        "end_beat": 724.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 724.0,
+        "end_beat": 728.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 728.0,
+        "end_beat": 732.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 732.0,
+        "end_beat": 736.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 736.0,
+        "end_beat": 740.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 740.0,
+        "end_beat": 742.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 742.0,
+        "end_beat": 748.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 748.0,
+        "end_beat": 751.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 751.0,
+        "end_beat": 752.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 752.0,
+        "end_beat": 756.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 756.0,
+        "end_beat": 760.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 760.0,
+        "end_beat": 764.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 764.0,
+        "end_beat": 768.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 768.0,
+        "end_beat": 774.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 774.0,
+        "end_beat": 776.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 776.0,
+        "end_beat": 780.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 780.0,
+        "end_beat": 783.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 783.0,
+        "end_beat": 784.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 784.0,
+        "end_beat": 788.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 788.0,
+        "end_beat": 792.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 792.0,
+        "end_beat": 796.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 796.0,
+        "end_beat": 800.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 800.0,
+        "end_beat": 806.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 806.0,
+        "end_beat": 808.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 808.0,
+        "end_beat": 812.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 812.0,
+        "end_beat": 815.0,
+        "chord": "A13sus"
+      },
+      {
+        "start_beat": 815.0,
+        "end_beat": 816.0,
+        "chord": "A7(b9)"
+      },
+      {
+        "start_beat": 816.0,
+        "end_beat": 820.0,
+        "chord": "Bm9"
+      },
+      {
+        "start_beat": 820.0,
+        "end_beat": 824.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 824.0,
+        "end_beat": 828.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 828.0,
+        "end_beat": 832.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 832.0,
+        "end_beat": 844.0,
+        "chord": "Dadd9"
+      },
+      {
+        "start_beat": 844.0,
+        "end_beat": 848.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 848.0,
+        "end_beat": 856.0,
+        "chord": "Bbmaj7(#11)"
+      },
+      {
+        "start_beat": 856.0,
+        "end_beat": 864.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 864.0,
+        "end_beat": 872.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 872.0,
+        "end_beat": 888.0,
+        "chord": "D6/9"
+      },
+      {
+        "start_beat": 888.0,
+        "end_beat": 896.0,
+        "chord": "G6/9"
+      },
+      {
+        "start_beat": 896.0,
+        "end_beat": 902.0,
+        "chord": "Gm6(add9)"
+      },
+      {
+        "start_beat": 902.0,
+        "end_beat": 908.0,
+        "chord": "Dmaj9/F#"
+      },
+      {
+        "start_beat": 908.0,
+        "end_beat": 928.0,
+        "chord": "D6/9"
+      }
+    ],
+    "cuts": [
+      {
+        "start_beat": 118.5,
+        "end_beat": 119.15,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 182.5,
+        "end_beat": 183.15,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 310.5,
+        "end_beat": 311.15,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 374.5,
+        "end_beat": 375.15,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 486.5,
+        "end_beat": 487.0,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 492.75,
+        "end_beat": 493.5,
+        "mode": "burst"
+      },
+      {
+        "start_beat": 509.5,
+        "end_beat": 510.0,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 513.0,
+        "end_beat": 514.5,
+        "mode": "burst"
+      },
+      {
+        "start_beat": 518.25,
+        "end_beat": 519.0,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 523.0,
+        "end_beat": 524.0,
+        "mode": "burst"
+      },
+      {
+        "start_beat": 527.5,
+        "end_beat": 528.0,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 573.0,
+        "end_beat": 576.0,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 662.5,
+        "end_beat": 663.15,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 694.5,
+        "end_beat": 695.15,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 726.5,
+        "end_beat": 727.15,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 758.5,
+        "end_beat": 759.15,
+        "mode": "silence"
+      },
+      {
+        "start_beat": 790.5,
+        "end_beat": 791.15,
+        "mode": "needle"
+      },
+      {
+        "start_beat": 822.5,
+        "end_beat": 823.15,
+        "mode": "silence"
+      }
     ]
   },
+  "implemented_changes": {
+    "bass": "Recurring answers in melody gaps, with 11 C# pickups resolving to D on the next bass attack exactly a quarter beat later. No equal-time bass attack collisions.",
+    "motif": "Original first statement; changed A-to-B ending and delayed placement in second statements; long values in the breakdown; quarter-beat anticipation in the final return; one octave lift and a sustained closing answer.",
+    "inner_voice": "F#3-F3-E3-F#3 replaces a voice inside the existing D/Bb/Gm/D pad voicings. G#3-G3-F#3 links bridge Amaj9-A13 to the final D return.",
+    "drum_phrasing": "Existing restless sample vocabulary arranged as four four-bar roles: establish, answer, press, breathe. Ghost dynamics, map selection and a final half-beat drum breath shape sixteen-bar phrases.",
+    "form": "Move sixteen bars from the coda into an A-major bridge immediately before the final return. Coda falls from 40 to 24 bars; total duration remains unchanged."
+  },
   "sound": {
-    "reused_unmodified": [
-      "Same Way Home AM note attack and 0.72-second release",
-      "Round mono synth bass",
-      "Circuit synth drum kit"
+    "samples": [
+      {
+        "id": 629051,
+        "title": "Crunchy Drum Break 1 [164bpm] by deadrobotmusic",
+        "author": "deadrobotmusic",
+        "page": "https://freesound.org/people/deadrobotmusic/sounds/629051/",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "preview_url": "https://cdn.freesound.org/previews/629/629051_11532701-hq.mp3",
+        "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+        "source_sha256": "9606e958d61f073f2602fb822e7d794f31e1d954bbbc4336a443841f474ab728",
+        "prepared_path": "tracks/open-windows/samples/freesound/break-164-fitted-160.wav",
+        "prepared_sha256": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+        "decoded_seconds": 11.707333333333333,
+        "prepared_seconds": 12.0,
+        "processing_filter": "atempo=0.9756111111111111,apad,atrim=duration=12,highpass=f=35,volume=0.776654223142015,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006"
+      },
+      {
+        "id": 629052,
+        "title": "Crunchy Drum Break 2 [128bpm] by deadrobotmusic",
+        "author": "deadrobotmusic",
+        "page": "https://freesound.org/people/deadrobotmusic/sounds/629052/",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "preview_url": "https://cdn.freesound.org/previews/629/629052_11532701-hq.mp3",
+        "source_quality": "High-quality MP3 preview; decoded and fitted to eight bars at 160 BPM",
+        "source_sha256": "63d98d0d74a17f81a007e5820592d90430f85f522e78a2a83f00f62c05d0d0a7",
+        "prepared_path": "tracks/open-windows/samples/freesound/break-128-fitted-160.wav",
+        "prepared_sha256": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+        "decoded_seconds": 15.0,
+        "prepared_seconds": 12.0,
+        "processing_filter": "atempo=1.25,apad,atrim=duration=12,highpass=f=35,volume=0.7871563755902118,afade=t=in:d=0.002,afade=t=out:st=11.994:d=0.006"
+      },
+      {
+        "id": 236932,
+        "title": "Mag Reese Bass 2 by magnesium1",
+        "author": "magnesium1",
+        "page": "https://freesound.org/people/magnesium1/sounds/236932/",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "preview_url": "https://cdn.freesound.org/previews/236/236932_4212462-lq.mp3",
+        "source_quality": "User-linked low-quality MP3 preview",
+        "source_sha256": "1851a7d822b1e6486ddfb7b8ef25a9f23c277e5f4f3be3037db2d22410c7317c",
+        "prepared_path": "tracks/open-windows/samples/freesound/mag-reese-c.wav",
+        "prepared_sha256": "6959eec761b6ac03c60d2e05bfeb3a56515e892d6ff778eeee5f9bc790b7aed8",
+        "decoded_seconds": 8.470583333333334,
+        "prepared_seconds": 8.470583333333334,
+        "processing_filter": "highpass=f=25,volume=0.9865738249241338,afade=t=in:d=0.002,afade=t=out:st=8.464583333333334:d=0.006"
+      }
     ],
-    "new_native_chord_voice": "Five-note voicings; three detuned variable-saw oscillators plus sine body, slow pulse-width/filter movement; 0.32-second attack and 1.1-second release.",
-    "effects": {
-      "stereo_chorus_hz": [
-        0.09,
-        0.13
-      ],
-      "chorus_delay_seconds": [
-        0.018,
-        0.029
-      ],
-      "echo_beats": [
-        0.75,
-        1.5
-      ],
-      "echo_decay_seconds": [
-        6,
-        7
-      ],
-      "JPverb_t60_seconds": 7.4,
-      "JPverb_size": 1.65,
-      "final_fade_seconds": 12.3,
-      "total_release_seconds": 12.5
-    },
-    "new_samples": false,
-    "new_plugins": false,
-    "assistant_choices": "Title, key, tempo, voicings, melodies, form, synthesis and effects settings are original choices implementing the user direction."
+    "pads": "Existing native synth chord voice with held common tone E over D/G/Bb and variable harmonic durations.",
+    "bass": "Same magnesium1 Reese sample and 5 ms attack; 35 ms glide and 300 Hz cutoff on roots, 14 ms glide/400 Hz cutoff on answers, 460 Hz on C# pickups, slightly stronger sine support (0.18) and gain 0.36. Still monophonic with mono low end.",
+    "breaks": "Two fitted eight-bar Freesound breaks; alternate source every two bars; eight written slice maps; displaced snare chops, 16th/32nd retriggers, quintuplet turns, reverse pickups and small rate changes.",
+    "melody": "Original AM attack retained, recurring sparse motif, at most two foreground attacks per bar.",
+    "effects": "Spacious chorus/delay/JPverb; written cuts free outgoing voices and effects, then recreate the ensemble.",
+    "assistant_choices": "D-major harmony/voicings, 232-bar form, slice maps, bass processing, motif development, cut placement and middle-section ensembles implement the user direction.",
+    "new_plugins": false
   },
-  "provenance": {
-    "base_git_revision": "91f7cf26e51402c62ee9f8fdd659b0909e526c9b",
-    "track_committed": false,
-    "source_sha256": {
-      "tracks/open-windows/score.scd": "91b2ef3c9d5e852006bce7b30d043350660a677f138d7a9a1ce69559e6ae4625",
-      "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
-      "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
-      "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d"
+  "listening_feedback": [
+    {
+      "pass": "First development preview",
+      "user": "Bring the bass answer forward",
+      "action": "Raise short answer and pickup velocity/gain controls by about 2.5 dB. All other event fields compare equal to the first development export."
     },
-    "test_sha256": "57180e4b8991923a26c4b161d51a729f1e38dacdbfecf8bad35a24b572df93d6",
-    "runtime_source_sha256": {
-      "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
-      "flake.nix": "4d619dd75a3d3e9f09b4e5e1a50ce16b77d9587351ae5abb82cabae169c3a8c4",
-      "tracks/copper-current/score.scd": "251e3664a99fabee25c560a7bcb6ce5f3417beb76ab0ea3588a6ce3571dd5823",
-      "nix/drums.nix": "de257a6681ee4c8097d19b7b366a0625b373a318f18b166e78e315312021a702",
-      "nix/make-drum-samples.py": "214972e9ab3b0f016fe08851808063f81427200d5adcf869297c5d2c9d3f4c3e",
-      "nix/install-ezv.nix": "6b37d106df51b1dce1b48b6b09f26626bb7c086831e2afb6635e217a9883423f",
-      "nix/vstplugin.nix": "843529fce71046a8a675ba55cabe329443be5890521e5e393628c9ffcda8e6d9",
-      "nix/make-presets.py": "9022414dfe06460b249e8a5542a26916037a40d72d6035ed193c68d292c8cb1b",
-      "nix/hanami-en-xsampa.yaml": "b4c01671f26be37f91954614e9b8518bf72607ed4efb0b9b1af5bb79e0d63335",
-      "nix/sfizz-thread-priority.patch": "7390b46bacb02e8bf5ee8ebd983d20e7cee312ed063878ebe14caf509cda66f8",
-      "nix/openutau.nix": "581b1b33767a6b8003f975ff9b55f11eb2d1ff185089874ed0fd62569d6a5581",
-      "nix/instruments.nix": "ded877d34464d05120f9c672b561248f3ae756d5589f068e1ffe572de7e0c9e3",
-      "nix/equation-drums/EquationDrums.cpp": "234dad65658b1ed7fb21a26f443ef5c4a375bf8f248d71f1f28e7c7a7b65b3be",
-      "nix/equation-drums/EquationDrums.sc": "b5d02fbf556fbdbfe593a4cc3dc2e0af114b87df2714ad0f4042b01768562f25",
-      "nix/equation-drums/default.nix": "b52c745bff241093cc83a00c3db8f50ea7c8b037824b63e0cf0a0ac617467554",
-      "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e"
-    },
-    "scsynth": "/nix/store/wg6y8ab8ifvmvkw9p1nfd9mycr09z3fx-supercollider-studio-3.14.1/bin/scsynth",
-    "scratch": "/tmp/open-windows-chords-s5bytlxv",
-    "runtime_note": "The launcher, flake and nix directory were copied byte-for-byte into a compact isolated snapshot after copying the media-heavy workspace into Nix hit a transient disk-space limit. The pinned server is the same store path as the original render."
-  },
+    {
+      "pass": "Bass-answer-forward development preview and full version",
+      "user": "yes, I believe it does :)",
+      "action": "Accept this direction and commit/push the composition; organize per-track work in Linear."
+    }
+  ],
   "audio": {
-    "full": {
-      "path": "tracks/open-windows/renders/open-windows-chord-space-full.wav",
-      "sha256": "316669fd0dcaecaa04d89877b3bfc32fe1e42a422f08eda8e478f25e4c4efbb3",
-      "seconds": 360.18666666666667,
-      "frames": 17288960,
-      "sample_rate": 48000,
-      "channels": 2,
-      "format": "32-bit float WAV",
-      "finite": true,
-      "peak": 0.34717223048210144,
-      "peak_dbfs": -9.189100406702822,
-      "rms": 0.053524595537960934,
-      "final_half_second_peak": 5.192942742482387e-10
-    },
     "theme": {
-      "path": "tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32.wav",
-      "sha256": "1518f8ef2bed8540b85bf7b4ae68d0f3dfb09c1227b543eaa158d3a53ccac912",
-      "seconds": 29.152,
-      "frames": 1399296,
+      "path": "tracks/open-windows/renders/open-windows-developed-forward-theme.wav",
+      "seconds": 24.601333333333333,
       "sample_rate": 48000,
       "channels": 2,
-      "format": "32-bit float WAV",
       "finite": true,
-      "peak": 0.2861095666885376,
-      "peak_dbfs": -10.86935240764312,
-      "rms": 0.044945287190847734,
-      "final_half_second_peak": 1.306140884338447e-08
+      "peak": 0.25231748819351196,
+      "rms": 0.03753857685464232,
+      "end_peak": 9.744081985729736e-09,
+      "max_sample_step": 0.1368517428636551,
+      "sha256": "9b95b436583d4e884bac7dc56b98537ab6d2cf187a0724138f7f47839ccc29ac"
     },
-    "middle": {
-      "path": "tracks/open-windows/renders/open-windows-chord-space-middle-bars97-104.wav",
-      "sha256": "3aaf9af65254998f37fd016033a3c731416b97538a61abb363fa67f05148f33e",
-      "seconds": 29.152,
-      "frames": 1399296,
-      "sample_rate": 48000,
-      "channels": 2,
-      "format": "32-bit float WAV",
-      "finite": true,
-      "peak": 0.26758041977882385,
-      "peak_dbfs": -11.45091338558271,
-      "rms": 0.04300690487527681,
-      "final_half_second_peak": 1.1208022954178887e-08
-    }
-  },
-  "delivery": {
     "matched_theme": {
-      "path": "/home/neptune/Documents/supercollider/tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32-matched.wav",
-      "sha256": "28b6b2a3360af92a1239cd20a8aa35f1b0fcfa9f54b42ebddb092e51fbc8e2aa",
-      "seconds": 29.152,
-      "frames": 1399296,
+      "path": "tracks/open-windows/renders/open-windows-developed-forward-theme-matched.wav",
+      "gain_db": -0.24616454304741792,
+      "reference_rms": 0.051943098373263726,
+      "matched_rms": 0.05194309905665459,
+      "sha256": "21154f67f40aaeb117c426e15541322c5ff085973dcce3580aff1c6f97cbddb5"
+    },
+    "return": {
+      "path": "tracks/open-windows/renders/open-windows-developed-forward-return.wav",
+      "seconds": 24.601333333333333,
       "sample_rate": 48000,
       "channels": 2,
-      "format": "32-bit float WAV",
       "finite": true,
-      "peak": 0.17633022367954254,
-      "peak_dbfs": -15.073464831465365,
-      "rms": 0.027699920755312177,
-      "final_half_second_peak": 8.049786615060839e-09
+      "peak": 0.2955873906612396,
+      "rms": 0.03955047184723652,
+      "end_peak": 1.4147879312531586e-08,
+      "max_sample_step": 0.11784155666828156,
+      "sha256": "ca32ab04c3603d0a7c578dd6e797d028774daa79f895ecefb301fb496f2f3d4e"
     },
-    "decoded_mp3": {
-      "path": "/tmp/open-windows-chords-s5bytlxv/decoded-full.wav",
-      "sha256": "c882d0a5849ed5f64a717d3441a0d71ce3c86429d589a16d429a2f22d17f4c8a",
-      "seconds": 360.18666666666667,
-      "frames": 17288960,
+    "bass": {
+      "path": "tracks/open-windows/renders/open-windows-developed-forward-bass.wav",
+      "seconds": 24.601333333333333,
       "sample_rate": 48000,
       "channels": 2,
-      "format": "32-bit float WAV",
       "finite": true,
-      "peak": 0.35093411803245544,
-      "peak_dbfs": -9.095488147066444,
-      "rms": 0.053524504974348464,
-      "final_half_second_peak": 0.0
+      "peak": 0.08066964149475098,
+      "rms": 0.013495114283834599,
+      "end_peak": 0.0,
+      "max_sample_step": 0.0009544240310788155,
+      "sha256": "1348cd799a96a2b097cfc6f993e23f9c1e18ea0c9b661f2f34d8a985fa794039"
     },
-    "mp3": {
-      "path": "tracks/open-windows/renders/open-windows-chord-space-full.mp3",
-      "sha256": "49d1c38c99c2d4d526d9ffec6f4302edc85254c216962275fa41fd2701fe819a",
-      "bytes": 6749324
+    "full": {
+      "path": "tracks/open-windows/renders/open-windows-developed-forward-full.wav",
+      "seconds": 360.60133333333334,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.3574259877204895,
+      "rms": 0.04653961517092583,
+      "end_peak": 4.481119475485684e-09,
+      "max_sample_step": 0.1620464324951172,
+      "sha256": "942286273380aae6e5dd443b538d35662e1b1b606ba5e6c26f14e3ba49aa29b3",
+      "silence_windows": [
+        {
+          "begin": 68.5675,
+          "end": 68.74125000000001,
+          "peak": 0.0
+        },
+        {
+          "begin": 140.56750000000002,
+          "end": 140.74124999999998,
+          "peak": 0.0
+        },
+        {
+          "begin": 191.19250000000002,
+          "end": 191.31,
+          "peak": 0.0
+        },
+        {
+          "begin": 197.94250000000002,
+          "end": 198.06,
+          "peak": 0.0
+        },
+        {
+          "begin": 215.00500000000002,
+          "end": 216.06,
+          "peak": 0.0
+        },
+        {
+          "begin": 248.56750000000002,
+          "end": 248.74124999999998,
+          "peak": 0.0
+        },
+        {
+          "begin": 272.5675,
+          "end": 272.74125,
+          "peak": 0.0
+        },
+        {
+          "begin": 284.5675,
+          "end": 284.74125,
+          "peak": 0.0
+        },
+        {
+          "begin": 308.5675,
+          "end": 308.74125,
+          "peak": 0.0
+        }
+      ]
     }
   },
-  "level_matching": {
-    "path": "tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32-matched.wav",
-    "linear_gain": 0.6163031206656311,
-    "gain_db": -4.204112664064662,
-    "reference_active_rms": 0.036632096441823754,
-    "matched_active_rms": 0.0366320964423298,
-    "active_seconds": 16.551724137931036
+  "mp3": {
+    "path": "tracks/open-windows/renders/open-windows-developed-forward-full.mp3",
+    "seconds": 360.60133333333334,
+    "sample_rate": 48000,
+    "channels": 2,
+    "finite": true,
+    "peak": 0.3558095097541809,
+    "end_peak": 0.0,
+    "sha256": "adbd8d97f3105252430f5b01c77467aebf0823cedd6d33e06dafb0a061d2b1ba"
   },
   "verification": {
-    "form_pitch_and_onset_checks": "[OPEN_WINDOWS_CHECKS_PASSED, 168, 3924, 672.0]",
-    "bass_and_kick_onsets_identical": true,
-    "expected_duration_channel_count_finite_samples_headroom_clean_ending": true,
+    "form_checks": "[OPEN_WINDOWS_IDM_CHECKS_PASSED, 3495, 192, 18]",
+    "pickup_resolution": "All 11 approaches resolve to MIDI 26 on the next bass attack, 0.25 beats later.",
+    "bass_schedule": "316 bass attacks, no simultaneous collisions.",
+    "inner_voice_return_beats": [
+      624,
+      632,
+      640
+    ],
+    "silence_windows": [
+      {
+        "begin": 68.5675,
+        "end": 68.74125000000001,
+        "peak": 0.0
+      },
+      {
+        "begin": 140.56750000000002,
+        "end": 140.74124999999998,
+        "peak": 0.0
+      },
+      {
+        "begin": 191.19250000000002,
+        "end": 191.31,
+        "peak": 0.0
+      },
+      {
+        "begin": 197.94250000000002,
+        "end": 198.06,
+        "peak": 0.0
+      },
+      {
+        "begin": 215.00500000000002,
+        "end": 216.06,
+        "peak": 0.0
+      },
+      {
+        "begin": 248.56750000000002,
+        "end": 248.74124999999998,
+        "peak": 0.0
+      },
+      {
+        "begin": 272.5675,
+        "end": 272.74125,
+        "peak": 0.0
+      },
+      {
+        "begin": 284.5675,
+        "end": 284.74125,
+        "peak": 0.0
+      },
+      {
+        "begin": 308.5675,
+        "end": 308.74125,
+        "peak": 0.0
+      }
+    ],
+    "finite_stereo_headroom_clean_ending": true,
     "mp3_decoded_and_checked": true,
-    "emacs_batch_lifecycle": {
-      "load_interruption": true,
-      "reevaluation": true,
+    "bass_solo_checked": true,
+    "lifecycle": {
+      "launch": "Emacs batch / private PipeWire using unchanged pinned project launcher",
+      "server_memory_kb": 8192,
+      "loading_interruption": true,
+      "reevaluation_at_cut": true,
       "explicit_stop": true,
       "natural_completion": true,
-      "emergency_stop": true,
+      "emergency_stop_at_cut": true,
       "remaining_synths": 0,
-      "remaining_audio_bus_allocations": 0,
-      "server_memory_kb": 8192,
-      "server_failures": 0
+      "remaining_buffers": 0,
+      "remaining_audio_buses": 0,
+      "server_failures": 0,
+      "log": [
+        "compiling class library...",
+        "\tFound 887 primitives.",
+        "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/SCClassLibrary'",
+        "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/Extensions'",
+        "\tCompiling directory '/home/neptune/.local/share/SuperCollider/Extensions'",
+        "\tCompiling directory '/home/neptune/.local/share/SuperCollider/downloaded-quarks/Bjorklund'",
+        "\tCompiling directory '/nix/store/2y2vv2fvs2pg4fs7hyrclsr3y8sibfxx-sc-equation-drums-1/share/SuperCollider/Extensions'",
+        "\tCompiling directory '/nix/store/hn1pznqfckgaa52nrww3hv1cvrvppafl-sc3-plugins-3.14.1/share/SuperCollider/Extensions'",
+        "\tCompiling directory '/nix/store/z8nhrjfh06wxb688fy18zxkcql977954-supercollider-vstplugin-0.6.2/share/SuperCollider/Extensions'",
+        "\tnumentries = 1308511 / 20721780 = 0.063",
+        "\t6059 method selectors, 3420 classes",
+        "\tmethod table size 21462576 bytes, big table size 165774240",
+        "\tNumber of Symbols 15633",
+        "\tByte Code Size 479503",
+        "\tcompiled 568 files in 0.15 seconds",
+        "",
+        "Info: 4 methods are currently overwritten by extensions. To see which, execute:",
+        "MethodOverride.printAll",
+        "",
+        "compile done",
+        "localhost : setting clientID to 0.",
+        "internal : setting clientID to 0.",
+        "Couldn't set realtime scheduling priority 1: Operation not permitted",
+        "Class tree inited in 0.06 seconds",
+        "",
+        "",
+        "*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).",
+        "Couldn't set realtime scheduling priority 1: Operation not permitted",
+        "owLiquidPrivate : setting clientID to 0.",
+        "Booting server 'owLiquidPrivate' on address 127.0.0.1:35927.",
+        "Found 0 LADSPA plugins",
+        "VSTPlugin 0.6.2",
+        "JackDriver: client name is 'SuperCollider'",
+        "SC_AudioDriver: sample rate = 48000.000000, driver's block size = 1024",
+        "SuperCollider 3 server ready.",
+        "Requested notification messages from server 'owLiquidPrivate'",
+        "owLiquidPrivate: server process's maxLogins (1) matches with my options.",
+        "owLiquidPrivate: keeping clientID (0) as confirmed by server process.",
+        "Shared memory server interface initialized",
+        "[OPEN_WINDOWS_PLAYING, 25, 8, 24.6]",
+        "LOAD_INTERRUPTION_RECOVERED",
+        "late 0.063667820",
+        "[OPEN_WINDOWS_PLAYING, 25, 8, 24.6]",
+        "REEVALUATION_AT_ENSEMBLE_CUT_RECOVERED",
+        "[EXPLICIT_STOP, 0, 0, 0, nil]",
+        "[OPEN_WINDOWS_PLAYING, 25, 8, 24.6]",
+        "[NATURAL_COMPLETION, 0, 0, 0, nil]",
+        "[OPEN_WINDOWS_PLAYING, 25, 8, 24.6]",
+        "[EMERGENCY_STOP_AT_CUT, 0, 0, 0, nil]",
+        "server 'owLiquidPrivate' disconnected shared memory interface",
+        "'/quit' message sent to server 'owLiquidPrivate'.",
+        "Server 'owLiquidPrivate' exited with exit code 0.",
+        "LIFECYCLE_PASSED",
+        "cleaning up OSC"
+      ]
     },
-    "python_project_suite": "17 tests passed using the existing Nix numpy/scipy packages; no Python implementation changed.",
-    "git_diff_check": "passed",
+    "python_tests": "17 tests passed in the isolated checkout.",
+    "independent_review": "No material issues found; checked all five changes, actual bass collision/resolution schedule, inner voice and unchanged reset/buffer lifecycle. Minor motif-assertion gaps were then covered by fresh passing checks. Later feedback changed only short bass answer/pickup levels.",
+    "preserved_sketch_check": "PRESERVED_SKETCH_OK",
+    "warnings": [
+      "late 0.063667820"
+    ],
     "limitations": [
-      "No interactive C-c r keypress simulation; lifecycle launched through Emacs batch.",
-      "Technical checks do not establish musical acceptance."
+      "A ~64 ms late-bundle notice occurred during deliberately forced reevaluation, with no server failures or leaks; the delivered offline audio is unaffected.",
+      "Emacs batch is not an interactive C-c r keypress simulation."
     ],
-    "lifecycle_log": [
-      "Warning (files): Missing \u2018lexical-binding\u2019 cookie in \"/tmp/open-windows-chords-s5bytlxv/lifecycle.el\".",
-      "You can add one with \u2018M-x elisp-enable-lexical-binding RET\u2019.",
-      "See \u2018(elisp)Selecting Lisp Dialect\u2019 and \u2018(elisp)Converting to Lexical Binding\u2019",
-      "for more information.",
-      "error (ignored): SQLite database '/home/neptune/.cache/nix/eval-cache-v6/5c619792293f1a7a1d14505d8841a6535133e48f7a1f4a36161600fb74d06a67.sqlite' is busy",
-      "compiling class library...",
-      "\tFound 887 primitives.",
-      "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/SCClassLibrary'",
-      "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/Extensions'",
-      "\tCompiling directory '/home/neptune/.local/share/SuperCollider/Extensions'",
-      "\tCompiling directory '/home/neptune/.local/share/SuperCollider/downloaded-quarks/Bjorklund'",
-      "\tCompiling directory '/nix/store/2y2vv2fvs2pg4fs7hyrclsr3y8sibfxx-sc-equation-drums-1/share/SuperCollider/Extensions'",
-      "\tCompiling directory '/nix/store/hn1pznqfckgaa52nrww3hv1cvrvppafl-sc3-plugins-3.14.1/share/SuperCollider/Extensions'",
-      "\tCompiling directory '/nix/store/z8nhrjfh06wxb688fy18zxkcql977954-supercollider-vstplugin-0.6.2/share/SuperCollider/Extensions'",
-      "\tnumentries = 1308511 / 20721780 = 0.063",
-      "\t6059 method selectors, 3420 classes",
-      "\tmethod table size 21462576 bytes, big table size 165774240",
-      "\tNumber of Symbols 15633",
-      "\tByte Code Size 479503",
-      "\tcompiled 568 files in 0.18 seconds",
-      "",
-      "Info: 4 methods are currently overwritten by extensions. To see which, execute:",
-      "MethodOverride.printAll",
-      "",
-      "compile done",
-      "localhost : setting clientID to 0.",
-      "internal : setting clientID to 0.",
-      "Couldn't set realtime scheduling priority 1: Operation not permitted",
-      "Class tree inited in 0.07 seconds",
-      "",
-      "",
-      "*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).",
-      "Couldn't set realtime scheduling priority 1: Operation not permitted",
-      "owPrivate : setting clientID to 0.",
-      "Booting server 'owPrivate' on address 127.0.0.1:38860.",
-      "Found 0 LADSPA plugins",
-      "VSTPlugin 0.6.2",
-      "JackDriver: client name is 'SuperCollider'",
-      "SC_AudioDriver: sample rate = 48000.000000, driver's block size = 1024",
-      "SuperCollider 3 server ready.",
-      "Requested notification messages from server 'owPrivate'",
-      "owPrivate: server process's maxLogins (1) matches with my options.",
-      "owPrivate: keeping clientID (0) as confirmed by server process.",
-      "Shared memory server interface initialized",
-      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
-      "LOAD_INTERRUPTION_RECOVERED",
-      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
-      "REEVALUATION_RECOVERED",
-      "[EXPLICIT_STOP, 0, 0, 0, nil]",
-      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
-      "[NATURAL_COMPLETION, 0, 0, 0, nil]",
-      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
-      "[EMERGENCY_STOP, 0, 0, 0, nil]",
-      "server 'owPrivate' disconnected shared memory interface",
-      "'/quit' message sent to server 'owPrivate'.",
-      "Server 'owPrivate' exited with exit code 0.",
-      "LIFECYCLE_PASSED",
-      "cleaning up OSC"
-    ],
-    "evidence_sha256": {
-      "export.log": "ed297af118e9f2f2ed7e721697efb8fa468cca51ef9d644cb903c11a464f2623",
-      "form-check.log": "00f67b442896b07d239221cc092b5db5456b34103a2b23749cde02250846eea5",
-      "lifecycle.log": "979eb6be0b2fb1738bb464a33f4a2de157aa54b27fe2b5be5cd8aa9db1195065",
-      "lifecycle.scd": "d4db5c50c6505fb70c6ee661fa14600fd8ba10a58dec00246c992efe78a8d9a7",
-      "lifecycle.el": "9389a2ea3a45e548589defeb7838227c6ea5fecf526e7406258e1a27ff018cb9",
-      "run_lifecycle.py": "1b76232df9a76cfbd8030df85e45361cb739a6e93bbf69d4c1c48558d93d80bd",
-      "full.osc": "fc2368a117aeec8e5a3b4f6d00e9969b1d0f3c7831d4d8f65fc038353407d9c2",
-      "theme.osc": "afe9b1f01d5e1c5d6e8a1919111c34023bfa0004d9ecdc01a8fc3bbb694e742b",
-      "odd.osc": "34d6fd3223882dbf01222fb609602bfd138132a125dac2a32de63057a7512273",
-      "check_audio.py": "6e5853d48486da75c65797538aeb7a44ac89c09ef395fb9ca8afc92d0e7ad13f"
+    "publication_recheck": {
+      "base_git_revision": "e8fc07f3530a47d35b32eaf227a5a41afc654a04",
+      "form": "Project bin/sclang: OPEN_WINDOWS_IDM_CHECKS_PASSED, 3495 events, 192 harmonic spans, 18 cuts.",
+      "python": "Pinned numpy/scipy Python: 21 tests run, 17 passed, 4 optional Orca checks skipped. System Python lacked numpy; no code change was needed.",
+      "hashes": "Integrated score/form/test/instruments/samples and full WAV/MP3 match the recorded approved render hashes."
     }
   },
-  "baseline": {
-    "scratch": "/tmp/open-windows-kk7j30lf",
-    "theme": "tracks/open-windows/renders/open-windows-theme-bars25-32.wav",
-    "full": "tracks/open-windows/renders/open-windows-full.wav",
-    "full_seconds": 356.88666666666666,
-    "feedback": "More synth chords/effects, less melodic busyness."
+  "provenance": {
+    "base_git_revision": "fde137f10a469abb2dbd10b5137ecf85b7419094",
+    "source_sha256": {
+      "tracks/open-windows/score.scd": "b1d299aca414c05760d47e20cc345436c4bb2c9e8bc8f2de3d888e36e81a7e76",
+      "tracks/open-windows/parts/form.scd": "464c59e4a0d45dd70303f52b67227396a606b1c96a3523442350c966d70ad7ff",
+      "tests/open-windows.scd": "a5bd7da7a1058dd820affab85eea4cd275a3285489b4cffd2c572e00f79bd856",
+      "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+      "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+      "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "tracks/open-windows/samples/freesound/break-164-fitted-160.wav": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+      "tracks/open-windows/samples/freesound/break-128-fitted-160.wav": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "tracks/open-windows/samples/freesound/credits.json": "e6b65355edc8ed1745638d8329c4fb435ec1c999eec32ff17fe67444b738fb9c",
+      "tracks/open-windows/samples/freesound/mag-reese-c.wav": "6959eec761b6ac03c60d2e05bfeb3a56515e892d6ff778eeee5f9bc790b7aed8"
+    },
+    "scratch": "/tmp/ow-development-36ps77py",
+    "runtime_reference": "/tmp/ow-idm-session-i58tq67d/runtime",
+    "scsynth": "/nix/store/wg6y8ab8ifvmvkw9p1nfd9mycr09z3fx-supercollider-studio-3.14.1/bin/scsynth",
+    "frozen_sources": "/tmp/ow-development-36ps77py/frozen",
+    "note": "Frozen score/form/sample bytes match integrated files. No new engine libraries or plugins; bass changes are native SynthDef parameters.",
+    "evidence_sha256": {
+      "forward-export.log": "afa5ad944121b7ade250fc5df6eeaf6e9ad21d33eeac19da3ce3e326ea2b83c5",
+      "integrated-form-check.log": "6a9a298ead96545b1151d4a0747465257887c82ae3769659da363ddb5d87c27d",
+      "lifecycle.log": "faa59460a4ca509f53cef19653d42fa7189eefeb17245204940b24dfb1c964f0",
+      "forward-full.osc": "3b843f03a2bb110b4a6a0e7750859ba7bff3d81607791cefc56c3225ffb66fc2",
+      "forward-theme.osc": "55966a1255882694938514fac562628bbf4b80887d3cae9bccd9a7dbc45a5066",
+      "forward-return.osc": "9cf34b8d2ebc83412b68252b48994c210fecf3697ab4e33c66f54c39264ff027",
+      "forward-bass.osc": "4686d720008f8fac4f9b9c4ce608a70508cda6560c69e34c4a42ce5632132502",
+      "check_forward.py": "98de9ed99c58cb5089122702b09bba706b9b54a390d956bb2ee24989f986d69a"
+    },
+    "publication": "Approved checkpoint; the containing Git commit and Linear track item identify publication. Render provenance above refers to the frozen source hashes, not subsequent documentation edits."
   },
-  "next_listening_question": "Do the synth chords and effects now have enough room around the slower melody?"
+  "prior_liquid_iteration": {
+    "audio": {
+      "theme": {
+        "path": "tracks/open-windows/renders/open-windows-liquid-jungle-restless-theme.wav",
+        "seconds": 24.601333333333333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "finite": true,
+        "peak": 0.24836209416389465,
+        "rms": 0.03552933288064541,
+        "end_peak": 7.341928842663492e-09,
+        "sha256": "4be8ffd8895327b49487c2fb18e9a2e4c5d3caa11f8cd2bca6bb032cff6fa349"
+      },
+      "matched_theme": {
+        "path": "tracks/open-windows/renders/open-windows-liquid-jungle-restless-theme-matched.wav",
+        "gain_db": 0.05011545363926671,
+        "reference_active_rms": 0.05082436891147407,
+        "matched_active_rms": 0.05082436825341422,
+        "peak": 0.2497992217540741,
+        "sha256": "6b59dea651525017747a777092fb98f9c79e79f0871f5c96d106a1dffa72688d"
+      },
+      "middle": {
+        "path": "tracks/open-windows/renders/open-windows-liquid-jungle-restless-middle.wav",
+        "seconds": 24.601333333333333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "finite": true,
+        "peak": 0.1985720843076706,
+        "rms": 0.02331492981441699,
+        "end_peak": 9.030076242311225e-09,
+        "sha256": "07e242eeb08728035dfb08d46ec1aeea5ba62ad11c3ef95cb5752fa0f7871881"
+      },
+      "full": {
+        "path": "tracks/open-windows/renders/open-windows-liquid-jungle-restless-full.wav",
+        "seconds": 360.60133333333334,
+        "sample_rate": 48000,
+        "channels": 2,
+        "finite": true,
+        "peak": 0.3238735496997833,
+        "rms": 0.04413771842462318,
+        "end_peak": 5.087866572495159e-09,
+        "sha256": "8e3f203576575d27c72e753ecf35f29d50811e775ad49c9a62b967ce71a79b94"
+      }
+    },
+    "mp3": {
+      "path": "tracks/open-windows/renders/open-windows-liquid-jungle-restless-full.mp3",
+      "seconds": 360.60133333333334,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.3198687434196472,
+      "end_peak": 0.0,
+      "sha256": "38943fc7d04051ed5d3014e9220c1bae8f790bb947c1b2ec023eae785ed180dc",
+      "decoded_sha256": "173c4e28f8cb32c3cd4f70a8f11b1c30739857c02554b40ed471c6409db4c49f"
+    },
+    "source_sha256": {
+      "tracks/open-windows/score.scd": "1e899c13b450ad8ae66b6115e91209b0cfb51ae2fa287fd90c2c2a459650b742",
+      "tracks/open-windows/parts/form.scd": "46f914be03dfe6e4234dfc9ddae6bca2e0bad6090809de369b9a14d945ed88b8",
+      "tests/open-windows.scd": "619c2d17143307d517ee25c65aaeec22fa6740fba193c5534b012a27656bcfcf",
+      "tracks/open-windows/samples/freesound/break-164-fitted-160.wav": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+      "tracks/open-windows/samples/freesound/break-128-fitted-160.wav": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "tracks/open-windows/samples/freesound/credits.json": "e6b65355edc8ed1745638d8329c4fb435ec1c999eec32ff17fe67444b738fb9c",
+      "tracks/open-windows/samples/freesound/mag-reese-c.wav": "6959eec761b6ac03c60d2e05bfeb3a56515e892d6ff778eeee5f9bc790b7aed8"
+    },
+    "preserved_score": "tracks/open-windows/sketches/liquid-jungle-restless.scd",
+    "preserved_form": "tracks/open-windows/sketches/liquid-jungle-restless-form.scd",
+    "feedback": "This is better; requested all five development proposals."
+  },
+  "next_listening_question": null,
+  "next_step": "Approved version saved. Future musical changes should start from a focused listening pass and remain under the Open Windows track item in Linear.",
+  "linear": {
+    "track": "KOL-17",
+    "composition": "KOL-15",
+    "track_url": "https://linear.app/kolmogorov/issue/KOL-17/track-2-open-windows"
+  }
 }

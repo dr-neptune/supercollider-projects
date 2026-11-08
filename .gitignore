@@ -29,3 +29,6 @@ __pycache__/
 .#*
 /tracks/*/renders/
 /studies/*/renders/
+
+# Required Freesound sources for Open Windows (credits beside the WAVs).
+!/tracks/open-windows/samples/freesound/*.wav

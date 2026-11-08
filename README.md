@@ -55,7 +55,7 @@ dedicated Orca window; closing it stops this session.
 | --- | --- |
 | [Lattice Bloom](tracks/lattice-bloom/README.md) | Generative IDM: an evolving Orca hook, interlocking rhythms and six-operator FM. |
 | [Same Way Home](tracks/same-way-home/README.md) | 120-bar EP opener: AM lead, synth bass, synthetic drums, and DiffSinger vocals. |
-| [Open Windows](tracks/open-windows/score.scd) | Second-track draft in D major, using the shared AM, bass, and drum voices. |
+| [Open Windows](tracks/open-windows/README.md) | Approved six-minute liquid jungle / DnB track: restless Freesound breaks, Reese answers, spacious synth chords and an A-major bridge. |
 | [Afterglow](tracks/afterglow/score.scd) | Bell-like keys over a C-minor groove. |
 | [Neon Stairwell](tracks/neon-stairwell/score.scd) | A plucked riff through five effects treatments. |
 | [Copper Current](tracks/copper-current/score.scd) | Interlocking metallic mallets and bass rhythms. |
