@@ -1,0 +1,192 @@
+{
+  "status": "Sampled-kit mix remains implemented but was rejected sonically. Its technical full-song checks passed. Separate electronic voicing is awaiting listening feedback.",
+  "voice_preservation": "Approved lamp-backed intro retains its drums. Later singer returns and guitar writing retained.",
+  "library": {
+    "name": "Virtuosity Drums",
+    "creators": "Versilian Studios / Karoryfer; performance by Austin McMahon",
+    "license": "CC0",
+    "source": "https://github.com/sfzinstruments/virtuosity_drums",
+    "revision": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "archive_sha256_nix": "0rnfvyj3j8x88ycqwdl06s82bfl8ri2n5an1jajsh4p989ps8fw3"
+  },
+  "tempo_bpm": 116,
+  "changes": [
+    "58 stereo hits across 10 articulations, mixed from close/overhead/room microphones",
+    "Eight-bar syncopated break with ghost notes and alternating sampled velocities",
+    "Brief 32nd-note and reversed-snare cuts at phrase endings",
+    "Layered synthesized kick sub and a separately controlled stereo room",
+    "Sparse lamp passage and broad half-time swell"
+  ],
+  "section_treatment": {
+    "1-12": "Approved intro retained",
+    "13-28": "Broken acoustic groove",
+    "29-36": "Sparse kick/rim/hat",
+    "37-52": "Broken groove returns",
+    "53-64": "Half-time snare and sustained ride/crashes",
+    "65-72": "Sparse kit fades with arrangement"
+  },
+  "source_hashes": {
+    "pieces/same-way-home-breakbeat-preview.scd": "69ee8cbbfac0b18545a9c9b24616ec2c597e676211b116f25364f75572e06307",
+    "pieces/same-way-home-breaks.scd": "79c75c6a774cb801da9c05580e8e30b5e36c7338271658cb6f339a0fb9d29102"
+  },
+  "checks": {
+    "natural_completion": "Both eight-bar renders and full effect tails completed with zero synths",
+    "logs": "No SuperCollider errors, allocation failures, late bundles or underruns. The before render logged one ignored Nix evaluation-cache busy notice.",
+    "audio": {
+      "before": {
+        "source_start_seconds": 4.5746875,
+        "playback_start_log_seconds": 4.417691766,
+        "original_lufs": -20.41,
+        "original_peak": 0.4396040141582489,
+        "path": "renders/same-way-home-breakbeat-before.wav",
+        "gain_db": 0.0,
+        "matched_active_lufs": -20.41,
+        "seconds": 26.5,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak": 0.4396040141582489,
+        "rms_dbfs": -25.645813380962537,
+        "final_second_peak": 0.0,
+        "sha256": "e900e90be5d192c4071aa4fb48b3aabe5f3680acbd2e5103eefbd2952ca97ef3",
+        "finite": true,
+        "remaining_synths": 0
+      },
+      "after": {
+        "source_start_seconds": 4.704125,
+        "playback_start_log_seconds": 4.580081934,
+        "original_lufs": -25.06,
+        "original_peak": 0.29219263792037964,
+        "path": "renders/same-way-home-breakbeat-after.wav",
+        "gain_db": 4.649999999999999,
+        "matched_active_lufs": -20.41,
+        "seconds": 26.5,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak": 0.49907898902893066,
+        "rms_dbfs": -24.349993011875274,
+        "final_second_peak": 0.0,
+        "sha256": "19b7ee11d3f6d192e7bae269aa23eeeb7be389aa4d291e77eb9847ba76dad9ca",
+        "finite": true,
+        "remaining_synths": 0
+      }
+    },
+    "package": "Pinned Virtuosity package built successfully; 58 stereo WAVs checked for finite audio and headroom.",
+    "flake": "flake check path:. --no-build --all-systems passed (x86_64-linux and aarch64-linux).",
+    "lifecycle": "Interruption during loading, reevaluation during playback, and emergency stop passed on the integrated score; empty node tree and zero synths after stop.",
+    "emacs": "New Nix launcher and sample library were verified through the Emacs restart-and-play helper before the mix revision; final routing is covered separately by full playback and lifecycle tests."
+  },
+  "implementation_sources": {
+    "pieces/same-way-home.scd": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+    "pieces/same-way-home-breaks.scd": "f369926bd1363fdcb7463b029d4d052a710878cc048be08e06c92364b4ae85d6",
+    "pieces/same-way-home-breakbeat-preview.scd": "9fd6ee9075801342bfa90287d5813204e0da04e30847cec5a31d59689d93e098",
+    "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+    "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+    "nix/drums.nix": "de257a6681ee4c8097d19b7b366a0625b373a318f18b166e78e315312021a702",
+    "nix/make-drum-samples.py": "214972e9ab3b0f016fe08851808063f81427200d5adcf869297c5d2c9d3f4c3e",
+    "flake.nix": "dd9ed071b7acc709d66bc730fd79f983b918ae1b22d80293389fe5fd7df161c0"
+  },
+  "previous_mix": {
+    "feedback": "Drums felt poorly mixed against the track; user requested mixing and sound design to blend better.",
+    "checks": {
+      "natural_completion": "Both eight-bar renders and full effect tails completed with zero synths",
+      "logs": "No SuperCollider errors, allocation failures, late bundles or underruns. The before render logged one ignored Nix evaluation-cache busy notice.",
+      "audio": {
+        "before": {
+          "source_start_seconds": 4.5746875,
+          "playback_start_log_seconds": 4.417691766,
+          "original_lufs": -20.41,
+          "original_peak": 0.4396040141582489,
+          "path": "renders/same-way-home-breakbeat-before.wav",
+          "gain_db": 0.0,
+          "matched_active_lufs": -20.41,
+          "seconds": 26.5,
+          "channels": 2,
+          "sample_rate": 48000,
+          "peak": 0.4396040141582489,
+          "rms_dbfs": -25.645813380962537,
+          "final_second_peak": 0.0,
+          "sha256": "e900e90be5d192c4071aa4fb48b3aabe5f3680acbd2e5103eefbd2952ca97ef3",
+          "finite": true,
+          "remaining_synths": 0
+        },
+        "after": {
+          "source_start_seconds": 4.704125,
+          "playback_start_log_seconds": 4.580081934,
+          "original_lufs": -25.06,
+          "original_peak": 0.29219263792037964,
+          "path": "renders/same-way-home-breakbeat-after.wav",
+          "gain_db": 4.649999999999999,
+          "matched_active_lufs": -20.41,
+          "seconds": 26.5,
+          "channels": 2,
+          "sample_rate": 48000,
+          "peak": 0.49907898902893066,
+          "rms_dbfs": -24.349993011875274,
+          "final_second_peak": 0.0,
+          "sha256": "19b7ee11d3f6d192e7bae269aa23eeeb7be389aa4d291e77eb9847ba76dad9ca",
+          "finite": true,
+          "remaining_synths": 0
+        }
+      },
+      "package": "Pinned Virtuosity package built successfully; 58 stereo WAVs checked for finite audio and headroom.",
+      "flake": "flake check path:. --no-build --all-systems passed (x86_64-linux and aarch64-linux).",
+      "lifecycle": "Interruption during loading, reevaluation during playback, and emergency stop passed on the integrated score; empty node tree and zero synths after stop.",
+      "emacs": "Fresh Emacs session used supercollider-project-restart-and-play with the new launcher, loaded the sampled kit, played the riff and stopped with zero synths."
+    }
+  },
+  "mix_revision": {
+    "trigger": "User said the new drums were detached and too thin.",
+    "changes": [
+      "Route the entire kit through a common drum bus instead of summing dry hits directly with the instruments",
+      "Add 2 dB of body at 185 Hz, reduce 380 Hz by 1.2 dB, and soften the upper shelf by 3 dB",
+      "Use gentle bus compression, saturation and 1.75 output gain",
+      "Add a quiet F3 snare-body layer under snare and rim samples",
+      "Use a small filtered send into the guitars shared long reverb and a darker short room"
+    ]
+  },
+  "blended_preview": {
+    "file": "renders/same-way-home-breakbeat-blended.wav",
+    "seconds": 26.5,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.5902565717697144,
+    "raw_peak": 0.4231953024864197,
+    "raw_lufs": -23.3,
+    "gain_db": 2.8900000000000006,
+    "final_second_peak": 0.0,
+    "finite": true,
+    "sha256": "2e3fd1de3d17adf02f2ce18b5a2ea41d1b2c5a0885ec6f9c94c4a5ba03447e92",
+    "source_hashes": {
+      "pieces/same-way-home.scd": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+      "pieces/same-way-home-breaks.scd": "f369926bd1363fdcb7463b029d4d052a710878cc048be08e06c92364b4ae85d6",
+      "pieces/same-way-home-breakbeat-preview.scd": "9fd6ee9075801342bfa90287d5813204e0da04e30847cec5a31d59689d93e098",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "nix/drums.nix": "de257a6681ee4c8097d19b7b366a0625b373a318f18b166e78e315312021a702",
+      "nix/make-drum-samples.py": "214972e9ab3b0f016fe08851808063f81427200d5adcf869297c5d2c9d3f4c3e",
+      "flake.nix": "dd9ed071b7acc709d66bc730fd79f983b918ae1b22d80293389fe5fd7df161c0"
+    }
+  },
+  "full_render": {
+    "file": "renders/same-way-home-breakbeat-full.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "seconds": 158.3808125,
+    "peak": 0.47422707080841064,
+    "rms_dbfs": -25.59450745431894,
+    "last_half_second_peak": 0.0,
+    "finite": true,
+    "remaining_synths": 0,
+    "sha256": "50e80bec09d1261248f6c9dd8199331855304c62e018bca008cd03a8464dba08",
+    "source_hashes": {
+      "pieces/same-way-home.scd": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+      "pieces/same-way-home-breaks.scd": "f369926bd1363fdcb7463b029d4d052a710878cc048be08e06c92364b4ae85d6",
+      "pieces/same-way-home-breakbeat-preview.scd": "9fd6ee9075801342bfa90287d5813204e0da04e30847cec5a31d59689d93e098",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "nix/drums.nix": "de257a6681ee4c8097d19b7b366a0625b373a318f18b166e78e315312021a702",
+      "nix/make-drum-samples.py": "214972e9ab3b0f016fe08851808063f81427200d5adcf869297c5d2c9d3f4c3e",
+      "flake.nix": "dd9ed071b7acc709d66bc730fd79f983b918ae1b22d80293389fe5fd7df161c0"
+    }
+  }
+}

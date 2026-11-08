@@ -6,7 +6,7 @@ var check = { |condition, message|
     checks = checks + 1;
     if(condition.not) { failures = failures + 1; ("FAIL: " ++ message).postln };
 };
-var formFile = root +/+ "pieces/same-way-home-form.scd";
+var formFile = root +/+ "tracks/same-way-home/parts/form.scd";
 if(File.exists(formFile)) { formFile.load };
 check.(~swhFormBar.notNil and: { ~swhFormEvents.notNil },
     "the scheduler must expose 120-bar form decisions and real musical events");
@@ -81,7 +81,7 @@ if(failures == 0) {
     check.(~swhFormRhythm.(13, []).bass.collect { |e| e[1] } == [26,26,33], "hook first bar exact bass pitches");
     check.(~swhFormRhythm.(14, []).bass.collect { |e| e[1] } == [26,38,33,26], "hook second bar exact bass pitches");
 };
-check.(thisProcess.interpreter.compile(File.readAllString(root +/+ "pieces/same-way-home.scd")).notNil,
+check.(thisProcess.interpreter.compile(File.readAllString(root +/+ "tracks/same-way-home/score.scd")).notNil,
     "ordinary main score compiles without executing playback");
 ("Form checks: " ++ checks ++ ", failures: " ++ failures).postln;
 if(failures == 0, { 0.exit }, { 1.exit });

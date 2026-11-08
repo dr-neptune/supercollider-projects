@@ -1,0 +1,78 @@
+{
+  "experiment": "Same Way Home \u00b7 Dungeon Road \u00b7 bars 25\u201328",
+  "feedback": "User liked the night road and asked for much more pixelation / lo-fi and darkness, almost like a dungeon in a Sega Genesis game.",
+  "interpretation": "Road scene with a dark game-dungeon palette, chunky visible pixel clusters, ordered dithering and a cyan/violet magical wisp.",
+  "entry_point": "index.html?look=dungeon",
+  "previous_look_entry_point": "index.html",
+  "changes": {
+    "native_pixels": [
+      128,
+      72
+    ],
+    "upscaled_pixel_blocks": [
+      10,
+      10
+    ],
+    "palette_colours": 16,
+    "tone_curve": "pow(rgb,1.38) \u00d7 (0.78,0.78,0.84), then nearest authored palette colour",
+    "dither": "2\u00d72 checker with 0.018 amplitude"
+  },
+  "source_hashes": {
+    "index.html": "6487cda02b2147604975a1b27c26a5a24e780cb8e95c0573816eec0876db14b0",
+    "night-road.js": "12c0dbfef95ccdef2e0e01440f5b90f7eb37d8fa82d8110ab8ae20a102031632",
+    "road.png": "d0166133ad578a266c01bad97d16073767f5e6f848c84a5363526eb65d6b873c"
+  },
+  "engine": "Three.js 0.180.0 ShaderMaterial",
+  "background_generation_notes": "render-notes.json",
+  "audio_source": "../../renders/same-way-home-bars-25-28-night-road.mp4",
+  "audio_processing": "AAC stream copy",
+  "reverse_seconds": 5.689655172413793,
+  "piano_seconds": 6.206896551724138,
+  "capture_directory": "/tmp/swh-dungeon-road.iALgRSbp",
+  "checks": {
+    "path": "tracks/same-way-home/renders/same-way-home-bars-25-28-dungeon-road.mp4",
+    "seconds": 8.3,
+    "resolution": [
+      1280,
+      720
+    ],
+    "native_resolution": [
+      128,
+      72
+    ],
+    "source_frame_colours": 16,
+    "frames": 249,
+    "fps": 30,
+    "sample_rate": 48000,
+    "channels": 2,
+    "audio_decodes_identically_to_previous_preview": true,
+    "peak": 0.21104982495307922,
+    "last_800_samples_peak": 0.0,
+    "source_frame_190_mean_luma_srgb": 0.07964523565155228,
+    "previous_mean_luma_srgb": 0.1714324276688453,
+    "darkness_ratio": 0.4645867572114324,
+    "decoded_light_centres": {
+      "0": 59.01,
+      "150": 69.94,
+      "170": 71.31,
+      "178": 67.14,
+      "185": 61.84,
+      "190": 60.82,
+      "200": 61.76,
+      "240": 64.42
+    },
+    "decoded_bright_area": {
+      "0": 15,
+      "150": 18,
+      "170": 18,
+      "178": 18,
+      "185": 15,
+      "190": 36,
+      "200": 28,
+      "240": 15
+    },
+    "sha256": "9cb0931b9943ed52ab5e8700be1311b9c33c7fd58a4c6ac90cfaeb78c22795a7"
+  },
+  "status": "Approved visual direction for Same Way Home. User feedback on the dungeon-road preview was “yes that's perfect”.",
+  "next_step": "Use the dark 128×72, 16-colour road and magical wisp as the reference for future visual work."
+}

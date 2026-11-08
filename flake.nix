@@ -20,7 +20,9 @@
           pkgs = pkgsFor system;
           sc3Plugins = pkgs.supercolliderPlugins.sc3-plugins;
           vstPlugin = pkgs.callPackage ./nix/vstplugin.nix { };
+          equationDrums = pkgs.callPackage ./nix/equation-drums { };
           instruments = pkgs.callPackage ./nix/instruments.nix { };
+          drums = pkgs.callPackage ./nix/drums.nix { };
           openutau = pkgs.callPackage ./nix/openutau.nix { };
           sfizz = pkgs.sfizz-ui.overrideAttrs (old: {
             patches = (old.patches or [ ]) ++ [ ./nix/sfizz-thread-priority.patch ];
@@ -33,14 +35,18 @@
               for exe in "$out"/bin/*; do
                 wrapProgram "$exe" \
                   --prefix PATH : "$out/bin" \
-                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins" \
+                  --prefix SC_PLUGIN_PATH : "${sc3Plugins}/lib/SuperCollider/plugins:${vstPlugin}/share/SuperCollider/Extensions/VSTPlugin/plugins:${equationDrums}/lib/SuperCollider/plugins" \
                   --set SWH_INSTRUMENTS "${instruments}/presets" \
+                  --set SWH_DRUMS "${drums}" \
                   --set SWH_SURGE_VST "${pkgs.surge-xt}/lib/vst3" \
                   --set SWH_SFIZZ_VST "${sfizz}/lib/vst3" \
-                  --set SWH_CHOWPHASER_VST "${pkgs.chow-phaser}/lib/vst3"
+                  --set SWH_CHOWPHASER_VST "${pkgs.chow-phaser}/lib/vst3" \
+                  --set SWH_CHOWTAPE_VST "${if system == "x86_64-linux" then "${pkgs.chow-tape-model}/lib/vst3" else ""}" \
+                  --set SWH_SOOPERLOOPER_BIN "${pkgs.sooperlooper}/bin/sooperlooper"
               done
               # The interpreter already loads SCEL. Add the instrument extensions.
               wrapProgram "$out/bin/sclang" \
+                --add-flags "--include-path ${equationDrums}/share/SuperCollider/Extensions" \
                 --add-flags "--include-path ${sc3Plugins}/share/SuperCollider/Extensions" \
                 --add-flags "--include-path ${vstPlugin}/share/SuperCollider/Extensions"
             '';
@@ -50,8 +56,8 @@
               - ${bjorklund}
           '';
         in {
-          inherit studio instruments vstPlugin openutau;
-          inherit (pkgs) rubberband reaper chow-phaser;
+          inherit studio instruments drums vstPlugin openutau;
+          inherit (pkgs) rubberband reaper chow-phaser sooperlooper;
           sclang = pkgs.writeShellScriptBin "sclang" ''
             export PATH="${studio}/bin:$PATH"
             if [ -z "''${PIPEWIRE_PROPS:-}" ]; then
@@ -69,12 +75,14 @@
             mkdir -m 700 -p "$XDG_RUNTIME_DIR" "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_CACHE_HOME"
 
             export COPPER_SCORE_OSC="$TMPDIR/copper.osc"
-            timeout 60 sclang -l ${languageConfig} -D ${./pieces/copper-current.scd}
+            timeout 60 sclang -l ${languageConfig} -D ${./tracks/copper-current/score.scd}
             scsynth -N "$COPPER_SCORE_OSC" _ copper.wav 48000 WAV float -i 0 -o 2 -D 0 -V -1
             mkdir -p "$out"
             ffmpeg -v error -i copper.wav -af volume=5dB -c:a libmp3lame -q:a 2 \
               -metadata title="Copper Current" "$out/copper-current.mp3"
           '';
+        } // pkgs.lib.optionalAttrs (system == "x86_64-linux") {
+          inherit (pkgs) chow-tape-model;
         };
     in {
       packages = nixpkgs.lib.genAttrs systems packagesFor;
@@ -88,8 +96,9 @@
               pkgs.rubberband
               pkgs.reaper
               pkgs.chow-phaser
+              pkgs.sooperlooper
               (packagesFor system).openutau
-            ];
+            ] ++ pkgs.lib.optionals (system == "x86_64-linux") [ pkgs.chow-tape-model ];
             PIPEWIRE_PROPS = "{ jack.default-as-system = true }";
           };
         });

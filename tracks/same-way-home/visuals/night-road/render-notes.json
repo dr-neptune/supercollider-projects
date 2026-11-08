@@ -1,0 +1,68 @@
+{
+  "experiment": "Same Way Home · Night Road · bars 25–28",
+  "feedback": "The lamp looked “a little goofy”. User asked for a late-night pixelated road with a mage-like blur of light.",
+  "interpretation": "Cyan/violet magical wisp hovering over wet asphalt, with an asymmetric trail, drifting motes, broken reflection and a piano-synchronised bloom.",
+  "background": {
+    "path": "road.png",
+    "generator": "Built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create the clean background plate for an atmospheric late-night pixel-art music video, widescreen 16:9. A deserted narrow asphalt two-lane road through a very dark conifer forest after midnight. Eye-level view from the centre of the road, gently curving into a low bank of lavender fog at the central vanishing point around x=53%, y=43%. The road fills the lower half of the frame. Worn pale broken centre markings subtly reflected on rain-dark tarmac. Tall irregular pines frame both sides, receding hill silhouettes, sparse electric poles on the roadside, little tufts of roadside grasses. Deep midnight navy, petrol teal, violet, cool blue moonlit haze. Upper sky rich dark blue with sparse tiny stars and soft violet clouds, no prominent moon. Sparse painterly pixel clusters with crisp visible square pixel steps and restrained ordered dithering, evoke a very fine 1990s 16-bit adventure game background, luminous quiet melancholic nocturne, beautiful colour separation and deep atmospheric distance. Road remains legible at small size, full range of blues instead of crushed black. Clear open centre area above road for compositing a little magical haze later. No human figure, mage, creature, lamps, lampposts, car, bright object on road, UI, text, border, labels, scan lines. All detail should read as carefully placed pixel art, not a pixelation filter over a photograph.",
+    "seed": "The tool did not expose a seed",
+    "sha256": "d0166133ad578a266c01bad97d16073767f5e6f848c84a5363526eb65d6b873c"
+  },
+  "render": {
+    "engine": "Three.js 0.180.0, ShaderMaterial, deterministic window.drawFrame(seconds)",
+    "native_resolution": [
+      320,
+      180
+    ],
+    "output_resolution": [
+      1280,
+      720
+    ],
+    "upscale": "nearest neighbour",
+    "fps": 30,
+    "frames": 249,
+    "seconds": 8.3,
+    "capture_directory": "/tmp/swh-night-road.UNfpeQhY",
+    "source_hashes": {
+      "index.html": "6487cda02b2147604975a1b27c26a5a24e780cb8e95c0573816eec0876db14b0",
+      "night-road.js": "870689b238af936aec9a2d9164c5affb035a14d0b47d2c4b2a1d0900cbc89856"
+    }
+  },
+  "music": {
+    "source": "../../renders/same-way-home-bars-25-28-train-window.mp4",
+    "source_sha256": "76d78e8b8977bb0512fa70d4d89dd016f1c36206129c0e32812111e0769a6dd5",
+    "arrangement": "72-bar global tape rendition",
+    "beats": [
+      96,
+      112
+    ],
+    "bpm": 116,
+    "reverse_seconds": 5.689655172413793,
+    "piano_seconds": 6.206896551724138,
+    "extraction": "AAC stream copy, decoded samples match preceding preview exactly",
+    "credit": "Salamander Grand Piano V3 — Alexander Holm, retuning Markus Fiedler, SFZ mapping kinwie. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/"
+  },
+  "output": {
+    "path": "../../renders/same-way-home-bars-25-28-night-road.mp4",
+    "sha256": "88bba274b470ccad86668d4b14049e74e59b11f43c138e05206caf8d4d17004e"
+  },
+  "verification": {
+    "all_249_frames_decoded": true,
+    "streams_start_at_zero": true,
+    "durations_match": true,
+    "decoded_audio_finite": true,
+    "peak": 0.21104982495307922,
+    "last_800_samples_peak": 0,
+    "decoded_frame_wisp_x_at_frames_170_178_185": [
+      180.89,
+      168.36,
+      153.02
+    ],
+    "bright_pixel_count_before_and_after_piano": [
+      3,
+      73
+    ]
+  },
+  "status": "Visual listening test. Musical and visual fit awaiting user feedback."
+}

@@ -1,0 +1,46 @@
+{
+  "purpose": "Folder refactor verification; no musical acceptance is claimed.",
+  "base_revision": "91f7cf26e51402c62ee9f8fdd659b0909e526c9b",
+  "working_tree_only": true,
+  "source_hashes": {
+    "tracks/same-way-home/score.scd": "1b7ba8773fc151f303319fad9921afe17b25b33a70d312248556d6084bf1ee39",
+    "tracks/same-way-home/parts/vocal-melody.scd": "3e28145bb3a98e8b888ea72b5046397707a3fcb1cbd8d875a00a3130e5e14573",
+    "bin/render-same-way-home": "9a42257f8c863af2a669b0ca648edde981032c353b16aefa226eb86d85d0fac7"
+  },
+  "passed": {
+    "python_tests": 17,
+    "same_way_home_form_checks": 2136,
+    "original_scd_sources_compiled": 51,
+    "supercollider_dependency_paths": 51,
+    "browser_audio_tests": 8,
+    "browser_build": true,
+    "nix_copper_current_render": true,
+    "shared_instrument_bytes_unchanged": true,
+    "source_sample_bytes_unchanged": true,
+    "session_audio_references_resolve": true,
+    "documentation_links_resolve": true,
+    "loading_interruption_reevaluation_emergency_stop": true,
+    "first_full_playback_natural_completion": true,
+    "first_full_playback_remaining_synths": 0,
+    "first_full_playback_remaining_buffers": 0
+  },
+  "vocal_preview": {
+    "path": "tracks/same-way-home/renders/same-way-home-refactor-vocal-check.wav",
+    "sha256": "40b491136b383eaf3d5a3036352478fa151c513b53c7a3f8cc6feb721b2b1c4b",
+    "metrics": {
+      "seconds": 32.010666666666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.23434056341648102,
+      "last_half_second_peak": 0.0
+    }
+  },
+  "full_capture_limitations": [
+    "First full capture completed all 120 bars and cleanup but failed the strict timing audit: maximum bar-start error 0.122813562 seconds under concurrent work. Its rejected raw audio was removed.",
+    "The separate-processor retry was interrupted by disk exhaustion. Its capture audit was rejected and it was not published.",
+    "Only unreferenced Nix source snapshots containing this refactor were removed: 19 snapshots, 34.5 GiB. No existing project recordings were deleted."
+  ],
+  "logs": "/tmp/sc-track-refactor-lr0i12cu",
+  "musical_changes": "None by this refactor. Concurrent Open Windows composition changes were preserved and adopted the new layout."
+}

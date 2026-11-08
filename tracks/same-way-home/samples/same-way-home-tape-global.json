@@ -1,0 +1,988 @@
+{
+  "status": "Implemented separate full-song rendition, fully rendered and technically verified; musical listening feedback pending.",
+  "plan": "https://linear.app/kolmogorov/document/same-way-home-global-arrangement-tape-loops-and-interludes-667563bb8f0a",
+  "main_snapshot_sha256": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c",
+  "preserved_main": true,
+  "tempo_bpm": 116,
+  "bars": 72,
+  "engines": {
+    "SooperLooper": "1.7.9",
+    "ChowTapeModel": "2.11.4"
+  },
+  "chow_parameters": [
+    {
+      "index": 2,
+      "name": "Dry/Wet",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 15,
+      "name": "Tape On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 16,
+      "name": "Tape Drive",
+      "normalized_value": 0.3
+    },
+    {
+      "index": 17,
+      "name": "Tape Saturation",
+      "normalized_value": 0.25
+    },
+    {
+      "index": 18,
+      "name": "Tape Bias",
+      "normalized_value": 0.5
+    },
+    {
+      "index": 25,
+      "name": "Loss On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 31,
+      "name": "Wow/Flutter On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 32,
+      "name": "Flutter Rate",
+      "normalized_value": 0.3
+    },
+    {
+      "index": 33,
+      "name": "Flutter Depth",
+      "normalized_value": 0.04
+    },
+    {
+      "index": 34,
+      "name": "Wow Rate",
+      "normalized_value": 0.12
+    },
+    {
+      "index": 35,
+      "name": "Wow Depth",
+      "normalized_value": 0.05
+    },
+    {
+      "index": 36,
+      "name": "Wow Variance",
+      "normalized_value": 0.15
+    },
+    {
+      "index": 37,
+      "name": "Wow Drift",
+      "normalized_value": 0.1
+    },
+    {
+      "index": 38,
+      "name": "Degrade Point1x",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 39,
+      "name": "Degrade On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 40,
+      "name": "Degrade Depth",
+      "normalized_value": 0.05
+    },
+    {
+      "index": 41,
+      "name": "Degrade Amount",
+      "normalized_value": 0.08
+    },
+    {
+      "index": 42,
+      "name": "Degrade Variance",
+      "normalized_value": 0.08
+    },
+    {
+      "index": 44,
+      "name": "Chew On/Off",
+      "normalized_value": 0.0
+    }
+  ],
+  "source_reuse_verification": "Guitar instrument SynthDef, walking leads, response and bass equal the earlier recorded version. Current synthetic drums and all singer-return cues retained in the separate score.",
+  "source_preparation": {
+    "global-piano-d5": {
+      "source": "samples/angular/piano-74.wav",
+      "source_sha256": "8ecac0e102023046d47761c2d58f7ed809d973f9de2fefe971bfb3bde5c2dc10",
+      "source_start_seconds": 0,
+      "beats": 3,
+      "gain": 0.27718466843843076,
+      "peak": 0.23560697478126363
+    },
+    "global-vowel-ending": {
+      "source": "samples/same-way-home-swell-return.wav",
+      "source_sha256": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+      "source_start_seconds": 8.7,
+      "beats": 1,
+      "gain": 7.049596024827341e-10,
+      "peak": 0.0999483913447625,
+      "gain_relative_to_full_scale_float": 1.5138892188322517,
+      "source_pcm_type": "signed 32-bit"
+    },
+    "global-guitar-ending": {
+      "source": "samples/tape/guitar-loop.wav",
+      "source_sha256": "56da7c12fbcc78901ac6fc536d5bf775bee52655adea6038d8c1e66d12d73cbd",
+      "source_start_seconds": 15.517241379310345,
+      "beats": 2,
+      "gain": 1,
+      "peak": 0.11767630279064178
+    }
+  },
+  "performance_cues": [
+    {
+      "beat": 48.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 48.0,
+      "action": "hit",
+      "arguments": [
+        1,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 48.0,
+      "action": "reset",
+      "arguments": []
+    },
+    {
+      "beat": 48.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 48.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.1
+      ]
+    },
+    {
+      "beat": 48.0,
+      "action": "level",
+      "arguments": [
+        0.6
+      ]
+    },
+    {
+      "beat": 56.0,
+      "action": "level",
+      "arguments": [
+        1
+      ]
+    },
+    {
+      "beat": 56.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.22
+      ]
+    },
+    {
+      "beat": 72.0,
+      "action": "level",
+      "arguments": [
+        0.7
+      ]
+    },
+    {
+      "beat": 80.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "feedback",
+        0.88
+      ]
+    },
+    {
+      "beat": 80.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "overdub"
+      ]
+    },
+    {
+      "beat": 80.0,
+      "action": "feed",
+      "arguments": [
+        0.12
+      ]
+    },
+    {
+      "beat": 88.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "overdub"
+      ]
+    },
+    {
+      "beat": 88.0,
+      "action": "feed",
+      "arguments": [
+        0
+      ]
+    },
+    {
+      "beat": 96.0,
+      "action": "level",
+      "arguments": [
+        0.9
+      ]
+    },
+    {
+      "beat": 104.0,
+      "action": "level",
+      "arguments": [
+        1.2
+      ]
+    },
+    {
+      "beat": 104.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.1
+      ]
+    },
+    {
+      "beat": 107.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 108.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 108.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 108.0,
+      "action": "hit",
+      "arguments": [
+        2,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 108.0,
+      "action": "set",
+      "arguments": [
+        2,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 110.0,
+      "action": "set",
+      "arguments": [
+        2,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 110.0,
+      "action": "hit",
+      "arguments": [
+        3,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 110.0,
+      "action": "set",
+      "arguments": [
+        3,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 110.75,
+      "action": "hit",
+      "arguments": [
+        3,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 111.5,
+      "action": "set",
+      "arguments": [
+        3,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 111.5,
+      "action": "level",
+      "arguments": [
+        0.8
+      ]
+    },
+    {
+      "beat": 111.5,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.18
+      ]
+    },
+    {
+      "beat": 112.0,
+      "action": "level",
+      "arguments": [
+        0.6
+      ]
+    },
+    {
+      "beat": 112.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.2
+      ]
+    },
+    {
+      "beat": 122.0,
+      "action": "level",
+      "arguments": [
+        0.4
+      ]
+    },
+    {
+      "beat": 140.0,
+      "action": "level",
+      "arguments": [
+        0.25
+      ]
+    },
+    {
+      "beat": 144.0,
+      "action": "hit",
+      "arguments": [
+        0,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 144.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 144.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.1
+      ]
+    },
+    {
+      "beat": 144.0,
+      "action": "level",
+      "arguments": [
+        0.8
+      ]
+    },
+    {
+      "beat": 160.0,
+      "action": "level",
+      "arguments": [
+        0.9
+      ]
+    },
+    {
+      "beat": 160.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.2
+      ]
+    },
+    {
+      "beat": 176.0,
+      "action": "level",
+      "arguments": [
+        0.7
+      ]
+    },
+    {
+      "beat": 180.0,
+      "action": "hit",
+      "arguments": [
+        1,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 181.0,
+      "action": "hit",
+      "arguments": [
+        1,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 184.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.25
+      ]
+    },
+    {
+      "beat": 186.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 188.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.25
+      ]
+    },
+    {
+      "beat": 190.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 192.0,
+      "action": "level",
+      "arguments": [
+        1.4
+      ]
+    },
+    {
+      "beat": 192.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 192.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 197.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 197.0,
+      "action": "hit",
+      "arguments": [
+        2,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 197.0,
+      "action": "set",
+      "arguments": [
+        2,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 197.0,
+      "action": "hit",
+      "arguments": [
+        2,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 197.25,
+      "action": "hit",
+      "arguments": [
+        2,
+        "reverse"
+      ]
+    },
+    {
+      "beat": 200.0,
+      "action": "set",
+      "arguments": [
+        2,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 200.0,
+      "action": "hit",
+      "arguments": [
+        1,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 200.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 200.0,
+      "action": "level",
+      "arguments": [
+        1.3
+      ]
+    },
+    {
+      "beat": 203.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 203.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 203.0,
+      "action": "level",
+      "arguments": [
+        1.4
+      ]
+    },
+    {
+      "beat": 206.0,
+      "action": "set",
+      "arguments": [
+        0,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 206.0,
+      "action": "hit",
+      "arguments": [
+        3,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 206.0,
+      "action": "set",
+      "arguments": [
+        3,
+        "wet",
+        0.9
+      ]
+    },
+    {
+      "beat": 206.75,
+      "action": "hit",
+      "arguments": [
+        3,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 207.5,
+      "action": "set",
+      "arguments": [
+        3,
+        "wet",
+        0.3
+      ]
+    },
+    {
+      "beat": 208.0,
+      "action": "set",
+      "arguments": [
+        3,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 208.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.2
+      ]
+    },
+    {
+      "beat": 208.0,
+      "action": "level",
+      "arguments": [
+        0.7
+      ]
+    },
+    {
+      "beat": 224.0,
+      "action": "level",
+      "arguments": [
+        0.4
+      ]
+    },
+    {
+      "beat": 240.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0
+      ]
+    },
+    {
+      "beat": 240.0,
+      "action": "loadEnding",
+      "arguments": []
+    },
+    {
+      "beat": 242.0,
+      "action": "hit",
+      "arguments": [
+        1,
+        "trigger"
+      ]
+    },
+    {
+      "beat": 242.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "wet",
+        0.3
+      ]
+    },
+    {
+      "beat": 242.0,
+      "action": "level",
+      "arguments": [
+        0.6
+      ]
+    },
+    {
+      "beat": 256.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "feedback",
+        0.92
+      ]
+    },
+    {
+      "beat": 256.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "use_feedback_play",
+        1
+      ]
+    },
+    {
+      "beat": 256.0,
+      "action": "level",
+      "arguments": [
+        0.5
+      ]
+    },
+    {
+      "beat": 270.0,
+      "action": "level",
+      "arguments": [
+        0.3
+      ]
+    },
+    {
+      "beat": 280.0,
+      "action": "level",
+      "arguments": [
+        0.25
+      ]
+    },
+    {
+      "beat": 280.0,
+      "action": "set",
+      "arguments": [
+        1,
+        "feedback",
+        0.85
+      ]
+    },
+    {
+      "beat": 286.0,
+      "action": "level",
+      "arguments": [
+        0
+      ]
+    }
+  ],
+  "performance_timing_log": "sooperlooper/same-way-home-global-cues.tsv",
+  "loop_source_notes": {
+    "guitar-loop": "Existing eight-bar isolated guitar + counter, Dm/Bb/Gm/Dm at normal speed.",
+    "vowel-loop": "Existing one-beat D4 from the approved intro.",
+    "global-piano-d5": "Existing Salamander D5 note, 3 beats, 8 ms end fades, RMS matched to isolated guitar.",
+    "global-guitar-ending": "Final 2 beats of guitar cycle, D minor, 8 ms edge fades.",
+    "global-vowel-ending": "One stable beat at 8.7s from the higher sung return, D4, 35 ms edge fades, RMS matched to guitar."
+  },
+  "arrangement": {
+    "intro": "Untouched 12-bar lamp-backed opening, tape starts at beat48.",
+    "interlude1": {
+      "bars": [
+        27,
+        28
+      ],
+      "beats": [
+        104,
+        112
+      ],
+      "gestures": "3 forward + 1 reverse + 2 D5 response + 1.5 repeated guitar ending + 0.5 release",
+      "guitar_db": -3,
+      "counter_db": -4,
+      "drums_db": -2,
+      "bass": "Held D root"
+    },
+    "interlude2": {
+      "bars": [
+        49,
+        52
+      ],
+      "beats": [
+        192,
+        208
+      ],
+      "gestures": "5 Gm guitar + 3 D5 piano + 3 D4 vowel + 5 Dm guitar",
+      "guitar_db": -5,
+      "guitar_attacks": "One anchor at each two-bar chord change",
+      "counter": "Muted",
+      "piano_and_lamp": "Tape reply replaces their live part within these four bars",
+      "drums": "Four sparse synthetic accents, -2 dB",
+      "bass": "Held G, then D roots",
+      "pad_gain": 0.65
+    },
+    "optional_bar36": "Omitted to keep space after the actual singer.",
+    "vocal_pickups_beats": [
+      118,
+      220,
+      270
+    ],
+    "level": "Default 0.10 after RMS matching. Relative local output levels 0.25-1.4 are printed into the return; shared master gain is compensated and 0.10 of the return feeds existing room."
+  },
+  "print_measurements": {
+    "marker_frame": 17984,
+    "return_latency_frames": 2654,
+    "return_latency_seconds": 0.05529166666666667,
+    "latency_method": "Correlation of filtered first three guitar beats against recorded source, within +/- 100 ms; removed from stereo print.",
+    "normalization_gain": 4.353155071809227,
+    "normalization_reference": "approved samples/tape/reference.wav beats 8-24 versus full print beats 56-72",
+    "printed_frames": 7558345,
+    "printed_seconds": 157.46552083333333,
+    "peak": 0.5162185285063079,
+    "final_half_second_peak": 0.0,
+    "source_run": "/tmp/swh-tape-global-print-v0j73n2s",
+    "raw_sha256": "08153b422a85e58b8bf3f9fcebf75b342ba14467ad1fb2786e48e717606f6bc7",
+    "return_sha256": "5c564f259eeb6de2931417ce8b20cd8d513109ac621e60d8fd5aee0e15dfbbcb"
+  },
+  "credits": {
+    "guitar": "Shinyguitar \u2014 D. Smolken / Karoryfer, CC0",
+    "piano": "Salamander Grand Piano V3 \u2014 Alexander Holm; retuning Markus Fiedler; mapping kinwie; CC BY 3.0",
+    "voice": "Hoshino Hanami / Lotte V, LoveSong DiffSinger with EZv / TABI; see samples/same-way-home-diffsinger.json and samples/same-way-home-singer-returns.json"
+  },
+  "source_hashes": {
+    "pieces/same-way-home-tape-arrangement.scd": "9739f8fdaa4438084ac129d8486e2d0919b6d7ac1e435d161fe85a7c21217147",
+    "pieces/same-way-home-tape-performance.scd": "99d98fbb77bd8f72c2605467ebc32f5be8febd1b2c06556e920dc65208572dc0",
+    "sooperlooper/print-global.py": "32b2bfea8a4fa3128ecab9b415efab56fd2eb7799c9673ddf39b80ff2e2fc9e0",
+    "sooperlooper/same-way-home-global.slsess": "2ae93dfd414d3333d938613ae29cdb4ad5f4e4ed8279bd2bc7ca8ea96fc921f3",
+    "samples/tape/global-return.wav": "5c564f259eeb6de2931417ce8b20cd8d513109ac621e60d8fd5aee0e15dfbbcb",
+    "samples/tape/global-piano-d5.wav": "48332e46b89deace1a679e0031232785c7e275510404c7595f3744f92d192684",
+    "samples/tape/global-vowel-ending.wav": "9b3297abf92f88f958df0fd6bc0aa7a13a79dc583cd47964d8f282776d4130d0",
+    "samples/tape/global-guitar-ending.wav": "eb64c34d5529e569592474d2a67b26dd31981d0336e419fd35dbbdbb85165abe",
+    "samples/tape/global-guitar-renewed.wav": "7fba6715cbf401a7abf897e6f3e3434c033dcb8832f895fa547cb3d678a990cd"
+  },
+  "session_reload": {
+    "0": 16.551729202270508,
+    "1": 0.5172500014305115,
+    "2": 1.5517292022705078,
+    "3": 1.0344791412353516
+  },
+  "lifecycle_fix": "The score now preloads and owns the intro DiffSinger buffer through the same delayed cleanup path as later singer buffers. Previously the intro Pproto could free it while a queued voice still read it. Same sample, notes, timing, amplitude and effects.",
+  "verification_history": [
+    {
+      "test": "Initial literal low-level space release / freeAll probe",
+      "result": "No leaked synths, but queued MIDI and buffer warnings. Not the normal Emacs stop sequence."
+    },
+    {
+      "test": "Emacs CmdPeriod and reevaluation before fix",
+      "result": "Zero synths, but Buffer UGen no buffer data warning reproduced."
+    }
+  ],
+  "checks": {
+    "native_sooper_session_all_four_loops_reload": true,
+    "actual_chow_processing_and_sooper_recording": true,
+    "new_score_compilation": true,
+    "emacs_launched_project_interpreter": true,
+    "loading_interruption": true,
+    "reevaluation_during_tape_playback": true,
+    "standard_cmdperiod_stop_zero_synths_and_group_cleared": true,
+    "no_buffer_or_missing_node_warnings_after_fix": true,
+    "full_latest_render": true,
+    "natural_completion_zero_synths_and_buffers": true,
+    "finite_stereo_48khz_with_headroom": true,
+    "full_and_excerpt_silent_endings": true,
+    "all_six_sections_and_both_interludes_reached": true
+  },
+  "check_scope": "Emacs --batch launched bin/sclang into a private PipeWire runtime. The user\u2019s interactive Emacs buffer was not altered. Arbitrary low-level node destruction is not the project stop workflow.",
+  "renders": {
+    "full": {
+      "path": "renders/same-way-home-tape-arrangement-full.wav",
+      "seconds": 158.46552083333333,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.3781121075153351,
+      "last_half_second_peak": 0.0,
+      "sha256": "5ca07bfd273193b73d9479b832da45713cca83bb336907e7ba6fa2e82ca39bbc"
+    },
+    "marker_frame": 209344,
+    "previews": [
+      {
+        "path": "renders/same-way-home-tape-double-back.wav",
+        "seconds": 25.327583333333333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "finite": true,
+        "peak": 0.2255515605211258,
+        "last_half_second_peak": 0.0,
+        "sha256": "20875eb91f8b4be81da0c115c2fb20d862f9a19d5c183ed03edbaf0cd60ca4ed",
+        "bars": [
+          25,
+          36
+        ],
+        "interlude_entry_seconds": 4.137931034482759,
+        "ending": "250 ms audition fade, 500 ms silence, no added gain"
+      },
+      {
+        "path": "renders/same-way-home-tape-lamp-answers.wav",
+        "seconds": 25.327583333333333,
+        "sample_rate": 48000,
+        "channels": 2,
+        "finite": true,
+        "peak": 0.25786229968070984,
+        "last_half_second_peak": 0.0,
+        "sha256": "e9b838ff044c63e63f38830b10a7754fbd2898441a4d5d3c43b8aae11702d5da",
+        "bars": [
+          45,
+          56
+        ],
+        "interlude_entry_seconds": 8.275862068965518,
+        "ending": "250 ms audition fade, 500 ms silence, no added gain"
+      }
+    ],
+    "isolated_return": {
+      "path": "renders/same-way-home-tape-lamp-answers-solo.wav",
+      "seconds": 10.3448125,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.051621854305267334,
+      "last_half_second_peak": 0.0026040065567940474,
+      "sha256": "c009f7747352215d327815df4c7cdc49d417dc57cdd50c8de573ba9ab0dd302e"
+    },
+    "sources": {
+      "pieces/same-way-home-tape-arrangement.scd": "9739f8fdaa4438084ac129d8486e2d0919b6d7ac1e435d161fe85a7c21217147",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa"
+    }
+  },
+  "verification_logs": {
+    "directory": "/tmp/swh-global-tape",
+    "full": "capture.log",
+    "emacs": "emacs-playback.log",
+    "source_hashes": "capture-sources.json"
+  }
+}

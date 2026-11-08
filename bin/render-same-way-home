@@ -17,9 +17,10 @@ from pathlib import Path
 import argparse, fcntl, hashlib, json, os, re, shutil, signal, socket, subprocess, tempfile, time
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCES = ['pieces/same-way-home' + x + '.scd' for x in ['', '-form', '-electronic-voice-am', '-round-bass', '-synthetic-drums', '-synthetic-rushes', '-singer-returns', '-diffsinger-vocal']]
-SAMPLES = ['samples/same-way-home' + x + '.wav' for x in ['-diffsinger', '-lamp-answer', '-swell-return', '-door-echo']]
-CONFIG = ['bin/sclang', 'flake.nix', 'flake.lock', 'nix/instruments.nix', 'nix/make-presets.py', 'emacs/supercollider-project.el', 'openutau/same-way-home-vocal-plan.json']
+TRACK = 'tracks/same-way-home'
+SOURCES = [TRACK + '/score.scd'] + [TRACK + '/parts/' + name + '.scd' for name in ['form', 'synthetic-rushes', 'singer-returns', 'diffsinger-vocal']] + ['instruments/' + name + '.scd' for name in ['electronic-voice-am', 'round-bass', 'synthetic-drums']]
+SAMPLES = [TRACK + '/samples/same-way-home' + x + '.wav' for x in ['-diffsinger', '-lamp-answer', '-swell-return', '-door-echo']]
+CONFIG = ['bin/sclang', 'flake.nix', 'flake.lock', 'nix/instruments.nix', 'nix/make-presets.py', 'emacs/supercollider-project.el', 'tracks/same-way-home/openutau/same-way-home-vocal-plan.json']
 FFMPEG = '/nix/store/gjzf3dca4v804mx46z1xnr2vqmi8r90n-ffmpeg-7.1.1-bin/bin/ffmpeg'
 def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def scstr(p): return json.dumps(str(p))
@@ -47,8 +48,8 @@ def instrument(w):
     src = replace_once(src, 'bassSynth.set(\\freq, hit[1].midicps,', '["AUDIT_BASS", barNumber+1, hit[0], hit[1], Main.elapsedTime].join("|").postln;\n                                        bassSynth.set(\\freq, hit[1].midicps,')
     src = replace_once(src, 'play.(\\swhCircuitKick, [', '["AUDIT_KICK", barNumber+1, step, Main.elapsedTime].join("|").postln;\n                                    play.(\\swhCircuitKick, [')
     src = replace_once(src, 'Synth.head(group, ~swhCircuitInstruments[hit[1]],', 'if(hit[1] == \\kick) { ["AUDIT_KICK", barNumber+1, hit[0], Main.elapsedTime].join("|").postln };\n                                        ["AUDIT_DRUM", barNumber+1, hit[0], hit[1], Main.elapsedTime].join("|").postln;\n                                        Synth.head(group, ~swhCircuitInstruments[hit[1]],')
-    (w/'frozen/pieces/capture-score.scd').write_text(src)
-    (w/'instrumentation.diff').write_text(subprocess.run(['diff','-u',str(w/'frozen'/SOURCES[0]),str(w/'frozen/pieces/capture-score.scd')],capture_output=True,text=True).stdout)
+    (w/'frozen/tracks/same-way-home/capture-score.scd').write_text(src)
+    (w/'instrumentation.diff').write_text(subprocess.run(['diff','-u',str(w/'frozen'/SOURCES[0]),str(w/'frozen/tracks/same-way-home/capture-score.scd')],capture_output=True,text=True).stdout)
 
 def header():
     return f'''Server.local.stopAliveThread;
@@ -67,7 +68,7 @@ s.waitForBoot {{
     ["SWH_INSTRUMENTS", "SWH_SURGE_VST", "SWH_SFIZZ_VST", "SWH_CHOWPHASER_VST"].do {{ |key| ["RUNTIME", key, key.getenv].join("|").postln }};
     SynthDef(\\swhMeasureStart, {{ Out.ar(2, Impulse.ar(0)); Line.kr(0,1,0.1,doneAction:2) }}).add;
     s.sync; s.prepareForRecord({scstr(w/'raw.wav')}, 3); s.sync; s.record;
-    {scstr(w/'frozen/pieces/capture-score.scd')}.load;
+    {scstr(w/'frozen/tracks/same-way-home/capture-score.scd')}.load;
     deadline = Main.elapsedTime + 90;
     while {{ (~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) and: {{ Main.elapsedTime < deadline }} }} {{ 0.05.wait }};
     if(~sameWayHome.isNil or: {{ ~sameWayHome.isPlaying.not }}) {{ Error("Loading timed out").throw }};
@@ -270,7 +271,7 @@ def run(w, mode):
         shutil.rmtree(runtime)
 
 def expected_schedule(w):
-    script = '(\nvar tick = 60/116/4;\n"/tmp/swh-120-bars-20261107/frozen/pieces/same-way-home-form.scd".load;\n(1..120).do { |bar|\n    var config = ~swhFormBar.(bar), events = ~swhFormEvents.(bar);\n    [ [\\lead, \\guitar, 0.32], [\\counter, \\counter, 0.42], [\\piano, \\piano, 0], [\\lamp, \\lamp, 0], [\\pad, \\swell, 0] ].do { |spec|\n        var allowed = (spec[0] != \\lead or: {config.leadGain > 0}) and: {spec[0] != \\counter or: {config.counterGain > 0}};\n        if(allowed) { events[spec[0]].do { |row|\n            ["EXPECTED", spec[1], (bar-1)*16+row[0], row[1], row[2]*tick+spec[2]].join("|").postln;\n            if(spec[0] == \\piano and: {row[0] == 6}) {\n                ["EXPECTED", \\piano, (bar-1)*16+row[0]+1.75, row[1], 0.16].join("|").postln;\n            };\n        } };\n    };\n};\n0.exit;\n)\n'
+    script = '(\nvar tick = 60/116/4;\n"/tmp/swh-120-bars-20261107/frozen/tracks/same-way-home/parts/form.scd".load;\n(1..120).do { |bar|\n    var config = ~swhFormBar.(bar), events = ~swhFormEvents.(bar);\n    [ [\\lead, \\guitar, 0.32], [\\counter, \\counter, 0.42], [\\piano, \\piano, 0], [\\lamp, \\lamp, 0], [\\pad, \\swell, 0] ].do { |spec|\n        var allowed = (spec[0] != \\lead or: {config.leadGain > 0}) and: {spec[0] != \\counter or: {config.counterGain > 0}};\n        if(allowed) { events[spec[0]].do { |row|\n            ["EXPECTED", spec[1], (bar-1)*16+row[0], row[1], row[2]*tick+spec[2]].join("|").postln;\n            if(spec[0] == \\piano and: {row[0] == 6}) {\n                ["EXPECTED", \\piano, (bar-1)*16+row[0]+1.75, row[1], 0.16].join("|").postln;\n            };\n        } };\n    };\n};\n0.exit;\n)\n'
     script = script.replace("/tmp/swh-120-bars-20261107", str(w))
     (w/"expected.scd").write_text(script)
     env=os.environ.copy(); env["QT_QPA_PLATFORM"]="offscreen"
@@ -286,7 +287,7 @@ def main():
     elif args.mode in ['capture','lifecycle']: run(w,args.mode)
     else: finish(w)
 
-PUBLICATION_METADATA = 'samples/same-way-home-120-bars.json'
+PUBLICATION_METADATA = 'tracks/same-way-home/samples/same-way-home-120-bars.json'
 
 
 def publication_assets(metadata):
@@ -405,7 +406,7 @@ def stage_finish(w, stage):
     def metrics(x):
         return {'seconds':len(x)/sr,'sample_rate':sr,'channels':x.shape[1],'finite':bool(np.isfinite(x).all()),'peak':float(np.max(np.abs(x))),'rms_dbfs':float(20*np.log10(np.sqrt(np.mean(x.astype(float)**2)))),'final_half_second_peak':float(np.max(np.abs(x[-24000:]))),'last_sample_peak':float(np.max(np.abs(x[-1])))}
     assert .01<metrics(x)['peak']<.94 and music_seconds>240
-    out=stage/'renders'; out.mkdir(exist_ok=True)
+    out=stage/TRACK/'renders'; out.mkdir(parents=True, exist_ok=True)
     wav=out/'same-way-home-120-bars-full.wav'; wavfile.write(wav,sr,x)
     mp3=wav.with_suffix('.mp3'); subprocess.run([FFMPEG,'-v','error','-y','-i',str(wav),'-c:a','libmp3lame','-q:a','2',str(mp3)],check=True)
     decoded=stage/'mp3-decoded.wav'; subprocess.run([FFMPEG,'-v','error','-y','-i',str(mp3),'-c:a','pcm_f32le',str(decoded)],check=True)
@@ -437,12 +438,12 @@ def stage_finish(w, stage):
         pp=Path(path)
         external[key]={'path':path,'files':{str(p.relative_to(pp)):sha(p) for p in sorted(pp.rglob('*')) if p.is_file()}}
     warnings=[l for l in (log+'\n'+life).splitlines() if re.search("warn|ignored|could not|couldn't|failed|Cannot|unavailable",l,re.I)]
-    (stage/'samples').mkdir(exist_ok=True)
-    trace=stage/'samples/same-way-home-120-bars-events.tsv'
+    (stage/TRACK/'samples').mkdir(parents=True, exist_ok=True)
+    trace=stage/'tracks/same-way-home/samples/same-way-home-120-bars-events.tsv'
     trace.write_text('\n'.join('\t'.join(r) for r in rows)+'\n')
-    runtime_manifest=stage/'samples/same-way-home-120-bars-runtime.json'
+    runtime_manifest=stage/'tracks/same-way-home/samples/same-way-home-120-bars-runtime.json'
     runtime_manifest.write_text(json.dumps({path:{k:info[k] for k in ['narHash','narSize','references']} for path,info in json.loads((w/'nix-closure.json').read_text()).items()}, separators=(',',':'))+'\n')
-    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'capture_harness_sha256':binding['capture_harness_sha256'],'capture_binding_sha256':sha(w/'capture-binding.json'),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/pieces/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(stage)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(stage)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(stage)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(stage)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
+    metadata={'status':'Technically verified actual 120-bar capture; musical acceptance pending listening', 'source_revision':(w/'revision.txt').read_text().strip(),'source_hashes':hashes,'harness_sha256':sha(Path(__file__)),'capture_harness_sha256':binding['capture_harness_sha256'],'capture_binding_sha256':sha(w/'capture-binding.json'),'scratch':str(w),'instrumented_score_sha256':sha(w/'frozen/tracks/same-way-home/capture-score.scd'),'instrumentation_diff':(w/'instrumentation.diff').read_text(),'nix_runtime_closure':{'path':str(runtime_manifest.relative_to(stage)),'sha256':sha(runtime_manifest)},'capture_script_sha256':sha(w/'capture.scd'),'lifecycle_script_sha256':sha(w/'lifecycle.scd'),'voice_environment':{'SWH_LEAD_VOICE':'am','SWH_AM_LEVEL':'1.6972'},'runtime_dependencies':external,'capture':{'path':str(wav.relative_to(stage)),'sha256':sha(wav),'metrics':metrics(x),'music_seconds':music_seconds,'tail_plus_safety_seconds':9.1,'timing_channel_impulse_frame':int(markers[0]),'trim_start_frame':begin,'lead_in_seconds':.02,'raw_sha256':sha(w/'raw.wav')},'mp3':{'path':str(mp3.relative_to(stage)),'sha256':sha(mp3),'decoded_metrics':metrics(y)},'excerpts':excerpts,'audit':{'section_start_bars':expected_boundaries,'all_120_bars':True,'bar_start_seconds':[float(r[2])-start for r in bars],'pitched_note_count':len(notes),'exact_helper_pitch_hold_and_onset_match':True,'expected_note_count':len(expected),'bass_count':len(bass),'kick_count':len(kicks),'pitch_classes':[0,2,4,5,7,9,10],'bass_kick_positions_identical':True,'max_bass_schedule_error_seconds':max(schedule_errors),'cues':cues,'sample_seconds':cue_samples,'final_E':final_e,'D_sustaining_at_final_E':sustaining_d,'bar84_new_lead_counter_piano_attacks_second_half':0,'no_attacks_bars_119_120':True,'reverse_events':[r for r in rows if r[0]=='AUDIT_REVERSE'],'event_trace':{'path':str(trace.relative_to(stage)),'sha256':sha(trace),'rows':len(rows)},'mismatches':0},'lifecycle':{'emacs_batch_launch':True,'load_interruption':True,'reevaluation_during_am_and_intro_vocal':True,'emergency_stop':True,'natural_completion':True,'natural_synths':0,'natural_buffers':0,'emergency_synths':0,'emergency_buffers':0,'log_markers':[l for l in life.splitlines() if 'RECOVERED' in l or 'CMD_PERIOD_STOP' in l or 'LIFECYCLE_PASSED' in l]},'warnings':warnings,'capture_log_without_event_rows':[l for l in log.splitlines() if not l.startswith('AUDIT_')],'lifecycle_log':life.splitlines(),'evidence_sha256':{name:sha(w/name) for name in ['capture.log','lifecycle.log','expected.log','capture.scd','lifecycle.scd','check.el','instrumentation.diff']},'limitations':['Emacs batch launches bin/sclang; this does not simulate interactive C-c r keypresses or inspect a live editor buffer.','Numerical analysis and event checks do not establish aesthetic fit.','Bar 84 step 12 still triggers the existing reverse effect while new note/drum attacks rest; retained effect tail is deliberate existing scheduling behavior.','Excerpt-only linear 0.35-second exit fades; no loudness normalization.'],'commands':{k:json.loads((w/(k+'-command.json')).read_text()) for k in ['capture','lifecycle']}}
     target=stage/PUBLICATION_METADATA
     target.write_text(json.dumps(metadata,indent=2)+'\n')
     return metadata

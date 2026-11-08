@@ -1,0 +1,365 @@
+{
+  "title": "Open Windows",
+  "track_number": 2,
+  "status": "Rendered instrumental draft; latest chord/space revision awaiting listening feedback",
+  "requests": [
+    "Make a second song based on song 1, more major oriented, with advanced harmonics and rhythms, as an scd file.",
+    "Make this one more expansive and run approximately six minutes.",
+    "Use more synth chords and effects and have less busyness in the melody."
+  ],
+  "composition": {
+    "key": "D major",
+    "bpm": 116,
+    "bars": 168,
+    "quarter_notes": 672,
+    "music_seconds": 347.58620689655174,
+    "render_seconds": 360.18666666666667,
+    "sections": [
+      {
+        "name": "Air through the curtains",
+        "start_bar": 1,
+        "start_quarter_note": 0.0,
+        "start_seconds_in_full_render": 0.08
+      },
+      {
+        "name": "Windows open / theme",
+        "start_bar": 17,
+        "start_quarter_note": 64.0,
+        "start_seconds_in_full_render": 33.18344827586207
+      },
+      {
+        "name": "The room gets wider",
+        "start_bar": 41,
+        "start_quarter_note": 160.0,
+        "start_seconds_in_full_render": 82.83862068965517
+      },
+      {
+        "name": "Across the courtyard / reply",
+        "start_bar": 57,
+        "start_quarter_note": 224.0,
+        "start_seconds_in_full_render": 115.94206896551724
+      },
+      {
+        "name": "Everything suspended",
+        "start_bar": 81,
+        "start_quarter_note": 320.0,
+        "start_seconds_in_full_render": 165.59724137931036
+      },
+      {
+        "name": "Seven steps / nine steps",
+        "start_bar": 97,
+        "start_quarter_note": 384.0,
+        "start_seconds_in_full_render": 198.70068965517243
+      },
+      {
+        "name": "Gathering light",
+        "start_bar": 113,
+        "start_quarter_note": 448.0,
+        "start_seconds_in_full_render": 231.8041379310345
+      },
+      {
+        "name": "Windows open / full return",
+        "start_bar": 121,
+        "start_quarter_note": 480.0,
+        "start_seconds_in_full_render": 248.35586206896554
+      },
+      {
+        "name": "Daylight stays",
+        "start_bar": 153,
+        "start_quarter_note": 608.0,
+        "start_seconds_in_full_render": 314.56275862068964
+      }
+    ],
+    "harmonic_colours": [
+      "Dmaj9 and D6/9 tonic",
+      "Gmaj9(#11) Lydian colour",
+      "A13/C# and Dmaj9/F# inversions",
+      "B7(b9) to Em9",
+      "F#7(b9) to Bm11",
+      "Gm6(add9) borrowed iv resolving to D6/9"
+    ],
+    "rhythm": [
+      "Shared bass/kick accents",
+      "Sparse five-against-four counterline",
+      "Rotating seven-in-sixteen hi-hats",
+      "Alternating 7/8 and 9/8 in bars 97\u2013112",
+      "Short triplet and quintuplet fills"
+    ],
+    "current_attack_counts": {
+      "key": 122,
+      "pad": 820,
+      "kick": 458,
+      "bass": 458,
+      "hat": 1176,
+      "rim": 275,
+      "lead": 174,
+      "crash": 30,
+      "snare": 307,
+      "counter": 104
+    },
+    "lead_attacks_before": 522,
+    "lead_attacks_after": 174,
+    "maximum_lead_attacks_per_bar": 2,
+    "final_no_attack_bars": [
+      165,
+      166,
+      167,
+      168
+    ]
+  },
+  "sound": {
+    "reused_unmodified": [
+      "Same Way Home AM note attack and 0.72-second release",
+      "Round mono synth bass",
+      "Circuit synth drum kit"
+    ],
+    "new_native_chord_voice": "Five-note voicings; three detuned variable-saw oscillators plus sine body, slow pulse-width/filter movement; 0.32-second attack and 1.1-second release.",
+    "effects": {
+      "stereo_chorus_hz": [
+        0.09,
+        0.13
+      ],
+      "chorus_delay_seconds": [
+        0.018,
+        0.029
+      ],
+      "echo_beats": [
+        0.75,
+        1.5
+      ],
+      "echo_decay_seconds": [
+        6,
+        7
+      ],
+      "JPverb_t60_seconds": 7.4,
+      "JPverb_size": 1.65,
+      "final_fade_seconds": 12.3,
+      "total_release_seconds": 12.5
+    },
+    "new_samples": false,
+    "new_plugins": false,
+    "assistant_choices": "Title, key, tempo, voicings, melodies, form, synthesis and effects settings are original choices implementing the user direction."
+  },
+  "provenance": {
+    "base_git_revision": "91f7cf26e51402c62ee9f8fdd659b0909e526c9b",
+    "track_committed": false,
+    "source_sha256": {
+      "tracks/open-windows/score.scd": "91b2ef3c9d5e852006bce7b30d043350660a677f138d7a9a1ce69559e6ae4625",
+      "instruments/electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+      "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+      "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d"
+    },
+    "test_sha256": "57180e4b8991923a26c4b161d51a729f1e38dacdbfecf8bad35a24b572df93d6",
+    "runtime_source_sha256": {
+      "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+      "flake.nix": "4d619dd75a3d3e9f09b4e5e1a50ce16b77d9587351ae5abb82cabae169c3a8c4",
+      "tracks/copper-current/score.scd": "251e3664a99fabee25c560a7bcb6ce5f3417beb76ab0ea3588a6ce3571dd5823",
+      "nix/drums.nix": "de257a6681ee4c8097d19b7b366a0625b373a318f18b166e78e315312021a702",
+      "nix/make-drum-samples.py": "214972e9ab3b0f016fe08851808063f81427200d5adcf869297c5d2c9d3f4c3e",
+      "nix/install-ezv.nix": "6b37d106df51b1dce1b48b6b09f26626bb7c086831e2afb6635e217a9883423f",
+      "nix/vstplugin.nix": "843529fce71046a8a675ba55cabe329443be5890521e5e393628c9ffcda8e6d9",
+      "nix/make-presets.py": "9022414dfe06460b249e8a5542a26916037a40d72d6035ed193c68d292c8cb1b",
+      "nix/hanami-en-xsampa.yaml": "b4c01671f26be37f91954614e9b8518bf72607ed4efb0b9b1af5bb79e0d63335",
+      "nix/sfizz-thread-priority.patch": "7390b46bacb02e8bf5ee8ebd983d20e7cee312ed063878ebe14caf509cda66f8",
+      "nix/openutau.nix": "581b1b33767a6b8003f975ff9b55f11eb2d1ff185089874ed0fd62569d6a5581",
+      "nix/instruments.nix": "ded877d34464d05120f9c672b561248f3ae756d5589f068e1ffe572de7e0c9e3",
+      "nix/equation-drums/EquationDrums.cpp": "234dad65658b1ed7fb21a26f443ef5c4a375bf8f248d71f1f28e7c7a7b65b3be",
+      "nix/equation-drums/EquationDrums.sc": "b5d02fbf556fbdbfe593a4cc3dc2e0af114b87df2714ad0f4042b01768562f25",
+      "nix/equation-drums/default.nix": "b52c745bff241093cc83a00c3db8f50ea7c8b037824b63e0cf0a0ac617467554",
+      "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e"
+    },
+    "scsynth": "/nix/store/wg6y8ab8ifvmvkw9p1nfd9mycr09z3fx-supercollider-studio-3.14.1/bin/scsynth",
+    "scratch": "/tmp/open-windows-chords-s5bytlxv",
+    "runtime_note": "The launcher, flake and nix directory were copied byte-for-byte into a compact isolated snapshot after copying the media-heavy workspace into Nix hit a transient disk-space limit. The pinned server is the same store path as the original render."
+  },
+  "audio": {
+    "full": {
+      "path": "tracks/open-windows/renders/open-windows-chord-space-full.wav",
+      "sha256": "316669fd0dcaecaa04d89877b3bfc32fe1e42a422f08eda8e478f25e4c4efbb3",
+      "seconds": 360.18666666666667,
+      "frames": 17288960,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "finite": true,
+      "peak": 0.34717223048210144,
+      "peak_dbfs": -9.189100406702822,
+      "rms": 0.053524595537960934,
+      "final_half_second_peak": 5.192942742482387e-10
+    },
+    "theme": {
+      "path": "tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32.wav",
+      "sha256": "1518f8ef2bed8540b85bf7b4ae68d0f3dfb09c1227b543eaa158d3a53ccac912",
+      "seconds": 29.152,
+      "frames": 1399296,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "finite": true,
+      "peak": 0.2861095666885376,
+      "peak_dbfs": -10.86935240764312,
+      "rms": 0.044945287190847734,
+      "final_half_second_peak": 1.306140884338447e-08
+    },
+    "middle": {
+      "path": "tracks/open-windows/renders/open-windows-chord-space-middle-bars97-104.wav",
+      "sha256": "3aaf9af65254998f37fd016033a3c731416b97538a61abb363fa67f05148f33e",
+      "seconds": 29.152,
+      "frames": 1399296,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "finite": true,
+      "peak": 0.26758041977882385,
+      "peak_dbfs": -11.45091338558271,
+      "rms": 0.04300690487527681,
+      "final_half_second_peak": 1.1208022954178887e-08
+    }
+  },
+  "delivery": {
+    "matched_theme": {
+      "path": "/home/neptune/Documents/supercollider/tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32-matched.wav",
+      "sha256": "28b6b2a3360af92a1239cd20a8aa35f1b0fcfa9f54b42ebddb092e51fbc8e2aa",
+      "seconds": 29.152,
+      "frames": 1399296,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "finite": true,
+      "peak": 0.17633022367954254,
+      "peak_dbfs": -15.073464831465365,
+      "rms": 0.027699920755312177,
+      "final_half_second_peak": 8.049786615060839e-09
+    },
+    "decoded_mp3": {
+      "path": "/tmp/open-windows-chords-s5bytlxv/decoded-full.wav",
+      "sha256": "c882d0a5849ed5f64a717d3441a0d71ce3c86429d589a16d429a2f22d17f4c8a",
+      "seconds": 360.18666666666667,
+      "frames": 17288960,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "finite": true,
+      "peak": 0.35093411803245544,
+      "peak_dbfs": -9.095488147066444,
+      "rms": 0.053524504974348464,
+      "final_half_second_peak": 0.0
+    },
+    "mp3": {
+      "path": "tracks/open-windows/renders/open-windows-chord-space-full.mp3",
+      "sha256": "49d1c38c99c2d4d526d9ffec6f4302edc85254c216962275fa41fd2701fe819a",
+      "bytes": 6749324
+    }
+  },
+  "level_matching": {
+    "path": "tracks/open-windows/renders/open-windows-chord-space-theme-bars25-32-matched.wav",
+    "linear_gain": 0.6163031206656311,
+    "gain_db": -4.204112664064662,
+    "reference_active_rms": 0.036632096441823754,
+    "matched_active_rms": 0.0366320964423298,
+    "active_seconds": 16.551724137931036
+  },
+  "verification": {
+    "form_pitch_and_onset_checks": "[OPEN_WINDOWS_CHECKS_PASSED, 168, 3924, 672.0]",
+    "bass_and_kick_onsets_identical": true,
+    "expected_duration_channel_count_finite_samples_headroom_clean_ending": true,
+    "mp3_decoded_and_checked": true,
+    "emacs_batch_lifecycle": {
+      "load_interruption": true,
+      "reevaluation": true,
+      "explicit_stop": true,
+      "natural_completion": true,
+      "emergency_stop": true,
+      "remaining_synths": 0,
+      "remaining_audio_bus_allocations": 0,
+      "server_memory_kb": 8192,
+      "server_failures": 0
+    },
+    "python_project_suite": "17 tests passed using the existing Nix numpy/scipy packages; no Python implementation changed.",
+    "git_diff_check": "passed",
+    "limitations": [
+      "No interactive C-c r keypress simulation; lifecycle launched through Emacs batch.",
+      "Technical checks do not establish musical acceptance."
+    ],
+    "lifecycle_log": [
+      "Warning (files): Missing \u2018lexical-binding\u2019 cookie in \"/tmp/open-windows-chords-s5bytlxv/lifecycle.el\".",
+      "You can add one with \u2018M-x elisp-enable-lexical-binding RET\u2019.",
+      "See \u2018(elisp)Selecting Lisp Dialect\u2019 and \u2018(elisp)Converting to Lexical Binding\u2019",
+      "for more information.",
+      "error (ignored): SQLite database '/home/neptune/.cache/nix/eval-cache-v6/5c619792293f1a7a1d14505d8841a6535133e48f7a1f4a36161600fb74d06a67.sqlite' is busy",
+      "compiling class library...",
+      "\tFound 887 primitives.",
+      "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/SCClassLibrary'",
+      "\tCompiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/Extensions'",
+      "\tCompiling directory '/home/neptune/.local/share/SuperCollider/Extensions'",
+      "\tCompiling directory '/home/neptune/.local/share/SuperCollider/downloaded-quarks/Bjorklund'",
+      "\tCompiling directory '/nix/store/2y2vv2fvs2pg4fs7hyrclsr3y8sibfxx-sc-equation-drums-1/share/SuperCollider/Extensions'",
+      "\tCompiling directory '/nix/store/hn1pznqfckgaa52nrww3hv1cvrvppafl-sc3-plugins-3.14.1/share/SuperCollider/Extensions'",
+      "\tCompiling directory '/nix/store/z8nhrjfh06wxb688fy18zxkcql977954-supercollider-vstplugin-0.6.2/share/SuperCollider/Extensions'",
+      "\tnumentries = 1308511 / 20721780 = 0.063",
+      "\t6059 method selectors, 3420 classes",
+      "\tmethod table size 21462576 bytes, big table size 165774240",
+      "\tNumber of Symbols 15633",
+      "\tByte Code Size 479503",
+      "\tcompiled 568 files in 0.18 seconds",
+      "",
+      "Info: 4 methods are currently overwritten by extensions. To see which, execute:",
+      "MethodOverride.printAll",
+      "",
+      "compile done",
+      "localhost : setting clientID to 0.",
+      "internal : setting clientID to 0.",
+      "Couldn't set realtime scheduling priority 1: Operation not permitted",
+      "Class tree inited in 0.07 seconds",
+      "",
+      "",
+      "*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).",
+      "Couldn't set realtime scheduling priority 1: Operation not permitted",
+      "owPrivate : setting clientID to 0.",
+      "Booting server 'owPrivate' on address 127.0.0.1:38860.",
+      "Found 0 LADSPA plugins",
+      "VSTPlugin 0.6.2",
+      "JackDriver: client name is 'SuperCollider'",
+      "SC_AudioDriver: sample rate = 48000.000000, driver's block size = 1024",
+      "SuperCollider 3 server ready.",
+      "Requested notification messages from server 'owPrivate'",
+      "owPrivate: server process's maxLogins (1) matches with my options.",
+      "owPrivate: keeping clientID (0) as confirmed by server process.",
+      "Shared memory server interface initialized",
+      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
+      "LOAD_INTERRUPTION_RECOVERED",
+      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
+      "REEVALUATION_RECOVERED",
+      "[EXPLICIT_STOP, 0, 0, 0, nil]",
+      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
+      "[NATURAL_COMPLETION, 0, 0, 0, nil]",
+      "[OPEN_WINDOWS_PLAYING, 25, 2, 16.737931034483]",
+      "[EMERGENCY_STOP, 0, 0, 0, nil]",
+      "server 'owPrivate' disconnected shared memory interface",
+      "'/quit' message sent to server 'owPrivate'.",
+      "Server 'owPrivate' exited with exit code 0.",
+      "LIFECYCLE_PASSED",
+      "cleaning up OSC"
+    ],
+    "evidence_sha256": {
+      "export.log": "ed297af118e9f2f2ed7e721697efb8fa468cca51ef9d644cb903c11a464f2623",
+      "form-check.log": "00f67b442896b07d239221cc092b5db5456b34103a2b23749cde02250846eea5",
+      "lifecycle.log": "979eb6be0b2fb1738bb464a33f4a2de157aa54b27fe2b5be5cd8aa9db1195065",
+      "lifecycle.scd": "d4db5c50c6505fb70c6ee661fa14600fd8ba10a58dec00246c992efe78a8d9a7",
+      "lifecycle.el": "9389a2ea3a45e548589defeb7838227c6ea5fecf526e7406258e1a27ff018cb9",
+      "run_lifecycle.py": "1b76232df9a76cfbd8030df85e45361cb739a6e93bbf69d4c1c48558d93d80bd",
+      "full.osc": "fc2368a117aeec8e5a3b4f6d00e9969b1d0f3c7831d4d8f65fc038353407d9c2",
+      "theme.osc": "afe9b1f01d5e1c5d6e8a1919111c34023bfa0004d9ecdc01a8fc3bbb694e742b",
+      "odd.osc": "34d6fd3223882dbf01222fb609602bfd138132a125dac2a32de63057a7512273",
+      "check_audio.py": "6e5853d48486da75c65797538aeb7a44ac89c09ef395fb9ca8afc92d0e7ad13f"
+    }
+  },
+  "baseline": {
+    "scratch": "/tmp/open-windows-kk7j30lf",
+    "theme": "tracks/open-windows/renders/open-windows-theme-bars25-32.wav",
+    "full": "tracks/open-windows/renders/open-windows-full.wav",
+    "full_seconds": 356.88666666666666,
+    "feedback": "More synth chords/effects, less melodic busyness."
+  },
+  "next_listening_question": "Do the synth chords and effects now have enough room around the slower melody?"
+}

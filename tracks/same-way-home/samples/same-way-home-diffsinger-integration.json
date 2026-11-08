@@ -1,0 +1,71 @@
+{
+  "status": "Accepted DiffSinger lamp intro integrated; later vocal cues remain proposed",
+  "source_sha256": {
+    "pieces/same-way-home.scd": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+    "pieces/same-way-home-lamplit-intro.scd": "19482808ef78f3f540363dc775da34eedeb4113b768d6bdf1b421f61102e3d47",
+    "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+    "samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e"
+  },
+  "source_unchanged_after_capture": true,
+  "score": "pieces/same-way-home.scd",
+  "tempo_bpm": 116,
+  "bars": 72,
+  "full_song": {
+    "seconds": 158.028625,
+    "sample_rate": 48000,
+    "channels": 2,
+    "finite": true,
+    "peak": 0.589569091796875,
+    "peak_dbfs": -4.589305849449378,
+    "rms_dbfs": -24.78517067283914,
+    "final_half_second_peak": 0.0,
+    "path": "renders/same-way-home-diffsinger-full.wav",
+    "sha256": "e50e0de6e1fa006262b42804438c5918e5b83799fdfe50c332d8d1a51e4744d3"
+  },
+  "transition": {
+    "seconds": 22.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "finite": true,
+    "peak": 0.45733642578125,
+    "peak_dbfs": -6.7952841339527135,
+    "rms_dbfs": -24.59238790457006,
+    "final_half_second_peak": 0.0,
+    "path": "renders/same-way-home-diffsinger-transition.wav",
+    "sha256": "4154aabc82f18dee7e4abdd33947256c22ae6a808a7bdad65c1bf5b35ac63d97",
+    "source_start_bar": 9,
+    "heavy_guitar_entry_seconds": 8.275862068965518,
+    "excerpt_fade_seconds": 1.3,
+    "excerpt_end_silence_seconds": 0.5
+  },
+  "raw_capture": {
+    "path": "/tmp/swh-integrated/final/full.wav",
+    "trim_start_seconds": 4.4266875,
+    "trim_end_seconds": 162.4553125,
+    "playback_start_offset_seconds": 4.305730485
+  },
+  "checks": {
+    "section_start_bars": [
+      1,
+      13,
+      29,
+      37,
+      53,
+      65
+    ],
+    "natural_completion": true,
+    "final_synths": 0,
+    "no_runtime_errors": true,
+    "standalone_matches_approved_preview": true,
+    "loading_interruption": true,
+    "reevaluation_during_vocals": true,
+    "emergency_stop_synths": 0,
+    "notes": "Restart waits for the previous reverb and its vocal cleanup before allocating the next pair. Direct server status and node tree used for final cleanup checks."
+  },
+  "later_vocal_plan": "openutau/same-way-home-vocal-plan.json",
+  "logs": {
+    "full": "/tmp/swh-integrated/final/capture.log",
+    "lifecycle": "/tmp/swh-integrated/lifecycle/recheck.log"
+  },
+  "diagnostic_history": "Initial restart test exposed overlapping reverb allocation. Added the existing standalone release wait to the main score. Earlier cached post-recording status checks reported a remaining synth; fresh status and direct node-tree queries showed zero in the successful final checks."
+}

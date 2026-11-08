@@ -1,0 +1,384 @@
+{
+  "status": "Low-opacity overlay revision rendered; listening feedback pending",
+  "source_score_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+  "source_commit": "a8af587e43c670701ae4b41d96221b00e95490be",
+  "sample_rate": 48000,
+  "backing_source": "renders/same-way-home-diffsinger-full.wav",
+  "backing_sha256": "e50e0de6e1fa006262b42804438c5918e5b83799fdfe50c332d8d1a51e4744d3",
+  "capture_source": "pieces/same-way-home-angular-sources.scd",
+  "notes": "Isolated sfizz Shinyguitar, Fashionbass and Salamander notes retain the current amp equalization and drive. The capture omits the slow phaser and shared effects so edits remain separable. Backing is the integrated DiffSinger reference, frozen before subsequent vocal work. Source licenses and credits follow README and the existing sample provenance.",
+  "samples": [
+    {
+      "file": "samples/angular/bass-22.wav",
+      "raw_sha256": "01421b4ad774b414987202f5f94ad63e4dac4f6712f0dcbeb458882c88253503",
+      "sha256": "5b7f3408cc94cc41dc2bdde0caa7714806eef0124fa1f0df06e37d4d959105d0",
+      "trim_start_frames": 14565,
+      "frames": 84763,
+      "normalization_gain": 5.54921940139624,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/bass-26.wav",
+      "raw_sha256": "73b41c9777f209eabe689a4e21a1e53cf6ef3b049672e10331b35945084c0d75",
+      "sha256": "e350b4ad589ee2be1a0904807c86f0aa8ce57e7a9b5dfe1f50c9e1e150de9304",
+      "trim_start_frames": 14834,
+      "frames": 84494,
+      "normalization_gain": 4.440664277806667,
+      "peak": 0.8500000000000001
+    },
+    {
+      "file": "samples/angular/bass-31.wav",
+      "raw_sha256": "04769b74e57a3047ac344567c4ad97baadfbaabb6839c09c55accfc67f999e76",
+      "sha256": "7df086a1449136a70c7611e742470a08acc181db92642778214058f70f43188c",
+      "trim_start_frames": 14576,
+      "frames": 84752,
+      "normalization_gain": 5.125474069113764,
+      "peak": 0.8499999999999999
+    },
+    {
+      "file": "samples/angular/guitar-45.wav",
+      "raw_sha256": "1e110848116a08ae53f2afceb8b1e99eb33fdd2a73d4510b697f54ff039317d0",
+      "sha256": "42afe09dc2676832a7a55d14439424a5fa2ee2ecc72dbb7dd7e2c9fa1408c50a",
+      "trim_start_frames": 14023,
+      "frames": 85305,
+      "normalization_gain": 4.81247228127105,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-50.wav",
+      "raw_sha256": "0c665e84a88e02e7e68ea0d4473dc0f7ed6679383637c63bb60d453514c56e51",
+      "sha256": "701b5596b67061c8f1a730f4de4e38ed141c6a64551f35e36da63a55b6a0418e",
+      "trim_start_frames": 13666,
+      "frames": 85662,
+      "normalization_gain": 4.762473097995574,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-52.wav",
+      "raw_sha256": "abf96b3c6b1948716f7d3813fa2409108f726f4d0d5d6d06067a75eb469aa626",
+      "sha256": "3cc0acd6cc229c59bbbf61e658d473c8439d7b049a9396508404f3ce64adb3bf",
+      "trim_start_frames": 14070,
+      "frames": 85258,
+      "normalization_gain": 4.79959800749574,
+      "peak": 0.8499999999999999
+    },
+    {
+      "file": "samples/angular/guitar-53.wav",
+      "raw_sha256": "dcb0302ab02b71c898c9b527319891b9f02a98b4a45ad68ccb720ea820bf5840",
+      "sha256": "d0c3c5acfa9324edf6654fbeb339da6c5da48cf4b7114f091f2b749be01a1bc3",
+      "trim_start_frames": 14191,
+      "frames": 85137,
+      "normalization_gain": 4.7418864707810915,
+      "peak": 0.8499999999999999
+    },
+    {
+      "file": "samples/angular/guitar-55.wav",
+      "raw_sha256": "9a804bf02b455d8f4068b5b98c35e6dd9b22de88b8d7376535838044bafd7564",
+      "sha256": "2cbe6dc8f57825aa73a939a92026b4218fd313978e37df17093ff6f18ba45920",
+      "trim_start_frames": 14305,
+      "frames": 85023,
+      "normalization_gain": 4.7190317545179195,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-57.wav",
+      "raw_sha256": "07c4564d0a00a05fe08b9721283f4c42021c40aec14284c1f4f38ee04ab09411",
+      "sha256": "1736111f658b0c797ac30db093268cf8a5889944a15d92dda0c4ad2598e65c13",
+      "trim_start_frames": 14399,
+      "frames": 84929,
+      "normalization_gain": 4.70952789322394,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-58.wav",
+      "raw_sha256": "4ef1b945a032852fa311a528244f800eb10752f44c32922bf1e0192283055496",
+      "sha256": "38ee59866292d4928cb3e8a1f1cdcc2512c071d960c6b9dad4680fdcd67e3421",
+      "trim_start_frames": 14641,
+      "frames": 84687,
+      "normalization_gain": 4.705304956371182,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-60.wav",
+      "raw_sha256": "18c35421b6e61955921f5d5a2dcb02698d23f49458ed2993d05f154c05635cb9",
+      "sha256": "100293912bfeb8c4e46ca7f62316245672437be0d3fd5c4829550371cf444a89",
+      "trim_start_frames": 14494,
+      "frames": 84834,
+      "normalization_gain": 4.814874179966438,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-62.wav",
+      "raw_sha256": "4b398d63cf137de28ca46442db8ea06e07e1c3ae45b1284dc89885da0319f7df",
+      "sha256": "900a79fda498bcbf14b5d53aed306c8ba64b7f719ac11789aba33ce6ee7c66e0",
+      "trim_start_frames": 14527,
+      "frames": 84801,
+      "normalization_gain": 4.70677166329222,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/guitar-64.wav",
+      "raw_sha256": "f2ac6654f5ba1a3c1ff231790c3f35553315b2654dedd64da673618fe7d19bea",
+      "sha256": "a0d0cc5e5fbae6bf953e710d9fe3e32397b1c62a5bf9828105e166eb7c6b2eb3",
+      "trim_start_frames": 14541,
+      "frames": 84787,
+      "normalization_gain": 4.742864943081473,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/piano-64.wav",
+      "raw_sha256": "3e155189df79427280cfef30ea18e3ca09d4dca8189f9bc64b5d55062f8bcc8d",
+      "sha256": "55708a8a6264e9306a1a4541dbf2c64d6226fb65ee9a7045228d95ff0892cced",
+      "trim_start_frames": 14683,
+      "frames": 84645,
+      "normalization_gain": 9.028894856533034,
+      "peak": 0.8500000000000001
+    },
+    {
+      "file": "samples/angular/piano-69.wav",
+      "raw_sha256": "a910c74426ba494246aca77d0bbc2c1248ebd19fda8010504cc0b2f9fb386750",
+      "sha256": "6c98231bd6fb3e7ff68547eb6434e8e493254d9cf3994faa58250c2c3022e2b1",
+      "trim_start_frames": 14758,
+      "frames": 84570,
+      "normalization_gain": 9.373643660468936,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/piano-74.wav",
+      "raw_sha256": "fa17388726e318cbee33c502765b0d1e83e53f3dd88b3fa416cc7283b6b93fe3",
+      "sha256": "8ecac0e102023046d47761c2d58f7ed809d973f9de2fefe971bfb3bde5c2dc10",
+      "trim_start_frames": 14588,
+      "frames": 84740,
+      "normalization_gain": 12.05987401988281,
+      "peak": 0.85
+    },
+    {
+      "file": "samples/angular/piano-77.wav",
+      "raw_sha256": "6652d350cf81303bbc658103f7c64f57cb94aa3254ff312416c433ae1ba7b3f5",
+      "sha256": "bb8324b5b4ff19c499403df998f0121dfe4717c595b4613310c893abf365cc7b",
+      "trim_start_frames": 14717,
+      "frames": 84611,
+      "normalization_gain": 10.47816947218687,
+      "peak": 0.85
+    }
+  ],
+  "renders": {
+    "reference": {
+      "path": "renders/same-way-home-angular-reference.wav",
+      "sha256": "5c33927cf6e3288dde93d7507ca95d60a9f86891a5a808d44c211a5bdabf53b7",
+      "seconds": 13.976,
+      "channels": 2,
+      "sample_rate": 48000,
+      "finite": true,
+      "peak": 0.275105357170105,
+      "active_rms_dbfs": -27.192313045925587,
+      "final_half_second_peak": 0.0
+    },
+    "segments": {
+      "path": "renders/same-way-home-angular-segments.wav",
+      "sha256": "6e020a232712d270d9673fdcd0d438c2c998febc002ea9d8aa48a7468434bbfe",
+      "seconds": 13.976,
+      "channels": 2,
+      "sample_rate": 48000,
+      "finite": true,
+      "peak": 0.258489191532135,
+      "active_rms_dbfs": -27.19231296980901,
+      "final_half_second_peak": 1.8908984202425927e-05,
+      "first_gap_peak": 0.0,
+      "preview_gain_db": -3.758668031861238
+    },
+    "full": {
+      "path": "renders/same-way-home-angular-full.wav",
+      "seconds": 158.66666666666666,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.4551199674606323,
+      "active_rms_dbfs": -25.466331135089618,
+      "final_half_second_peak": 7.319343915679344e-12,
+      "sha256": "26d32ce2bd6abe79661c121c8d6369d701508ee71420766e255a7317031c7987",
+      "arrangement_sha256": "a90c15e654235fc3b345fbab3e8636f52747378e330d3f573e52c93d4f501911"
+    },
+    "blended": {
+      "path": "renders/same-way-home-angular-blended.wav",
+      "seconds": 13.976,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.25289636850357056,
+      "active_rms_dbfs": -27.19231299155137,
+      "final_half_second_peak": 1.8638595065567642e-05,
+      "sha256": "38ba54313da47b7274001fda85c57dc61b10facf4f61d704ad8388b7a1c5dfa3",
+      "preview_gain_db": -3.8758499004191744,
+      "arrangement_sha256": "a90c15e654235fc3b345fbab3e8636f52747378e330d3f573e52c93d4f501911"
+    },
+    "transition": {
+      "path": "renders/same-way-home-angular-transition.wav",
+      "source_bars": [
+        9,
+        16
+      ],
+      "seconds": 22.252,
+      "sample_rate": 48000,
+      "channels": 2,
+      "peak": 0.395731657743454,
+      "finite": true,
+      "final_half_second_peak": 2.9838536647730507e-05,
+      "new_arrangement_entry_seconds": 8.425862068965518,
+      "sha256": "a4e458f3108e1eb51d316c0cd54afda3f7b201730f326f882769feb2127bc649",
+      "arrangement_sha256": "a90c15e654235fc3b345fbab3e8636f52747378e330d3f573e52c93d4f501911"
+    },
+    "overlay_layer": {
+      "path": "renders/same-way-home-angular-overlay.wav",
+      "seconds": 13.976,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.2750408351421356,
+      "final_half_second_peak": 2.3296920517168473e-06,
+      "sha256": "eb7c0d2dc56eef82bccda86591e71e0323d42d432f6d73df19732f4f7ec23c15",
+      "arrangement_sha256": "d8cd6041763e0d969a863cbb8ff7553b6052864966c5741269aac1454d6259b7"
+    },
+    "overlay_transition": {
+      "path": "renders/same-way-home-angular-overlay-transition.wav",
+      "seconds": 22.252,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.33235716819763184,
+      "final_half_second_peak": 2.3870802579040173e-06,
+      "sha256": "737caa976825b94ad5b3b350876ca8384bc94db88997058c48f4cab363f99614",
+      "arrangement_sha256": "d8cd6041763e0d969a863cbb8ff7553b6052864966c5741269aac1454d6259b7"
+    },
+    "overlay_full": {
+      "path": "renders/same-way-home-angular-overlay-full.wav",
+      "seconds": 158.66666666666666,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.43538331985473633,
+      "final_half_second_peak": 5.854332860502631e-13,
+      "sha256": "10239f38f32ee8fa09160808ee1d1fc6b120b531c86746beb9e9dfb9a66d9824",
+      "arrangement_sha256": "d8cd6041763e0d969a863cbb8ff7553b6052864966c5741269aac1454d6259b7"
+    }
+  },
+  "arrangement_source": "pieces/same-way-home-angular-segmentation.scd",
+  "arrangement_sha256": "d8cd6041763e0d969a863cbb8ff7553b6052864966c5741269aac1454d6259b7",
+  "source_capture_sha256": "de0e9b8107199e3013a03667899f62103465f6eaf650346f40d5a8e7b90b9bf3",
+  "logs": "/tmp/swh-angular-capture",
+  "feedback": [
+    {
+      "version": "exposed segmentation",
+      "user": "I like the segmentation, but we need to blend it to make it feel cohesive to the listener",
+      "revision": "Add a 0.26-level 120\u20131800 Hz layer of the original arrangement under the cut sections, reduce pan positions to 70 percent, let the context continue through short foreground gaps, retain full stops every eight bars."
+    },
+    {
+      "version": "blended reconstruction",
+      "user": "nah its way too much, think of the angular toss up as a low opacity layer over the original",
+      "revision": "Original backing continuous at unity. Angular layer amplitude is 8% of the previous layer. Timeline-wide gaps and background filtering/ducking removed."
+    }
+  ],
+  "credits": [
+    {
+      "instrument": "Shinyguitar and Fashionbass",
+      "creator": "D. Smolken / Karoryfer Samples",
+      "license": "CC0",
+      "source": "nix/instruments.nix"
+    },
+    {
+      "instrument": "Salamander Grand Piano V3",
+      "creator": "Alexander Holm, retuned by Markus Fiedler, remapped by kinwie",
+      "license": "CC BY 3.0",
+      "source": "nix/instruments.nix"
+    },
+    {
+      "instrument": "Hoshino Hanami LoveSong DiffSinger",
+      "creator": "Lotte V",
+      "provenance": "samples/same-way-home-diffsinger.json"
+    }
+  ],
+  "render_source_boundary": "Instrument bank and captured arrangement use checkpoint a8af587. Later vocal returns and new drum libraries are being developed concurrently in the main score. This independent version uses the captured checkpoint backing.",
+  "previous_implementation": {
+    "replaced_walking_bars": [
+      [
+        13,
+        28
+      ],
+      [
+        37,
+        52
+      ]
+    ],
+    "phrases": 4,
+    "foreground_gain": 2.7,
+    "short_room_seconds": 3.8,
+    "intro": "Captured approved lamp-backed DiffSinger intro",
+    "later_vocals": "Captured backing predates concurrently generated later phrases",
+    "source_cut_edges_seconds": 0.004,
+    "isolated_guitar_phaser": false,
+    "full_arrangement_file": "pieces/same-way-home-angular-segmentation.scd",
+    "render_score_environment": "SWH_ANGULAR_SCORE_OSC",
+    "excerpt_environment": {
+      "SWH_ANGULAR_START_BAR": 13,
+      "SWH_ANGULAR_BARS": 4,
+      "SWH_ANGULAR_REFERENCE": 1
+    },
+    "blend_level": 0.26,
+    "blend_highpass": 120,
+    "blend_lowpass": 1800,
+    "pan_scale": 0.7,
+    "short_gap_behavior": "Context remains audible",
+    "four_bar_gap_floor": 0.18,
+    "eight_bar_gap_floor": 0
+  },
+  "implementation": {
+    "approach": "additive layer over the complete original arrangement",
+    "original_level": 1,
+    "angular_opacity": 0.08,
+    "angular_gain": 0.21600000000000003,
+    "overlay_bars": [
+      [
+        13,
+        28
+      ],
+      [
+        37,
+        52
+      ]
+    ],
+    "pan_scale": 0.7,
+    "original_timeline_gates": 0,
+    "original_background_filtering": false,
+    "standalone_source": "pieces/same-way-home-angular-segmentation.scd",
+    "historical_reconstruction_source": "pieces/same-way-home-angular-reconstruction.scd",
+    "render_score_environment": "SWH_ANGULAR_SCORE_OSC",
+    "opacity_environment": "SWH_ANGULAR_OPACITY",
+    "four_bar_overlay_relative_rms_db": -18.12593014304398,
+    "four_bar_mix_level_change_db": 0.075608897925153,
+    "four_bar_original_mix_correlation": 0.9924066217764125
+  },
+  "previous_checks": {
+    "four_bar_realtime_loading_interruption": true,
+    "four_bar_realtime_reevaluation": true,
+    "four_bar_realtime_natural_completion": true,
+    "four_bar_realtime_emergency_server_free": true,
+    "four_bar_realtime_player_stopped": true,
+    "full_offline_render": true,
+    "no_final_render_or_lifecycle_errors": true,
+    "lifecycle_log": "/tmp/swh-angular-capture/lifecycle.log",
+    "full_render_log": "/tmp/swh-angular-capture/full-render-final.log"
+  },
+  "checks": {
+    "offline_overlay_renders": true,
+    "finite_stereo_48khz": true,
+    "headroom": true,
+    "clean_endings": true,
+    "realtime_lifecycle": "passed",
+    "loading_interruption": true,
+    "reevaluation": true,
+    "natural_completion": true,
+    "emergency_server_free": true,
+    "player_stopped": true,
+    "lifecycle_log": "/tmp/swh-angular-capture/lifecycle.log"
+  }
+}

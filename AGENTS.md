@@ -27,23 +27,23 @@ For another checkout location, adjust that absolute path. Confirm Emacs playback
 
 ## Compile audio previews
 
-Put listening outputs in `renders/` with descriptive names identifying the passage and variant. Keep required source samples in `samples/`. Follow `.gitignore` and its explicit sample exceptions when preparing a commit.
+Put listening outputs in `tracks/<track>/renders/` with descriptive names identifying the passage and variant. Keep required source samples in `tracks/<track>/samples/`. Follow `.gitignore` and its explicit sample exceptions when preparing a commit.
 
-The current `pieces/same-way-home-vocal-melody.scd` implements offline score export through `SWH_VOCAL_SCORE_OSC`. From the repository root, this recipe compiles the score and renders a stereo, 48 kHz floating-point WAV with the pinned server.
+The current `tracks/same-way-home/parts/vocal-melody.scd` implements offline score export through `SWH_VOCAL_SCORE_OSC`. From the repository root, this recipe compiles the score and renders a stereo, 48 kHz floating-point WAV with the pinned server.
 
 ```bash
 (
   set -eu
   preview_dir=$(mktemp -d)
-  mkdir -p renders
+  mkdir -p tracks/same-way-home/renders
   printf 'Preview logs saved in %s\n' "$preview_dir"
   SWH_VOCAL_SCORE_OSC="$preview_dir/vocal.osc" \
     QT_QPA_PLATFORM=offscreen ./bin/sclang -D \
-    "$PWD/pieces/same-way-home-vocal-melody.scd" \
+    "$PWD/tracks/same-way-home/parts/vocal-melody.scd" \
     > "$preview_dir/language.log" 2>&1
   nix --extra-experimental-features 'nix-command flakes' develop -c \
     scsynth -N "$preview_dir/vocal.osc" _ \
-    "$PWD/renders/same-way-home-vocal-check.wav" \
+    "$PWD/tracks/same-way-home/renders/same-way-home-vocal-check.wav" \
     48000 WAV float -i 0 -o 2 -D 0 \
     > "$preview_dir/render.log" 2>&1
 )
@@ -72,3 +72,7 @@ Update the relevant SuperCollider issue at meaningful experiment milestones and 
 Record the musical question, source passage, engine or sample version, exact changes, preview paths, checks actually run, user feedback, and the resulting next step. Capture unsuccessful approaches and their audible shortcomings so future sessions can build on them. Link the matching Git commit when one exists and describe work-in-progress state accurately.
 
 Keep API credentials in the existing private configuration. Use `.env.local` through the established setup and preserve its Git exclusion. Record reproducible prompts, voice choices, seeds, and processing settings with generated-sample notes, keeping credentials private.
+
+## Folder layout
+
+Use `tracks/<name>/score.scd` for track entry points, `parts/` for track-specific supporting material, and `sketches/` for listening alternatives. Shared voices live in `instruments/`, launchers in `bin/`, and engine packaging in `nix/`. See `docs/project-layout.md`. Historical experiment paths resolve through `docs/path-migrations.json`; retain original source hashes and evidence.

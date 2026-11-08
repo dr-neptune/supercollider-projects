@@ -1,0 +1,58 @@
+{
+  "status": "Four-bar listening revision; not yet promoted to main arrangement",
+  "feedback": "Kit still a little too forward; ghost notes not ghosty enough.",
+  "bars": [
+    13,
+    16
+  ],
+  "bpm": 116,
+  "changes": {
+    "kit_gain_before": 1.1,
+    "kit_gain_after": 0.92,
+    "kit_reduction_db": -1.552097156253396,
+    "ghost_gains_before": [
+      0.12,
+      0.085,
+      0.1
+    ],
+    "ghost_gains_after": [
+      0.035,
+      0.022,
+      0.028
+    ],
+    "ghost_hold_before_seconds": 0.16,
+    "ghost_hold_after_seconds": 0.09,
+    "soft_hit_attack_seconds": 0.004,
+    "soft_hit_lowpass_hz": 3200,
+    "ghost_send_before": 0.15,
+    "ghost_send_after": 0.06,
+    "roll_gains_before": [
+      0.14,
+      0.2,
+      0.28
+    ],
+    "roll_gains_after": [
+      0.065,
+      0.085,
+      0.12
+    ]
+  },
+  "preserved": "Beat timing, main backbeat accents, electronic voice design, and accompaniment levels.",
+  "render": {
+    "path": "renders/same-way-home-soft-ghost-drums.wav",
+    "seconds": 18,
+    "rate": 48000,
+    "channels": 2,
+    "peak": 0.26157519221305847,
+    "active_rms_dbfs": -27.052142398754334,
+    "final_second_peak": 0.0,
+    "finite": true,
+    "remaining_synths": 0,
+    "global_gain_applied_db": 0,
+    "sha256": "894863f3dd02310a6503ffa3f434c00eef095df51f3fd2c432c6149d4f8045fd"
+  },
+  "source_hashes": {
+    "pieces/same-way-home-ghost-drums-preview.scd": "9c9f68a360737ff73cd3d4a60cb987def23d9ccb0cd6cf0220c028a8001c48ae",
+    "pieces/same-way-home-breaks-recessed.scd": "ce6481247d2fa42e0dad8e1d7b00bdabd13de0bdda6ea636be28e62ca67a70e7"
+  }
+}

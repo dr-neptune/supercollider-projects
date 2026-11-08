@@ -1,0 +1,119 @@
+{
+  "status": "Accepted synth bass and tighter rhythm integrated and verified with the current AM lead",
+  "source_hashes": {
+    "pieces/same-way-home.scd": "0e75fed9537d0f55917957a0ba72eb16cc9947018753a93a2dc1c7b16f97b09f",
+    "pieces/same-way-home-round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+    "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+    "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26"
+  },
+  "bpm": 116,
+  "bars": 72,
+  "voice": {
+    "source": "pieces/same-way-home-round-bass.scd",
+    "attack_seconds": 0.004,
+    "decay_seconds": 1.15,
+    "mono": true,
+    "amp": 0.28,
+    "section_level_smoothing_seconds": 0.05
+  },
+  "rhythm": {
+    "walking_sections": [
+      [
+        13,
+        28
+      ],
+      [
+        37,
+        52
+      ]
+    ],
+    "walking_pair_steps": [
+      0,
+      5.5,
+      10,
+      16,
+      22,
+      25.5,
+      30
+    ],
+    "other_sections": "Preserved sparse drum patterns; bass follows kick accents",
+    "verified_bass_hits": 180,
+    "all_bass_attacks_match_kick": true,
+    "all_pitches_fit_local_harmony": true
+  },
+  "render": {
+    "wav": "renders/same-way-home-full.wav",
+    "mp3": "renders/same-way-home-full.mp3",
+    "versioned_wav": "renders/same-way-home-synth-bass-full.wav",
+    "seconds": 158.02997916666666,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.3587646484375,
+    "rms_dbfs": -26.874628976408907,
+    "finite": true,
+    "final_half_second_peak": 0,
+    "remaining_synths": 0,
+    "sha256_wav": "4ec030931a1bc3337d59c623cb1289e0b03fd20ace0bd12ede27c8e695d139a8",
+    "sha256_mp3": "e0e03f00c90adde3ac3f031b5b828aa01787af6d8b6990286c5a77790288c82a",
+    "mp3_decoded_seconds": 158.02997916666666,
+    "mp3_decoded_peak": 0.36504942178726196,
+    "versioned_mp3": "renders/same-way-home-synth-bass-full.mp3"
+  },
+  "checks": {
+    "section_starts": [
+      "1",
+      "13",
+      "29",
+      "37",
+      "53",
+      "65"
+    ],
+    "loading_interruption": true,
+    "reevaluation_during_vocals": true,
+    "emergency_stop_synths": 0,
+    "emergency_stop_buffers": 0,
+    "natural_completion": true,
+    "logs": {
+      "full": "/tmp/swh-full-synth-bass/full/capture.log",
+      "lifecycle": "/tmp/swh-full-synth-bass/lifecycle/check.log"
+    }
+  },
+  "capture_trim_seconds": [
+    4.361354166666667,
+    162.39133333333334
+  ],
+  "current_main_note": "The AM-lead integration retains the exact audited bass/kick schedule.",
+  "combined_version": {
+    "status": "Combined AM lead, approved synth bass and tighter rhythm verified",
+    "source_hashes": {
+      "pieces/same-way-home.scd": "e7c79891cc5954b5f1be2f28d86b75f85a9db649270f3fc86e830857ed233d5f",
+      "pieces/same-way-home-electronic-voice-am.scd": "35c53aac5dbfa25af511e5664c6eef11586c9226908f80822c84dc6848770173",
+      "pieces/same-way-home-round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+      "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f"
+    },
+    "bass_schedule_unchanged_from_180_event_audit": true,
+    "wav": "renders/same-way-home-synth-bass-am-full.wav",
+    "mp3": "renders/same-way-home-synth-bass-am-full.mp3",
+    "seconds": 158.05266666666665,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.38824462890625,
+    "rms_dbfs": -26.909809943085364,
+    "final_half_second_peak": 0,
+    "final_synths": 0,
+    "loading_interruption": true,
+    "reevaluation_during_AM": true,
+    "emergency_stop": true,
+    "sha256_wav": "ccb24edbe8d0620a037a0da3ac90defda203a248e7e4144cd1082ce0180665f0",
+    "sha256_mp3": "4397305ca0c2c60297af0c414e34bc302cacbe7df5d8f7a3e1fa5d9d732263ea",
+    "logs": [
+      "/tmp/swh-am-full/capture.log",
+      "/tmp/swh-am-full/emacs-playback.log"
+    ]
+  }
+}

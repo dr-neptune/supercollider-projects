@@ -1,0 +1,207 @@
+{
+  "source_sha256": "da0c8538cc6833b6603819c34b75824d67c4b3837f9e2e8b455f325acb34c116",
+  "capture_sha256": "20ca163e3390756ccf7b59ddf3a5527b99476d37260b8603e1691f05a61b1744",
+  "sample_rate": 48000,
+  "source_bars": [
+    13,
+    20
+  ],
+  "capture_start_frame": 218624,
+  "vowel_source": "samples/same-way-home-diffsinger.wav",
+  "vowel_start_seconds": 5.7,
+  "vowel_length_beats": 1,
+  "source_files": {
+    "reference": "e58bbf7a684c1b7269298be9c96656b5fd9b10b6847316ec13e0a5d543df3934",
+    "guitar-loop": "56da7c12fbcc78901ac6fc536d5bf775bee52655adea6038d8c1e66d12d73cbd",
+    "vowel-loop": "8e82b34d73baa3d9f2b4f12a3f785bba92a4369e8d4e1cb109f7ebc44443ec6b"
+  },
+  "status": "SooperLooper and Chow Tape preview rendered; listening feedback pending",
+  "engines": {
+    "SooperLooper": "1.7.9",
+    "ChowTapeModel": "2.11.4"
+  },
+  "loop_settings": {
+    "guitar_seconds": 16.551729166666668,
+    "vowel_seconds": 0.51725,
+    "speed": 1,
+    "guitar_feedback": 0.88,
+    "vowel_feedback": 0.98,
+    "crossfade_samples": 384,
+    "guitar_loop_level": 0.9,
+    "vowel_loop_level": 0.22
+  },
+  "chow_parameters": [
+    {
+      "index": 2,
+      "name": "Dry/Wet",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 15,
+      "name": "Tape On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 16,
+      "name": "Tape Drive",
+      "normalized_value": 0.3
+    },
+    {
+      "index": 17,
+      "name": "Tape Saturation",
+      "normalized_value": 0.25
+    },
+    {
+      "index": 18,
+      "name": "Tape Bias",
+      "normalized_value": 0.5
+    },
+    {
+      "index": 25,
+      "name": "Loss On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 31,
+      "name": "Wow/Flutter On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 32,
+      "name": "Flutter Rate",
+      "normalized_value": 0.3
+    },
+    {
+      "index": 33,
+      "name": "Flutter Depth",
+      "normalized_value": 0.04
+    },
+    {
+      "index": 34,
+      "name": "Wow Rate",
+      "normalized_value": 0.12
+    },
+    {
+      "index": 35,
+      "name": "Wow Depth",
+      "normalized_value": 0.05
+    },
+    {
+      "index": 36,
+      "name": "Wow Variance",
+      "normalized_value": 0.15
+    },
+    {
+      "index": 37,
+      "name": "Wow Drift",
+      "normalized_value": 0.1
+    },
+    {
+      "index": 38,
+      "name": "Degrade Point1x",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 39,
+      "name": "Degrade On/Off",
+      "normalized_value": 1.0
+    },
+    {
+      "index": 40,
+      "name": "Degrade Depth",
+      "normalized_value": 0.05
+    },
+    {
+      "index": 41,
+      "name": "Degrade Amount",
+      "normalized_value": 0.08
+    },
+    {
+      "index": 42,
+      "name": "Degrade Variance",
+      "normalized_value": 0.08
+    },
+    {
+      "index": 44,
+      "name": "Chew On/Off",
+      "normalized_value": 0.0
+    }
+  ],
+  "performance": {
+    "pre_roll_beats": 32,
+    "overdub_beats": [
+      8,
+      16
+    ],
+    "overdub_input_level": 0.12,
+    "vowel_reverse_beats": [
+      8,
+      10
+    ],
+    "guitar_reverse_beats": [
+      28,
+      30
+    ],
+    "loop_trigger_leads_recorded_original_seconds": 0.2,
+    "recorded_start_frame": 19008
+  },
+  "return_rms_normalization": 4.674459554513295,
+  "mix_return_level": 0.1,
+  "return_relative_rms_db": -19.669585474338493,
+  "backing_source_sha256": "2d343e12a68248e5a29c8a25dbf52978c958cc3a652b0f2debb6320f2cc61cf9",
+  "return_source_sha256": "c1676124c3ac14c695179cae986ac760966b40cfd3d8fe62c4063b044bf591e9",
+  "flake_architectures": {
+    "x86_64-linux": "SooperLooper and Chow Tape",
+    "aarch64-linux": "SooperLooper; pinned Chow Tape package marked broken on ARM"
+  },
+  "credits": {
+    "guitar": "Shinyguitar by D. Smolken / Karoryfer, CC0",
+    "vocal": "Hoshino Hanami / Lotte V, LoveSong DiffSinger with EZv; see samples/same-way-home-diffsinger.json"
+  },
+  "logs": "/tmp/swh-tape-session",
+  "renders": {
+    "reference": {
+      "path": "renders/same-way-home-tape-reference.wav",
+      "seconds": 20.402666666666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.38264161348342896,
+      "final_half_second_peak": 0.0,
+      "sha256": "6d7053a02464e15d8062accb57b4fbdba59e6ec69312763ac45511d19fec3a5e"
+    },
+    "preview": {
+      "path": "renders/same-way-home-tape-preview.wav",
+      "seconds": 20.402666666666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.38108962774276733,
+      "final_half_second_peak": 0.0,
+      "sha256": "0b9892d44e6cf78aa45a1a5bbe28a1b11996f3f15ba8b479176dc4e521a2fdde"
+    }
+  },
+  "session_reload": {
+    "0": 16.551729202270508,
+    "1": 0.5172500014305115
+  },
+  "source_hashes": {
+    "pieces/same-way-home-tape-loop.scd": "80897c8b5aa1ae0a2402a6d8ec9a0cd68448daebe5d8a345a0b876c9529689d4",
+    "sooperlooper/same-way-home-tape.slsess": "fc947046993223f3f92d332ef7201887c50f355523ddae9cb8aeb3546312bcdb",
+    "samples/tape/guitar-renewed.wav": "c21fa5b4418ecbc3a33ce12a62cd3bef76e64ab4a5cd3285db14df1bb6f3d10c"
+  },
+  "checks": {
+    "actual_sooperlooper_performance": true,
+    "actual_chow_vst_processing": true,
+    "saved_session_reloaded_both_audio_loops": true,
+    "preview_finite_stereo_48khz": true,
+    "silent_last_half_second": true,
+    "emacs_launched_project_interpreter": true,
+    "emacs_private_server_loading_interruption": true,
+    "emacs_private_server_reevaluation": true,
+    "emacs_private_server_natural_completion": true,
+    "emacs_private_server_emergency_stop": true,
+    "both_architecture_flake_evaluation": true
+  },
+  "reproduction": "Load sooperlooper/same-way-home-tape.slsess in SooperLooper for editable source loops. Chow normalized parameter settings and the timed overdub/reverse performance are recorded in this file. pieces/same-way-home-tape-loop.scd plays the printed effect return over the matching original passage."
+}

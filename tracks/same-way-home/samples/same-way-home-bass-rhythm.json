@@ -1,0 +1,114 @@
+{
+  "status": "Accepted and integrated in the full song",
+  "source_bars": [
+    13,
+    20
+  ],
+  "tempo_bpm": 116,
+  "base_score_sha256": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c",
+  "preview": "pieces/same-way-home-bass-rhythm-preview.scd",
+  "preview_sha256": "e2fa6882bfb7cbba7fa9679a8d7c4f086602e4b14b20cfdd4dedc8fd96642ffc",
+  "changes": [
+    "Kick and bass share a repeating two-bar onset pattern.",
+    "Bass uses single root, fifth and octave notes instead of sustained double-stops.",
+    "Bass envelope: 4 ms attack, per-note holds, 65 ms release; previous releasing sample voices cleared at each hit.",
+    "Bass gain compensation: 1.2; other instruments and drum voices unchanged."
+  ],
+  "linked_bass_rows": [
+    [
+      0,
+      0,
+      2.5,
+      107
+    ],
+    [
+      5.5,
+      0,
+      1,
+      85
+    ],
+    [
+      10,
+      7,
+      2.25,
+      96
+    ],
+    [
+      16,
+      0,
+      2.5,
+      107
+    ],
+    [
+      22,
+      12,
+      1.5,
+      88
+    ],
+    [
+      25.5,
+      7,
+      1,
+      94
+    ],
+    [
+      30,
+      0,
+      1,
+      82
+    ]
+  ],
+  "unchanged": [
+    "guitar and counter phrases",
+    "chord progression",
+    "tempo",
+    "synthetic drum voices",
+    "snare rushes and ghost taps"
+  ],
+  "renders": {
+    "before": {
+      "path": "renders/same-way-home-bass-rhythm-before.wav",
+      "seconds": 26.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.257080078125,
+      "active_rms_dbfs": -27.761258822214373,
+      "original_active_lufs": -25.53,
+      "gain_db": -0.07000000000000028,
+      "matched_active_lufs": -25.6,
+      "final_half_second_peak": 0,
+      "sha256": "13ec44cad0b54e3c3ef26952a6fd2b723047b631e5376efdc296ae4acb2277d7",
+      "capture_trim_start_seconds": 4.425354166666667
+    },
+    "after": {
+      "path": "renders/same-way-home-bass-rhythm-after.wav",
+      "seconds": 26.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.28759765625,
+      "active_rms_dbfs": -27.746517353216475,
+      "original_active_lufs": -25.6,
+      "gain_db": 0.0,
+      "matched_active_lufs": -25.6,
+      "final_half_second_peak": 0,
+      "sha256": "5b45d0e7c149ff8805fac0d5247bed2f8af7c292ac476f65e802b058755a3419",
+      "capture_trim_start_seconds": 4.4026875
+    }
+  },
+  "verification": {
+    "main_score_unchanged": true,
+    "bass_notes_fit_local_chords": true,
+    "bass_envelopes_do_not_overlap": true,
+    "kick_and_bass_share_all_28_onsets": true,
+    "before_and_after_compile_and_play": true,
+    "natural_completion_remaining_synths": 0,
+    "matching": "EBU R128 integrated loudness over the eight musical bars; quieter mix is the target, no limiting or normalization boosts.",
+    "logs": {
+      "before": "/tmp/swh-bass-rhythm/before/capture.log",
+      "after": "/tmp/swh-bass-rhythm/after/capture.log"
+    }
+  },
+  "full_integration": "samples/same-way-home-full-synth-bass.json"
+}

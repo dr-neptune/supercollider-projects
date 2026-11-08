@@ -207,7 +207,7 @@ class ProvenanceTests(unittest.TestCase):
             (w/'capture.log').write_text('original capture log')
             render.complete_capture(w)
             self.assertTrue(render.verify_capture_binding(w)['complete'])
-            frozen_score = w/'frozen/pieces/same-way-home.scd'
+            frozen_score = w/'frozen/tracks/same-way-home/score.scd'
             original = frozen_score.read_bytes()
             # A gain-only edit leaves pitch rows unchanged, yet invalidates audio.
             frozen_score.write_bytes(original.replace(b'masterLevel = 0.82', b'masterLevel = 0.81'))
@@ -229,7 +229,7 @@ class ProvenanceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix='swh-snapshot-mismatch-') as directory:
             w=Path(directory)
             self.prepare(w)
-            frozen = w/'frozen/pieces/same-way-home.scd'
+            frozen = w/'frozen/tracks/same-way-home/score.scd'
             frozen.write_bytes(frozen.read_bytes().replace(b'masterLevel = 0.82', b'masterLevel = 0.81'))
             with self.assertRaisesRegex(ValueError, 'prepared inputs'):
                 render.begin_capture(w)
@@ -259,8 +259,12 @@ class PublicationTests(unittest.TestCase):
         cls.audio[:480, :2] = .1
         cls.audio[960, 2] = 1
 
-    def fixture(self, w, destination, late_failure=False):
-        evidence = json.loads((ROOT/'samples/same-way-home-120-bars.json').read_text())
+    def fixture(self, w, destination, late_failure=False, evidence=None):
+        if evidence is None:
+            evidence = json.loads((ROOT/'tracks/same-way-home/samples/same-way-home-120-bars.json').read_text())
+        migrations = json.loads((ROOT/'docs/path-migrations.json').read_text())
+        for asset in render.publication_assets(evidence):
+            asset['path'] = migrations.get(asset['path'], asset['path'])
         trace = (ROOT/evidence['audit']['event_trace']['path']).read_text().replace('\t', '|')
         lines = trace.splitlines()
         start = float(next(line.split('|')[1] for line in lines if line.startswith('AUDIT_START|')))
@@ -280,8 +284,8 @@ class PublicationTests(unittest.TestCase):
         (w/'lifecycle.log').write_text('\n'.join(evidence['lifecycle_log']))
         for name in ['raw.wav','capture.scd','lifecycle.scd','check.el','instrumentation.diff']:
             (w/name).write_bytes(b'controlled test fixture')
-        (w/'frozen/pieces').mkdir(parents=True)
-        (w/'frozen/pieces/capture-score.scd').write_text('// controlled test fixture')
+        (w/'frozen/tracks/same-way-home').mkdir(parents=True)
+        (w/'frozen/tracks/same-way-home/capture-score.scd').write_text('// controlled test fixture')
         (w/'capture-binding.json').write_text('{}')
         (w/'capture-command.json').write_text('{}')
         (w/'lifecycle-command.json').write_text('{}')
@@ -290,12 +294,23 @@ class PublicationTests(unittest.TestCase):
         (w/'revision.txt').write_text('publication-test')
         names = [evidence['capture']['path'],evidence['mp3']['path']]
         names += [item['path'] for item in evidence['excerpts']]
-        names += ['samples/same-way-home-120-bars.json', 'samples/same-way-home-120-bars-events.tsv', 'samples/same-way-home-120-bars-runtime.json']
+        names += ['tracks/same-way-home/samples/same-way-home-120-bars.json', 'tracks/same-way-home/samples/same-way-home-120-bars-events.tsv', 'tracks/same-way-home/samples/same-way-home-120-bars-runtime.json']
         before={}
         for name in names:
             p=destination/name; p.parent.mkdir(parents=True,exist_ok=True)
             before[name]=('previous verified '+name).encode(); p.write_bytes(before[name])
         return before
+
+    def test_fixture_accepts_current_publication_paths_as_well_as_historical_paths(self):
+        evidence = json.loads((ROOT/render.PUBLICATION_METADATA).read_text())
+        migrations = json.loads((ROOT/'docs/path-migrations.json').read_text())
+        for asset in render.publication_assets(evidence):
+            asset['path'] = migrations.get(asset['path'], asset['path'])
+        with tempfile.TemporaryDirectory(prefix='swh-current-path-fixture-') as directory:
+            work = Path(directory)/'work'; work.mkdir()
+            destination = Path(directory)/'published'
+            self.fixture(work, destination, evidence=evidence)
+            self.assertTrue((work/'capture.log').is_file())
 
     @contextlib.contextmanager
     def codecs(self, destination, encoder_failure=False):
@@ -347,7 +362,7 @@ class PublicationTests(unittest.TestCase):
             before=self.fixture(w,dest)
             with self.codecs(dest): render.finish(w)
             self.assertTrue(all((dest/name).read_bytes()!=old for name,old in before.items()))
-            metadata=json.loads((dest/'samples/same-way-home-120-bars.json').read_text())
+            metadata=json.loads((dest/'tracks/same-way-home/samples/same-way-home-120-bars.json').read_text())
             assets=[metadata['capture'],metadata['mp3'],*metadata['excerpts'],metadata['audit']['event_trace'],metadata['nix_runtime_closure']]
             for item in assets:
                 self.assertEqual(hashlib.sha256((dest/item['path']).read_bytes()).hexdigest(),item['sha256'])
@@ -365,6 +380,7 @@ class PublicationTests(unittest.TestCase):
             assets.append({'path':name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
         metadata={'capture':assets[0], 'mp3':assets[1], 'excerpts':assets[2:5],
                   'audit':{'event_trace':assets[5]}, 'nix_runtime_closure':assets[6]}
+        (stage/render.PUBLICATION_METADATA).parent.mkdir(parents=True, exist_ok=True)
         (stage/render.PUBLICATION_METADATA).write_text(json.dumps(metadata))
         return metadata
 

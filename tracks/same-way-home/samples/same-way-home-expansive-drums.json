@@ -1,0 +1,64 @@
+{
+  "status": "Rendered listening experiment, not integrated into the main score",
+  "source_commit": "a8af587e43c670701ae4b41d96221b00e95490be",
+  "source_sha256": "496c5faf01bdb7a366206038a9b7a3a86da9ed635baa841f387fdfa1daf10e19",
+  "bars": [
+    13,
+    20
+  ],
+  "bpm": 116,
+  "approach": "Original synthesized kit compared with separate kick/snare/tom/metal models, a stereo drum room, and an evolving eight-bar phrase. No new dependencies or samples.",
+  "source_hashes": {
+    "pieces/same-way-home-expansive-drums.scd": "b18b6d745ef237175fc99bafae51769519eab3f44392b87b7966989fe4377e1d",
+    "pieces/same-way-home-expansive-kit.scd": "2cc4d42a8c37d7433bf42320eb679d5927281a388b956c1f83588b3f5a021a1a"
+  },
+  "changes": [
+    "Eight-bar drum phrase replaces the repeating two-bar grid",
+    "Half-time opening, stronger middle backbeat, sparse ghost notes",
+    "Low tom figures at the fourth- and eighth-bar phrase endings",
+    "Long crash and ride decays with changing articulation",
+    "Separate high-passed stereo room with predelay and transient ducking"
+  ],
+  "checks": {
+    "natural_completion": "Both eight-bar renders and full effect tails completed with zero synths",
+    "logs": "No SuperCollider errors, allocation failures, late bundles or underruns. The before render logged one ignored Nix evaluation-cache busy notice.",
+    "audio": {
+      "before": {
+        "source_start_seconds": 4.5746875,
+        "playback_start_log_seconds": 4.417691766,
+        "original_lufs": -20.41,
+        "original_peak": 0.4396040141582489,
+        "path": "renders/same-way-home-expansive-drums-before.wav",
+        "gain_db": 0.0,
+        "matched_active_lufs": -20.41,
+        "seconds": 26.5,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak": 0.4396040141582489,
+        "rms_dbfs": -25.645813380962537,
+        "final_second_peak": 0.0,
+        "sha256": "e900e90be5d192c4071aa4fb48b3aabe5f3680acbd2e5103eefbd2952ca97ef3",
+        "finite": true,
+        "remaining_synths": 0
+      },
+      "after": {
+        "source_start_seconds": 4.5746875,
+        "playback_start_log_seconds": 4.451413827,
+        "original_lufs": -23.99,
+        "original_peak": 0.46100327372550964,
+        "path": "renders/same-way-home-expansive-drums-after.wav",
+        "gain_db": 3.5799999999999983,
+        "matched_active_lufs": -20.41,
+        "seconds": 26.5,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak": 0.696151852607727,
+        "rms_dbfs": -24.639973694871937,
+        "final_second_peak": 0.0,
+        "sha256": "fe16eea6462795e80bdaf0172c2f191fc07070973e5b900f511936063184cfd6",
+        "finite": true,
+        "remaining_synths": 0
+      }
+    }
+  }
+}

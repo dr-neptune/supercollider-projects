@@ -1,0 +1,86 @@
+{
+  "status": "Approved by the user and applied throughout the full track, with the intro rhythm preserved.",
+  "user_feedback": "Fully synthetic kit is much better; add a bit more chaos and snare rushes.",
+  "bpm": 116,
+  "bars": [
+    13,
+    20
+  ],
+  "preserved": "Accepted synthesized voices, quiet ghost taps, accompaniment levels and drum bus settings.",
+  "changes": [
+    "Accelerating pickup in bar 14",
+    "Pitched ghost stutters and brief FM zap in bar 15",
+    "Irregular snare rush at the end of bar 16",
+    "Triplet snare pickup in bar 18",
+    "Quiet ghost stutter in bar 19",
+    "Extended rush and short gap before bar 21"
+  ],
+  "rush_windows_seconds": [
+    [
+      3.879,
+      4.138
+    ],
+    [
+      7.856,
+      8.276
+    ],
+    [
+      11.638,
+      11.855
+    ],
+    [
+      15.84,
+      16.4
+    ]
+  ],
+  "source_hashes": {
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+    "pieces/same-way-home-synthetic-rushes-preview.scd": "d53fc03d832b283cd01d023e1d882c93e8f09ac017d3bfc78a2ef0c48af2876c"
+  },
+  "renders": {
+    "before": {
+      "path": "renders/same-way-home-synthetic-rushes-before.wav",
+      "seconds": 26.5,
+      "peak": 0.26109254360198975,
+      "active_rms_dbfs": -27.628075045454477,
+      "last_second_peak": 0.0,
+      "finite": true,
+      "remaining_synths": 0,
+      "sha256": "45069afff7b034bc85fd47d5358b13a982e1a95e208652a390822b29ebe91f96",
+      "global_gain_applied_db": 0
+    },
+    "after": {
+      "path": "renders/same-way-home-synthetic-rushes-after.wav",
+      "seconds": 26.5,
+      "peak": 0.24009080231189728,
+      "active_rms_dbfs": -27.67409236878734,
+      "last_second_peak": 0.0,
+      "finite": true,
+      "remaining_synths": 0,
+      "sha256": "7df869b5121cad707f12471075609fe23ecf7b5c866618f33dfc038b31885ba1",
+      "global_gain_applied_db": 0
+    }
+  },
+  "full_render": {
+    "path": "renders/same-way-home-synthetic-rushes-full.wav",
+    "seconds": 158.38083333333333,
+    "peak": 0.4714652895927429,
+    "sample_rate": 48000,
+    "channels": 2,
+    "last_half_second_peak": 0.0,
+    "finite": true,
+    "remaining_synths": 0,
+    "sha256": "3ec5a0874d0d2f4e5a018729fc6050b83ccf7da4277b77de20f51e708221f3c0",
+    "source_hashes": {
+      "pieces/same-way-home.scd": "3e8a8db100d5f7008d5f4e4d382edf723b38e057932b669efca86f6087e8be2a",
+      "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+      "pieces/same-way-home-synthetic-rushes.scd": "9650df6ed0098befbd798964d3ae0f2554b3daead7a0d2d8d297a664a5e4ebaa",
+      "pieces/same-way-home-diffsinger-vocal.scd": "1dff21a0ee8283601534972bca30a19eb9bfb98a2fe0853bd14dc534a097035f",
+      "pieces/same-way-home-singer-returns.scd": "deed2657c1f89717f42ecc3e45966d904544bdaf6ea8f26ebc6810df0a006e26"
+    },
+    "rms_dbfs": -27.28194010149142
+  },
+  "lifecycle": "Loading interruption, reevaluation during drums, and emergency stop passed with zero remaining synths.",
+  "current_full_track": "samples/same-way-home-full.json"
+}

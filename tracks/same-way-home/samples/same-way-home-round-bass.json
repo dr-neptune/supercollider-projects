@@ -1,0 +1,90 @@
+{
+  "status": "Accepted and integrated in the full song",
+  "source_bars": [
+    13,
+    20
+  ],
+  "tempo_bpm": 116,
+  "preview": "pieces/same-way-home-synth-bass-preview.scd",
+  "source_sha256": {
+    "pieces/same-way-home-bass-rhythm-preview.scd": "e2fa6882bfb7cbba7fa9679a8d7c4f086602e4b14b20cfdd4dedc8fd96642ffc",
+    "pieces/same-way-home-synth-bass-preview.scd": "7b8524110a84d6d168151a975fe4090b86a9f3537874bc8a4136472dc3518502",
+    "pieces/same-way-home-round-bass.scd": "f653300116cb085bfb75f305408574b30c98939e0aea93d2370d1bdb4135afc4",
+    "pieces/same-way-home.scd": "527697090c64d6a9640bffce52d0fe48be65150d290617c28f56922f99f5868c"
+  },
+  "voice": {
+    "engine": "Native SuperCollider",
+    "fundamental": "sine",
+    "harmonics": "triangle at twice the note frequency plus a quiet variable-slope saw",
+    "attack_seconds": 0.004,
+    "decay_seconds": 1.15,
+    "amplitude_curve": -3,
+    "filter_hz": [
+      240,
+      1400
+    ],
+    "filter_decay_seconds": 0.24,
+    "frequency_glide_seconds": 0.008,
+    "drive": 1.7,
+    "amp": 0.28,
+    "polyphony": 1,
+    "low_end": "Fundamental remains dry; no sub-octave beneath the already-low written notes."
+  },
+  "preserved": "Accepted locked kick/bass onsets and pitches, guitar parts, harmony, synthetic drum kit and snare rushes.",
+  "renders": {
+    "before": {
+      "path": "renders/same-way-home-round-bass-before.wav",
+      "seconds": 26.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.286376953125,
+      "final_half_second_peak": 0,
+      "gain_db": 0.0,
+      "original_lufs": -25.6,
+      "matched_lufs": -25.6,
+      "sha256": "210f2bf1e792a01cd54c9097902a08551e9960e820e2123118c53d5dae674ff4"
+    },
+    "after": {
+      "path": "renders/same-way-home-round-bass-after.wav",
+      "seconds": 26.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.233001708984375,
+      "final_half_second_peak": 0,
+      "gain_db": -0.4700000000000024,
+      "original_lufs": -25.13,
+      "matched_lufs": -25.6,
+      "sha256": "0a609da9584865daa73ee2777867b76ac1afdf07c8c3d7be67fd38ad6b624cb4"
+    },
+    "solo": {
+      "path": "renders/same-way-home-round-bass-solo.wav",
+      "seconds": 9.7413125,
+      "sample_rate": 48000,
+      "channels": 2,
+      "finite": true,
+      "peak": 0.1356201171875,
+      "final_half_second_peak": 0,
+      "gain_db": 0,
+      "original_lufs": null,
+      "matched_lufs": null,
+      "sha256": "697f19c0aad55ebb45125912ce4a812a01404f2ed4a31b870c7a1ceec4e8de8b"
+    }
+  },
+  "verification": {
+    "preview_and_dry_voice_compile": true,
+    "natural_completion_remaining_synths": 0,
+    "same_notes_and_kick_onsets_as_accepted_rhythm": true,
+    "main_song_unchanged": true,
+    "loudness_match": "EBU R128 over the eight-bar musical passage; only attenuation used",
+    "logs": {
+      "before": "/tmp/swh-round-bass/before/capture.log",
+      "after": "/tmp/swh-round-bass/after/capture.log",
+      "solo": "/tmp/swh-round-bass/solo/capture.log"
+    }
+  },
+  "full_song": "pieces/same-way-home.scd",
+  "integration_note": "The full-song voice adds a section-level smoothing control. Its default level is 1, preserving the accepted preview tone.",
+  "full_integration": "samples/same-way-home-full-synth-bass.json"
+}

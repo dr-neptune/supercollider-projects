@@ -1,0 +1,70 @@
+{
+  "status": "Rendered four-bar mix revision; awaiting listening feedback",
+  "feedback": "Electronic drum sounds are closer, but the drums are too loud / far forward. User requests mixing and effects to blend them.",
+  "bars": [
+    13,
+    16
+  ],
+  "bpm": 116,
+  "changes": {
+    "drum_bus_gain_before": 1.75,
+    "drum_bus_gain_after": 1.1,
+    "dry_gain_change_db": -4.032907270561386,
+    "kick_additional_gain": 0.8,
+    "kick_extra_db": -1.938200260161128,
+    "short_room_before": 0.24,
+    "short_room_after": 0.5,
+    "short_room_lowpass_hz": 4200,
+    "guitar_reverb_send_before": 0.2,
+    "guitar_reverb_send_after": 0.32,
+    "early_echo_seconds": [
+      0.12931034482758622,
+      0.19396551724137934
+    ],
+    "early_echo_lowpass_hz": 2800,
+    "early_echo_level": 0.1
+  },
+  "preserved": "Electronic drum sources, rhythmic events, and all backing instrument levels.",
+  "level_comparison": "Same accompaniment gain as the preceding electronic voicing preview; no global normalization applied to the new mix.",
+  "checks": {
+    "mix": {
+      "peak": 0.29566624760627747,
+      "active_rms_dbfs": -26.409671015776937,
+      "seconds": 18.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "final_second_peak": 0.0,
+      "finite": true,
+      "remaining_synths": 0,
+      "path": "renders/same-way-home-electronic-drums-mixed.wav",
+      "sha256": "04ff28ddd068409120e38161162bdf6fa8a18adc57bef4861c90e4955842d0b4"
+    },
+    "drums": {
+      "peak": 0.23499087989330292,
+      "active_rms_dbfs": -30.28964896688614,
+      "seconds": 18.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "final_second_peak": 0.0,
+      "finite": true,
+      "remaining_synths": 0,
+      "path": "renders/same-way-home-electronic-drums-mixed-solo.wav",
+      "sha256": "d9fe18529260118f73f2b2b34186541a5fa1d82a024c0cbff982c821ab9ab36e"
+    },
+    "backing": {
+      "peak": 0.19076672196388245,
+      "active_rms_dbfs": -28.70754907165354,
+      "seconds": 18.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "final_second_peak": 0.0,
+      "finite": true,
+      "remaining_synths": 0
+    }
+  },
+  "drums_minus_backing_rms_db": -1.5820998952326022,
+  "source_hashes": {
+    "pieces/same-way-home-drum-mix-preview.scd": "6084f4e6904ba091f97ae1f134b157a6b8a8c3acb03c41a57e6a6a1ab9fe7ebb",
+    "pieces/same-way-home-breaks-electronic-mixed.scd": "622a8b6d8b0cdf72064d222570c7e438f9159a84670afb522401d0b337b6b895"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "Alternative source voicing, awaiting listening feedback; not promoted to the main song",
+  "feedback": "The sampled kit remained detached; the user clarified that the drum sounds themselves were off.",
+  "bars": [
+    13,
+    16
+  ],
+  "tempo_bpm": 116,
+  "changes": [
+    "Electronic low kick with recorded texture",
+    "Denser noise/body snare with shorter ring",
+    "Hats and cymbals pitched down and darkened",
+    "Riff, drum notes, and shared drum-bus processing held constant"
+  ],
+  "renders": {
+    "before": {
+      "raw_lufs": -23.83,
+      "raw_peak": 0.38483214378356934,
+      "file": "renders/same-way-home-drum-voicing-before.wav",
+      "seconds": 18.0,
+      "gain_db": 1.389999999999997,
+      "matched_lufs": -22.44,
+      "peak": 0.45161810517311096,
+      "sha256": "854b2f17439d7a266a8d6c91146d3f53c799665e536411817fea2921bbc027da",
+      "finite": true,
+      "remaining_synths": 0
+    },
+    "after": {
+      "raw_lufs": -22.44,
+      "raw_peak": 0.4000277519226074,
+      "file": "renders/same-way-home-drum-voicing-after.wav",
+      "seconds": 18.0,
+      "gain_db": 0.0,
+      "matched_lufs": -22.44,
+      "peak": 0.4000277519226074,
+      "sha256": "29e44e4285b02e55a1cd85449b437db8c7c37af5e049604babc1894655a816aa",
+      "finite": true,
+      "remaining_synths": 0
+    }
+  },
+  "source_hashes": {
+    "pieces/same-way-home-drum-voicing-preview.scd": "40c619c4377d8c9deea16ba3774ea5309b58f31c11818b829c627343000e12a8",
+    "pieces/same-way-home-breaks.scd": "f369926bd1363fdcb7463b029d4d052a710878cc048be08e06c92364b4ae85d6",
+    "pieces/same-way-home-breaks-electronic.scd": "c8eb6a1866bfc501cfb3d396183e645a4b3f2f48406d3309aec81d1807ded732"
+  },
+  "solo": {
+    "file": "renders/same-way-home-drum-voicing-solo.wav",
+    "seconds": 10,
+    "peak": 0.39240968227386475,
+    "last_half_second": "Manual fade to reveal the isolated kit without a long empty tail",
+    "sha256": "8180886d5f0363c5f2729e08e9318572cc1405a5dccbd8b08efd48f5db5f8b81"
+  }
+}

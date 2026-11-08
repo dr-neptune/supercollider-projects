@@ -1,0 +1,56 @@
+{
+  "status": "Accepted base sound palette; used in the full song through the synthetic rushes module.",
+  "reference_direction": "User requested more synth-like drums, citing Richard D. James Album.",
+  "bars": [
+    13,
+    16
+  ],
+  "bpm": 116,
+  "sound_sources": [
+    "Bent sine/FM kick",
+    "Noise and FM snare",
+    "Filtered FM ghost pips",
+    "Inharmonic FM/noise hats",
+    "Pitch-bending FM toms",
+    "Ring-modulated digital spray accents"
+  ],
+  "processing": [
+    "Gentle shared saturation",
+    "Modulated short allpass diffusion",
+    "Dark 16th/dotted-16th echoes",
+    "Shared guitar reverb send"
+  ],
+  "preserved": "Riff, rhythm and quiet ghost-note gains from the last audition. No recorded drum audio is read.",
+  "source_hashes": {
+    "pieces/same-way-home-synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "pieces/same-way-home-synthetic-drums-preview.scd": "5e2a7eec61fb525a4ef8e0939ec41db6af8b9e5639b2b60fea8927d40749fc9b"
+  },
+  "checks": {
+    "mix": {
+      "path": "renders/same-way-home-synthetic-drums.wav",
+      "seconds": 18.0,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.25183844566345215,
+      "active_rms_dbfs": -28.06577730785826,
+      "finite": true,
+      "remaining_synths": 0,
+      "sha256": "41217a94f3b662e692d08aedba605cf326400838412ea1832c3c03bb363d1e71",
+      "global_gain_applied_db": 0
+    },
+    "solo": {
+      "path": "renders/same-way-home-synthetic-drums-solo.wav",
+      "seconds": 10.0,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4353210926055908,
+      "active_rms_dbfs": -36.13887975015581,
+      "finite": true,
+      "remaining_synths": 0,
+      "sha256": "15d6f5763551303c3f93855f1e6744092ae893d65e660bbb78c12e7760f2c670",
+      "global_gain_applied_db": 0,
+      "audition_gain_db": 9
+    }
+  },
+  "lifecycle": "Interruption during loading, reevaluation during playback and emergency stop passed with zero remaining synths."
+}
