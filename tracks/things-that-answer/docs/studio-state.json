@@ -1,0 +1,97 @@
+{
+  "issue": "https://linear.app/kolmogorov/issue/KOL-36",
+  "stage": "accepted complete 3:30 form; refinement ideas under discussion",
+  "accepted_checkpoint": {
+    "summary": "User accepted the full 3:30 arrangement and confirmed the expanded return around2:29 feels earned, November14. Earlier hinge, phrase and source choices remain accepted.",
+    "source_hashes": {
+      "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613"
+    },
+    "source": "chat:2026-11-14-full-song-listening-feedback"
+  },
+  "active_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-36",
+    "summary": "Complete 100-bar / 210s draft built around the accepted hinge at bars49\u201364, expanded street exchange and intimate unanswered coda.",
+    "entry": "tracks/things-that-answer/sketches/full-song-three-thirty-v1.scd",
+    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.mp3",
+    "wav": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.wav",
+    "evidence": "tracks/things-that-answer/docs/full-song-three-thirty-v1.json"
+  },
+  "preserved_choices": {
+    "sample-world": {
+      "verdict": "accepted",
+      "note": "Household objects and street sounds.",
+      "source": "https://linear.app/kolmogorov/issue/KOL-36"
+    },
+    "sentence": {
+      "verdict": "accepted",
+      "note": "Preserve Dore milasi domi note order and word spacing from the existing demo.",
+      "source": "https://linear.app/kolmogorov/issue/KOL-33"
+    },
+    "structure-hinge": {
+      "id": "5cb7836d2d0b4318bf9dfbfb8c02de8e",
+      "timestamp": "2026-11-08T20:12:11.040863+00:00",
+      "dimension": "structure-hinge",
+      "verdict": "accepted",
+      "note": "User: yes! Accepted the sixteen-bar hinge and requested filling the overall song into 3:30 of music; retain its musical arrival.",
+      "source": "chat:2026-11-08-user-accepts-hinge-requests-3m30",
+      "seeded_choices": {
+        "sample-world": {
+          "verdict": "accepted",
+          "note": "Household objects and street sounds.",
+          "source": "https://linear.app/kolmogorov/issue/KOL-36"
+        },
+        "sentence": {
+          "verdict": "accepted",
+          "note": "Preserve Dore milasi domi note order and word spacing from the existing demo.",
+          "source": "https://linear.app/kolmogorov/issue/KOL-33"
+        }
+      }
+    },
+    "full-arrangement": {
+      "id": "eb873fde8f074445b1714977ea722098",
+      "timestamp": "2026-11-14T17:45:34.923624+00:00",
+      "dimension": "full-arrangement",
+      "verdict": "accepted",
+      "note": "User: it sure does. I like how this has shaped up. Confirms the expanded return around 2:29 feels earned and likes the overall 3:30 form; asks for suggested refinements, without requesting a new render yet.",
+      "source": "chat:2026-11-14-full-song-listening-feedback"
+    }
+  },
+  "pending_question": "Suggested next audition: does easing the peak percussion and shaping its space give the main phrase more focus?",
+  "next_action": "Discuss a restrained refinement; first suggestion is eight bars around2:29. No new arrangement/render requested in this advice pass; preserve the accepted form and other musical dimensions.",
+  "schema_version": 1,
+  "track": "things-that-answer",
+  "updated_at": "2026-11-14T17:46:17.540551+00:00",
+  "provenance": "Actual user listening feedback in chat on November14; assistant refinement suggestions are proposals only.",
+  "current_direction_source": "https://linear.app/kolmogorov/issue/KOL-36",
+  "source_updated_at": "2026-11-08T19:58:46.242Z",
+  "latest_observations": {
+    "structure-hinge": {
+      "id": "5cb7836d2d0b4318bf9dfbfb8c02de8e",
+      "timestamp": "2026-11-08T20:12:11.040863+00:00",
+      "dimension": "structure-hinge",
+      "verdict": "accepted",
+      "note": "User: yes! Accepted the sixteen-bar hinge and requested filling the overall song into 3:30 of music; retain its musical arrival.",
+      "source": "chat:2026-11-08-user-accepts-hinge-requests-3m30",
+      "seeded_choices": {
+        "sample-world": {
+          "verdict": "accepted",
+          "note": "Household objects and street sounds.",
+          "source": "https://linear.app/kolmogorov/issue/KOL-36"
+        },
+        "sentence": {
+          "verdict": "accepted",
+          "note": "Preserve Dore milasi domi note order and word spacing from the existing demo.",
+          "source": "https://linear.app/kolmogorov/issue/KOL-33"
+        }
+      }
+    },
+    "full-arrangement": {
+      "id": "eb873fde8f074445b1714977ea722098",
+      "timestamp": "2026-11-14T17:45:34.923624+00:00",
+      "dimension": "full-arrangement",
+      "verdict": "accepted",
+      "note": "User: it sure does. I like how this has shaped up. Confirms the expanded return around 2:29 feels earned and likes the overall 3:30 form; asks for suggested refinements, without requesting a new render yet.",
+      "source": "chat:2026-11-14-full-song-listening-feedback"
+    }
+  }
+}

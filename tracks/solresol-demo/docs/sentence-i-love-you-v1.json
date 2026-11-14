@@ -1,0 +1,181 @@
+{
+  "render": "/home/neptune/Documents/supercollider/tracks/solresol-demo/renders/solresol-sentence-i-love-you-twice-v1.wav",
+  "sentence": "Dore milasi domi.",
+  "translation": "I love you.",
+  "translation_basis": "Assembled from Gajewski/Rice pronouns dr, dm, verb mls, and affirmative subject-verb-complement examples; not a historical quotation.",
+  "source": "https://www.ifost.org.au/~gregb/solresol/sorsoeng.htm",
+  "tempo_bpm": 116,
+  "syllable_hold_seconds": 0.16,
+  "word_gap_extra_beats": 0.5,
+  "word_entries": [
+    {
+      "take": 1,
+      "word": "dore",
+      "onset_seconds": 0.35
+    },
+    {
+      "take": 1,
+      "word": "milasi",
+      "onset_seconds": 1.6431034482758622
+    },
+    {
+      "take": 1,
+      "word": "domi",
+      "onset_seconds": 3.453448275862069
+    },
+    {
+      "take": 2,
+      "word": "dore",
+      "onset_seconds": 5.522413793103448
+    },
+    {
+      "take": 2,
+      "word": "milasi",
+      "onset_seconds": 6.81551724137931
+    },
+    {
+      "take": 2,
+      "word": "domi",
+      "onset_seconds": 8.625862068965517
+    }
+  ],
+  "sample_rate": 48000,
+  "channels": 2,
+  "sample_format": "32-bit float",
+  "duration_seconds": 10.661333333333333,
+  "peak": 0.14812685549259186,
+  "peak_dbfs": -16.587323929521073,
+  "rms_dbfs": -27.63798483872594,
+  "finite_samples": true,
+  "non_silent": true,
+  "final_half_second_peak": 0.0,
+  "pitch_checks": [
+    {
+      "take": 1,
+      "word": "dore",
+      "syllable_index": 0,
+      "onset_seconds": 0.35,
+      "expected_midi": 60,
+      "strongest_semitone_c4_b4": 60
+    },
+    {
+      "take": 1,
+      "word": "dore",
+      "syllable_index": 1,
+      "onset_seconds": 0.8672413793103448,
+      "expected_midi": 62,
+      "strongest_semitone_c4_b4": 62
+    },
+    {
+      "take": 1,
+      "word": "milasi",
+      "syllable_index": 0,
+      "onset_seconds": 1.6431034482758622,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "take": 1,
+      "word": "milasi",
+      "syllable_index": 1,
+      "onset_seconds": 2.160344827586207,
+      "expected_midi": 69,
+      "strongest_semitone_c4_b4": 69
+    },
+    {
+      "take": 1,
+      "word": "milasi",
+      "syllable_index": 2,
+      "onset_seconds": 2.677586206896552,
+      "expected_midi": 71,
+      "strongest_semitone_c4_b4": 71
+    },
+    {
+      "take": 1,
+      "word": "domi",
+      "syllable_index": 0,
+      "onset_seconds": 3.453448275862069,
+      "expected_midi": 60,
+      "strongest_semitone_c4_b4": 60
+    },
+    {
+      "take": 1,
+      "word": "domi",
+      "syllable_index": 1,
+      "onset_seconds": 3.970689655172414,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "take": 2,
+      "word": "dore",
+      "syllable_index": 0,
+      "onset_seconds": 5.522413793103448,
+      "expected_midi": 60,
+      "strongest_semitone_c4_b4": 60
+    },
+    {
+      "take": 2,
+      "word": "dore",
+      "syllable_index": 1,
+      "onset_seconds": 6.039655172413793,
+      "expected_midi": 62,
+      "strongest_semitone_c4_b4": 62
+    },
+    {
+      "take": 2,
+      "word": "milasi",
+      "syllable_index": 0,
+      "onset_seconds": 6.81551724137931,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "take": 2,
+      "word": "milasi",
+      "syllable_index": 1,
+      "onset_seconds": 7.332758620689655,
+      "expected_midi": 69,
+      "strongest_semitone_c4_b4": 69
+    },
+    {
+      "take": 2,
+      "word": "milasi",
+      "syllable_index": 2,
+      "onset_seconds": 7.85,
+      "expected_midi": 71,
+      "strongest_semitone_c4_b4": 71
+    },
+    {
+      "take": 2,
+      "word": "domi",
+      "syllable_index": 0,
+      "onset_seconds": 8.625862068965517,
+      "expected_midi": 60,
+      "strongest_semitone_c4_b4": 60
+    },
+    {
+      "take": 2,
+      "word": "domi",
+      "syllable_index": 1,
+      "onset_seconds": 9.143103448275863,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    }
+  ],
+  "osc_note_onsets_match": true,
+  "source_sha256": {
+    "tracks/solresol-demo/sketches/sentence-i-love-you.scd": "3009a28fd0ad3dab0469c4e27fb503dbd67fdb37e91ce4d43952413144eb0ba7",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "flake.nix": "cf9c58051a8738948737b7e2d10a503be0d825250147c2d09e2d6d34fc4678aa",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e"
+  },
+  "wav_sha256": "a7f686b9f1e92e14121839693036802be85dc48b4bdb56dd851ede4cdba18c61",
+  "osc_sha256": "04a1de4a9167f749f1cc7f50720e0f279c16a976069229168e1f389ca57c7f20",
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "state": "Uncommitted phrase preview; awaiting listening feedback",
+  "language_log": "/tmp/solresol-sentence-nU4TC2yQ/language.log",
+  "render_log": "/tmp/solresol-sentence-nU4TC2yQ/render.log",
+  "live_emacs_playback_tested": false
+}

@@ -1,0 +1,53 @@
+compiling class library...
+	Found 887 primitives.
+	Compiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/SCClassLibrary'
+	Compiling directory '/nix/store/1xhkj4fb9s16m7cqaxl12pfa9ax4hagx-supercollider-3.14.1/share/SuperCollider/Extensions'
+	Compiling directory '/home/neptune/.local/share/SuperCollider/downloaded-quarks/Bjorklund'
+	Compiling directory '/nix/store/ydlawzxp6jf9lxhs6lfz18rzqfz21mj1-supercollider-flucoma-1.0.10/share/SuperCollider/Extensions'
+	Compiling directory '/nix/store/2y2vv2fvs2pg4fs7hyrclsr3y8sibfxx-sc-equation-drums-1/share/SuperCollider/Extensions'
+	Compiling directory '/nix/store/hn1pznqfckgaa52nrww3hv1cvrvppafl-sc3-plugins-3.14.1/share/SuperCollider/Extensions'
+	Compiling directory '/nix/store/z8nhrjfh06wxb688fy18zxkcql977954-supercollider-vstplugin-0.6.2/share/SuperCollider/Extensions'
+	numentries = 1413668 / 23232020 = 0.061
+	6262 method selectors, 3710 classes
+	method table size 23452160 bytes, big table size 185856160
+	Number of Symbols 16452
+	Byte Code Size 508148
+	compiled 651 files in 0.17 seconds
+
+Info: 4 methods are currently overwritten by extensions. To see which, execute:
+MethodOverride.printAll
+
+compile done
+localhost : setting clientID to 0.
+internal : setting clientID to 0.
+Couldn't set realtime scheduling priority 1: Operation not permitted
+Class tree inited in 0.06 seconds
+
+
+*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).
+Couldn't set realtime scheduling priority 1: Operation not permitted
+ttaPrivate : setting clientID to 0.
+Booting server 'ttaPrivate' on address 127.0.0.1:33156.
+Found 0 LADSPA plugins
+VSTPlugin 0.6.2
+JackDriver: client name is 'SuperCollider'
+SC_AudioDriver: sample rate = 48000.000000, driver's block size = 1024
+SuperCollider 3 server ready.
+Requested notification messages from server 'ttaPrivate'
+ttaPrivate: server process's maxLogins (1) matches with my options.
+ttaPrivate: keeping clientID (0) as confirmed by server process.
+Shared memory server interface initialized
+[LOADING_INTERRUPTION, 0, 0, 0]
+[TTA_HINGE_PLAYING, mix, 37.453448275862]
+[TTA_HINGE_PLAYING, mix, 37.453448275862]
+REEVALUATION_PASSED
+[EXPLICIT_STOP, 0, 0, 0]
+[TTA_HINGE_PLAYING, mix, 37.453448275862]
+[NATURAL_COMPLETION, 0, 0, 0]
+[TTA_HINGE_PLAYING, mix, 37.453448275862]
+[EMERGENCY_STOP, 0, 0, 0]
+server 'ttaPrivate' disconnected shared memory interface
+'/quit' message sent to server 'ttaPrivate'.
+Server 'ttaPrivate' exited with exit code 0.
+TTA_HINGE_LIFECYCLE_PASSED
+cleaning up OSC

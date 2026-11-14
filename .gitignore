@@ -49,3 +49,10 @@ __pycache__/
 # Reproducible CC0 bowed-body and water support for the full Lattice Bloom.
 !/tracks/lattice-bloom/samples/ecology-v1/*.wav
 !/tracks/lattice-bloom/samples/ecology-v1/*.mp3
+
+# Required Things That Answer CC0 previews and prepared listening sources.
+!/tracks/things-that-answer/samples/household-source/*.mp3
+!/tracks/things-that-answer/samples/household-source/*.wav
+!/tracks/things-that-answer/samples/street-source/*.mp3
+!/tracks/things-that-answer/samples/prepared-v1/*.wav
+!/tracks/things-that-answer/samples/hinge-v1/*.wav

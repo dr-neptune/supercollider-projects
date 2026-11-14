@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "experiment": "Things That Answer: household and street eight-bar source palette",
+  "prepared_at_utc": "2026-11-08T18:49:43.077145+00:00",
+  "source_page_verification": "All three actual Freesound pages were opened on 2026-11-08 and each linked the CC0 1.0 deed. The Creative Commons deed was also opened.",
+  "download_scope": "Three public HQ MP3 previews; no login or private credentials used. Original WAV downloads require a Freesound login.",
+  "quality_disclosure": "These are compressed public listening previews. Original file bit depth and WAV format shown by Freesound do not describe the downloaded MP3 files. Decoding previews to WAV does not recover original quality.",
+  "selection": "Bus pass-by plus sidewalk boots are the primary pair; tile footsteps are a focused clean one-shot alternative.",
+  "review_scope": "License and source metadata verified; MP3 container properties measured with ffprobe. No audio-server playback, human audition, segmentation, normalization or audible-quality judgment was performed by the sourcing agent.",
+  "segment_notes_status": "Guidance is inferred from source descriptions and source-page comments, not a claim of auditioned offsets. The integrator will decode and select exact segments.",
+  "sources": [
+    {
+      "id": "bus-station-passby",
+      "role": "Selected street-bed candidate: bus pass-by",
+      "title": "Bus passing by.wav",
+      "author": "Ryding",
+      "source_page": "https://freesound.org/people/Ryding/sounds/110130/",
+      "download_url": "https://cdn.freesound.org/previews/110/110130_981397-hq.mp3",
+      "source_publication_date": "2010-12-06",
+      "source_description_summary": "A bus passing a bus station.",
+      "original_metadata_from_source_page": {
+        "format": "WAV",
+        "duration_seconds": 43.375,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bit_depth": 16
+      },
+      "segment_guidance": [
+        "Preserve enough approach and departure for the vehicle to remain recognizable; choose the exact window during central sample preparation.",
+        "The source has substantial duration relative to an eight-bar draft; select a bounded pass rather than looping the entire recording.",
+        "Use a fade before the original endpoint if its ending is abrupt; one source-page listener specifically noted an abrupt ending."
+      ],
+      "local_path": "tracks/things-that-answer/samples/street-source/ryding-110130-bus-passing-by-hq-preview.mp3",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "as_linked_on_source_page": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "verified_from_actual_source_page": true,
+        "verification_date": "2026-11-08"
+      },
+      "download_kind": "Freesound public HQ MP3 listening preview, not the original WAV",
+      "sha256": "a482f91f7d1446b2a77e07b1f19fae5424df17edf819300ec48426c7f1a19034",
+      "size_bytes": 988896,
+      "downloaded_preview_metadata": {
+        "codec": "mp3",
+        "duration_seconds": 43.376,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "average_bit_rate_bits_per_second": 182385
+      },
+      "credit_text": "“Bus passing by.wav” by Ryding, Freesound, CC0 1.0. Public HQ MP3 preview used."
+    },
+    {
+      "id": "sidewalk-boots",
+      "role": "Selected footstep candidate: street-recognizable walking texture",
+      "title": "footsteps.wav",
+      "author": "freefire66",
+      "source_page": "https://freesound.org/people/freefire66/sounds/175954/",
+      "download_url": "https://cdn.freesound.org/previews/175/175954_2542588-hq.mp3",
+      "source_publication_date": "2013-01-25",
+      "source_description_summary": "Boots walking on a sidewalk; source tags describe steady steps.",
+      "original_metadata_from_source_page": {
+        "format": "WAV",
+        "duration_seconds": 44.544,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "bit_depth": 16
+      },
+      "segment_guidance": [
+        "Choose a short clean stretch with several consecutive steps for the recognizable version.",
+        "For resampling, isolate a single boot attack with a short lead-in and enough decay to preserve the hard-surface character.",
+        "Exact offsets and cleanliness must be determined from the decoded preview during central preparation."
+      ],
+      "local_path": "tracks/things-that-answer/samples/street-source/freefire66-175954-sidewalk-boots-hq-preview.mp3",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "as_linked_on_source_page": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "verified_from_actual_source_page": true,
+        "verification_date": "2026-11-08"
+      },
+      "download_kind": "Freesound public HQ MP3 listening preview, not the original WAV",
+      "sha256": "25a963b13fb2b1ab7415525a27326b59cccf3e3ee755d6e8857a38566d268894",
+      "size_bytes": 1039417,
+      "downloaded_preview_metadata": {
+        "codec": "mp3",
+        "duration_seconds": 44.544512,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "average_bit_rate_bits_per_second": 186674
+      },
+      "credit_text": "“footsteps.wav” by freefire66, Freesound, CC0 1.0. Public HQ MP3 preview used."
+    },
+    {
+      "id": "tile-footsteps-alternative",
+      "role": "Alternative clean footstep one-shots for pitched/resampled responses",
+      "title": "Footsteps_Walk.wav",
+      "author": "Nox_Sound",
+      "source_page": "https://freesound.org/people/Nox_Sound/sounds/490951/",
+      "download_url": "https://cdn.freesound.org/previews/490/490951_9250976-hq.mp3",
+      "source_publication_date": "2019-11-01",
+      "source_description_summary": "Twenty-five walking footsteps, grouped as five each on dirt, tile, shallow barefoot water, deeper water, and snow.",
+      "original_metadata_from_source_page": {
+        "format": "WAV",
+        "duration_seconds": 34.791,
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 24
+      },
+      "recording_gear_from_source_page": [
+        "Rode NTG4+",
+        "Tascam DR-05"
+      ],
+      "segment_guidance": [
+        "The source description lists tile as the second five-step group. Treat this as a search guide, then confirm which attacks are tile from the decoded audio.",
+        "Prefer one of those five tile attacks if the sidewalk recording contains too much continuous ambience.",
+        "Do not assume an exact tile time range without central waveform/audition checks."
+      ],
+      "local_path": "tracks/things-that-answer/samples/street-source/nox-sound-490951-footsteps-walk-hq-preview.mp3",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "as_linked_on_source_page": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "verified_from_actual_source_page": true,
+        "verification_date": "2026-11-08"
+      },
+      "download_kind": "Freesound public HQ MP3 listening preview, not the original WAV",
+      "sha256": "51cff806618c3c1b1a94fe1a9260eb4f1092385f3ca058a183037fdd3968c98c",
+      "size_bytes": 508176,
+      "downloaded_preview_metadata": {
+        "codec": "mp3",
+        "duration_seconds": 34.791604,
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "average_bit_rate_bits_per_second": 116850
+      },
+      "credit_text": "“Footsteps_Walk.wav” by Nox_Sound, Freesound, CC0 1.0. Public HQ MP3 preview used."
+    }
+  ],
+  "checks_run": [
+    "Downloaded preview bytes are present and nonempty.",
+    "SHA-256 computed from each saved file.",
+    "ffprobe successfully identified codec, channels, sample rate and duration for each saved preview."
+  ],
+  "next_step": "Centrally decode and audition primary bus/sidewalk sources, select exact windows, and prepare draft WAVs with reproducible edits under samples/prepared-v1/."
+}

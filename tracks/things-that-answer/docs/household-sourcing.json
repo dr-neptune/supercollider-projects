@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "track": "Things That Answer",
+  "retrieved_at_utc": "2026-11-08T18:49:22.873005+00:00",
+  "scope": "CC0 household source recordings for an eight-bar Solresol / musique-concrete draft. Source choice is based on source descriptions; no musical fit is claimed before the rendered listening pass.",
+  "quality_disclosure": "All downloaded audio is the public Freesound HQ MP3 preview from each source page, not the original uploaded WAV. The adjacent 24-bit PCM WAV files are losslessly decoded containers of those lossy previews, with no gain, trim, resampling, or channel change. They do not recover original-WAV quality.",
+  "license_verification": "Every saved source page contains a Creative Commons 0 link to the CC0 1.0 deed. Metadata below records that page evidence.",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "decoder": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "decoding_command": "ffmpeg -v error -i SOURCE.mp3 -c:a pcm_s24le OUTPUT.wav",
+  "sources": [
+    {
+      "id": 206066,
+      "role": "glass-ring-primary",
+      "title": "spoon tapping glass.wav",
+      "author": "Eneasz",
+      "source_page_url": "https://freesound.org/people/Eneasz/sounds/206066/",
+      "license": "CC0-1.0",
+      "license_url_as_linked": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_upload_metadata_from_page": {
+        "format": "WAV",
+        "duration_seconds": 16.811,
+        "sample_rate_hz": 44100,
+        "bit_depth": 16,
+        "channels": 1
+      },
+      "download": {
+        "kind": "Freesound public HQ MP3 preview",
+        "cdn_url": "https://cdn.freesound.org/previews/206/206066_2103700-hq.mp3",
+        "path": "tracks/things-that-answer/samples/household-source/glass-spoon-eneasz-206066.mp3",
+        "sha256": "1c8fcc6357a56bf5bfc19c35622b0ab50e8e979fa5ebf019654b9813b44a5902",
+        "bytes": 396880,
+        "container_duration_seconds": 16.811315,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "bit_rate_bps": 188441
+      },
+      "decoded_wav": {
+        "path": "tracks/things-that-answer/samples/household-source/glass-spoon-eneasz-206066.wav",
+        "sha256": "d6de62e6ad6d2cb865cf46a1d243d8ee9390c832b02f1e025394f4a0c68aa1c9",
+        "bytes": 2224240,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "codec": "pcm_s24le",
+        "duration_seconds": 16.811315,
+        "quality": "Decoded HQ MP3 preview; original upload resolution not restored."
+      },
+      "source_page_evidence": {
+        "path": "tracks/things-that-answer/samples/household-source/glass-spoon-eneasz-206066.html",
+        "sha256": "3ca3536c04712ee929e7837c3f1e183d382d09d64a9b200c3e81ca406d52ebe3",
+        "contains_cc0_link": true
+      },
+      "technical_checks": {
+        "decoded_successfully": true,
+        "finite_samples": true,
+        "non_silent": true,
+        "peak_linear": 0.7741721868515015,
+        "peak_dbfs": -2.2232487066831332,
+        "rms_linear": 0.07819845886154386,
+        "last_20ms_peak_linear": 0.0001970529556274414,
+        "listening_evaluation": "Not performed by the sourcing agent; integrator selects cuts and judges the rendered context."
+      },
+      "selection_note": "Spoon striking a glass; primary ring source because the source description explicitly identifies a clear ringing sound. Cut and pitch selection is delegated to the arrangement integrator."
+    },
+    {
+      "id": 396423,
+      "role": "glass-ring-alternative",
+      "title": "Glass Bell.WAV",
+      "author": "Joedozer",
+      "source_page_url": "https://freesound.org/people/Joedozer/sounds/396423/",
+      "license": "CC0-1.0",
+      "license_url_as_linked": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_upload_metadata_from_page": {
+        "format": "WAV",
+        "duration_seconds": 1.552,
+        "sample_rate_hz": 44100,
+        "bit_depth": 24,
+        "channels": 2
+      },
+      "download": {
+        "kind": "Freesound public HQ MP3 preview",
+        "cdn_url": "https://cdn.freesound.org/previews/396/396423_2400821-hq.mp3",
+        "path": "tracks/things-that-answer/samples/household-source/glass-bell-joedozer-396423.mp3",
+        "sha256": "f315acf813d8b6c35608d34989e1dbae651ad3bb5a64d61b20600032269c6e69",
+        "bytes": 30205,
+        "container_duration_seconds": 1.552766,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_rate_bps": 151644
+      },
+      "decoded_wav": {
+        "path": "tracks/things-that-answer/samples/household-source/glass-bell-joedozer-396423.wav",
+        "sha256": "c2326995c47cd6a878ae49c005094a7ca31415254cffb42f10d5c9d32675c299",
+        "bytes": 410964,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_seconds": 1.552766,
+        "quality": "Decoded HQ MP3 preview; original upload resolution not restored."
+      },
+      "source_page_evidence": {
+        "path": "tracks/things-that-answer/samples/household-source/glass-bell-joedozer-396423.html",
+        "sha256": "ba8a842092d3bd2994e5f77ba0434c84a634248acd318a8fc6b931d1a05687fb",
+        "contains_cc0_link": true
+      },
+      "technical_checks": {
+        "decoded_successfully": true,
+        "finite_samples": true,
+        "non_silent": true,
+        "peak_linear": 0.7197363376617432,
+        "peak_dbfs": -2.8565314066476355,
+        "rms_linear": 0.04878828117113316,
+        "last_20ms_peak_linear": 0.009349584579467773,
+        "listening_evaluation": "Not performed by the sourcing agent; integrator selects cuts and judges the rendered context."
+      },
+      "selection_note": "Short glass-bell recording; compact alternative to spoon-on-glass."
+    },
+    {
+      "id": 426336,
+      "role": "keys-lock",
+      "title": "Keys.wav",
+      "author": "MootMcnoodles",
+      "source_page_url": "https://freesound.org/people/MootMcnoodles/sounds/426336/",
+      "license": "CC0-1.0",
+      "license_url_as_linked": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_upload_metadata_from_page": {
+        "format": "WAV",
+        "duration_seconds": 3.925,
+        "sample_rate_hz": 48000,
+        "bit_depth": 24,
+        "channels": 2
+      },
+      "download": {
+        "kind": "Freesound public HQ MP3 preview",
+        "cdn_url": "https://cdn.freesound.org/previews/426/426336_7231443-hq.mp3",
+        "path": "tracks/things-that-answer/samples/household-source/keys-mootmcnoodles-426336.mp3",
+        "sha256": "d21c445765bf36ba20efa1ca3f07cfbf94421f2b9fc8c19a367f6131576a4abc",
+        "bytes": 80928,
+        "container_duration_seconds": 3.925333,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bit_rate_bps": 163491
+      },
+      "decoded_wav": {
+        "path": "tracks/things-that-answer/samples/household-source/keys-mootmcnoodles-426336.wav",
+        "sha256": "40f1cb3f5d8f7a30f20a9be0507b7138ec95e5a7667523291776dd1d0dbad948",
+        "bytes": 1130598,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_seconds": 3.925333,
+        "quality": "Decoded HQ MP3 preview; original upload resolution not restored."
+      },
+      "source_page_evidence": {
+        "path": "tracks/things-that-answer/samples/household-source/keys-mootmcnoodles-426336.html",
+        "sha256": "bd27db2d9b38574c07075c8105a13c3d734dd4518459bcc36bf3c62c442e21cf",
+        "contains_cc0_link": true
+      },
+      "technical_checks": {
+        "decoded_successfully": true,
+        "finite_samples": true,
+        "non_silent": true,
+        "peak_linear": 0.27239155769348145,
+        "peak_dbfs": -11.296127135181566,
+        "rms_linear": 0.009594850305974626,
+        "last_20ms_peak_linear": 1.430511474609375e-06,
+        "listening_evaluation": "Not performed by the sourcing agent; integrator selects cuts and judges the rendered context."
+      },
+      "selection_note": "Keys dangling; metallic jingle source."
+    },
+    {
+      "id": 213394,
+      "role": "latch-hinge",
+      "title": "DoorLatchClick.wav",
+      "author": "chewiesmissus",
+      "source_page_url": "https://freesound.org/people/chewiesmissus/sounds/213394/",
+      "license": "CC0-1.0",
+      "license_url_as_linked": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_upload_metadata_from_page": {
+        "format": "WAV",
+        "duration_seconds": 0.741,
+        "sample_rate_hz": 96000,
+        "bit_depth": 24,
+        "channels": 2
+      },
+      "download": {
+        "kind": "Freesound public HQ MP3 preview",
+        "cdn_url": "https://cdn.freesound.org/previews/213/213394_3156517-hq.mp3",
+        "path": "tracks/things-that-answer/samples/household-source/latch-chewiesmissus-213394.mp3",
+        "sha256": "61f35c04bcf7de1da6a140dddc0d35e7500a65aae2ad23c59aba6db0cca5506a",
+        "bytes": 20928,
+        "container_duration_seconds": 0.741188,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bit_rate_bps": 218000
+      },
+      "decoded_wav": {
+        "path": "tracks/things-that-answer/samples/household-source/latch-chewiesmissus-213394.wav",
+        "sha256": "512d57d4c512727de94e0fa2b5f64798eab0365e25a4afc064a38bb76b7f3ad3",
+        "bytes": 213564,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_seconds": 0.741188,
+        "quality": "Decoded HQ MP3 preview; original upload resolution not restored."
+      },
+      "source_page_evidence": {
+        "path": "tracks/things-that-answer/samples/household-source/latch-chewiesmissus-213394.html",
+        "sha256": "8728a50db71e30d07d2dbfce25381329d70b5a9358d6e74e98b72b2c3239b72a",
+        "contains_cc0_link": true
+      },
+      "technical_checks": {
+        "decoded_successfully": true,
+        "finite_samples": true,
+        "non_silent": true,
+        "peak_linear": 0.6587388515472412,
+        "peak_dbfs": -3.6257344337658544,
+        "rms_linear": 0.014540757449678261,
+        "last_20ms_peak_linear": 0.0040798187255859375,
+        "listening_evaluation": "Not performed by the sourcing agent; integrator selects cuts and judges the rendered context."
+      },
+      "selection_note": "Door latch closing; short mechanical punctuation source."
+    },
+    {
+      "id": 353125,
+      "role": "paper-fabric",
+      "title": "Paper Rustle",
+      "author": "BenjaminNelan",
+      "source_page_url": "https://freesound.org/people/BenjaminNelan/sounds/353125/",
+      "license": "CC0-1.0",
+      "license_url_as_linked": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_upload_metadata_from_page": {
+        "format": "WAV",
+        "duration_seconds": 1.129,
+        "sample_rate_hz": 44100,
+        "bit_depth": 16,
+        "channels": 2
+      },
+      "download": {
+        "kind": "Freesound public HQ MP3 preview",
+        "cdn_url": "https://cdn.freesound.org/previews/353/353125_1196020-hq.mp3",
+        "path": "tracks/things-that-answer/samples/household-source/paper-benjaminnelan-353125.mp3",
+        "sha256": "fbf05bd9ba67a9df8eff656e813881c7f1a754d7473388785b228b0ed62dc564",
+        "bytes": 32145,
+        "container_duration_seconds": 1.129637,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "bit_rate_bps": 218765
+      },
+      "decoded_wav": {
+        "path": "tracks/things-that-answer/samples/household-source/paper-benjaminnelan-353125.wav",
+        "sha256": "24290c121e446d481651433302a938b34005e132a9a588be2a219978a4cfd4c1",
+        "bytes": 299004,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_seconds": 1.129637,
+        "quality": "Decoded HQ MP3 preview; original upload resolution not restored."
+      },
+      "source_page_evidence": {
+        "path": "tracks/things-that-answer/samples/household-source/paper-benjaminnelan-353125.html",
+        "sha256": "c829fcc8b3961d49488cd7709dd475c3a4d7514a8d263c13488d2dd8227267ab",
+        "contains_cc0_link": true
+      },
+      "technical_checks": {
+        "decoded_successfully": true,
+        "finite_samples": true,
+        "non_silent": true,
+        "peak_linear": 0.7845724821090698,
+        "peak_dbfs": -2.1073385654185426,
+        "rms_linear": 0.024762247469927057,
+        "last_20ms_peak_linear": 0.003211498260498047,
+        "listening_evaluation": "Not performed by the sourcing agent; integrator selects cuts and judges the rendered context."
+      },
+      "selection_note": "Single paper-page rustle; breathlike unpitched source."
+    }
+  ]
+}

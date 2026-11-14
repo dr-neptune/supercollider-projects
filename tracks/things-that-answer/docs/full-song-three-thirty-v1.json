@@ -1,0 +1,717 @@
+{
+  "status": "Complete rendered listening draft; surrounding arrangement awaits user feedback",
+  "created_at": "2026-11-08T20:20:57.110541+00:00",
+  "user_feedback": "yes! Accepted sixteen-bar hinge; requests complete 3:30 song, filling structural blanks.",
+  "run_directory": "/tmp/tta-full-an5omjw_",
+  "base_revision": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "uncommitted_sketch": true,
+  "bars": 100,
+  "bpm": 116,
+  "lead_seconds": 0.35,
+  "room_release_seconds": 2.5,
+  "score_end_seconds": 210,
+  "source_sha256": {
+    "tracks/things-that-answer/sketches/full-song-three-thirty-v1.scd": "9a9b4b46863943f40745662896e86ed7a9a3336f55ef086918fe41344c5f3a83",
+    "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613",
+    "tracks/things-that-answer/sketches/flucoma-glass-to-street.scd": "5207af557db948784a8152d89431b74f13ae165e35fdcaefe84c89d280f52bfa",
+    "tracks/things-that-answer/score.scd": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/parts/hinge-voices.scd": "a036ac3cef5899e1f11d8a0521d387858602bcb43da28500b008f7b5300998ba",
+    "tests/things-that-answer-full.scd": "f11b49cf37028dd7889a1ee78d05dce2d5217d3467a3fcd24eb3ace597baa31e",
+    "tests/things-that-answer-full-lifecycle.scd": "a2e014045a054cb0639de8e8723952cdcacc99525774010de4ac48c59f56c345",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tracks/things-that-answer/samples/prepared-v1/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/things-that-answer/samples/prepared-v1/bus.wav": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b",
+    "tracks/things-that-answer/samples/prepared-v1/keys.wav": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0",
+    "tracks/things-that-answer/samples/prepared-v1/paper.wav": "460c64592f41fdfa325f9e9d1dbf44d4acac031466bd7e378adde21818ade2c0",
+    "tracks/things-that-answer/samples/prepared-v1/steps.wav": "a2cb321fdb363850b46c089d1ec3220ed37ddc84dc0fcc3ad13269103cba72c0",
+    "tracks/things-that-answer/samples/prepared-v1/latch.wav": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e",
+    "tracks/things-that-answer/samples/hinge-v1/street-cell.wav": "576969c77316ed0bc84a4b3d04f042ab7d3d50199185416f6be47a221a293b5b"
+  },
+  "wav": {
+    "audio_path": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.wav",
+    "sha256": "10ce8e3d07fa7074ce91cd3702240499210714179e896385366f42c691ae8fe1",
+    "duration_seconds": 210.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 10080000,
+    "raw_frames": 10080032,
+    "trimmed_server_block_frames": 32,
+    "common_gain": 1.0,
+    "raw_peak_dbfs": -2.884447637622392,
+    "peak_dbfs": -2.884447637622392,
+    "rms_dbfs": -20.376770846991636,
+    "final_200ms_peak": 0.0,
+    "gap": {
+      "start_seconds": 116.27206896551724,
+      "end_seconds": 118.22103448275861,
+      "peak": 0.0
+    },
+    "sections": [
+      {
+        "first_bar": 1,
+        "last_bar": 8,
+        "start_seconds": 0.35,
+        "end_seconds": 16.901724137931037,
+        "peak_dbfs": -7.225112313489097,
+        "rms_dbfs": -25.29695743196556
+      },
+      {
+        "first_bar": 9,
+        "last_bar": 24,
+        "start_seconds": 16.901724137931037,
+        "end_seconds": 50.005172413793105,
+        "peak_dbfs": -4.986912590247375,
+        "rms_dbfs": -19.78096669197912
+      },
+      {
+        "first_bar": 25,
+        "last_bar": 48,
+        "start_seconds": 50.005172413793105,
+        "end_seconds": 99.6603448275862,
+        "peak_dbfs": -2.9908105018782996,
+        "rms_dbfs": -18.737156534441635
+      },
+      {
+        "first_bar": 49,
+        "last_bar": 64,
+        "start_seconds": 99.6603448275862,
+        "end_seconds": 132.76379310344828,
+        "peak_dbfs": -2.884447637622392,
+        "rms_dbfs": -19.404283695124473
+      },
+      {
+        "first_bar": 65,
+        "last_bar": 84,
+        "start_seconds": 132.76379310344828,
+        "end_seconds": 174.14310344827587,
+        "peak_dbfs": -4.9501802992003014,
+        "rms_dbfs": -20.40453092551379
+      },
+      {
+        "first_bar": 85,
+        "last_bar": 100,
+        "start_seconds": 174.14310344827587,
+        "end_seconds": 207.24655172413793,
+        "peak_dbfs": -8.664364613671665,
+        "rms_dbfs": -24.87978093133462
+      }
+    ],
+    "two_second_windows": [
+      {
+        "seconds": 0,
+        "peak_dbfs": -8.654180228788011,
+        "rms_dbfs": -24.06084209602778
+      },
+      {
+        "seconds": 2,
+        "peak_dbfs": -7.380742767498683,
+        "rms_dbfs": -24.254466523692983
+      },
+      {
+        "seconds": 4,
+        "peak_dbfs": -8.87916003383521,
+        "rms_dbfs": -28.850007718783672
+      },
+      {
+        "seconds": 6,
+        "peak_dbfs": -18.333145297828096,
+        "rms_dbfs": -29.48040999528908
+      },
+      {
+        "seconds": 8,
+        "peak_dbfs": -7.43990872970362,
+        "rms_dbfs": -22.606753839116607
+      },
+      {
+        "seconds": 10,
+        "peak_dbfs": -7.225112313489097,
+        "rms_dbfs": -22.529492295480367
+      },
+      {
+        "seconds": 12,
+        "peak_dbfs": -8.006255465643811,
+        "rms_dbfs": -26.48352738473994
+      },
+      {
+        "seconds": 14,
+        "peak_dbfs": -24.114551474685726,
+        "rms_dbfs": -35.33028522155553
+      },
+      {
+        "seconds": 16,
+        "peak_dbfs": -4.986912590247375,
+        "rms_dbfs": -18.698101563048283
+      },
+      {
+        "seconds": 18,
+        "peak_dbfs": -8.621366103404544,
+        "rms_dbfs": -18.379788420151936
+      },
+      {
+        "seconds": 20,
+        "peak_dbfs": -8.41472147787414,
+        "rms_dbfs": -22.091760245457735
+      },
+      {
+        "seconds": 22,
+        "peak_dbfs": -7.148533234103619,
+        "rms_dbfs": -21.541841870832688
+      },
+      {
+        "seconds": 24,
+        "peak_dbfs": -5.603167340304354,
+        "rms_dbfs": -17.93170337115866
+      },
+      {
+        "seconds": 26,
+        "peak_dbfs": -7.888188760317005,
+        "rms_dbfs": -18.611724881270707
+      },
+      {
+        "seconds": 28,
+        "peak_dbfs": -9.379904813874788,
+        "rms_dbfs": -22.33087036951318
+      },
+      {
+        "seconds": 30,
+        "peak_dbfs": -14.427457789899897,
+        "rms_dbfs": -28.197756003283327
+      },
+      {
+        "seconds": 32,
+        "peak_dbfs": -5.031972984128287,
+        "rms_dbfs": -19.803896785070364
+      },
+      {
+        "seconds": 34,
+        "peak_dbfs": -6.713788919841088,
+        "rms_dbfs": -17.463161732518465
+      },
+      {
+        "seconds": 36,
+        "peak_dbfs": -9.868332361574923,
+        "rms_dbfs": -22.03208946279055
+      },
+      {
+        "seconds": 38,
+        "peak_dbfs": -6.583483030149443,
+        "rms_dbfs": -18.72159992395132
+      },
+      {
+        "seconds": 40,
+        "peak_dbfs": -5.804374354703818,
+        "rms_dbfs": -21.302497351544165
+      },
+      {
+        "seconds": 42,
+        "peak_dbfs": -6.578220435788758,
+        "rms_dbfs": -17.078464165312305
+      },
+      {
+        "seconds": 44,
+        "peak_dbfs": -6.34818922459992,
+        "rms_dbfs": -21.775243342851578
+      },
+      {
+        "seconds": 46,
+        "peak_dbfs": -9.521448381847245,
+        "rms_dbfs": -20.442687012531454
+      },
+      {
+        "seconds": 48,
+        "peak_dbfs": -12.03037174776057,
+        "rms_dbfs": -22.519415592581407
+      },
+      {
+        "seconds": 50,
+        "peak_dbfs": -5.4437389019381275,
+        "rms_dbfs": -16.235556779156717
+      },
+      {
+        "seconds": 52,
+        "peak_dbfs": -8.898519941178705,
+        "rms_dbfs": -19.96959925664554
+      },
+      {
+        "seconds": 54,
+        "peak_dbfs": -6.380586220490567,
+        "rms_dbfs": -22.61785111624804
+      },
+      {
+        "seconds": 56,
+        "peak_dbfs": -6.456794909875797,
+        "rms_dbfs": -17.91649342467565
+      },
+      {
+        "seconds": 58,
+        "peak_dbfs": -5.9006582888133146,
+        "rms_dbfs": -16.932126913216536
+      },
+      {
+        "seconds": 60,
+        "peak_dbfs": -9.673711133172784,
+        "rms_dbfs": -21.100686380394222
+      },
+      {
+        "seconds": 62,
+        "peak_dbfs": -7.544706151310647,
+        "rms_dbfs": -18.993596400283018
+      },
+      {
+        "seconds": 64,
+        "peak_dbfs": -9.596937432579475,
+        "rms_dbfs": -22.862644818409343
+      },
+      {
+        "seconds": 66,
+        "peak_dbfs": -4.843777754785897,
+        "rms_dbfs": -16.991052030361587
+      },
+      {
+        "seconds": 68,
+        "peak_dbfs": -3.9951451780898424,
+        "rms_dbfs": -17.689726153860498
+      },
+      {
+        "seconds": 70,
+        "peak_dbfs": -7.10536065938258,
+        "rms_dbfs": -22.64667137502681
+      },
+      {
+        "seconds": 72,
+        "peak_dbfs": -7.911997048869609,
+        "rms_dbfs": -19.985959782242894
+      },
+      {
+        "seconds": 74,
+        "peak_dbfs": -3.5704011718168154,
+        "rms_dbfs": -16.35617524414564
+      },
+      {
+        "seconds": 76,
+        "peak_dbfs": -7.549317753865521,
+        "rms_dbfs": -18.050305782712023
+      },
+      {
+        "seconds": 78,
+        "peak_dbfs": -7.85388553835295,
+        "rms_dbfs": -21.716089097822877
+      },
+      {
+        "seconds": 80,
+        "peak_dbfs": -8.241058419064547,
+        "rms_dbfs": -24.24312524560257
+      },
+      {
+        "seconds": 82,
+        "peak_dbfs": -2.9908105018782996,
+        "rms_dbfs": -16.481802021926303
+      },
+      {
+        "seconds": 84,
+        "peak_dbfs": -6.699486943961118,
+        "rms_dbfs": -16.90035126017734
+      },
+      {
+        "seconds": 86,
+        "peak_dbfs": -8.215532921794011,
+        "rms_dbfs": -22.703128507115522
+      },
+      {
+        "seconds": 88,
+        "peak_dbfs": -7.503197933642286,
+        "rms_dbfs": -17.50299391053151
+      },
+      {
+        "seconds": 90,
+        "peak_dbfs": -3.1042312590554295,
+        "rms_dbfs": -17.97392169970977
+      },
+      {
+        "seconds": 92,
+        "peak_dbfs": -5.273222046705232,
+        "rms_dbfs": -17.125196731964852
+      },
+      {
+        "seconds": 94,
+        "peak_dbfs": -8.477587684810336,
+        "rms_dbfs": -21.747730727027538
+      },
+      {
+        "seconds": 96,
+        "peak_dbfs": -5.847241539572181,
+        "rms_dbfs": -18.297309774421628
+      },
+      {
+        "seconds": 98,
+        "peak_dbfs": -3.654807246973789,
+        "rms_dbfs": -19.383090864119897
+      },
+      {
+        "seconds": 100,
+        "peak_dbfs": -4.921954568262348,
+        "rms_dbfs": -16.261095515066124
+      },
+      {
+        "seconds": 102,
+        "peak_dbfs": -2.8990860371798526,
+        "rms_dbfs": -17.781755553222162
+      },
+      {
+        "seconds": 104,
+        "peak_dbfs": -2.884447637622392,
+        "rms_dbfs": -16.115890102043437
+      },
+      {
+        "seconds": 106,
+        "peak_dbfs": -3.248573334127927,
+        "rms_dbfs": -18.525169237081712
+      },
+      {
+        "seconds": 108,
+        "peak_dbfs": -3.9614074416677045,
+        "rms_dbfs": -14.393728151623703
+      },
+      {
+        "seconds": 110,
+        "peak_dbfs": -4.352646751583881,
+        "rms_dbfs": -17.809773560953165
+      },
+      {
+        "seconds": 112,
+        "peak_dbfs": -5.550196983618299,
+        "rms_dbfs": -17.66094127819501
+      },
+      {
+        "seconds": 114,
+        "peak_dbfs": -5.701648030530366,
+        "rms_dbfs": -19.604101710566987
+      },
+      {
+        "seconds": 116,
+        "peak_dbfs": -17.026072810474417,
+        "rms_dbfs": -37.04702946441451
+      },
+      {
+        "seconds": 118,
+        "peak_dbfs": -15.402727539216514,
+        "rms_dbfs": -27.53243559919563
+      },
+      {
+        "seconds": 120,
+        "peak_dbfs": -15.191364679297672,
+        "rms_dbfs": -25.365536321021285
+      },
+      {
+        "seconds": 122,
+        "peak_dbfs": -22.01578480306673,
+        "rms_dbfs": -33.01022522119424
+      },
+      {
+        "seconds": 124,
+        "peak_dbfs": -9.260221265312376,
+        "rms_dbfs": -24.529992185468434
+      },
+      {
+        "seconds": 126,
+        "peak_dbfs": -7.592996135454678,
+        "rms_dbfs": -24.742964949516146
+      },
+      {
+        "seconds": 128,
+        "peak_dbfs": -7.831412314888386,
+        "rms_dbfs": -22.100620318483102
+      },
+      {
+        "seconds": 130,
+        "peak_dbfs": -7.643923641430449,
+        "rms_dbfs": -23.012690433767414
+      },
+      {
+        "seconds": 132,
+        "peak_dbfs": -5.683971600035681,
+        "rms_dbfs": -20.93122455941449
+      },
+      {
+        "seconds": 134,
+        "peak_dbfs": -7.458258790509006,
+        "rms_dbfs": -21.053996622994088
+      },
+      {
+        "seconds": 136,
+        "peak_dbfs": -8.93721686113593,
+        "rms_dbfs": -26.202768234860994
+      },
+      {
+        "seconds": 138,
+        "peak_dbfs": -13.428042461769902,
+        "rms_dbfs": -23.605074088570312
+      },
+      {
+        "seconds": 140,
+        "peak_dbfs": -6.990248893503704,
+        "rms_dbfs": -20.98230985770404
+      },
+      {
+        "seconds": 142,
+        "peak_dbfs": -7.8384863153918385,
+        "rms_dbfs": -21.492940108244916
+      },
+      {
+        "seconds": 144,
+        "peak_dbfs": -8.119023531805906,
+        "rms_dbfs": -23.27178852193248
+      },
+      {
+        "seconds": 146,
+        "peak_dbfs": -15.211851709443447,
+        "rms_dbfs": -24.660740183877955
+      },
+      {
+        "seconds": 148,
+        "peak_dbfs": -5.306423857510581,
+        "rms_dbfs": -19.68717935229402
+      },
+      {
+        "seconds": 150,
+        "peak_dbfs": -5.445160402406085,
+        "rms_dbfs": -16.744919469111316
+      },
+      {
+        "seconds": 152,
+        "peak_dbfs": -4.9501802992003014,
+        "rms_dbfs": -18.49503586283253
+      },
+      {
+        "seconds": 154,
+        "peak_dbfs": -5.436524522861003,
+        "rms_dbfs": -16.981996399776023
+      },
+      {
+        "seconds": 156,
+        "peak_dbfs": -5.161190526131001,
+        "rms_dbfs": -19.012279244743123
+      },
+      {
+        "seconds": 158,
+        "peak_dbfs": -5.665283397232085,
+        "rms_dbfs": -17.522956874407804
+      },
+      {
+        "seconds": 160,
+        "peak_dbfs": -7.776626752711158,
+        "rms_dbfs": -22.095956576501685
+      },
+      {
+        "seconds": 162,
+        "peak_dbfs": -9.708517161393114,
+        "rms_dbfs": -20.207626707296367
+      },
+      {
+        "seconds": 164,
+        "peak_dbfs": -8.362051810597466,
+        "rms_dbfs": -24.133853456701008
+      },
+      {
+        "seconds": 166,
+        "peak_dbfs": -6.233015104935693,
+        "rms_dbfs": -18.71342337984614
+      },
+      {
+        "seconds": 168,
+        "peak_dbfs": -6.576725071318813,
+        "rms_dbfs": -22.359088302762377
+      },
+      {
+        "seconds": 170,
+        "peak_dbfs": -11.810149298415094,
+        "rms_dbfs": -23.059708660272054
+      },
+      {
+        "seconds": 172,
+        "peak_dbfs": -14.332729677540968,
+        "rms_dbfs": -24.325382309822835
+      },
+      {
+        "seconds": 174,
+        "peak_dbfs": -8.724604749141882,
+        "rms_dbfs": -20.743206367431814
+      },
+      {
+        "seconds": 176,
+        "peak_dbfs": -10.6747522591237,
+        "rms_dbfs": -22.26987684345339
+      },
+      {
+        "seconds": 178,
+        "peak_dbfs": -17.101368628239506,
+        "rms_dbfs": -29.275192011958225
+      },
+      {
+        "seconds": 180,
+        "peak_dbfs": -14.942571095957174,
+        "rms_dbfs": -32.66298112701505
+      },
+      {
+        "seconds": 182,
+        "peak_dbfs": -8.664364613671665,
+        "rms_dbfs": -20.945465457334336
+      },
+      {
+        "seconds": 184,
+        "peak_dbfs": -10.464038965707253,
+        "rms_dbfs": -24.03272838233955
+      },
+      {
+        "seconds": 186,
+        "peak_dbfs": -12.783999533736683,
+        "rms_dbfs": -25.265272570969948
+      },
+      {
+        "seconds": 188,
+        "peak_dbfs": -17.636715513908797,
+        "rms_dbfs": -25.456533305178993
+      },
+      {
+        "seconds": 190,
+        "peak_dbfs": -13.304877809744283,
+        "rms_dbfs": -24.970161010602794
+      },
+      {
+        "seconds": 192,
+        "peak_dbfs": -16.980201327157218,
+        "rms_dbfs": -25.752430854791932
+      },
+      {
+        "seconds": 194,
+        "peak_dbfs": -14.40376282664182,
+        "rms_dbfs": -27.496407604249285
+      },
+      {
+        "seconds": 196,
+        "peak_dbfs": -12.008078281467451,
+        "rms_dbfs": -25.148138842140575
+      },
+      {
+        "seconds": 198,
+        "peak_dbfs": -12.689470143970675,
+        "rms_dbfs": -23.935060993089643
+      },
+      {
+        "seconds": 200,
+        "peak_dbfs": -16.694459543636764,
+        "rms_dbfs": -26.74542188369486
+      },
+      {
+        "seconds": 202,
+        "peak_dbfs": -20.42063891491373,
+        "rms_dbfs": -31.971665564223905
+      },
+      {
+        "seconds": 204,
+        "peak_dbfs": -17.038615835368706,
+        "rms_dbfs": -26.85244160268343
+      },
+      {
+        "seconds": 206,
+        "peak_dbfs": -24.062244425852484,
+        "rms_dbfs": -33.62071585051009
+      },
+      {
+        "seconds": 208,
+        "peak_dbfs": -65.9142002065508,
+        "rms_dbfs": -89.67600822177869
+      }
+    ]
+  },
+  "mp3": {
+    "path": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.mp3",
+    "sha256": "ffe80c7a6dea2c3781d80c5ba38f1f12390ccec2e86a5b3b254e7df09b5c652d",
+    "decoded_duration_seconds": 210.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "decoded_peak_dbfs": -2.87772389320921,
+    "ending_peak": 0.0,
+    "encoder": "/nix/store/jzmlspv69xcby6bi634lj8xqfwavdjy8-ffmpeg-9.0.1-bin/bin/ffmpeg libmp3lame 320kbps",
+    "bytes": 8402012
+  },
+  "event_counts": {
+    "ttaHingeRoom": 1,
+    "ttaHingeBed": 18,
+    "ttaHingeResonance": 146,
+    "ttaObject": 456,
+    "ttaGlass": 46,
+    "ttaGlassStreet": 89
+  },
+  "checks": {
+    "score_contract": true,
+    "frozen_source_contract": true,
+    "arbitrary_runtime_ids": true,
+    "sample_rates_44100_48000_96000": true,
+    "unchanged_accepted_hinge_events": true,
+    "no_new_lead_at_street_reveal": true,
+    "final_reply_space_open": true,
+    "full_native_nrt_render": true,
+    "finite_non_silent_stereo_48k": true,
+    "headroom": true,
+    "real_silent_bar": true,
+    "clean_tail": true,
+    "mp3_decoded_210_seconds": true,
+    "loading_interruption": true,
+    "reevaluation": true,
+    "explicit_stop": true,
+    "natural_full_210_second_completion": true,
+    "emergency_stop": true,
+    "owned_resources_released": true,
+    "related_three_score_contracts": true,
+    "fresh_read_only_review": true
+  },
+  "cue_seconds": {
+    "first_clear_sentence": 16.901724137931037,
+    "walking_development": 50.005172413793105,
+    "accepted_hinge": 99.6603448275862,
+    "early_answer": 111.68620689655172,
+    "expected_missing_step": 112.07413793103447,
+    "gap": 116.21206896551723,
+    "gap_end": 118.28103448275861,
+    "street_reveal": 124.48793103448276,
+    "street_expansion": 132.76379310344828,
+    "broad_exchange": 149.3155172413793,
+    "intimate_return": 174.14310344827587,
+    "last_sentence": 194.83275862068965,
+    "open_final_reply": 198.9706896551724,
+    "release": 207.24655172413793
+  },
+  "review": {
+    "important_defects": [],
+    "musical_choices": [
+      "Overlapping key/paper accents at the broad exchange add about 3.38dB to those attacks.",
+      "Pre-hinge harmony releases roughly .5s into entrance, connecting form; event identity does not mean identical isolated PCM."
+    ],
+    "musical_fit_pending": true
+  },
+  "evidence_sha256": {
+    "full-v1-contract-red.log": "0e91f42b45c54795e3a2e811a9aa63d9130c17a507134c4f127e8ca721e73acb",
+    "full-v1-contract.log": "55250412b3ccc3efb861d5f6f1b8fb2be69dc9b9af8bf72c8205da64fe983dc1",
+    "full-v1-language.log": "adad2be03a7f2b725f9d820437413e3b9e7fc7f111457131cff056b12d0939f9",
+    "full-v1-render.log": "ff6b9d7b3f1db6c0fa3059dc4046e6ee4463f1fcf20e65f658281ff6330f6a08",
+    "full-v1-lifecycle.log": "9cf5f124bdf3955eb38fecdf0a212b3ae4128cd72055bd7535f6c4b34ef02d95"
+  },
+  "analysis_environment": {
+    "requirements": "tracks/things-that-answer/parts/requirements-preparation.txt",
+    "temporary_library_path": "/nix/store/7a2cjhcgzyym5zaz6m4fksw47qvm150w-gcc-16.2.0-lib/lib:/nix/store/jb442jir0a2x7zsk0d63xb6rh8p280ai-zlib-1.3.1/lib"
+  },
+  "limitations": [
+    "No new engine/launcher/plugin changes; no new Emacs desktop test in this arrangement pass.",
+    "Private playback lifecycle verifies runtime behavior; user listening establishes the musical fit.",
+    "Full draft uses a separate playable sketch; the original eight-bar score remains preserved."
+  ]
+}

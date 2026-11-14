@@ -1,0 +1,276 @@
+{
+  "state": "Uncommitted first eight-bar listening draft; full 144-bar arrangement not yet implemented; user feedback pending",
+  "sentence": "Dore milasi domi / I love you",
+  "tempo_bpm": 116,
+  "bars": 8,
+  "lead_in_seconds": 0.35,
+  "tail_seconds": 4,
+  "renders": {
+    "mix": {
+      "path": "tracks/things-that-answer/renders/things-that-answer-handover-eight-bars-v1.wav",
+      "sha256": "49c8aef1523d726d9cd3a4e0eea1ee4e7ab99ceb2ed3c7573854669ca01c0caa",
+      "duration_seconds": 20.902666666666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "sample_format": "32-bit float",
+      "finite_samples": true,
+      "non_silent": true,
+      "peak_dbfs": -12.607802367149642,
+      "final_half_second_peak": 0.0
+    },
+    "solo": {
+      "path": "tracks/things-that-answer/renders/things-that-answer-handover-melody-only-v1.wav",
+      "sha256": "9cec03b62a57f0dff55aeff9b1b4a2a917c075bfa970717c4ba1d70cbb29e327",
+      "duration_seconds": 20.902666666666665,
+      "sample_rate": 48000,
+      "channels": 2,
+      "sample_format": "32-bit float",
+      "finite_samples": true,
+      "non_silent": true,
+      "peak_dbfs": -12.616489987240033,
+      "final_half_second_peak": 0.0
+    }
+  },
+  "pitch_checks": [
+    {
+      "phrase": 1,
+      "syllable": 1,
+      "onset_seconds": 0.35,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 1,
+      "syllable": 2,
+      "onset_seconds": 0.8672413793103448,
+      "expected_midi": 62,
+      "strongest_reference_semitone": 62
+    },
+    {
+      "phrase": 1,
+      "syllable": 3,
+      "onset_seconds": 1.6431034482758622,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 1,
+      "syllable": 4,
+      "onset_seconds": 2.160344827586207,
+      "expected_midi": 69,
+      "strongest_reference_semitone": 69
+    },
+    {
+      "phrase": 1,
+      "syllable": 5,
+      "onset_seconds": 2.677586206896552,
+      "expected_midi": 71,
+      "strongest_reference_semitone": 71
+    },
+    {
+      "phrase": 1,
+      "syllable": 6,
+      "onset_seconds": 3.4534482758620695,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 1,
+      "syllable": 7,
+      "onset_seconds": 3.9706896551724142,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 2,
+      "syllable": 1,
+      "onset_seconds": 4.4879310344827585,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 2,
+      "syllable": 2,
+      "onset_seconds": 5.005172413793104,
+      "expected_midi": 62,
+      "strongest_reference_semitone": 62
+    },
+    {
+      "phrase": 2,
+      "syllable": 3,
+      "onset_seconds": 5.781034482758621,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 2,
+      "syllable": 4,
+      "onset_seconds": 6.298275862068966,
+      "expected_midi": 69,
+      "strongest_reference_semitone": 69
+    },
+    {
+      "phrase": 2,
+      "syllable": 5,
+      "onset_seconds": 6.81551724137931,
+      "expected_midi": 71,
+      "strongest_reference_semitone": 71
+    },
+    {
+      "phrase": 2,
+      "syllable": 6,
+      "onset_seconds": 7.591379310344828,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 2,
+      "syllable": 7,
+      "onset_seconds": 8.108620689655172,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 3,
+      "syllable": 1,
+      "onset_seconds": 8.625862068965517,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 3,
+      "syllable": 2,
+      "onset_seconds": 9.143103448275863,
+      "expected_midi": 62,
+      "strongest_reference_semitone": 62
+    },
+    {
+      "phrase": 3,
+      "syllable": 3,
+      "onset_seconds": 9.91896551724138,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 3,
+      "syllable": 4,
+      "onset_seconds": 10.436206896551724,
+      "expected_midi": 69,
+      "strongest_reference_semitone": 69
+    },
+    {
+      "phrase": 3,
+      "syllable": 5,
+      "onset_seconds": 10.953448275862069,
+      "expected_midi": 71,
+      "strongest_reference_semitone": 71
+    },
+    {
+      "phrase": 3,
+      "syllable": 6,
+      "onset_seconds": 11.729310344827587,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 3,
+      "syllable": 7,
+      "onset_seconds": 12.246551724137932,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 4,
+      "syllable": 1,
+      "onset_seconds": 12.763793103448277,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 4,
+      "syllable": 2,
+      "onset_seconds": 13.28103448275862,
+      "expected_midi": 62,
+      "strongest_reference_semitone": 62
+    },
+    {
+      "phrase": 4,
+      "syllable": 3,
+      "onset_seconds": 14.056896551724138,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    },
+    {
+      "phrase": 4,
+      "syllable": 4,
+      "onset_seconds": 14.574137931034484,
+      "expected_midi": 69,
+      "strongest_reference_semitone": 69
+    },
+    {
+      "phrase": 4,
+      "syllable": 5,
+      "onset_seconds": 15.091379310344829,
+      "expected_midi": 71,
+      "strongest_reference_semitone": 71
+    },
+    {
+      "phrase": 4,
+      "syllable": 6,
+      "onset_seconds": 15.867241379310345,
+      "expected_midi": 60,
+      "strongest_reference_semitone": 60
+    },
+    {
+      "phrase": 4,
+      "syllable": 7,
+      "onset_seconds": 16.384482758620692,
+      "expected_midi": 64,
+      "strongest_reference_semitone": 64
+    }
+  ],
+  "foreground_phrase_rms_dbfs": [
+    -23.46943830987459,
+    -25.74003203545956,
+    -25.744513634078757,
+    -25.743028872849948
+  ],
+  "glass_vs_reference_rms_db": -2.2705937255849697,
+  "comparison_tolerance_db": 3,
+  "source_sha256": {
+    "tracks/things-that-answer/score.scd": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "tracks/things-that-answer/parts/prepare-samples.py": "ebf8adf99013c145bf3592fe5d4812ae9c10b6da3aa050a06ae16b8b4811eca7",
+    "tests/things-that-answer.scd": "2851ba28f541f0c9fc7a01ffed3da6302f5f6614d0ada8585a306e46301a43af",
+    "tests/things-that-answer-lifecycle.scd": "0e8d725324443b5f53831dde449705edc3e7a0994e37ecd94ddb23b0632421ab",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "bin/sclang": "dbc5cf18f838b28c2a54fbd047b03c2d30de0328111601ed81b36284272ab6e4",
+    "flake.nix": "cf9c58051a8738948737b7e2d10a503be0d825250147c2d09e2d6d34fc4678aa",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd"
+  },
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "source_quality": "Freesound public HQ MP3 previews, decoded and prepared to float WAV; not original upload WAV quality",
+  "checks": {
+    "score_contract": true,
+    "all_28_foreground_note_pitches": true,
+    "prepared_sample_hashes": true,
+    "source_mp3_hashes": true,
+    "reevaluation": true,
+    "interruption_during_loading": true,
+    "natural_completion": true,
+    "explicit_stop": true,
+    "emergency_stop": true,
+    "private_audio_resources_released": true,
+    "lifecycle_shutdown_clean": true,
+    "read_only_review": "No important findings"
+  },
+  "logs_directory": "/tmp/tta-handover-orzpVcTO",
+  "lifecycle_log_directory": "/tmp/tta-lifecycle-clean-bfvpsuys",
+  "lifecycle_source_sha256": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+  "notes": [
+    "First lifecycle assertions passed, but shutdown encountered host disk exhaustion. A clean isolated rerun passed with no ERROR entries.",
+    "Initial sample onset selection included preceding decay; the chosen spoon impact is explicitly cropped at 0.6255 s.",
+    "Initial export variant validation used identity comparison for strings; corrected to includesEqual before delivered renders."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "state": "Uncommitted first musical hinge; user listening feedback pending",
+  "tempo_bpm": 116,
+  "bars": 16,
+  "lead_seconds": 0.35,
+  "tail_seconds": 4,
+  "renders": {
+    "mix": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/things-that-answer-hinge-sixteen-bars-v1.wav",
+      "sha256": "cdddf31f1a78ebeb7418e0b7179d2a2ec12e82157e7038701f18a29d88dcdcd9",
+      "duration_seconds": 37.454,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "peak_dbfs": -2.6322371319980413,
+      "rms_dbfs": -20.021878513086826,
+      "finite_samples": true,
+      "non_silent": true,
+      "final_half_second_peak": 0.0
+    },
+    "bed_full": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/things-that-answer-hinge-street-bed-full-v1.wav",
+      "sha256": "adda2439d082d77cc80cffdbaa1a55c1871fb45f451cf37cd60cc05acbc5cc62",
+      "duration_seconds": 37.454,
+      "sample_rate": 48000,
+      "channels": 2,
+      "format": "32-bit float WAV",
+      "peak_dbfs": -8.615706345973976,
+      "rms_dbfs": -28.26696559426527,
+      "finite_samples": true,
+      "non_silent": true,
+      "final_half_second_peak": 0.0
+    },
+    "exposed_cell": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/things-that-answer-hinge-street-phrase-exposed-v1.wav",
+      "sha256": "2de9ebefa6e3cca4ae40925b203ceac2a394fef068259d1c0ed1baa300659b9b",
+      "duration_seconds": 5.5,
+      "gain_relative_to_cell": 0.54,
+      "peak_dbfs": -9.093858136778458,
+      "final_50ms_peak": 2.8457469269937974e-08
+    }
+  },
+  "cue_seconds": {
+    "normal_reply": 4.4879310344827585,
+    "early_reply": 12.375862068965517,
+    "expected_reply_and_walking_stop": 12.763793103448277,
+    "gap_start": 16.901724137931037,
+    "gap_end": 18.970689655172418,
+    "reveal": 25.177586206896557
+  },
+  "early_reply_advance_beats": 0.75,
+  "early_reply_advance_seconds": 0.3879310344827587,
+  "street_cell_playback_beats": [
+    0,
+    8,
+    16,
+    24,
+    48,
+    56
+  ],
+  "street_cell_playback_gain": 0.45,
+  "street_cell_sha256": "576969c77316ed0bc84a4b3d04f042ab7d3d50199185416f6be47a221a293b5b",
+  "no_new_lead_at_reveal": true,
+  "stage_levels": [
+    {
+      "first_beat": 0,
+      "last_beat": 16,
+      "rms_dbfs": -16.945890058336126
+    },
+    {
+      "first_beat": 16,
+      "last_beat": 32,
+      "rms_dbfs": -17.227729817378723
+    },
+    {
+      "first_beat": 32,
+      "last_beat": 48,
+      "rms_dbfs": -29.033755642955484
+    },
+    {
+      "first_beat": 48,
+      "last_beat": 64,
+      "rms_dbfs": -23.33323583213388
+    }
+  ],
+  "gap_check": {
+    "start_seconds": 16.961724137931036,
+    "end_seconds": 18.91068965517242,
+    "peak": 0.0
+  },
+  "musical_choices": [
+    "Recorded-glass Cmaj9 -> Am9 -> Fmaj7(#11) -> Am9; Fmaj7(#11) -> Cmaj9/E at return",
+    "Quarter-note footsteps with 0.055-beat late alternating steps; key/paper offbeats",
+    "Reveal harmony ducked to .38 then .62 of its bus level, while cell level remains constant",
+    "Call Dore milasi domi; reply Domi milasi dore, with original internal word spacing"
+  ],
+  "checks": {
+    "actual_pinned_nrt": true,
+    "score_contract": true,
+    "same_cell_identity": true,
+    "real_silent_bar": true,
+    "finite_non_silent": true,
+    "clean_ending": true,
+    "loading_interruption": true,
+    "reevaluation": true,
+    "natural_completion": true,
+    "explicit_stop": true,
+    "emergency_stop": true,
+    "owned_resources_released": true,
+    "reviewed": true
+  },
+  "source_sha256": {
+    "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613",
+    "tracks/things-that-answer/sketches/hinge-street-cell.scd": "66bdf49e67c30c6bdb8a76609c2364560e903ae7b7c69f0c6892617a6c00e981",
+    "tracks/things-that-answer/parts/hinge-voices.scd": "a036ac3cef5899e1f11d8a0521d387858602bcb43da28500b008f7b5300998ba",
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "tests/things-that-answer-hinge.scd": "59589e95b6b7382542b4f3eb57b17db54214a45f8392667530140be97854c689",
+    "tests/things-that-answer-hinge-lifecycle.scd": "a23570a038bd12da2a232a8c15fa945ef200838fcd9af6a0d4470a6813736c54",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9"
+  },
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "logs_directory": "/tmp/tta-hinge-fej84EhF",
+  "review_notes": [
+    "Required derivative needed a narrow .gitignore exception; added.",
+    "Body/attack balance in cell is a musical listening question. Technical identity does not establish that reveal succeeds.",
+    "Initial harmony-forward mix was retained as v0; reveal harmony reduced to expose unchanged cell."
+  ],
+  "lifecycle_log": "/home/neptune/Documents/supercollider/tracks/things-that-answer/docs/hinge-v1-lifecycle.log",
+  "source_cell_manifest": "tracks/things-that-answer/docs/hinge-street-cell-v1.json"
+}

@@ -1,0 +1,334 @@
+{
+  "state": "Uncommitted hinge source cell for main arrangement integration; user listening feedback pending",
+  "musical_question": "Can the seven-note Solresol phrase be heard inside one physical street/object recording when exposed, after the exact same recorded cell was already present under the familiar call/reply?",
+  "musical_choices_without_new_explicit_guidance": [
+    "Object order keys/latch/paper/glass/keys/latch/glass on the seven phrase onsets",
+    "Transport interpolation sequence 0.59,0.61,0.63,0.64,0.65,0.62,0.63; quiet bus bed and short JPverb room",
+    "Small stereo positions and 0.24-second body holds"
+  ],
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "arrangement_contract": {
+    "tempo_bpm": 116,
+    "phrase_beats": 8,
+    "phrase_seconds": 4.137931034482759,
+    "onsets_beats": [
+      0,
+      1,
+      2.5,
+      3.5,
+      4.5,
+      6,
+      7
+    ],
+    "pitches_midi": [
+      60,
+      62,
+      64,
+      69,
+      71,
+      60,
+      64
+    ],
+    "footsteps": false,
+    "required_reuse": "Play the identical street-cell.wav under the early exchange and at bar 13; do not add a new melody for the reveal"
+  },
+  "outputs": {
+    "cell": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/samples/hinge-v1/street-cell.wav",
+      "sha256": "576969c77316ed0bc84a4b3d04f042ab7d3d50199185416f6be47a221a293b5b",
+      "frames": 264000,
+      "duration_seconds": 5.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "subtype": "FLOAT",
+      "finite_samples": true,
+      "non_silent": true,
+      "peak": 0.6499999761581421,
+      "peak_dbfs": -3.7417331857394274,
+      "rms_dbfs": -22.585744222204838,
+      "final_50ms_peak": 5.2699018482371685e-08,
+      "final_half_second_peak": 3.3240819902857766e-05,
+      "first_nonzero_frame": 1,
+      "final_frame_peak": 7.979627375531706e-12
+    },
+    "body_diagnostic_same_gain": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/samples/hinge-v1/body.wav",
+      "sha256": "b4acc27871c26285255869955d7ff2f4ec4071e3823d70cc6a15127b1da3782a",
+      "frames": 264000,
+      "duration_seconds": 5.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "subtype": "FLOAT",
+      "finite_samples": true,
+      "non_silent": true,
+      "peak": 0.605514645576477,
+      "peak_dbfs": -4.357506962354927,
+      "rms_dbfs": -22.677972481100905,
+      "final_50ms_peak": 5.215218834564439e-08,
+      "final_half_second_peak": 3.174712765030563e-05,
+      "first_nonzero_frame": 1,
+      "final_frame_peak": 8.205311430309337e-12
+    }
+  },
+  "render": {
+    "method": "SuperCollider NRT, checkout bin/sclang and nix/runtime.nix devShell scsynth; no real-time/default server used",
+    "supercollider_version": "3.14.1",
+    "flucoma_version": "1.0.10",
+    "block_size_frames": 32,
+    "sample_rate": 48000,
+    "channels": 2,
+    "format": "WAV float",
+    "score_end_seconds": 5.88,
+    "raw_cell_path": "/tmp/tta-hinge-cell.Jmmx9s/cell-final-raw.wav",
+    "raw_cell_sha256": "5f999001ec34a07c53d5dba247582b3d1800b1fb8071678c36670d99e9f10379",
+    "raw_body_sha256": "d4e3e500c18b18c1e082409e8933021842684f9c50ecd9935c9e834f5424149b",
+    "lead_seconds": 0.35,
+    "lead_trim_frames": 16800,
+    "kept_frames": 264000,
+    "first_raw_nonzero_frame": 16801,
+    "lead_before_trim_peak": 0.0,
+    "normalization_gain": 1.0833395322518604,
+    "normalization_gain_db": 0.6952918263856125,
+    "normalization_target_peak": 0.65,
+    "normalization_method": "After exact lead trim and 264000-frame crop, multiply cell and body by the same 0.65/max(abs(cell)) gain, then write FLOAT WAV",
+    "logs": [
+      "/tmp/tta-hinge-cell.Jmmx9s/cell-language.log",
+      "/tmp/tta-hinge-cell.Jmmx9s/body-language.log",
+      "/tmp/tta-hinge-cell.Jmmx9s/cell-final-render.log",
+      "/tmp/tta-hinge-cell.Jmmx9s/body-final-render.log"
+    ]
+  },
+  "body": {
+    "synthdef": "ttaGlassStreet, existing parts/glass-street-voice.scd",
+    "algorithm": "FluidAudioTransport",
+    "window_size": 1024,
+    "hop_size": 64,
+    "fft_size": 2048,
+    "max_fft_size": 2048,
+    "latency_frames": 1024,
+    "latency_compensation": "Schedule every transport voice 1024/48000 seconds before its phrase onset; delay dry glass by 1024 samples",
+    "protected_dry_attack_seconds": 0.025,
+    "handoff_seconds": 0.045,
+    "dry_anchor": 0.3,
+    "interpolation": [
+      0.59,
+      0.61,
+      0.63,
+      0.64,
+      0.65,
+      0.62,
+      0.63
+    ],
+    "street_positions_seconds": [
+      0.35,
+      0.78,
+      1.21,
+      1.6400000000000001,
+      2.07,
+      2.5,
+      2.93
+    ],
+    "street_gain": 2.3,
+    "glass_root_hz": 2008.30078125,
+    "hold_seconds": 0.24,
+    "amp": 0.78,
+    "pan_multiplier_of_impacts": 0.65,
+    "pitch_check_method": "For each same-gain body diagnostic note, inspect mono Hann-window FFT from onset +80 to +420 ms; 262144-point zero padding; report local target peak and strongest peak from 180 to1800 Hz. This establishes the pitched spectral anchor, not perceived musical fit.",
+    "pitch_checks": [
+      {
+        "onset_beats": 0,
+        "onset_seconds": 0.0,
+        "midi": 60,
+        "target_hz": 261.6255653005986,
+        "measured_body_peak_hz": 261.8408203125,
+        "error_cents": 1.423804229202577,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -11.176441331034042
+      },
+      {
+        "onset_beats": 1,
+        "onset_seconds": 0.5172413793103449,
+        "midi": 62,
+        "target_hz": 293.6647679174076,
+        "measured_body_peak_hz": 293.88427734375,
+        "error_cents": 1.2935846418986643,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -10.7783193868842
+      },
+      {
+        "onset_beats": 2.5,
+        "onset_seconds": 1.293103448275862,
+        "midi": 64,
+        "target_hz": 329.6275569128699,
+        "measured_body_peak_hz": 329.9560546875,
+        "error_cents": 1.7244412065465833,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -10.246860698537603
+      },
+      {
+        "onset_beats": 3.5,
+        "onset_seconds": 1.8103448275862069,
+        "midi": 69,
+        "target_hz": 440.0,
+        "measured_body_peak_hz": 440.36865234375,
+        "error_cents": 1.4499006191854233,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -8.069252195794638
+      },
+      {
+        "onset_beats": 4.5,
+        "onset_seconds": 2.3275862068965516,
+        "midi": 71,
+        "target_hz": 493.8833012561241,
+        "measured_body_peak_hz": 494.20166015625,
+        "error_cents": 1.1155999905221152,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -6.684546028730103
+      },
+      {
+        "onset_beats": 6,
+        "onset_seconds": 3.103448275862069,
+        "midi": 60,
+        "target_hz": 261.6255653005986,
+        "measured_body_peak_hz": 261.65771484375,
+        "error_cents": 0.21272754528032783,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -4.932324953922519
+      },
+      {
+        "onset_beats": 7,
+        "onset_seconds": 3.6206896551724137,
+        "midi": 64,
+        "target_hz": 329.6275569128699,
+        "measured_body_peak_hz": 329.77294921875,
+        "error_cents": 0.7634453178314077,
+        "target_is_dominant_180_to_1800_hz": true,
+        "next_peak_below_target_db": -3.80504833521164
+      }
+    ]
+  },
+  "impacts": {
+    "source_order": [
+      "keys",
+      "latch",
+      "paper",
+      "glass",
+      "keys",
+      "latch",
+      "glass"
+    ],
+    "source_positions_seconds": [
+      0.688,
+      0,
+      0.535,
+      0,
+      0.688,
+      0,
+      0
+    ],
+    "hold_seconds": [
+      0.2,
+      0.17,
+      0.2,
+      0.16,
+      0.18,
+      0.17,
+      0.2
+    ],
+    "amp": [
+      0.38,
+      0.35,
+      0.4,
+      0.2,
+      0.34,
+      0.32,
+      0.2
+    ],
+    "pan": [
+      -0.22,
+      -0.13,
+      -0.06,
+      0.13,
+      0.21,
+      -0.09,
+      0.08
+    ],
+    "rate": 1,
+    "attack_seconds": 0.001,
+    "release_seconds": 0.055,
+    "highpass_hz": 160,
+    "lowpass_hz": 8200,
+    "source_position_reason": "The existing prepared key recording is almost silent before 0.689 seconds; each key hit starts at 0.688 seconds to preserve the first rattle. The paper fragment starts at 0.535 seconds around a short strong crinkle."
+  },
+  "bus_bed": {
+    "source_position_seconds": 0.25,
+    "hold_seconds": 4.75,
+    "attack_seconds": 0.32,
+    "release_seconds": 1.15,
+    "amp": 0.035,
+    "pan": 0.2,
+    "highpass_hz": 170,
+    "lowpass_hz": 3600
+  },
+  "room": {
+    "algorithm": "JPverb",
+    "decay_seconds": 0.86,
+    "damping": 0.68,
+    "size": 0.7,
+    "wet_gain": 0.095,
+    "final_fade_seconds": 0.65
+  },
+  "checks": {
+    "language_exports_exit_zero": true,
+    "actual_nrt_processing_exit_zero": true,
+    "language_and_final_render_logs_no_failure_or_error": true,
+    "source_preparation_hashes_unchanged": true,
+    "stereo_48000_float": true,
+    "finite_non_silent": true,
+    "safe_peak": true,
+    "full_first_attack_preserved": true,
+    "seven_dominant_pitch_anchors_within_2_cents": true,
+    "final_50ms_below_minus120_dbfs": true,
+    "no_footstep_source_or_events": true,
+    "in_context_audition": "Pending main hinge render by integrator",
+    "user_musical_acceptance": "Pending listening response"
+  },
+  "observations": {
+    "level": "Peak-normalized with approximately 3.74 dBFS headroom; the body-only diagnostic uses exactly the same gain as the cell.",
+    "body": "Each of the seven intended pitches is the strongest 180\u20131800 Hz body-window peak. Source-derived inharmonic and bus energy remain below the pitched anchor; this is a measurement, not a claim of listening acceptance.",
+    "attacks": "Seven short source-speed object attacks retain a distinct high-frequency physical component; no step recording is loaded.",
+    "tail": "Final 0.65-second room fade reaches a near-zero ending within the 5.5-second cell.",
+    "physical_layer_measurement": {
+      "cell_minus_body_peak": 0.11612020260734311,
+      "cell_minus_body_rms_dbfs": -39.687008819797896
+    }
+  },
+  "source_sha256": {
+    "tracks/things-that-answer/samples/prepared-v1/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/things-that-answer/samples/prepared-v1/keys.wav": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0",
+    "tracks/things-that-answer/samples/prepared-v1/latch.wav": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e",
+    "tracks/things-that-answer/samples/prepared-v1/paper.wav": "460c64592f41fdfa325f9e9d1dbf44d4acac031466bd7e378adde21818ade2c0",
+    "tracks/things-that-answer/samples/prepared-v1/bus.wav": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b"
+  },
+  "code_sha256": {
+    "tracks/things-that-answer/sketches/hinge-street-cell.scd": "66bdf49e67c30c6bdb8a76609c2364560e903ae7b7c69f0c6892617a6c00e981",
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9"
+  },
+  "rights": {
+    "derivative_sources": "Existing prepared-v1 recordings only; originals unchanged",
+    "license": "CC0 1.0 per retained project sample credits and source evidence",
+    "source_quality": "Derivatives of Freesound public HQ MP3 previews, not original upload WAV quality",
+    "credits_path": "tracks/things-that-answer/samples/credits.md",
+    "new_engines_or_libraries": false
+  },
+  "superseded_check": {
+    "initial_default_64_frame_render": "Not delivered: first delayed body began 31 frames before nominal trim. Re-rendered with block size32 so the first nonzero is frame16801 and the exact .35-second lead is silent.",
+    "initial_short_object_fragments": "Short key hits from position0 or0.22 were almost silent because the meaningful rattle starts near0.689s. Replaced only the source positions and brought up the short object attacks; body processing unchanged."
+  }
+}

@@ -1,0 +1,2 @@
+// First listening pass: same entry point and score generator as live playback.
+(thisProcess.nowExecutingPath.dirname.dirname +/+ "score.scd").load;

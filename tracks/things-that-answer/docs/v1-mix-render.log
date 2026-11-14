@@ -1,0 +1,79 @@
+warning: Git tree '/home/neptune/Documents/supercollider' is dirty
+copying path '/nix/store/z2wyfgcxn7brfklv373fz0l9k8b5pwsg-stdenv-linux' from 'https://cache.nixos.org'...
+copying path '/nix/store/ybzzi1k8sj8y81qfwsbw96k0apg2xrrf-libupnp-1.14.25' from 'https://cache.nixos.org'...
+copying path '/nix/store/f2dlchc4li9867776f0x8d6zmjdd22qg-ffmpeg-8.1.3-data' from 'https://cache.nixos.org'...
+copying path '/nix/store/dvgmzy2h66ysvq9k3b7bz27jn9qlgmw9-libbdplus-0.2.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/f9rx5ciyxbk16b2ri7in9bwnnr8mcakf-libdovi-3.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/ib87nggs4vsq06jwmjkzyzv63020bp65-ffmpeg-8.1.3-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/1xjwwllgbckgdb8b6plyzz1akqvdnh4r-libbluray-1.4.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/0s2g17x61j0q9ilr8skwnf0mfz6qv6vv-libplacebo-5.264.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/abrrgszr971b27wrwv6lnd813ni8vx5j-vlc-3.0.24' from 'https://cache.nixos.org'...
+building '/nix/store/i58rfxzk9ym5s3hrm1lhflfn394ayks9-reaper-7.83.drv'...
+building '/nix/store/0yb03kzkf9fgf3dg5x5lrsq50frpzwzd-nix-shell-env.drv'...
+Found 0 LADSPA plugins
+VSTPlugin 0.6.2
+start time 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0
+nextOSCPacket 0.02
+nextOSCPacket 0.04
+nextOSCPacket 0.35
+nextOSCPacket 0.453448
+nextOSCPacket 0.867241
+nextOSCPacket 1.6431
+nextOSCPacket 2.16034
+nextOSCPacket 2.67759
+nextOSCPacket 3.45345
+nextOSCPacket 3.97069
+nextOSCPacket 4.38448
+nextOSCPacket 4.48793
+nextOSCPacket 5.00517
+nextOSCPacket 5.78103
+nextOSCPacket 6.29828
+nextOSCPacket 6.81552
+nextOSCPacket 7.59138
+nextOSCPacket 8.10862
+nextOSCPacket 8.62586
+nextOSCPacket 8.70345
+nextOSCPacket 9.1431
+nextOSCPacket 9.56724
+nextOSCPacket 9.73793
+nextOSCPacket 9.91897
+nextOSCPacket 10.4362
+nextOSCPacket 10.7362
+nextOSCPacket 10.9534
+nextOSCPacket 11.6569
+nextOSCPacket 11.7293
+nextOSCPacket 12.0138
+nextOSCPacket 12.2466
+nextOSCPacket 12.5569
+nextOSCPacket 12.7638
+nextOSCPacket 12.8569
+nextOSCPacket 13.281
+nextOSCPacket 13.7103
+nextOSCPacket 13.9017
+nextOSCPacket 13.9793
+nextOSCPacket 14.0569
+nextOSCPacket 14.5741
+nextOSCPacket 14.8948
+nextOSCPacket 15.0914
+nextOSCPacket 15.8155
+nextOSCPacket 15.8672
+nextOSCPacket 16.0224
+nextOSCPacket 16.3845
+nextOSCPacket 16.9017
+nextOSCPacket 20.8717
+nextOSCPacket 20.8817
+nextOSCPacket 20.8817
+nextOSCPacket 20.8817
+nextOSCPacket 20.8817
+nextOSCPacket 20.8817
+nextOSCPacket 20.8817
+nextOSCPacket 20.9017

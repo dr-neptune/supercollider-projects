@@ -1,0 +1,102 @@
+{
+  "source_start_frame": 389214,
+  "source_start_seconds": 8.108625,
+  "morph_gain_for_level_match": 1.5571961968301382,
+  "raw_rms_dbfs": [
+    -27.407147088104686,
+    -31.254013775339764
+  ],
+  "comparison": {
+    "before": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/things-that-answer-glass-street-before-v1.wav",
+      "duration_seconds": 12.794041666666667,
+      "sample_rate": 48000,
+      "channels": 2,
+      "sample_format": "32-bit float",
+      "peak_dbfs": -12.861810084635332,
+      "final_half_second_peak": 0.0,
+      "sha256": "597eb6d7f9aab30b2e1531c8525e8d21d9dd4cfdbdbf1690253db3e6bb67af5f",
+      "rms_dbfs": -27.407155969049292,
+      "finite_samples": true,
+      "non_silent": true
+    },
+    "after": {
+      "path": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/things-that-answer-glass-street-after-v1.wav",
+      "duration_seconds": 12.794041666666667,
+      "sample_rate": 48000,
+      "channels": 2,
+      "sample_format": "32-bit float",
+      "peak_dbfs": -9.545681641891195,
+      "final_half_second_peak": 0.0,
+      "sha256": "ad5d31e944402ec384d548810ccfdaa7b6e6d385ab9449fab31245e579746825",
+      "rms_dbfs": -27.407168622787502,
+      "finite_samples": true,
+      "non_silent": true
+    }
+  },
+  "flucoma_version": "1.0.10",
+  "algorithm": "FluidAudioTransport",
+  "window_size": 1024,
+  "hop_size": 64,
+  "fft_size": 2048,
+  "latency_samples": 1024,
+  "latency_compensation": "Transformed nodes scheduled 1024 samples early; dry branch delayed by 1024 samples",
+  "protected_attack_seconds": 0.025,
+  "body_handoff_seconds": 0.045,
+  "dry_anchor": 0.3,
+  "interpolation_range": [
+    0.05,
+    0.88
+  ],
+  "difference_rms_dbfs": -30.61167902206417,
+  "note_events_preserved": true,
+  "pitch_note": "Original event pitches are retained; AudioTransport deliberately changes the spectra of note bodies. No claim that all transformed partials retain original tuning.",
+  "source_sha256": {
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "tracks/things-that-answer/score.scd": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/sketches/flucoma-glass-to-street.scd": "5207af557db948784a8152d89431b74f13ae165e35fdcaefe84c89d280f52bfa",
+    "tracks/things-that-answer/samples/prepared-v1/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/things-that-answer/samples/prepared-v1/bus.wav": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "tests/things-that-answer-flucoma.scd": "0e8c62ec9adc8cc4d54d033b835aee4227d9d2f4e39707d98e5451c76905a9c7",
+    "tests/things-that-answer-flucoma-lifecycle.scd": "79d71e744208598f18aae83fb22f8da7fc442fc3f73060b3e92d01a7dd006bc9"
+  },
+  "level_matching_method": "Whole identical crop RMS, including identical release duration; 4ms fade-in applied to each file after gain matching",
+  "matched_level_difference_db": -1.2653738208709975e-05,
+  "full_source_audio_sha256": {
+    "things-that-answer-flucoma-baseline-full-v1.wav": "66873e2bb707ae63552735d426d09108ffc073a95c5c06f2457aec81bc7dd228",
+    "things-that-answer-flucoma-glass-to-street-full-v1.wav": "d501c0475809c049611ee279e86d4cafdbfda99478fdd20f30900f60fcec9e63"
+  },
+  "checks": {
+    "score_contract": true,
+    "actual_nrt_flucoma_processing": true,
+    "same_duration_channels_rate": true,
+    "matched_rms": true,
+    "clean_endings": true,
+    "private_lifecycle": true,
+    "emacs_desktop_playback": true,
+    "nix_runtime_regression_tests": 4,
+    "arm_base_runtime_evaluates": true
+  },
+  "verified_rerender_pcm_sha256": {
+    "baseline": "d7b7af88d77524fe61efff7af1426afa0a40c7ea1048d4c84d04ff2615d70846",
+    "morph": "3df02ee2a2d03669e618047e6794522a839dc9b6e0bc4194661d14c4378b8de7"
+  },
+  "package_store_path": "/nix/store/ydlawzxp6jf9lxhs6lfz18rzqfz21mj1-supercollider-flucoma-1.0.10",
+  "engine_version_reply": "1.0.10+sha.c1ca9ec.core.sha.f1551f70",
+  "state": "Uncommitted listening alternative; user feedback pending; original score retained",
+  "live_timing": "Early scheduling uses actual owned.sampleRate; DSP delay uses SampleDur",
+  "score_rate_contract_hz": [
+    44100,
+    48000,
+    96000
+  ],
+  "read_only_review": "No important issue for the verified workflow; reported live sample-rate limitation fixed with failing then passing regression check",
+  "lifecycle_log": "/home/neptune/Documents/supercollider/tracks/things-that-answer/docs/flucoma-v1-lifecycle.log",
+  "emacs_log": "/home/neptune/Documents/supercollider/tracks/things-that-answer/docs/flucoma-v1-emacs-playback.log",
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a"
+}

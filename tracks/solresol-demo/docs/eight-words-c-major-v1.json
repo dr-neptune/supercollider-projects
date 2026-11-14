@@ -1,0 +1,154 @@
+{
+  "render": "/home/neptune/Documents/supercollider/tracks/solresol-demo/renders/solresol-eight-words-c-major-v1.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "sample_format": "32-bit float",
+  "frames": 849728,
+  "duration_seconds": 17.702666666666666,
+  "peak": 0.14981406927108765,
+  "peak_dbfs": -16.488947989088953,
+  "rms_dbfs": -28.814000186631738,
+  "final_half_second_peak": 0.0,
+  "finite_samples": true,
+  "non_silent": true,
+  "pitch_checks": [
+    {
+      "word": "simi",
+      "syllable_index": 0,
+      "onset_seconds": 0.35,
+      "expected_midi": 71,
+      "strongest_semitone_c4_b4": 71
+    },
+    {
+      "word": "simi",
+      "syllable_index": 1,
+      "onset_seconds": 0.8672413793103448,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "word": "misi",
+      "syllable_index": 0,
+      "onset_seconds": 2.4189655172413795,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "word": "misi",
+      "syllable_index": 1,
+      "onset_seconds": 2.9362068965517243,
+      "expected_midi": 71,
+      "strongest_semitone_c4_b4": 71
+    },
+    {
+      "word": "misol",
+      "syllable_index": 0,
+      "onset_seconds": 4.4879310344827585,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "word": "misol",
+      "syllable_index": 1,
+      "onset_seconds": 5.005172413793104,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    },
+    {
+      "word": "solmi",
+      "syllable_index": 0,
+      "onset_seconds": 6.556896551724138,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    },
+    {
+      "word": "solmi",
+      "syllable_index": 1,
+      "onset_seconds": 7.074137931034484,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "word": "solla",
+      "syllable_index": 0,
+      "onset_seconds": 8.625862068965517,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    },
+    {
+      "word": "solla",
+      "syllable_index": 1,
+      "onset_seconds": 9.143103448275863,
+      "expected_midi": 69,
+      "strongest_semitone_c4_b4": 69
+    },
+    {
+      "word": "lasol",
+      "syllable_index": 0,
+      "onset_seconds": 10.694827586206896,
+      "expected_midi": 69,
+      "strongest_semitone_c4_b4": 69
+    },
+    {
+      "word": "lasol",
+      "syllable_index": 1,
+      "onset_seconds": 11.212068965517242,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    },
+    {
+      "word": "doremi",
+      "syllable_index": 0,
+      "onset_seconds": 12.763793103448277,
+      "expected_midi": 60,
+      "strongest_semitone_c4_b4": 60
+    },
+    {
+      "word": "doremi",
+      "syllable_index": 1,
+      "onset_seconds": 13.281034482758622,
+      "expected_midi": 62,
+      "strongest_semitone_c4_b4": 62
+    },
+    {
+      "word": "doremi",
+      "syllable_index": 2,
+      "onset_seconds": 13.798275862068968,
+      "expected_midi": 64,
+      "strongest_semitone_c4_b4": 64
+    },
+    {
+      "word": "solresol",
+      "syllable_index": 0,
+      "onset_seconds": 14.832758620689656,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    },
+    {
+      "word": "solresol",
+      "syllable_index": 1,
+      "onset_seconds": 15.350000000000001,
+      "expected_midi": 62,
+      "strongest_semitone_c4_b4": 62
+    },
+    {
+      "word": "solresol",
+      "syllable_index": 2,
+      "onset_seconds": 15.867241379310347,
+      "expected_midi": 67,
+      "strongest_semitone_c4_b4": 67
+    }
+  ],
+  "source_sha256": {
+    "tracks/solresol-demo/score.scd": "613a5556a8fe36670343c4080f882399f2edc5505a81520540bfadc90de2523f",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "flake.nix": "cf9c58051a8738948737b7e2d10a503be0d825250147c2d09e2d6d34fc4678aa",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "bin/sclang": "fd7e17daa3e90186542f4bdddad518625394aa411b56a9a59fb274a4f4dfe71e"
+  },
+  "wav_sha256": "608d4689e1e593ed9e96969278a6dfe72d2ad0e16563c6b144db3c6b8a58e26e",
+  "base_commit": "f6e52e3b2cfa9099be041ede012c8ac7aa8d925a",
+  "state": "Uncommitted listening demo; no user listening feedback yet",
+  "language_log": "/tmp/solresol-demo-GldRdM87/language.log",
+  "render_log": "/tmp/solresol-demo-GldRdM87/render.log"
+}

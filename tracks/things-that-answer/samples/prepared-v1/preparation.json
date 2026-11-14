@@ -1,0 +1,109 @@
+{
+  "quality": "Derivatives of Freesound public HQ MP3 previews, not original upload WAV quality",
+  "sample_rate": 48000,
+  "channels": 1,
+  "format": "32-bit float WAV",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "soundfile": "0.14.0",
+    "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "sources": {
+    "glass": {
+      "path": "samples/prepared-v1/glass.wav",
+      "source": "household-source/glass-spoon-eneasz-206066.mp3",
+      "source_sha256": "1c8fcc6357a56bf5bfc19c35622b0ab50e8e979fa5ebf019654b9813b44a5902",
+      "start_seconds": 0.6255,
+      "duration_seconds": 0.45,
+      "highpass_hz": 80,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 1.131286644541952,
+      "peak": 0.75,
+      "sha256": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+      "measured_ring_hz": 2008.30078125
+    },
+    "keys": {
+      "path": "samples/prepared-v1/keys.wav",
+      "source": "household-source/keys-mootmcnoodles-426336.mp3",
+      "source_sha256": "d21c445765bf36ba20efa1ca3f07cfbf94421f2b9fc8c19a367f6131576a4abc",
+      "start_seconds": 0.2105,
+      "duration_seconds": 1.2,
+      "highpass_hz": 250,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 2.357129155804582,
+      "peak": 0.65,
+      "sha256": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0"
+    },
+    "latch": {
+      "path": "samples/prepared-v1/latch.wav",
+      "source": "household-source/latch-chewiesmissus-213394.mp3",
+      "source_sha256": "61f35c04bcf7de1da6a140dddc0d35e7500a65aae2ad23c59aba6db0cca5506a",
+      "start_seconds": 0.15245833333333333,
+      "duration_seconds": 0.5887291666666666,
+      "highpass_hz": 65,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 0.7589588724233203,
+      "peak": 0.65,
+      "sha256": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e"
+    },
+    "paper": {
+      "path": "samples/prepared-v1/paper.wav",
+      "source": "household-source/paper-benjaminnelan-353125.mp3",
+      "source_sha256": "fbf05bd9ba67a9df8eff656e813881c7f1a754d7473388785b228b0ed62dc564",
+      "start_seconds": 0.29391666666666666,
+      "duration_seconds": 0.8357291666666666,
+      "highpass_hz": 180,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 0.9252778516744149,
+      "peak": 0.65,
+      "sha256": "460c64592f41fdfa325f9e9d1dbf44d4acac031466bd7e378adde21818ade2c0"
+    },
+    "steps": {
+      "path": "samples/prepared-v1/steps.wav",
+      "source": "street-source/freefire66-175954-sidewalk-boots-hq-preview.mp3",
+      "source_sha256": "25a963b13fb2b1ab7415525a27326b59cccf3e3ee755d6e8857a38566d268894",
+      "start_seconds": 2,
+      "duration_seconds": 7.5,
+      "highpass_hz": 70,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.001,
+      "fade_out_seconds": 0.025,
+      "gain": 2.323015622754185,
+      "peak": 0.75,
+      "sha256": "a2cb321fdb363850b46c089d1ec3220ed37ddc84dc0fcc3ad13269103cba72c0",
+      "hit_positions_seconds": [
+        0.295,
+        0.845,
+        1.515,
+        1.965,
+        2.525,
+        3.185,
+        3.675,
+        4.245
+      ]
+    },
+    "bus": {
+      "path": "samples/prepared-v1/bus.wav",
+      "source": "street-source/ryding-110130-bus-passing-by-hq-preview.mp3",
+      "source_sha256": "a482f91f7d1446b2a77e07b1f19fae5424df17edf819300ec48426c7f1a19034",
+      "start_seconds": 17.0,
+      "duration_seconds": 8.0,
+      "highpass_hz": 85,
+      "filter": "second-order Butterworth, causal",
+      "fade_in_seconds": 0.2,
+      "fade_out_seconds": 0.45,
+      "gain": 0.6230243688681562,
+      "peak": 0.65,
+      "sha256": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b"
+    }
+  }
+}
