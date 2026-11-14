@@ -1,5 +1,12 @@
 # Things That Answer
 
+The accepted complete draft is backed up in Git at **006d44b**. The current
+audition is a focused refinement of the peak around2:29: lower key/paper accents
+and a quiet wide return near the word gaps. See the [A/B guide](docs/peak-focus-v2.md)
+and play `sketches/peak-focus-v2.scd`. Revised full audio is
+`renders/things-that-answer-full-song-peak-focus-v2.mp3`; the accepted version
+below remains the listening reference until feedback on this revision.
+
 The current listening draft is the **complete 3:30 song** at 116 BPM. The user
 accepted the hinge and asked for the surrounding song to be filled in. See the
 [full form, cue times and rendering notes](docs/full-song-three-thirty-v1.md).

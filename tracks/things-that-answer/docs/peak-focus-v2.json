@@ -1,0 +1,200 @@
+{
+  "status": "Implemented localized peak revision; musical preference pending listening",
+  "date": "2026-11-14",
+  "backup_commit": "006d44b0a7af1f762cd969c997802aec17a6ccb8",
+  "render_parent": "006d44b0a7af1f762cd969c997802aec17a6ccb8",
+  "run_directory": "/tmp/tta-peak-v2-tqrqn4qw",
+  "source_sha256": {
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/peak-focus-space.scd": "a6f1320d20e43ae8e8443e935aa90197e162b71b3360d2b66501ccedb861129d",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/parts/hinge-voices.scd": "a036ac3cef5899e1f11d8a0521d387858602bcb43da28500b008f7b5300998ba",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "tracks/things-that-answer/sketches/peak-focus-v2.scd": "0fb5a992800c652377bde2af174e160b83cd6e6b64f30246fc25304398d0bfdf",
+    "tracks/things-that-answer/sketches/handover-eight-bars.scd": "0a2f5a479181cd2cb0f469e4904eecd5293b40fa7107452f8ede5abddf28df8e",
+    "tracks/things-that-answer/sketches/flucoma-glass-to-street.scd": "5207af557db948784a8152d89431b74f13ae165e35fdcaefe84c89d280f52bfa",
+    "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613",
+    "tracks/things-that-answer/sketches/full-song-three-thirty-v1.scd": "9a9b4b46863943f40745662896e86ed7a9a3336f55ef086918fe41344c5f3a83",
+    "tracks/things-that-answer/sketches/hinge-street-cell.scd": "66bdf49e67c30c6bdb8a76609c2364560e903ae7b7c69f0c6892617a6c00e981",
+    "tracks/things-that-answer/score.scd": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tests/things-that-answer-peak-focus.scd": "7d927aa994bf2c08101ced67e159033b99d88ad64ed651e42ba3120d09360945",
+    "tests/things-that-answer-peak-focus-lifecycle.scd": "0fe0812c070b98466a06da113e32f733dd05dfbcb0f9a101c0579b6f5dfa9bd4",
+    "tests/things-that-answer-full.scd": "f11b49cf37028dd7889a1ee78d05dce2d5217d3467a3fcd24eb3ace597baa31e",
+    "tracks/things-that-answer/samples/prepared-v1/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/things-that-answer/samples/prepared-v1/bus.wav": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b",
+    "tracks/things-that-answer/samples/prepared-v1/keys.wav": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0",
+    "tracks/things-that-answer/samples/prepared-v1/paper.wav": "460c64592f41fdfa325f9e9d1dbf44d4acac031466bd7e378adde21818ade2c0",
+    "tracks/things-that-answer/samples/prepared-v1/steps.wav": "a2cb321fdb363850b46c089d1ec3220ed37ddc84dc0fcc3ad13269103cba72c0",
+    "tracks/things-that-answer/samples/prepared-v1/latch.wav": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e",
+    "tracks/things-that-answer/samples/hinge-v1/street-cell.wav": "576969c77316ed0bc84a4b3d04f042ab7d3d50199185416f6be47a221a293b5b"
+  },
+  "audio": {
+    "files": {
+      "full": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-full-song-peak-focus-v2.wav",
+        "duration_seconds": 210.0,
+        "channels": 2,
+        "sample_rate": 48000,
+        "finite": true,
+        "peak_dbfs": -2.884447637622392,
+        "rms_dbfs": -20.37683886087805,
+        "final_20ms_peak": 0.0,
+        "sha256": "7c3f4a46fcbf4197a4aae81b46002cde488f9c0df71eaa0263f92e3f705a38b4"
+      },
+      "a-current": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-a-current.wav",
+        "duration_seconds": 16.551729166666668,
+        "channels": 2,
+        "sample_rate": 48000,
+        "finite": true,
+        "peak_dbfs": -4.9501802992003014,
+        "rms_dbfs": -18.84749706068254,
+        "final_20ms_peak": 0.002648082625934062,
+        "sha256": "b424c264da739c831b1fff8e87ff1f82a63258218e3ac98dd1f41d78c4417fff"
+      },
+      "b-focus": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-b-focus.wav",
+        "duration_seconds": 16.551729166666668,
+        "channels": 2,
+        "sample_rate": 48000,
+        "finite": true,
+        "peak_dbfs": -4.965893342860639,
+        "rms_dbfs": -18.848103899291473,
+        "final_20ms_peak": 0.002648082625934062,
+        "sha256": "fd634ef2ba1df4db70af55b8af30557ab4bb8138c8145427f6b920c4ea3776b0"
+      }
+    },
+    "accepted_control_pcm_identical": true,
+    "comparison_start_seconds": 145.17758333333333,
+    "comparison_end_seconds": 161.7293125,
+    "comparison_bars": 8,
+    "phrase_entry_seconds_in_excerpt": 4.137933908045966,
+    "comparison_gain_a": 1.0,
+    "comparison_gain_b": 1.0,
+    "rms_difference_before_fades_db": -0.000604830066244233,
+    "common_fades_seconds": [
+      0.008,
+      0.35
+    ],
+    "before_effect_pcm_identical": true,
+    "post_return_max_difference": 1.601874828338623e-07,
+    "trimmed_silent_server_frames": 32,
+    "gap_peak": 0.0,
+    "full_final200ms_peak": 0.0
+  },
+  "mp3": {
+    "path": "tracks/things-that-answer/renders/things-that-answer-full-song-peak-focus-v2.mp3",
+    "sha256": "4dbc5fd9ab3fec34592ee22e1061a9683930d91a1c347ca71f1c755c10acb28d",
+    "decoded_duration_seconds": 210.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "decoded_peak_dbfs": -2.87772389320921,
+    "ending200ms_peak": 0.0,
+    "codec": "libmp3lame 320kbps"
+  },
+  "osc_audit": {
+    "counts": {
+      "baseline": {
+        "ttaHingeRoom": 1,
+        "ttaHingeBed": 18,
+        "ttaHingeResonance": 146,
+        "ttaObject": 456,
+        "ttaGlass": 46,
+        "ttaGlassStreet": 89,
+        "ttaPeakBloom": 1
+      },
+      "focus": {
+        "ttaHingeRoom": 1,
+        "ttaHingeBed": 18,
+        "ttaHingeResonance": 146,
+        "ttaObject": 456,
+        "ttaGlass": 46,
+        "ttaGlassStreet": 89,
+        "ttaPeakBloom": 1
+      }
+    },
+    "all_original_voice_counts_preserved": true,
+    "baseline_return_gain_zero": true,
+    "return_gain_bounded_0_to_point1": true
+  },
+  "changes": {
+    "peak_beats": [
+      288,
+      304
+    ],
+    "key_paper_gain_multiplier": 0.7,
+    "gain_change_db": -3.0980391997148637,
+    "return_gain_range": [
+      0,
+      0.1
+    ],
+    "return_width": 1.25,
+    "predelay_seconds": 0.035,
+    "original_score_unchanged": true,
+    "runtime_engines_unchanged": true
+  },
+  "checks": {
+    "frozen_score_contract": true,
+    "original_full_contract": true,
+    "actual_full_native_baseline_and_focus": true,
+    "accepted_control_pcm_identical": true,
+    "same_pitch_rhythm_form_and_hinge": true,
+    "original_voice_counts_preserved": true,
+    "baseline_return_silent": true,
+    "bounded_return_gains": true,
+    "finite_non_silent_stereo": true,
+    "headroom": true,
+    "clean_full_ending": true,
+    "same_gap": true,
+    "decoded_mp3_210_seconds": true,
+    "loading_interruption": true,
+    "reevaluation": true,
+    "explicit_stop_with_active_return": true,
+    "natural_full_210_second_completion": true,
+    "emergency_stop_with_active_return": true,
+    "owned_resources_released": true,
+    "private_runtime_removed": true,
+    "fresh_read_only_review": true
+  },
+  "failed_approach": {
+    "scope": "Initial lifecycle harness only",
+    "reason": "Event .group resolved inherited behavior instead of stored key; Synth.tail received nil target.",
+    "fix": "Explicit [\\group] and [\\bus] resource lookup plus nonnil guard. Corrected actual lifecycle passed.",
+    "log": "peak-v2-lifecycle-event-property-failed.log"
+  },
+  "review": {
+    "important_production_defects": [],
+    "test_coverage_notes": [
+      "Existential original-row matching is complemented by actual voice-count and PCM identity audits for this render.",
+      "Alternate-ID contract checks new return ownership; forwarded baseline IDs/sample-rate behavior remains covered by the original full-song contract."
+    ],
+    "musical_fit_pending": true
+  },
+  "evidence_sha256": {
+    "peak-v2-contract-red.log": "cf729e0eb9a4343a3fcf3313c7206b9ab45c4072385f7957df32bdbf099d78cd",
+    "peak-v2-contract-frozen.log": "5ea671c880771be375240b88455531b942783aa9b51bc26c38c5d5135da604e3",
+    "peak-v2-original-full-contract.log": "ab9f6e91a0e11cda38b044f245e24d1dba7f14ba4e5c8ece9d0685609f976715",
+    "peak-v2-baseline-language.log": "67f8af66cfb8c067458d7717989a6f994b7c2e684a3878ad295b5c0c6ff9af3d",
+    "peak-v2-baseline-render.log": "16ff445bc894eec9f6fbdc092819ac4752d78834571df3a605c5676d97ddeffc",
+    "peak-v2-focus-language.log": "9022e7c62f60f01946b1baf935f5764d890fb29ed6041cd7b89465e18a797634",
+    "peak-v2-focus-render.log": "16ff445bc894eec9f6fbdc092819ac4752d78834571df3a605c5676d97ddeffc",
+    "peak-v2-lifecycle-event-property-failed.log": "1e4da7288b6519b899e9e27b26d7314fa9760a7a81d9677cadebec28b97256fc",
+    "peak-v2-lifecycle.log": "2fb30e43d36357c707734d40a0fd815a2aab6aaef12ac3d8f244d5b296001969"
+  },
+  "commands": {
+    "compile": "TTA_PEAK_SCORE_OSC=<run>/<baseline|focus>.osc TTA_PEAK_VERSION=<baseline|focus> QT_QPA_PLATFORM=offscreen bin/sclang -D <frozen>/tracks/things-that-answer/sketches/peak-focus-v2.scd",
+    "render": "nix --extra-experimental-features nix-command\\ flakes develop --impure --file nix/runtime.nix --argstr projectRoot <checkout> devShell -c scsynth -N <score.osc> _ <raw.wav> 48000 WAV float -i 0 -o 2 -z 32 -D 0",
+    "analysis_requirements": "tracks/things-that-answer/parts/requirements-preparation.txt"
+  },
+  "limitations": [
+    "Exact gain/space settings are assistant choices under approved experiment direction; user has not judged B.",
+    "Eight-bar comparisons have identical 8ms/350ms fades; natural release was checked in the complete song.",
+    "No new Emacs desktop check; no launcher/plugin/interpreter changes."
+  ]
+}

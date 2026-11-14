@@ -1,6 +1,6 @@
 {
   "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-  "stage": "accepted complete 3:30 form; refinement ideas under discussion",
+  "stage": "peak focus v2 rendered; comparison awaiting listening",
   "accepted_checkpoint": {
     "summary": "User accepted the full 3:30 arrangement and confirmed the expanded return around2:29 feels earned, November14. Earlier hinge, phrase and source choices remain accepted.",
     "source_hashes": {
@@ -10,11 +10,13 @@
   },
   "active_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-    "summary": "Complete 100-bar / 210s draft built around the accepted hinge at bars49\u201364, expanded street exchange and intimate unanswered coda.",
-    "entry": "tracks/things-that-answer/sketches/full-song-three-thirty-v1.scd",
-    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.mp3",
-    "wav": "tracks/things-that-answer/renders/things-that-answer-full-song-three-thirty-v1.wav",
-    "evidence": "tracks/things-that-answer/docs/full-song-three-thirty-v1.json"
+    "summary": "Local key/paper gain0.70 and quiet wide return at2:29; accepted full form/hinge/notes/rhythm unchanged.",
+    "entry": "tracks/things-that-answer/sketches/peak-focus-v2.scd",
+    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-peak-focus-v2.mp3",
+    "comparison_a": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-a-current.wav",
+    "comparison_b": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-b-focus.wav",
+    "evidence": "tracks/things-that-answer/docs/peak-focus-v2.json",
+    "backup_commit": "006d44b0a7af1f762cd969c997802aec17a6ccb8"
   },
   "preserved_choices": {
     "sample-world": {
@@ -54,14 +56,22 @@
       "verdict": "accepted",
       "note": "User: it sure does. I like how this has shaped up. Confirms the expanded return around 2:29 feels earned and likes the overall 3:30 form; asks for suggested refinements, without requesting a new render yet.",
       "source": "chat:2026-11-14-full-song-listening-feedback"
+    },
+    "peak-refinement-direction": {
+      "id": "2d86dbb2bf544671bf744d48009938e7",
+      "timestamp": "2026-11-14T18:06:18.051663+00:00",
+      "dimension": "peak-refinement-direction",
+      "verdict": "accepted",
+      "note": "User authorized implementing the proposed peak version after backing up accepted progress to Git. This accepts the experiment direction; the new audio still needs listening feedback.",
+      "source": "chat:2026-11-14-user-authorizes-peak-focus-after-git-backup"
     }
   },
-  "pending_question": "Suggested next audition: does easing the peak percussion and shaping its space give the main phrase more focus?",
-  "next_action": "Discuss a restrained refinement; first suggestion is eight bars around2:29. No new arrangement/render requested in this advice pass; preserve the accepted form and other musical dimensions.",
+  "pending_question": "Does B bring the phrase forward without losing momentum? Phrase enters4.14s into both clips; same gain.",
+  "next_action": "Collect chat listening response on peak focus; keep accepted v1 as reference until preference is known.",
   "schema_version": 1,
   "track": "things-that-answer",
-  "updated_at": "2026-11-14T17:46:17.540551+00:00",
-  "provenance": "Actual user listening feedback in chat on November14; assistant refinement suggestions are proposals only.",
+  "updated_at": "2026-11-14T18:08:42.349607+00:00",
+  "provenance": "Actual authorization and source-bound render/checks; new sound is pending listening preference.",
   "current_direction_source": "https://linear.app/kolmogorov/issue/KOL-36",
   "source_updated_at": "2026-11-08T19:58:46.242Z",
   "latest_observations": {
@@ -92,6 +102,14 @@
       "verdict": "accepted",
       "note": "User: it sure does. I like how this has shaped up. Confirms the expanded return around 2:29 feels earned and likes the overall 3:30 form; asks for suggested refinements, without requesting a new render yet.",
       "source": "chat:2026-11-14-full-song-listening-feedback"
+    },
+    "peak-refinement-direction": {
+      "id": "2d86dbb2bf544671bf744d48009938e7",
+      "timestamp": "2026-11-14T18:06:18.051663+00:00",
+      "dimension": "peak-refinement-direction",
+      "verdict": "accepted",
+      "note": "User authorized implementing the proposed peak version after backing up accepted progress to Git. This accepts the experiment direction; the new audio still needs listening feedback.",
+      "source": "chat:2026-11-14-user-authorizes-peak-focus-after-git-backup"
     }
   }
 }
