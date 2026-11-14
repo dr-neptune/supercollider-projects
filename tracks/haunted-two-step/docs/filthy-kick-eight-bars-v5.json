@@ -1,0 +1,557 @@
+{
+  "created_utc": "2026-11-08T21:07:40.208281+00:00",
+  "track": "haunted-two-step",
+  "version": 5,
+  "bpm": 132,
+  "bars": 8,
+  "seconds": 22.096,
+  "music_start": 0.35,
+  "music_end": 14.895454545454545,
+  "user_feedback": "User approves V4 and requests kick-specific filth, some noise and more decay.",
+  "source_reference": "chat:2026-11-08-haunted-two-step-v4-great-filthier-kick",
+  "base_commit": "61faa9551372cf65e10598577c7dec0d82ca688a",
+  "input_manifest": "input-manifest.json",
+  "dry_v4_reference_sample_identical": true,
+  "source_playback_offset_seconds": 0.1,
+  "addition_max_error": 2.9802322387695312e-08,
+  "actual_kick_events": 26,
+  "kick_cues": {
+    "cues": [
+      [
+        0.3534999998603016,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3002
+      ],
+      [
+        1.1852272726912052,
+        0.6600000262260437,
+        0.98,
+        0.2506363635510206,
+        3003
+      ],
+      [
+        1.4708636362422258,
+        0.4440000057220459,
+        0.98,
+        0.52,
+        3004
+      ],
+      [
+        2.1746818180046974,
+        0.7699999809265137,
+        0.95,
+        0.3231818181555718,
+        3023
+      ],
+      [
+        2.532863636160269,
+        0.6240000128746033,
+        0.98,
+        0.52,
+        3024
+      ],
+      [
+        3.319045454388484,
+        0.527999997138977,
+        0.98,
+        0.3965454545430839,
+        3025
+      ],
+      [
+        3.750590908931568,
+        0.5519999861717224,
+        0.98,
+        0.22,
+        3026
+      ],
+      [
+        3.987863636234775,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3046
+      ],
+      [
+        4.652681818123907,
+        0.4440000057220459,
+        0.98,
+        0.52,
+        3047
+      ],
+      [
+        5.2811363634038715,
+        0.6000000238418579,
+        0.98,
+        0.4969090909324586,
+        3048
+      ],
+      [
+        5.81304545433633,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3066
+      ],
+      [
+        6.641772727141157,
+        0.527999997138977,
+        0.98,
+        0.2556363636720925,
+        3067
+      ],
+      [
+        6.932409090813249,
+        0.5519999861717224,
+        0.98,
+        0.52,
+        3068
+      ],
+      [
+        7.626227272566408,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3088
+      ],
+      [
+        8.429954545231537,
+        0.4440000057220459,
+        0.98,
+        0.3116363637708127,
+        3089
+      ],
+      [
+        8.77659090900235,
+        0.6000000238418579,
+        0.98,
+        0.52,
+        3090
+      ],
+      [
+        9.447409090710805,
+        0.7699999809265137,
+        0.95,
+        0.341181818312034,
+        3108
+      ],
+      [
+        9.823590909022839,
+        0.527999997138977,
+        0.98,
+        0.52,
+        3109
+      ],
+      [
+        10.568772727049888,
+        0.5519999861717224,
+        0.98,
+        0.44054545453749594,
+        3110
+      ],
+      [
+        11.044318181587384,
+        0.6600000262260437,
+        0.98,
+        0.22,
+        3111
+      ],
+      [
+        11.260590908940882,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3131
+      ],
+      [
+        11.95840909088403,
+        0.6000000238418579,
+        0.98,
+        0.52,
+        3132
+      ],
+      [
+        12.53286363616027,
+        0.6240000128746033,
+        0.98,
+        0.5179090908821672,
+        3133
+      ],
+      [
+        13.085772727042437,
+        0.7699999809265137,
+        0.95,
+        0.52,
+        3152
+      ],
+      [
+        13.89149999980256,
+        0.5519999861717224,
+        0.98,
+        0.2996363636665046,
+        3153
+      ],
+      [
+        14.226136363469065,
+        0.6600000262260437,
+        0.98,
+        0.52,
+        3154
+      ]
+    ],
+    "annotations": [
+      {
+        "seconds": 0.3534999998603016,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3002,
+        "old_beat": -3.0733640077329485e-10,
+        "next_gap_seconds": 0.8317272728309035
+      },
+      {
+        "seconds": 1.1852272726912052,
+        "amp": 0.6600000262260437,
+        "rate": 0.98,
+        "tail": 0.2506363635510206,
+        "source_node": 3003,
+        "old_beat": 1.809999999748543,
+        "next_gap_seconds": 0.2856363635510206
+      },
+      {
+        "seconds": 1.4708636362422258,
+        "amp": 0.4440000057220459,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3004,
+        "old_beat": 2.4999999999254943,
+        "next_gap_seconds": 0.7038181817624718
+      },
+      {
+        "seconds": 2.1746818180046974,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.3231818181555718,
+        "source_node": 3023,
+        "old_beat": 3.999999999552965,
+        "next_gap_seconds": 0.3581818181555718
+      },
+      {
+        "seconds": 2.532863636160269,
+        "amp": 0.6240000128746033,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3024,
+        "old_beat": 4.809999999515712,
+        "next_gap_seconds": 0.786181818228215
+      },
+      {
+        "seconds": 3.319045454388484,
+        "amp": 0.527999997138977,
+        "rate": 0.98,
+        "tail": 0.3965454545430839,
+        "source_node": 3025,
+        "old_beat": 6.499999999785796,
+        "next_gap_seconds": 0.4315454545430839
+      },
+      {
+        "seconds": 3.750590908931568,
+        "amp": 0.5519999861717224,
+        "rate": 0.98,
+        "tail": 0.22,
+        "source_node": 3026,
+        "old_beat": 7.499999999878928,
+        "next_gap_seconds": 0.23727272730320692
+      },
+      {
+        "seconds": 3.987863636234775,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3046,
+        "old_beat": 7.999999999925494,
+        "next_gap_seconds": 0.6648181818891317
+      },
+      {
+        "seconds": 4.652681818123907,
+        "amp": 0.4440000057220459,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3047,
+        "old_beat": 9.499999999552966,
+        "next_gap_seconds": 0.6284545452799648
+      },
+      {
+        "seconds": 5.2811363634038715,
+        "amp": 0.6000000238418579,
+        "rate": 0.98,
+        "tail": 0.4969090909324586,
+        "source_node": 3048,
+        "old_beat": 10.80999999956228,
+        "next_gap_seconds": 0.5319090909324586
+      },
+      {
+        "seconds": 5.81304545433633,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3066,
+        "old_beat": 11.999999999785796,
+        "next_gap_seconds": 0.8287272728048265
+      },
+      {
+        "seconds": 6.641772727141157,
+        "amp": 0.527999997138977,
+        "rate": 0.98,
+        "tail": 0.2556363636720925,
+        "source_node": 3067,
+        "old_beat": 13.809999999841676,
+        "next_gap_seconds": 0.29063636367209256
+      },
+      {
+        "seconds": 6.932409090813249,
+        "amp": 0.5519999861717224,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3068,
+        "old_beat": 14.4999999995064,
+        "next_gap_seconds": 0.6938181817531586
+      },
+      {
+        "seconds": 7.626227272566408,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3088,
+        "old_beat": 15.999999999646098,
+        "next_gap_seconds": 0.8037272726651281
+      },
+      {
+        "seconds": 8.429954545231537,
+        "amp": 0.4440000057220459,
+        "rate": 0.98,
+        "tail": 0.3116363637708127,
+        "source_node": 3089,
+        "old_beat": 17.80999999970198,
+        "next_gap_seconds": 0.34663636377081275
+      },
+      {
+        "seconds": 8.77659090900235,
+        "amp": 0.6000000238418579,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3090,
+        "old_beat": 18.49999999987893,
+        "next_gap_seconds": 0.6708181817084551
+      },
+      {
+        "seconds": 9.447409090710805,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.341181818312034,
+        "source_node": 3108,
+        "old_beat": 19.9999999995064,
+        "next_gap_seconds": 0.376181818312034
+      },
+      {
+        "seconds": 9.823590909022839,
+        "amp": 0.527999997138977,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3109,
+        "old_beat": 20.809999999981375,
+        "next_gap_seconds": 0.7451818180270493
+      },
+      {
+        "seconds": 10.568772727049888,
+        "amp": 0.5519999861717224,
+        "rate": 0.98,
+        "tail": 0.44054545453749594,
+        "source_node": 3110,
+        "old_beat": 22.49999999973923,
+        "next_gap_seconds": 0.47554545453749597
+      },
+      {
+        "seconds": 11.044318181587384,
+        "amp": 0.6600000262260437,
+        "rate": 0.98,
+        "tail": 0.22,
+        "source_node": 3111,
+        "old_beat": 23.499999999832365,
+        "next_gap_seconds": 0.21627272735349834
+      },
+      {
+        "seconds": 11.260590908940882,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3131,
+        "old_beat": 23.99999999987893,
+        "next_gap_seconds": 0.6978181819431484
+      },
+      {
+        "seconds": 11.95840909088403,
+        "amp": 0.6000000238418579,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3132,
+        "old_beat": 25.4999999995064,
+        "next_gap_seconds": 0.5744545452762395
+      },
+      {
+        "seconds": 12.53286363616027,
+        "amp": 0.6240000128746033,
+        "rate": 0.98,
+        "tail": 0.5179090908821672,
+        "source_node": 3133,
+        "old_beat": 26.809999999515714,
+        "next_gap_seconds": 0.5529090908821672
+      },
+      {
+        "seconds": 13.085772727042437,
+        "amp": 0.7699999809265137,
+        "rate": 0.95,
+        "tail": 0.52,
+        "source_node": 3152,
+        "old_beat": 27.99999999973923,
+        "next_gap_seconds": 0.805727272760123
+      },
+      {
+        "seconds": 13.89149999980256,
+        "amp": 0.5519999861717224,
+        "rate": 0.98,
+        "tail": 0.2996363636665046,
+        "source_node": 3153,
+        "old_beat": 29.80999999979511,
+        "next_gap_seconds": 0.3346363636665046
+      },
+      {
+        "seconds": 14.226136363469065,
+        "amp": 0.6600000262260437,
+        "rate": 0.98,
+        "tail": 0.52,
+        "source_node": 3154,
+        "old_beat": 30.49999999997206,
+        "next_gap_seconds": 1
+      }
+    ]
+  },
+  "first_added_tail_300_500ms_rms": 0.0036877993627370217,
+  "gain_compensation_db": -0.6147843875378836,
+  "reference_gain_db": 0,
+  "matching": "Single gain matches V4 active-passage stereo RMS; added-kick diagnostic shares that gain. Equal measured RMS does not establish equal perceived loudness.",
+  "comparison_second_pass_seconds": 22.896,
+  "second_pass_groove_seconds": 23.2495,
+  "assistant_choices": "Kick-locked additive sample-excited resonant body, filtered pink-noise rasp and soft drive. Original V4 kick attacks/performance/dub effects remain in the exact dry recording. Exact amounts and tail lengths are listening proposals.",
+  "settings": {
+    "layer_level": 0.55,
+    "added_layer_arrival_seconds": 0.008,
+    "arrival_rise_seconds": 0.004,
+    "pink_noise_amplitude": 0.18,
+    "noise_filter_start_hz": 1700,
+    "noise_filter_end_hz": 280,
+    "noise_filter_seconds": 0.14,
+    "noise_decay_seconds": 0.15,
+    "noise_rq": 0.8,
+    "resonator_hz": [
+      108,
+      161,
+      283
+    ],
+    "resonator_t60": [
+      1.2,
+      0.8,
+      0.5
+    ],
+    "resonator_excitation": 0.09,
+    "resonator_levels": [
+      1,
+      0.3,
+      0.15
+    ],
+    "dry_drive": 4.5,
+    "mode_drive": 2.6,
+    "noise_drive": 3.4,
+    "saturation_divisor": 3.2,
+    "return_highpass_hz": 62,
+    "return_lowpass_start_hz": 1350,
+    "return_lowpass_end_hz": 330,
+    "filter_decay_seconds": 0.29,
+    "tail_range_seconds": [
+      0.22,
+      0.52
+    ],
+    "tail_rule": "min(.52,max(.22,next kick gap-.035)); last kick gap1s",
+    "hold_seconds": 0.08,
+    "release_curve": -1.8,
+    "seeds": "71000 plus original V3 kick node ID"
+  },
+  "outputs": {
+    "mix": {
+      "path": "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/haunted-two-step-filthy-kick-v5-mix.wav",
+      "sha256": "0fd79a4e0d4d4f0aa9926bcaa4c1d5e301c641c21ca0882b2eb6b11d05e45416",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.7689849734306335,
+      "peak_dbfs": -2.2816429314074913,
+      "rms": 0.11098527545662105,
+      "ending_peak": 6.769006882789697e-11,
+      "active_rms": 0.1367802675384187
+    },
+    "kick-return": {
+      "path": "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/haunted-two-step-filthy-kick-v5-kick-return.wav",
+      "sha256": "48b922e28339339544bc2373421187963aa7c98af47b7d0815eb7315161b8aaf",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.1987459659576416,
+      "peak_dbfs": -14.034033553315739,
+      "rms": 0.026066049854795947,
+      "ending_peak": 0.0,
+      "active_rms": 0.03212686489225044
+    },
+    "reference": {
+      "path": "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/haunted-two-step-filthy-kick-v5-reference.wav",
+      "sha256": "0d5b7fe1f91f1a2998ec6a7b89380ccf8394f41960d50b0da8821e62f89898ef",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.7264573574066162,
+      "peak_dbfs": -2.7757974686551834,
+      "rms": 0.11098663708961717,
+      "ending_peak": 7.265477802720355e-11,
+      "active_rms": 0.13678026755171324
+    },
+    "before-after": {
+      "path": "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/haunted-two-step-filthy-kick-v5-before-after.wav",
+      "sha256": "964fe535b3816326d98c2e0f5e47bda2dfa8623df1fe5b4380f0a9bd109ab8c2",
+      "seconds": 44.992,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 2159616,
+      "peak": 0.7689849734306335,
+      "peak_dbfs": -2.2816429314074913,
+      "rms": 0.10999481340137222,
+      "ending_peak": 6.769006882789697e-11,
+      "active_rms": 0.13678026755171324
+    }
+  },
+  "source_changes_since_freeze": [],
+  "prior_undelivered_take": "tracks/haunted-two-step/renders/kick-v5-r5rfiwrl",
+  "tail_revision": "First 300-500ms added tail RMS0.000410 versus20-160ms body0.06113; increased sample excitation and resonator decay with a gentler final envelope before listening delivery. Original raw/source/logs retained.",
+  "osc_sha256": "1154740d652843bd23e25341b102f18c76f822a4253e77f2f1a3a28e8a7a3656",
+  "raw_sha256": "88ba402a06397729c21efc0b94036e95e8c3091fd5459a5411b72b0a60303961",
+  "logs": {
+    "language.log": "8617971e8737a461f10019b0fe45b0818c1a3714dc2b80d03811d898c3bb51af",
+    "render.log": "1f91977ab16450e97465a7b16727d023e721dd79d289a76e5887b57e56133d56"
+  },
+  "packager_sha256": "80da52ce9f953ddfa65a01ee144afe04536fd6db5756aea34ac9248b932699d8",
+  "scope": "Pinned SC3.14.1 native offline export/render; actual26 kick event/amp/rate/tail/seed checks, two buffer allocations/frees, exact V4 dry identity/additive return, finite stereo48kfloat/duration/headroom/ending and level-match checks. No supported studio preview/compare adapter or whole-song/live/Emacs/loading/reevaluation/emergency-stop/runtime-tier claim.",
+  "musical_acceptance": "V4 dub effects accepted; V5 kick noise/body/decay awaits user listening.",
+  "rights": "Existing Wave Alchemy kick and V4 recording; source credits apply. Restricted kick remains local/ignored. Noise is procedural. No new source, library, plugin or engine."
+}

@@ -1,0 +1,208 @@
+{
+  "created_utc": "2026-11-14T18:04:19.846487+00:00",
+  "run": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g",
+  "source_reference": "chat:2026-11-14-compact96-form-approved-build",
+  "base_commit": "006d44b0a7af1f762cd969c997802aec17a6ccb8",
+  "bpm": 132,
+  "bars": 96,
+  "notes": 473,
+  "boundary_edits": 2,
+  "complete_final_source_notes": 158,
+  "compiled_guide_definitions_identical": true,
+  "calibration_window_bars": [
+    69,
+    76
+  ],
+  "music_calibration_db": 3.2260150149829805,
+  "master_gain_db": 0.011283863833757271,
+  "calibrated_return_mix_rms": 0.10984710623677915,
+  "accepted_v8_target_rms": 0.10984710623677915,
+  "section_metrics": [
+    {
+      "section": "arrival",
+      "start_seconds": 0.35,
+      "seconds": 14.545454545454545,
+      "mix_rms_dbfs": -33.58703207480581,
+      "drums_rms_dbfs": -44.21010781842034,
+      "fugue_rms_dbfs": -33.94118679127914
+    },
+    {
+      "section": "groove",
+      "start_seconds": 14.895454545454545,
+      "seconds": 29.09090909090909,
+      "mix_rms_dbfs": -19.327476258100628,
+      "drums_rms_dbfs": -20.591988265505346,
+      "fugue_rms_dbfs": -25.340542727925243
+    },
+    {
+      "section": "dub",
+      "start_seconds": 43.986363636363635,
+      "seconds": 14.545454545454545,
+      "mix_rms_dbfs": -28.42739151971127,
+      "drums_rms_dbfs": -31.492707812846753,
+      "fugue_rms_dbfs": -31.313438822040666
+    },
+    {
+      "section": "development",
+      "start_seconds": 58.53181818181818,
+      "seconds": 29.09090909090909,
+      "mix_rms_dbfs": -20.042896580724047,
+      "drums_rms_dbfs": -21.54326582135407,
+      "fugue_rms_dbfs": -25.46682100590909
+    },
+    {
+      "section": "warp",
+      "start_seconds": 87.62272727272726,
+      "seconds": 29.09090909090909,
+      "mix_rms_dbfs": -23.635648598117225,
+      "drums_rms_dbfs": -24.756274143364752,
+      "fugue_rms_dbfs": -30.17266704903338
+    },
+    {
+      "section": "return",
+      "start_seconds": 116.71363636363635,
+      "seconds": 43.63636363636363,
+      "mix_rms_dbfs": -19.25654939480706,
+      "drums_rms_dbfs": -20.59187990878936,
+      "fugue_rms_dbfs": -25.117423815001704
+    },
+    {
+      "section": "dissolve",
+      "start_seconds": 160.35,
+      "seconds": 14.545454545454545,
+      "mix_rms_dbfs": -24.643183634398692,
+      "drums_rms_dbfs": -27.709547565756004,
+      "fugue_rms_dbfs": -27.606100230619965
+    }
+  ],
+  "outputs": {
+    "haunted-two-step-compact-v9-full.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.wav",
+      "sha256": "519c1731ab1972996b44f0bd9b77fba6d683cb025e86a4cfae4d0842249c55b4",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6930940747261047,
+      "peak_dbfs": -3.1841562785697706,
+      "ending_peak": 3.947764060097114e-10
+    },
+    "haunted-two-step-compact-v9-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-drums.wav",
+      "sha256": "87186a6506e4f76df68e0c926b1eeb76f50316fb0cdfc98281de25c0879fbdba",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6099929213523865,
+      "peak_dbfs": -4.293504094389091,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-compact-v9-fugue.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-fugue.wav",
+      "sha256": "d142890305b98ce5392ce36c180da26ce1ebb92f980fb8a09a28ec25c70fd5a2",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.1897013634443283,
+      "peak_dbfs": -14.438590953737531,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-compact-v9-shared-room.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-shared-room.wav",
+      "sha256": "c58d58b9504ccf8ceea9f8337a7e2c8357c532a584e9be52fb47780bb6dd98bf",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.05262098088860512,
+      "peak_dbfs": -25.57682121298118,
+      "ending_peak": 3.947764060097114e-10
+    },
+    "haunted-two-step-compact-v9-rainbow.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-rainbow.wav",
+      "sha256": "2cf97f041cb97b74dc1d7e9eb3dfc54748e87fb132a73d8a5b22d08ee856942a",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.04213348776102066,
+      "peak_dbfs": -27.507451779879112,
+      "ending_peak": 1.7447568593442035e-22
+    },
+    "haunted-two-step-compact-v9-shaker.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-shaker.wav",
+      "sha256": "5d5b16dc63741fca45df7bd12f561e239fc923f625d7fd777c38b482fe659c45",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.05947107821702957,
+      "peak_dbfs": -24.513883752475735,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-compact-v9-core.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-core.wav",
+      "sha256": "0666997407e9606cf55053cab199b6e9d0bdc3129d53c08e596e1fed837169c0",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6076318621635437,
+      "peak_dbfs": -4.3271892255133775,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-compact-v9-warp-return.wav": {
+      "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-warp-return.wav",
+      "sha256": "3f6624fea7c487bb78af5407aa7feaf95a1f2bd0cc29601671d685b0eb56b3e6",
+      "seconds": 58.1818125,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6728600859642029,
+      "edited_entry": 0.02,
+      "edited_exit": 0.15,
+      "source_start_frame": 3856800,
+      "source_end_frame": 6649527,
+      "warp_seconds": 7.2727272727272725,
+      "return_seconds": 36.36363636363636
+    }
+  },
+  "mp3": {
+    "path": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.mp3",
+    "sha256": "e7148199db2ff28173c78d8b9900c7829da9d5af5d170018bf1ffa0edf3cbba2"
+  },
+  "loop_preparation": {
+    "source": "Accepted V7/V8 processed rhythm stems; native32-bar fugue retained",
+    "rights": "Derived Wave Alchemy/private credited drums. Local/ignored; no raw redistribution. Original native shaker and notes.",
+    "recorded_loops": true,
+    "whole_song_motion_resimulated": false,
+    "seam_reports": {
+      "core": {
+        "frames": 698182,
+        "seam_seconds": 0.006,
+        "source_start": 0.26999999999999996,
+        "rotated_frames": 349091,
+        "only_seam_samples_changed": true,
+        "max_change": 0.006358900351548817
+      },
+      "shaker": {
+        "frames": 698182,
+        "seam_seconds": 0.006,
+        "source_start": 0.26999999999999996,
+        "rotated_frames": 349091,
+        "only_seam_samples_changed": true,
+        "max_change": 0.00022869992043577465
+      }
+    },
+    "calibration_music_db": 3.2260150149829805,
+    "source_reference": "chat:2026-11-14-compact96-form-approved-build"
+  },
+  "logs": {
+    "full-render.log": "cedda0d9686ea1a1bf84d2f6ee20b1ea206c83078ee8590880d5a32683f631a1",
+    "blend-render.log": "4adb76961dddc2ed1f997216881a6f759a90e18114e0b929035ec823b206d4ef",
+    "mp3.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "full-language.log": "9245f0fa8bc26a642c57579c985c0d792fe66b9ee7ccd43fc8778dded8986c5d",
+    "guide-render.log": "b014bba92152ed847afed7532534958e7c6c84ddd43aaa261445df2f4f7bfb62",
+    "blend-language.log": "196f62a972216b7f601a2c6ae1c82251c4707161656e67dee9b03c7491c0d14e"
+  },
+  "scope": "Full native96-bar arrangement/render and independent actual-score/source/audio checks passed; no live/Emacs or unsupported studio tier claim.",
+  "musical_status": "Compact form approved; first rendered arrangement/per-section choices await listening.",
+  "run_verification_scope_at_export": "Full96-bar native offline arrangement/render plus actual-master excerpt; actual event/source/audio verification pending independent checker. No live/Emacs or unsupported studio-tier claim.",
+  "independent_integration_check": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/checks/integration.json",
+  "review": "tracks/haunted-two-step/docs/compact-song-v9-review.md",
+  "review_resolution": "80ms half-speed phase lag corrected; old score regression failed then final OSC/audio checks passed."
+}

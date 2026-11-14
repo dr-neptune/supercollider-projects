@@ -1,0 +1,5 @@
+# Redistributable CC0 derivatives and credited existing voice cycles.
+!samples/prepared-v1/*.wav
+!samples/voice/*.wav
+# Wave Alchemy permits musical recordings, not raw-sample redistribution.
+/samples/private-tanzbar/

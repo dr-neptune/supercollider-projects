@@ -1,0 +1,565 @@
+{
+  "created_utc": "2026-11-09T15:07:36.735749+00:00",
+  "run": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "source_reference": "chat:2026-11-09-fugue-sound-liked-looser-phrasing-shaker",
+  "bpm": 132,
+  "bars": 8,
+  "source_passage": "Fugue bars5\u201312 with four earlier bars filling music effects,350ms lead-in and7.24s release.",
+  "source_note_files_unchanged": true,
+  "accepted_note_count": 158,
+  "performed_prefix_note_count": 53,
+  "performed_selected_note_count": 46,
+  "performance_changes": [
+    {
+      "node": 5060,
+      "beat": -3.0733640077329485e-10,
+      "voice": 1,
+      "delta_ms": 0.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5061,
+      "beat": 2.99999999997206,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 0.9325
+    },
+    {
+      "node": 5062,
+      "beat": 3.999999999552965,
+      "voice": 1,
+      "delta_ms": 8.0,
+      "amp_ratio": 0.91
+    },
+    {
+      "node": 5063,
+      "beat": 5.99999999973923,
+      "voice": 1,
+      "delta_ms": 13.0,
+      "amp_ratio": 0.935
+    },
+    {
+      "node": 5064,
+      "beat": 9.999999999599533,
+      "voice": 1,
+      "delta_ms": 12.0,
+      "amp_ratio": 0.995
+    },
+    {
+      "node": 5065,
+      "beat": 10.999999999692665,
+      "voice": 1,
+      "delta_ms": 9.0,
+      "amp_ratio": 1.0125
+    },
+    {
+      "node": 5066,
+      "beat": 11.999999999785796,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 1.03
+    },
+    {
+      "node": 5001,
+      "beat": 15.999999999646098,
+      "voice": 0,
+      "delta_ms": 12.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5067,
+      "beat": 15.999999999646098,
+      "voice": 1,
+      "delta_ms": 0.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5068,
+      "beat": 17.99999999983236,
+      "voice": 1,
+      "delta_ms": 4.0,
+      "amp_ratio": 0.9550000000000001
+    },
+    {
+      "node": 5002,
+      "beat": 18.999999999925496,
+      "voice": 0,
+      "delta_ms": -1.5,
+      "amp_ratio": 1.02
+    },
+    {
+      "node": 5069,
+      "beat": 18.999999999925496,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 0.9325
+    },
+    {
+      "node": 5003,
+      "beat": 19.9999999995064,
+      "voice": 0,
+      "delta_ms": -6.0,
+      "amp_ratio": 1.04
+    },
+    {
+      "node": 5070,
+      "beat": 19.9999999995064,
+      "voice": 1,
+      "delta_ms": 8.0,
+      "amp_ratio": 0.91
+    },
+    {
+      "node": 5004,
+      "beat": 21.999999999692665,
+      "voice": 0,
+      "delta_ms": 5.0,
+      "amp_ratio": 0.97
+    },
+    {
+      "node": 5071,
+      "beat": 21.999999999692665,
+      "voice": 1,
+      "delta_ms": 13.0,
+      "amp_ratio": 0.935
+    },
+    {
+      "node": 5072,
+      "beat": 23.99999999987893,
+      "voice": 1,
+      "delta_ms": 18.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5073,
+      "beat": 24.99999999997206,
+      "voice": 1,
+      "delta_ms": 15.0,
+      "amp_ratio": 0.9775
+    },
+    {
+      "node": 5005,
+      "beat": 25.999999999552966,
+      "voice": 0,
+      "delta_ms": 23.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5074,
+      "beat": 25.999999999552966,
+      "voice": 1,
+      "delta_ms": 12.0,
+      "amp_ratio": 0.995
+    },
+    {
+      "node": 5006,
+      "beat": 26.9999999996461,
+      "voice": 0,
+      "delta_ms": 26.5,
+      "amp_ratio": 0.99
+    },
+    {
+      "node": 5075,
+      "beat": 26.9999999996461,
+      "voice": 1,
+      "delta_ms": 9.0,
+      "amp_ratio": 1.0125
+    },
+    {
+      "node": 5007,
+      "beat": 27.99999999973923,
+      "voice": 0,
+      "delta_ms": 30.0,
+      "amp_ratio": 1.02
+    },
+    {
+      "node": 5076,
+      "beat": 27.99999999973923,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 1.03
+    },
+    {
+      "node": 5077,
+      "beat": 29.999999999925496,
+      "voice": 1,
+      "delta_ms": 3.0,
+      "amp_ratio": 1.0150000000000001
+    },
+    {
+      "node": 5008,
+      "beat": 31.999999999599535,
+      "voice": 0,
+      "delta_ms": 12.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5078,
+      "beat": 31.999999999599535,
+      "voice": 1,
+      "delta_ms": 0.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5126,
+      "beat": 31.999999999599535,
+      "voice": 2,
+      "delta_ms": 4.0,
+      "amp_ratio": 0.97
+    },
+    {
+      "node": 5009,
+      "beat": 33.9999999997858,
+      "voice": 0,
+      "delta_ms": 3.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5079,
+      "beat": 33.9999999997858,
+      "voice": 1,
+      "delta_ms": 4.0,
+      "amp_ratio": 0.9550000000000001
+    },
+    {
+      "node": 5010,
+      "beat": 34.99999999987893,
+      "voice": 0,
+      "delta_ms": -1.5,
+      "amp_ratio": 1.02
+    },
+    {
+      "node": 5080,
+      "beat": 34.99999999987893,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 0.9325
+    },
+    {
+      "node": 5127,
+      "beat": 34.99999999987893,
+      "voice": 2,
+      "delta_ms": 6.25,
+      "amp_ratio": 0.9924999999999999
+    },
+    {
+      "node": 5011,
+      "beat": 35.99999999997206,
+      "voice": 0,
+      "delta_ms": -6.0,
+      "amp_ratio": 1.04
+    },
+    {
+      "node": 5081,
+      "beat": 35.99999999997206,
+      "voice": 1,
+      "delta_ms": 8.0,
+      "amp_ratio": 0.91
+    },
+    {
+      "node": 5128,
+      "beat": 35.99999999997206,
+      "voice": 2,
+      "delta_ms": 7.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5012,
+      "beat": 37.99999999964609,
+      "voice": 0,
+      "delta_ms": 5.0,
+      "amp_ratio": 0.97
+    },
+    {
+      "node": 5129,
+      "beat": 37.99999999964609,
+      "voice": 2,
+      "delta_ms": 9.5,
+      "amp_ratio": 0.97
+    },
+    {
+      "node": 5013,
+      "beat": 39.99999999983236,
+      "voice": 0,
+      "delta_ms": 16.0,
+      "amp_ratio": 0.9
+    },
+    {
+      "node": 5082,
+      "beat": 39.99999999983236,
+      "voice": 1,
+      "delta_ms": 18.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5014,
+      "beat": 40.99999999992549,
+      "voice": 0,
+      "delta_ms": 19.5,
+      "amp_ratio": 0.93
+    },
+    {
+      "node": 5083,
+      "beat": 40.99999999992549,
+      "voice": 1,
+      "delta_ms": 15.0,
+      "amp_ratio": 0.9775
+    },
+    {
+      "node": 5015,
+      "beat": 41.9999999995064,
+      "voice": 0,
+      "delta_ms": 23.0,
+      "amp_ratio": 0.96
+    },
+    {
+      "node": 5084,
+      "beat": 41.9999999995064,
+      "voice": 1,
+      "delta_ms": 12.0,
+      "amp_ratio": 0.995
+    },
+    {
+      "node": 5130,
+      "beat": 41.9999999995064,
+      "voice": 2,
+      "delta_ms": 9.0,
+      "amp_ratio": 0.97
+    },
+    {
+      "node": 5016,
+      "beat": 42.99999999959953,
+      "voice": 0,
+      "delta_ms": 26.5,
+      "amp_ratio": 0.99
+    },
+    {
+      "node": 5085,
+      "beat": 42.99999999959953,
+      "voice": 1,
+      "delta_ms": 9.0,
+      "amp_ratio": 1.0125
+    },
+    {
+      "node": 5131,
+      "beat": 42.99999999959953,
+      "voice": 2,
+      "delta_ms": 7.5,
+      "amp_ratio": 0.985
+    },
+    {
+      "node": 5017,
+      "beat": 43.99999999969266,
+      "voice": 0,
+      "delta_ms": 30.0,
+      "amp_ratio": 1.02
+    },
+    {
+      "node": 5086,
+      "beat": 43.99999999969266,
+      "voice": 1,
+      "delta_ms": 6.0,
+      "amp_ratio": 1.03
+    },
+    {
+      "node": 5132,
+      "beat": 43.99999999969266,
+      "voice": 2,
+      "delta_ms": 6.0,
+      "amp_ratio": 1.0
+    },
+    {
+      "node": 5018,
+      "beat": 45.99999999987892,
+      "voice": 0,
+      "delta_ms": 21.0,
+      "amp_ratio": 0.99
+    },
+    {
+      "node": 5087,
+      "beat": 45.99999999987892,
+      "voice": 1,
+      "delta_ms": 3.0,
+      "amp_ratio": 1.0150000000000001
+    }
+  ],
+  "onset_curves_ms": [
+    [
+      12,
+      -6,
+      16,
+      30,
+      12
+    ],
+    [
+      0,
+      8,
+      18,
+      6,
+      0
+    ],
+    [
+      4,
+      7,
+      12,
+      6,
+      4
+    ]
+  ],
+  "amp_curves": [
+    [
+      0.96,
+      1.04,
+      0.9,
+      1.02,
+      0.96
+    ],
+    [
+      1,
+      0.91,
+      0.96,
+      1.03,
+      1
+    ],
+    [
+      0.97,
+      1,
+      0.94,
+      1,
+      0.97
+    ]
+  ],
+  "note_order_pitches_durations_other_controls_unchanged": true,
+  "drum_counts": {
+    "retained_kicks": 16,
+    "retained_snare": 16,
+    "clap": 8,
+    "shaker": 128
+  },
+  "drum_amp_changes_db": {
+    "snare": -2,
+    "clap": -8,
+    "kick": 0
+  },
+  "drum_onsets_and_other_controls_unchanged": true,
+  "original_v5_kick_return_identity_verified": true,
+  "shaker": {
+    "source": "Original seeded native noise/rattle synthesis",
+    "swing": 0.57,
+    "step_beats": 0.25,
+    "accent": [
+      1,
+      0.3,
+      0.66,
+      0.38
+    ],
+    "quarter_note_anchors": true
+  },
+  "rhythm_source_rotation_bars": 4,
+  "percussion_exit_fade_seconds": 0.08,
+  "music_level_compensation_db": 0.17965776822929447,
+  "drum_level_compensation_db": 0.16496540750242072,
+  "comparison_gains_db": {
+    "previous": 0.0,
+    "original_phrasing": 0.00493271222896958,
+    "relaxed_phrasing": 0.014553624189709952,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "previous": 0.10984710626441513,
+    "original_phrasing": 0.10984710626441513,
+    "relaxed_phrasing": 0.10984710626441516
+  },
+  "comparison_second_pass_seconds": 22.935458333333333,
+  "comparison_second_music_seconds": 23.28545833333333,
+  "lower_voice_entry_seconds": {
+    "original": 7.622727272727272,
+    "relaxed": 7.626727272727272
+  },
+  "output_files": {
+    "haunted-two-step-shaker-v4-original-phrasing.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-original-phrasing.wav",
+      "sha256": "b4eac6b75c2ccf60e3475609418029235817242e8f2242a88f1d848ee79d95af",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.543445885181427,
+      "peak_dbfs": -5.296873905046895,
+      "ending_peak": 3.1535662969872646e-10
+    },
+    "haunted-two-step-shaker-v4-relaxed-phrasing.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-relaxed-phrasing.wav",
+      "sha256": "068131c94ca5b24de4955628d949d4ed34d875ef14874b2430b71b5ee563a150",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5376380681991577,
+      "peak_dbfs": -5.390199761007901,
+      "ending_peak": 2.4046406532640674e-10
+    },
+    "haunted-two-step-shaker-v4-previous-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-previous-mix.wav",
+      "sha256": "09b12c711b7da5c03f98f8228cb1107093a1f6d3a6663eebb5b55fa0ceceba03",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5816659331321716,
+      "peak_dbfs": -4.706527422191888,
+      "ending_peak": 3.1517757848043004e-10
+    },
+    "haunted-two-step-shaker-v4-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-drums.wav",
+      "sha256": "7c29b5550db1d735315ad649cce0b1113861cc051dbdc9bd1beaf0a2d5a72f06",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.40264666080474854,
+      "peak_dbfs": -7.901517964218119,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-shaker-v4-relaxed-music.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-relaxed-music.wav",
+      "sha256": "c1986e245d7edd62cd07d6b607516953c398b24f368868bc008ec4180992e7d0",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.27764657139778137,
+      "peak_dbfs": -11.13015370348743,
+      "ending_peak": 2.4046406532640674e-10
+    },
+    "haunted-two-step-shaker-v4-phrasing-comparison.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-phrasing-comparison.wav",
+      "sha256": "76f1b0a1dccf597ac34cd02d7cdb9f9f79104658670cae111f1d7ea1ac2125e9",
+      "seconds": 45.07091666666667,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.543445885181427,
+      "peak_dbfs": -5.296873905046895,
+      "ending_peak": 2.4046406532640674e-10
+    },
+    "haunted-two-step-shaker-v4-drums-comparison.wav": {
+      "path": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-drums-comparison.wav",
+      "sha256": "c19f7979cea7fb5564afdfdc1c9b45422c7f9547c132e151f42372a6311607eb",
+      "seconds": 45.07091666666667,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5816659331321716,
+      "peak_dbfs": -4.706527422191888,
+      "ending_peak": 3.1535662969872646e-10
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "logs": {
+    "pulse-worn-language.log": "fc9bbd738aea3fd6fbe1beac8602e7403967b37bc8079330ecf7327b1ab25533",
+    "shaker-language.log": "f5616b2814a1d51fef04134f18141352e6fc06aa56f6b53f5dab49a9fd7fb46b",
+    "pulse-worn-render.log": "9d8bd65676b8a2f923dd9aea5e01215cc848cf9132e76dfde9521a86e8816dfb",
+    "pulse-drums-render.log": "6c545fcfd5fa3201d06c7daef2095854c1f18edab57605a1434b59f33f1ea41b",
+    "performed-effects-language.log": "09a32457920f094fa6d32ea0546aa80dccb4f4c40bd5556702365418495945e6",
+    "performed-guide-render.log": "f960bf7b8c4c696b7e046d2ba84778ed5b2343915035376b622b728c46bb57a3",
+    "performed-effects-render.log": "36554f2c3698c1cdf0f0f7e8eaded636bb20d1460c4f891197f6880dc9281f6d"
+  },
+  "scope": "Pinned native offline short rhythm/performance audition. Existing guide/wear/effects retained; no new guitar engine, artist recording, full-song integration or live/Emacs/runtime lifecycle claim.",
+  "reference": "https://aphextwin.bandcamp.com/track/minipops-67-1202-source-field-mix",
+  "rights": "Only existing credited private/CC0 sources plus original procedural shaker. No artist recording sampled/transcribed or new acquisition; restricted derivatives remain local/ignored.",
+  "musical_status": "Fugue notes and sound liked; new drum arrangement/shaker/performance are assistant proposals awaiting listening."
+}

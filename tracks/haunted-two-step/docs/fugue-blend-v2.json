@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-11-09T01:17:28.993254+00:00",
+  "run": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz",
+  "source_reference": "chat:2026-11-08-fugue-notes-great-needs-blending",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "bpm": 132,
+  "bars": 8,
+  "source_passage": "Accepted fugue V1 bars5\u201312, with bars1\u20134 filling effects and350ms delivered lead-in.",
+  "accepted_composition_notes": 158,
+  "selected_musical_notes": 46,
+  "written_notes_unchanged": true,
+  "accepted_score_audio_identity_verified": true,
+  "source_raw_sha256": "c8c7c7d2059d4ef72bea0f75bae22188446d4818ad48c14d29654616f8136cf0",
+  "processing": {
+    "soft_saturation_drive": 1.65,
+    "body_lowpass_hz": 3200,
+    "body_eq_hz": 1050,
+    "body_eq_db": -1.8,
+    "chorus_ms": [
+      13,
+      19
+    ],
+    "chorus_modulation_ms": [
+      1,
+      1.3
+    ],
+    "chorus_hz": [
+      0.21,
+      0.17
+    ],
+    "chorus_level": 0.16,
+    "early_level": 0.09,
+    "delay_beats": [
+      0.75,
+      1
+    ],
+    "delay_seconds": [
+      0.3409090909090909,
+      0.45454545454545453
+    ],
+    "delay_decay_seconds": 1.15,
+    "delay_level": 0.18,
+    "room_t60": 3,
+    "predelay_ms": 24,
+    "room_level": 0.42,
+    "wet_duck_range": [
+      0.48,
+      1
+    ]
+  },
+  "reference_playback_max_error": 0.0,
+  "dry_drum_max_error": 0.0,
+  "stem_sum_max_error": 4.470348358154297e-08,
+  "preroll_seconds": 7.622727272727272,
+  "source_exit_fade_seconds": 0.002,
+  "source_input_zero_after_phrase": true,
+  "music_start": 0.35,
+  "third_voice_entry": 7.622727272727272,
+  "music_end": 14.895454545454545,
+  "tail_seconds": 7.2,
+  "gains_db": {
+    "candidate": -3.970505173045881,
+    "reference": -4.300915404350763,
+    "relative_candidate": 0.3304102313048829,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "candidate": 0.10984710626591417,
+    "reference": 0.10984710626591417
+  },
+  "added_wet_first_release_second_rms": 0.008627916364524972,
+  "comparison_new_pass_seconds": 22.895458333333334,
+  "comparison_new_music_seconds": 23.245458333333332,
+  "outputs": {
+    "haunted-two-step-fugue-blend-v2-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-mix.wav",
+      "sha256": "61f3046ec392a0f1a1f22d7cc95f7b3bff891420c399edd2e56665e84f238a1d",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4224007725715637,
+      "peak_dbfs": -7.485505922966883,
+      "ending_peak": 2.9098082277023707e-10
+    },
+    "haunted-two-step-fugue-blend-v2-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-reference.wav",
+      "sha256": "351e3b9e7024b23600fc7237e85b099ffb4bf07b4d000b1a15a5e7f46cbf0289",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.40032607316970825,
+      "peak_dbfs": -7.951722468945844,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-blend-v2-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-drums.wav",
+      "sha256": "a4b814ee35a92f5275a12383b9d033e505b04577f42b485adff5a9304d0cda67",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.18929791450500488,
+      "peak_dbfs": -14.457083412637171,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-blend-v2-music.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-music.wav",
+      "sha256": "911ba000d191d75cec03b6d94b38304d8ddfcb75c0bdcff1b97daffbf7858e8e",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.30680009722709656,
+      "peak_dbfs": -10.262890141841524,
+      "ending_peak": 2.9098082277023707e-10
+    },
+    "haunted-two-step-fugue-blend-v2-wet-return.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-wet-return.wav",
+      "sha256": "f3477f0a778b8ebf3d58559b6007a9d770915df68391c129998cfd186b38904e",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.12877438962459564,
+      "peak_dbfs": -17.80340999894157,
+      "ending_peak": 2.9098082277023707e-10
+    },
+    "haunted-two-step-fugue-blend-v2-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-before-after.wav",
+      "sha256": "2e7f8d3255be1b780b6465db990915eafcc8c50985ab218c2eafc3fc64f129f2",
+      "seconds": 44.990916666666664,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4224007725715637,
+      "peak_dbfs": -7.485505922966883,
+      "ending_peak": 2.9098082277023707e-10
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "generated_source": {
+    "path": "accepted-bars01-12-source-six-channel.wav",
+    "sha256": "fd8c3ce6d9705831f28f6348a7f8086fda867d2fbe8e62c9bee54c5f27c33ad2",
+    "seconds": 29.3681875,
+    "source_end_seconds": 22.168181818181818,
+    "source_exit_fade_seconds": 0.002,
+    "release_seconds": 7.2,
+    "identical_before_exit_fade": true,
+    "original_raw_reconstructs_accepted_master": true
+  },
+  "logs": {
+    "blend-render.log": "3c9a75a227fb844ee117b4e8013058adffddd2518be46451a5d823320fdd0216",
+    "blend-language.log": "66215cfa2f651a6da44f2ab94d7c803a0a5e688da192ca538d85a99135fe285f"
+  },
+  "scope": "Pinned native offline effects audition of an exact accepted recording. No musical-event rewrite, engine replacement, guitar-source audition, full-song integration or live/runtime/Emacs/lifecycle claim.",
+  "rights": "Existing original fugue recording/guide synthesis and credited local sparse drums only. Private Wave Alchemy derivative remains local/ignored; no new sample or engine acquired.",
+  "musical_status": "Fugue notes accepted; effects/body and blend await listening. EBow-style guitar remains the selected direction, not an achieved sound claim."
+}

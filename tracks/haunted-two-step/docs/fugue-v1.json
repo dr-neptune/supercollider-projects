@@ -1,0 +1,573 @@
+{
+  "created_utc": "2026-11-08T23:49:01.792581+00:00",
+  "run": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "source_reference": "chat:2026-11-08-ebow-direction-compose-fugue-first",
+  "bpm": 132,
+  "bars": 32,
+  "notes": 158,
+  "form": [
+    {
+      "start_bar": 1,
+      "bars": 12,
+      "name": "three-voice exposition"
+    },
+    {
+      "start_bar": 13,
+      "bars": 4,
+      "name": "descending episode"
+    },
+    {
+      "start_bar": 17,
+      "bars": 4,
+      "name": "tonal inversion"
+    },
+    {
+      "start_bar": 21,
+      "bars": 8,
+      "name": "stretto and augmentation"
+    },
+    {
+      "start_bar": 29,
+      "bars": 4,
+      "name": "suspended dominant and quiet tonic"
+    }
+  ],
+  "entries": [
+    {
+      "voice": "middle",
+      "beat": 0,
+      "bar": 1.0,
+      "role": "subject",
+      "transpose": 0,
+      "duration_scale": 1
+    },
+    {
+      "voice": "upper",
+      "beat": 16,
+      "bar": 5.0,
+      "role": "real-answer",
+      "transpose": 7,
+      "duration_scale": 1
+    },
+    {
+      "voice": "lower",
+      "beat": 32,
+      "bar": 9.0,
+      "role": "subject",
+      "transpose": -12,
+      "duration_scale": 1
+    },
+    {
+      "voice": "upper",
+      "beat": 64,
+      "bar": 17.0,
+      "role": "tonal-inversion",
+      "transpose": 0,
+      "duration_scale": 1
+    },
+    {
+      "voice": "upper",
+      "beat": 80,
+      "bar": 21.0,
+      "role": "stretto-subject",
+      "transpose": 12,
+      "duration_scale": 1
+    },
+    {
+      "voice": "middle",
+      "beat": 88,
+      "bar": 23.0,
+      "role": "stretto-subject",
+      "transpose": 0,
+      "duration_scale": 1
+    },
+    {
+      "voice": "lower",
+      "beat": 80,
+      "bar": 21.0,
+      "role": "augmented-subject",
+      "transpose": -24,
+      "duration_scale": 2
+    }
+  ],
+  "subject": [
+    [
+      0,
+      66,
+      3
+    ],
+    [
+      3,
+      73,
+      1
+    ],
+    [
+      4,
+      71,
+      2
+    ],
+    [
+      6,
+      69,
+      4
+    ],
+    [
+      10,
+      73,
+      1
+    ],
+    [
+      11,
+      64,
+      1
+    ],
+    [
+      12,
+      66,
+      4
+    ]
+  ],
+  "composition_audit": {
+    "note_counts": {
+      "upper": 59,
+      "middle": 66,
+      "lower": 33
+    },
+    "entries": [
+      {
+        "voice": "middle",
+        "beat": 0,
+        "bar": 1.0,
+        "role": "subject",
+        "transpose": 0,
+        "duration_scale": 1
+      },
+      {
+        "voice": "upper",
+        "beat": 16,
+        "bar": 5.0,
+        "role": "real-answer",
+        "transpose": 7,
+        "duration_scale": 1
+      },
+      {
+        "voice": "lower",
+        "beat": 32,
+        "bar": 9.0,
+        "role": "subject",
+        "transpose": -12,
+        "duration_scale": 1
+      },
+      {
+        "voice": "upper",
+        "beat": 64,
+        "bar": 17.0,
+        "role": "tonal-inversion",
+        "transpose": 0,
+        "duration_scale": 1
+      },
+      {
+        "voice": "upper",
+        "beat": 80,
+        "bar": 21.0,
+        "role": "stretto-subject",
+        "transpose": 12,
+        "duration_scale": 1
+      },
+      {
+        "voice": "middle",
+        "beat": 88,
+        "bar": 23.0,
+        "role": "stretto-subject",
+        "transpose": 0,
+        "duration_scale": 1
+      },
+      {
+        "voice": "lower",
+        "beat": 80,
+        "bar": 21.0,
+        "role": "augmented-subject",
+        "transpose": -24,
+        "duration_scale": 2
+      }
+    ],
+    "one_note_per_voice": true,
+    "subject_transformations_verified": true,
+    "vertical_seconds_sevenths": [
+      {
+        "beat": 41,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          57,
+          68
+        ],
+        "interval": 11
+      },
+      {
+        "beat": 52,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          54,
+          64
+        ],
+        "interval": 10
+      },
+      {
+        "beat": 58,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          52,
+          66
+        ],
+        "interval": 14
+      },
+      {
+        "beat": 67,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          52,
+          62
+        ],
+        "interval": 10
+      },
+      {
+        "beat": 91,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          47,
+          73
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 92,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          45,
+          71
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 102,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          40,
+          66
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 114,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          50,
+          61
+        ],
+        "interval": 11
+      },
+      {
+        "beat": 116,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          49,
+          59
+        ],
+        "interval": 10
+      },
+      {
+        "beat": 117,
+        "voices": [
+          "lower",
+          "middle"
+        ],
+        "pitches": [
+          49,
+          59
+        ],
+        "interval": 10
+      },
+      {
+        "beat": 50,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          50,
+          76
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 58,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          52,
+          74
+        ],
+        "interval": 22
+      },
+      {
+        "beat": 88,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          47,
+          81
+        ],
+        "interval": 34
+      },
+      {
+        "beat": 90,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          47,
+          85
+        ],
+        "interval": 38
+      },
+      {
+        "beat": 106,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          42,
+          68
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 110,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          42,
+          68
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 111,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          42,
+          64
+        ],
+        "interval": 22
+      },
+      {
+        "beat": 123,
+        "voices": [
+          "lower",
+          "upper"
+        ],
+        "pitches": [
+          42,
+          68
+        ],
+        "interval": 26
+      },
+      {
+        "beat": 40,
+        "voices": [
+          "middle",
+          "upper"
+        ],
+        "pitches": [
+          64,
+          78
+        ],
+        "interval": 14
+      },
+      {
+        "beat": 102,
+        "voices": [
+          "middle",
+          "upper"
+        ],
+        "pitches": [
+          66,
+          68
+        ],
+        "interval": 2
+      },
+      {
+        "beat": 123,
+        "voices": [
+          "middle",
+          "upper"
+        ],
+        "pitches": [
+          57,
+          68
+        ],
+        "interval": 11
+      }
+    ],
+    "parallel_perfect_intervals": [],
+    "scope": "Onset/sounding-note and exact transformation audit, not automatic certification of musical fit or strict species counterpoint."
+  },
+  "midi_roundtrip_equal": true,
+  "musicxml_roundtrip_equal": true,
+  "actual_osc_notes_equal_to_source": true,
+  "voice_render_onsets_checked": {
+    "upper": {
+      "notes": 59,
+      "first_note_seconds": 7.622727272727272,
+      "minimum_duration_beats": 1
+    },
+    "middle": {
+      "notes": 66,
+      "first_note_seconds": 0.35,
+      "minimum_duration_beats": 1
+    },
+    "lower": {
+      "notes": 33,
+      "first_note_seconds": 14.895454545454545,
+      "minimum_duration_beats": 1
+    }
+  },
+  "drum_source_sha256": "b60135bba5956f88913e8fdbee96bb5b708b914d41cc3e932bc842d2a3739c10",
+  "drum_source_unchanged": true,
+  "drum_gain_relative_to_cohesion_v2_db": -5.14249019929799,
+  "delivery_gain_db": -4.300915404350763,
+  "same_gain_on_all_outputs": true,
+  "guide": "Sustained sine/second-harmonic core from existing native round voice; no EBow or guitar-source claim. Direct guide dry; context uses retained worn music processor and sparse drums, no pad or separate bass pattern.",
+  "intentional_colour": "Extended pedal colours in bars21\u201326, including B over A in bar24 resolving to A; E(add9) colour in bar26. Contemporary tonal fugue, not a strict-species exercise.",
+  "outputs": {
+    "haunted-two-step-fugue-v1-sustained-guide.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-sustained-guide.wav",
+      "sha256": "bcf343690571054702972efad6d2912e3335c1cfcac3d2167c4bfd1d91e72be0",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.1762026846408844,
+      "peak_dbfs": -15.079749578429489,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-v1-in-context.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-in-context.wav",
+      "sha256": "9943ac6bfe0031ca18efdb5371f799eebf93795c9c79bf8c37f2203f0ae4c99e",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4095797836780548,
+      "peak_dbfs": -7.753229754206146,
+      "ending_peak": 7.904907848726666e-17
+    },
+    "haunted-two-step-fugue-v1-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-drums.wav",
+      "sha256": "fd920f83dafd6220c8b332c6077e1d75cb5fa49d20b62290d4dbf7a6a68f8183",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.18223229050636292,
+      "peak_dbfs": -14.787493321551462,
+      "ending_peak": 7.904907848726666e-17
+    },
+    "haunted-two-step-fugue-v1-upper.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-upper.wav",
+      "sha256": "028ea0a3336f7a709e2daab1a7f92deaa5b3251ececb9980e380ad0a22465768",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.061933230608701706,
+      "peak_dbfs": -24.161525307950477,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-v1-middle.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-middle.wav",
+      "sha256": "9ff8b03cbdf5204c5d881f212b51c59d5f40750a4a3b7b28f4623ee89321c3dc",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.0655059963464737,
+      "peak_dbfs": -23.674378867037753,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-v1-lower.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-lower.wav",
+      "sha256": "8bb59e63ff395568a99e0d736c699a2bdcd61e8644e0e7c56b445c109fea8992",
+      "seconds": 65.732,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.06869857013225555,
+      "peak_dbfs": -23.261046041962903,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-v1-exposition-bars05-12.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-exposition-bars05-12.wav",
+      "sha256": "4ddfd1592f3fc428a3a23b2d3ef4c7d732102da9d7338d780e321a9c3cb4df05",
+      "seconds": 15.045458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.40032607316970825,
+      "peak_dbfs": -7.951722468945844,
+      "ending_peak": 0.0
+    }
+  },
+  "excerpt": {
+    "source": "actual rendered in-context bars5\u201312",
+    "start_seconds": 7.622727272727272,
+    "end_seconds": 22.168181818181818,
+    "exit_fade_seconds": 0.7,
+    "added_silence_seconds": 0.5,
+    "third_voice_entry_seconds": 7.2727272727272725
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "osc_sha256": "58e87811aade74b931f52aa0566dedff66f96a3944621122b3e7e5b25621da05",
+  "logs": {
+    "fugue-render.log": "8f9f1d40d94800e0306cd72b37d49efb5a8aee20af7c4fe8ac6a0ff4e3b96d70",
+    "fugue-language.log": "173855802f35ccb1da5dee4f926e49cbdfec24050bfcd2edc3c973024b052784"
+  },
+  "scope": "Pinned native offline composition audition; score transforms and sound/event/export integrity checked. No guitar-source audition, full-song integration, live/Emacs/runtime/lifecycle claim. Musical fit awaits listening.",
+  "theory_references": [
+    "https://musictheory.pugetsound.edu/mt21c/FugueAnalysis.html",
+    "https://viva.pressbooks.pub/openmusictheorycopy/chapter/high-baroque-fugal-exposition/"
+  ],
+  "rights": "Original composition/guide synthesis. Only retained credited sparse drum derivative is sampled; private Wave Alchemy material stays local/ignored. No artist recording, new library or guitar sample acquired."
+}

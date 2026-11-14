@@ -1,0 +1,179 @@
+{
+  "created_utc": "2026-11-09T16:30:26.708293+00:00",
+  "run": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "source_reference": "chat:2026-11-09-v6-better-drums-still-7-fugue-10-thicker",
+  "bpm": 132,
+  "bars": 8,
+  "source_passage": "Fugue bars5\u201312; original performance, V6 rendered stems",
+  "settings": {
+    "kit_db": 4,
+    "extra_shaker_db": 6,
+    "shaker_total_change_from_v6_db": 10,
+    "body_band_hz": [
+      85,
+      2400
+    ],
+    "threshold": 0.035,
+    "slope_above": 0.28,
+    "clamp_seconds": 0.012,
+    "release_seconds": 0.16,
+    "saturation_drive": 5,
+    "makeup": 2.8,
+    "body_mix": 0.65,
+    "body_only_entry_fade_seconds": 0.02,
+    "body_only_exit_fade_seconds": 0.08
+  },
+  "original_fugue_and_reference_audio_identical_before_comparison_gain": true,
+  "original_dry_kit_and_shaker_preserved_apart_from_static_gains": true,
+  "accepted_notes_and_motion_model_hashes_unchanged": true,
+  "comparison_gain_db": {
+    "reference": 0.0,
+    "candidate": -3.258667185695106,
+    "gain_only_control": -1.712188192854477,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "reference": 0.10984710624043255,
+    "candidate": 0.10984710624043255,
+    "gain_only_control": 0.10984710624043256
+  },
+  "drum_metrics_before_comparison_gain": {
+    "previous": {
+      "rms_dbfs": -24.21555106163748,
+      "peak_dbfs": -7.835792184385132,
+      "crest_db": 16.37975887725235,
+      "body_band_rms_dbfs": -25.592796377551764,
+      "drums_to_fugue_rms_db": -3.363261567949573
+    },
+    "gain_only": {
+      "rms_dbfs": -20.18447385254123,
+      "peak_dbfs": -3.7590011348326744,
+      "crest_db": 16.425472717708555,
+      "body_band_rms_dbfs": -21.570899754650952,
+      "drums_to_fugue_rms_db": 0.6678156411466809
+    },
+    "candidate": {
+      "rms_dbfs": -17.64404968574579,
+      "peak_dbfs": -1.3456923277952697,
+      "crest_db": 16.29835735795052,
+      "body_band_rms_dbfs": -18.458592768686056,
+      "drums_to_fugue_rms_db": 3.208239807942119
+    }
+  },
+  "parallel_body_to_dry_core_rms_db": -5.581636037148959,
+  "music_start": 0.35,
+  "lower_voice_entry": 7.622727272727272,
+  "comparison_second_pass_seconds": 22.935458333333333,
+  "comparison_second_music_seconds": 23.28545833333333,
+  "outputs": {
+    "haunted-two-step-drum-body-v7-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-mix.wav",
+      "sha256": "c903cb41a72efad2db5f26398f4d50eaf1423ba1ed13a3059abc279a51b3d10c",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6807043552398682,
+      "peak_dbfs": -3.3408294142165023,
+      "ending_peak": 2.212401234436001e-10
+    },
+    "haunted-two-step-drum-body-v7-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-reference.wav",
+      "sha256": "28431c4b0764b6420e1aef6d58a6cc15037f5a8190ae58279a28805cc82da042",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.5252597332000732,
+      "peak_dbfs": -5.592517825144872,
+      "ending_peak": 3.1599273198068545e-10
+    },
+    "haunted-two-step-drum-body-v7-fugue.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-fugue.wav",
+      "sha256": "57a875d45668538ffadcd5893385a9b93d7de5452b2d7172094d0a5d192da2af",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.1923658847808838,
+      "peak_dbfs": -14.317438912607907,
+      "ending_peak": 2.1635317148938071e-10
+    },
+    "haunted-two-step-drum-body-v7-dry-core.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-dry-core.wav",
+      "sha256": "37841e99f0340c265ba4ed322793c610d7a15439f1de73c818146441d05b7ff6",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.43812915682792664,
+      "peak_dbfs": -7.167956884478995,
+      "ending_peak": 6.672174531624497e-12
+    },
+    "haunted-two-step-drum-body-v7-shaker.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-shaker.wav",
+      "sha256": "c287f5529a2b1de7d99292281cc85f9a816677673e3726e25a13a3d4b8fda41a",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.0546489879488945,
+      "peak_dbfs": -25.24835752781908,
+      "ending_peak": 2.067267866606294e-18
+    },
+    "haunted-two-step-drum-body-v7-parallel-body.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-parallel-body.wav",
+      "sha256": "303c7e49fafbc0ad7d747da67026a634b26c486c5b2ebffdc247e6c0f5bafa8c",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.3173293173313141,
+      "peak_dbfs": -9.969796051402465,
+      "ending_peak": 1.0070574582576874e-11
+    },
+    "haunted-two-step-drum-body-v7-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-drums.wav",
+      "sha256": "9c33869051300233a19eb54affaabad42d2383052fcd21fb1bbf679c2d5e62cf",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.5885481834411621,
+      "peak_dbfs": -4.604359528254177,
+      "ending_peak": 1.662812075531317e-11
+    },
+    "haunted-two-step-drum-body-v7-gain-only-control.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-gain-only-control.wav",
+      "sha256": "fc0899828d4e894056befc1c4f741826f18460d158010bc7c66a0e1631003b50",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6016120314598083,
+      "peak_dbfs": -4.413669740071798,
+      "ending_peak": 2.6000962494165947e-10
+    },
+    "haunted-two-step-drum-body-v7-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-before-after.wav",
+      "sha256": "c6fadb738aba1ce173ee6984212db51f5ad26b280943cd457646d5b5a9d204e0",
+      "seconds": 45.07091666666667,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6807043552398682,
+      "peak_dbfs": -3.3408294142165023,
+      "ending_peak": 2.212401234436001e-10
+    },
+    "haunted-two-step-drum-body-v7-gain-only-vs-body.wav": {
+      "path": "tracks/haunted-two-step/renders/drum-body-v7-w0h995fa/haunted-two-step-drum-body-v7-gain-only-vs-body.wav",
+      "sha256": "e9eb35f5406bb28a8c1166e4b9e8e6aa04927ded799ebf19fddddb047d486d0d",
+      "seconds": 45.07091666666667,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6807043552398682,
+      "peak_dbfs": -3.3408294142165023,
+      "ending_peak": 2.212401234436001e-10
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "logs": {
+    "body-language.log": "97b10da1f2588fffb8d958cd171480dcd3d84b25105306087d9eaebea64983e5",
+    "body-render.log": "1f14fc9588c434a4f34721ded11d48ee78a2d98b65e92ded0dac1f1225386569"
+  },
+  "scope": "One native score export and16-channel offline render; actual controls, source/stem/audio/hash checks. No new trigger/engine/sample or full-song/live lifecycle change.",
+  "musical_status": "V6 improvement acknowledged; balance/thickness V7 pending listening. Slosh motion remains accepted.",
+  "rights": "Original shaker model and existing privately credited drum recordings; no new source acquisition, raw redistribution or artist sampling."
+}

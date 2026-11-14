@@ -1,0 +1,183 @@
+{
+  "created_utc": "2026-11-09T16:38:17.817560+00:00",
+  "run": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "source_reference": "chat:2026-11-09-v7-fugue-separate-reverb-minus1db-rainbow",
+  "bpm": 132,
+  "bars": 8,
+  "source_passage": "Fugue bars5\u201312, V7 processed stems; new effects start from rest;3s extra release",
+  "dry_reference_drums_music_sample_identical_before_faders": true,
+  "accepted_note_and_motion_source_hashes_unchanged": true,
+  "actual_combined_fugue_and_effects_change_db": -1.0000000000000007,
+  "gains_db": {
+    "direct_fugue_and_combined_bus": -1.0380912334481305,
+    "room_calibration": -2.773843958177741,
+    "rainbow_calibration": -4.138016449787566
+  },
+  "return_rms_db_relative_to_direct": {
+    "shared_room": -17.0,
+    "rainbow": -19.0
+  },
+  "native_settings": {
+    "seed": 64192,
+    "room_t60": 3.1,
+    "room_predelay": 0.024,
+    "drum_room_send": 0.04,
+    "feedback_base": 0.55,
+    "feedback_magic_scale": 0.32,
+    "magic_base": 0.14,
+    "magic_peaks": [
+      0.34,
+      0.4
+    ],
+    "primary_tracking_tempo_scale": 0.9090909090909091,
+    "secondary_taps_seconds": [
+      0.3409090909090909,
+      0.5681818181818181
+    ],
+    "primary_pitch_cents": "4+magic*14+sinusoidal+-2.5",
+    "secondary_pitch": "octave up",
+    "pitch_windows_seconds": [
+      0.085,
+      0.12
+    ],
+    "new_return_final_fade": 0.6,
+    "new_return_zero_hold": 0.2
+  },
+  "comparison_gain_db": {
+    "reference": 0.0,
+    "candidate": 0.2994037608365034,
+    "minus1db_control": 0.29982993854619006,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "reference": 0.10984710623677917,
+    "candidate": 0.10984710623677915,
+    "minus1db_control": 0.10984710623677915
+  },
+  "late_new_return_peak_before_final_fade": 9.857178514405365e-07,
+  "music_start": 0.35,
+  "lower_voice_entry": 7.622727272727272,
+  "comparison_second_pass_seconds": 25.935458333333333,
+  "comparison_second_music_seconds": 26.28545833333333,
+  "outputs": {
+    "haunted-two-step-fugue-ghost-v8-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-mix.wav",
+      "sha256": "bb3022f748bcce9f0a6c0c68e13eea740126ee1160a3ee1e636621b9fa8ff0f2",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6794644594192505,
+      "peak_dbfs": -3.356665097445794,
+      "ending_peak": 2.0813267553876358e-08
+    },
+    "haunted-two-step-fugue-ghost-v8-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-reference.wav",
+      "sha256": "d9f7a727c62d15e15e5a50cd1649ca7758d08e1f5f0ee79e76ed0ef0c3bcc53a",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6807043552398682,
+      "peak_dbfs": -3.3408294142165023,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-ghost-v8-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-drums.wav",
+      "sha256": "9b5dfd5719e0dd8bc733a68492ae05573df66a563d3a09cde044e7d6b86995cb",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6091892123222351,
+      "peak_dbfs": -4.304955917304518,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-ghost-v8-direct-fugue.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-direct-fugue.wav",
+      "sha256": "55077d0656c4c91c5f1befe055f458d860993cc45cf36700e14f001bc8cc51ef",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.17668256163597107,
+      "peak_dbfs": -15.056126254799755,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-ghost-v8-shared-room.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-shared-room.wav",
+      "sha256": "c61a80c921974d50c8d46dbda3c983cd151e9df59bc338197b4f54b4bcbaa0b5",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.04218484088778496,
+      "peak_dbfs": -27.49687169239534,
+      "ending_peak": 2.0813271106590037e-08
+    },
+    "haunted-two-step-fugue-ghost-v8-rainbow.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-rainbow.wav",
+      "sha256": "339314960fd084f39439df14fdd2f07f0326c767d646d28b06eb43afd872243e",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.0334114246070385,
+      "peak_dbfs": -29.522100127593333,
+      "ending_peak": 4.555069598691664e-15
+    },
+    "haunted-two-step-fugue-ghost-v8-fugue-with-effects.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-fugue-with-effects.wav",
+      "sha256": "27ca035439ca173b42ec2bf7d09ba0155c17882b07fed9d19d6be9a6bc9769c4",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.18953633308410645,
+      "peak_dbfs": -14.446150516510015,
+      "ending_peak": 2.0813267553876358e-08
+    },
+    "haunted-two-step-fugue-ghost-v8-new-effects.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-new-effects.wav",
+      "sha256": "31656c830bfd030e2c1fd274c452c1f6a1a5a04d59e8e6a96acdeb7cc71fbce2",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.05709852650761604,
+      "peak_dbfs": -24.86750198144677,
+      "ending_peak": 2.0813267553876358e-08
+    },
+    "haunted-two-step-fugue-ghost-v8-minus1db-control.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-minus1db-control.wav",
+      "sha256": "a03ff8311894f76d8ba383a2c04cb70494429331c1344e2f5e647fd3a1bb4612",
+      "seconds": 25.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6839420199394226,
+      "peak_dbfs": -3.299614266406254,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-ghost-v8-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-before-after.wav",
+      "sha256": "894a142e9f7295a9c9ae630693c967d505a5356e00b1a64fc72fe3fe5c99a73e",
+      "seconds": 51.07091666666667,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6807043552398682,
+      "peak_dbfs": -3.3408294142165023,
+      "ending_peak": 2.0813267553876358e-08
+    },
+    "haunted-two-step-fugue-ghost-v8-minus1db-vs-ghost.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-minus1db-vs-ghost.wav",
+      "sha256": "a68f5f026938a724d3d1925b6cea9d7c1b610d3ba7a127674b1ebc3f0bb98ee9",
+      "seconds": 51.07091666666667,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6839420199394226,
+      "peak_dbfs": -3.299614266406254,
+      "ending_peak": 2.0813267553876358e-08
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "logs": {
+    "ghost-render.log": "e1a458c5f4c1a6173d7cb96445eaeaaec5f139d463ab836a21d9ff013a2369b8",
+    "ghost-language.log": "0af28620c869711b352dfb3e2302ff7d907837654d75428456a2e566981cb323"
+  },
+  "scope": "One native10-channel offline effects render/export, exact source identities, event/gain/stem/audio/hash checks. No new trigger/engine/sample, full-song or live-runtime integration.",
+  "musical_status": "V7 still spatially disconnected per user; V8 effects/level choices pending listening. Notes/groove/slosh preserved.",
+  "rights": "Existing original native Rainbow-inspired network and privately credited drums; no hardware emulation claim, new sample, artist sampling or redistribution."
+}

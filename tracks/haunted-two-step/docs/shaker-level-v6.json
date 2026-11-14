@@ -1,0 +1,104 @@
+{
+  "created_utc": "2026-11-09T16:18:12.217564+00:00",
+  "run": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o",
+  "source_reference": "chat:2026-11-09-slosh-motion-accepted-raise-shaker-level",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "bpm": 132,
+  "bars": 8,
+  "shaker_motion_model_and_excitation_unchanged": true,
+  "source_sampled_hits_unchanged": 60,
+  "contribution_method": "Difference of accepted with-shaker and source-removed renders through identical shared drum space/wear. Includes small nonlinear interactions attributable to shaker; not an isolated raw instrument claim.",
+  "gain_change_db": 8,
+  "actual_measured_gain_db": 7.999999747400509,
+  "non_shaker_background_and_fugue_identical_before_matching": true,
+  "music_start": 0.35,
+  "lower_voice_entry": 7.622727272727272,
+  "comparison_new_pass_seconds": 22.935458333333333,
+  "comparison_new_music_seconds": 23.28545833333333,
+  "gains_db": {
+    "reference": 0.0,
+    "candidate": -0.002779757458336937,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "reference": 0.10984710624854746,
+    "candidate": 0.10984710624854747
+  },
+  "shaker_to_fugue_rms_db": {
+    "previous": -37.49853369967783,
+    "candidate": -29.498533952194336
+  },
+  "outputs": {
+    "haunted-two-step-shaker-level-v6-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-mix.wav",
+      "sha256": "9be40ccab9c228c10f1807d099c26999b147dc465f6030ae1070fb4ffeed0b2e",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.5252597332000732,
+      "peak_dbfs": -5.592517825144872,
+      "ending_peak": 3.1599273198068545e-10
+    },
+    "haunted-two-step-shaker-level-v6-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-reference.wav",
+      "sha256": "14e48efd3be4ecf4b3a325c59a13c00bb79a02a07afd6301fa6d7faf544aad3b",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.523250162601471,
+      "peak_dbfs": -5.625812560620278,
+      "ending_peak": 3.160938732982288e-10
+    },
+    "haunted-two-step-shaker-level-v6-shaker.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-shaker.wav",
+      "sha256": "03fbb17a4efa94b8feb7a6a4afc71f6f8aa209b0a04ecc45e6fe9e2a3b310a0c",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.025148697197437286,
+      "peak_dbfs": -31.989690164144445,
+      "ending_peak": 9.513276011977426e-19
+    },
+    "haunted-two-step-shaker-level-v6-fixed-background.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-fixed-background.wav",
+      "sha256": "2ee972667eb1e3472cb0417c4ca86374b1c5d42a9da222e7b5b8f3761031fff4",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.5216599702835083,
+      "peak_dbfs": -5.652249754031576,
+      "ending_peak": 3.1599273198068545e-10
+    },
+    "haunted-two-step-shaker-level-v6-fixed-fugue.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-fixed-fugue.wav",
+      "sha256": "acc4f7b3342e177e5f2aa272dcc7f8014fe9c0243dac4389c5ef323ec1718d8c",
+      "seconds": 22.135458333333332,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.2799377143383026,
+      "peak_dbfs": -11.058771753746939,
+      "ending_peak": 3.148448723955255e-10
+    },
+    "haunted-two-step-shaker-level-v6-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/shaker-level-v6-_4420r_o/haunted-two-step-shaker-level-v6-before-after.wav",
+      "sha256": "5381838e4a9aa29d06d602ba837a78e58329f3f326d030e27bbfce1573ab74c1",
+      "seconds": 45.07091666666667,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.5252597332000732,
+      "peak_dbfs": -5.592517825144872,
+      "ending_peak": 3.1599273198068545e-10
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "logs": {
+    "level-language.log": "b745d5a9ebe23a07cfb08b9336436ffee8fe1d53d287c28f510c165a96ffe340",
+    "no-shaker-render.log": "223e08f829707f1479bfd5f854529dd9a00460d744fa4fded6977669e92f4d4a",
+    "no-shaker-worn-render.log": "36554f2c3698c1cdf0f0f7e8eaded636bb20d1460c4f891197f6880dc9281f6d",
+    "level-render.log": "1f14fc9588c434a4f34721ded11d48ee78a2d98b65e92ded0dac1f1225386569",
+    "no-shaker-worn-language.log": "fbd3fa09b2d134f3c3d0e4aad83b5dc2a1ba0b9330920a6087b80a10465bd847"
+  },
+  "scope": "Pinned native short post-colour shaker-level audition; source-removal control, exact background/fugue identity and audio/event checks. No motion/model/notes/engine/full-song/live-runtime changes.",
+  "musical_status": "Slosh motion accepted. Assistant+8dB shaker fader choice awaits listening.",
+  "rights": "Same original shaker/guide and existing private credited samples; no new acquisition."
+}

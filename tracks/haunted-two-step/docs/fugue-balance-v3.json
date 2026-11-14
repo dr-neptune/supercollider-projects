@@ -1,0 +1,128 @@
+{
+  "created_utc": "2026-11-09T02:14:51.668865+00:00",
+  "run": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p",
+  "source_reference": "chat:2026-11-08-async-clarification-melody-too-loud-upfront",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "bpm": 132,
+  "bars": 8,
+  "accepted_composition_notes": 158,
+  "written_notes_unchanged": true,
+  "source_passage": "Exact V2 bars5\u201312 with350ms lead-in and existing7.2s release; recorded body/effects frozen.",
+  "controls_db": {
+    "direct_melody": -8,
+    "wet_return": -5,
+    "drum_fader": 0,
+    "relative_wet_to_direct": 3
+  },
+  "source_drums_and_reference_identical": true,
+  "music_gain_max_error": 1.7317993122878406e-08,
+  "wet_gain_max_error": 4.937975292551577e-09,
+  "measured_music_to_drums_db": {
+    "previous": 11.061234284609757,
+    "candidate": 3.3725830557170724,
+    "change": -7.6886512288926845
+  },
+  "raw_stem_rms": {
+    "drums": 0.046710654377605784,
+    "old_direct": 0.15764275347148274,
+    "old_wet": 0.037739806089064354,
+    "old_music": 0.16690819696229084,
+    "new_music": 0.06887238209449438
+  },
+  "gain_compensation_db": {
+    "candidate_from_raw": 2.3959818259586694,
+    "reference_from_raw": -3.9705051735617864,
+    "candidate_whole_mix_relative_to_v2_delivery": 6.36648699900455,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "reference": 0.1098471062593897,
+    "candidate": 0.1098471062593897
+  },
+  "matching_note": "Whole-mix compensation applies equally to all candidate stems; fader changes are relative to the same drums, not claims about absolute melody loudness in the matched files.",
+  "comparison_new_pass_seconds": 22.895458333333334,
+  "comparison_new_music_seconds": 23.245458333333332,
+  "music_start": 0.35,
+  "lower_entry": 7.622727272727272,
+  "music_end": 14.895454545454545,
+  "outputs": {
+    "haunted-two-step-fugue-balance-v3-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-mix.wav",
+      "sha256": "d79ab2e72d99aeff8b5101acedc821061bd5db3cff2500999a36a1045badf4ea",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5816659331321716,
+      "peak_dbfs": -4.706527422191888,
+      "ending_peak": 3.405561666003365e-10
+    },
+    "haunted-two-step-fugue-balance-v3-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-reference.wav",
+      "sha256": "81cc9d06deec3587485fe3c9c8152d87b5c74efe2dab2a8064143a53bebc9bc4",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4224007725715637,
+      "peak_dbfs": -7.485505922966883,
+      "ending_peak": 2.9098082277023707e-10
+    },
+    "haunted-two-step-fugue-balance-v3-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-drums.wav",
+      "sha256": "e3442c68c70debb983006f1494ab1f0a19862250420f8a08af94c6e7601a21c6",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.3939763903617859,
+      "peak_dbfs": -8.090596063124021,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-fugue-balance-v3-music.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-music.wav",
+      "sha256": "6936cd78dff1e0804ce3b7a46e76b3ac75adb95c6b47aeb47ff4e34277bcb9a2",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.2802335321903229,
+      "peak_dbfs": -11.049597982439003,
+      "ending_peak": 3.405561666003365e-10
+    },
+    "haunted-two-step-fugue-balance-v3-wet.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-wet.wav",
+      "sha256": "c48b33296f49ee83cb7b377ad0304f97277cf234618ec6ec9caed0418a5bb9c5",
+      "seconds": 22.095458333333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.15071408450603485,
+      "peak_dbfs": -16.436923203550997,
+      "ending_peak": 3.405561666003365e-10
+    },
+    "haunted-two-step-fugue-balance-v3-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-before-after.wav",
+      "sha256": "45fcc3aba04ef0f9a997f2f7524acf3972d22e4b3ddc63e474ede7754f5a42fd",
+      "seconds": 44.990916666666664,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5816659331321716,
+      "peak_dbfs": -4.706527422191888,
+      "ending_peak": 3.405561666003365e-10
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "generated_source": {
+    "path": "exact-v2-reference-drum-direct-wet-eight-channel.wav",
+    "sha256": "55567967bbc1eef739fb786867a354aa9c33b16349302c295f4c654613e1c304",
+    "seconds": 22.095458333333333,
+    "selected_source_frames": [
+      353891,
+      1414473
+    ],
+    "exact_v2_reference_reconstructed": true
+  },
+  "logs": {
+    "balance-language.log": "a603e8f2eed4d420344a88d9fcbaee8131834b9aeaf905cff69ed9d8cca98f88",
+    "balance-render.log": "95664fb261d0d74b536105e1cde7b3df2a0fdb4546514322a6ba1cfea962cb8d"
+  },
+  "scope": "Pinned native offline static-balance audition. Source/effects/notes unchanged; no new source/engine/guitar, full-song integration or live/runtime/Emacs/lifecycle claim.",
+  "musical_status": "Fugue notes accepted; effects helpful directionally. V2 mix rejected as melody too upfront. New balance/depth awaits listening.",
+  "rights": "Same original composition and existing credited local sample derivatives. No acquisition; raw/private drums remain local/ignored."
+}

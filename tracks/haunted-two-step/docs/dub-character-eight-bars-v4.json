@@ -1,0 +1,254 @@
+{
+  "created_utc": "2026-11-08T20:57:34.136734+00:00",
+  "track": "haunted-two-step",
+  "version": 4,
+  "bpm": 132,
+  "bars": 8,
+  "seconds": 22.096,
+  "music_start": 0.35,
+  "music_end": 14.895454545454545,
+  "user_feedback": "User says V3 sounds better and requests effects atop it for a more pronounced character.",
+  "source_reference": "chat:2026-11-08-haunted-two-step-v3-better-effects-request",
+  "base_commit": "61faa9551372cf65e10598577c7dec0d82ca688a",
+  "input_manifest": "input-manifest.json",
+  "dry_reference_sample_identical_to_v3": true,
+  "source_playback_offset_seconds": 0.1,
+  "candidate_equals_dry_plus_new_effects_max_error": 2.9802322387695312e-08,
+  "exact_dry_before_1_9_seconds": true,
+  "first_effect_above_1e_4_seconds": 1.969625,
+  "wet_active_rms_relative_dry_db": -18.40157713787965,
+  "gain_compensation_db": -0.06275426841682409,
+  "reference_gain_db": 0,
+  "matching": "Single candidate gain matches V3 active-passage stereo RMS; wet diagnostic receives the same gain. Equal measured level does not establish equal perceived loudness.",
+  "comparison_second_pass_seconds": 22.896,
+  "second_pass_groove_seconds": 23.2495,
+  "assistant_choices": "Four selected backbeat throws into dark drifting cross-feedback echoes, two lower pitched music blooms, ducked wet return, exact automation/windows/levels. Original V3 timing, dynamics, tone, melody and bass remain in the bit-identical dry input.",
+  "settings": {
+    "seed": 64192,
+    "drum_feed_band_hz": [
+      550,
+      4200
+    ],
+    "music_feed_band_hz": [
+      430,
+      3200
+    ],
+    "primary_delays_seconds": [
+      0.340909,
+      0.227273
+    ],
+    "feedback_base": 0.56,
+    "feedback_warp_depth": 0.1,
+    "primary_return_band_hz": [
+      330,
+      3100
+    ],
+    "drift_sine_seconds": 0.0013,
+    "drift_noise_seconds": 0.0008,
+    "lower_pitch_semitones": -12,
+    "pitch_warp_semitones": 0.55,
+    "grain_window_seconds": 0.11,
+    "secondary_delays_seconds": [
+      0.227273,
+      0.681818
+    ],
+    "secondary_feedback": 0.38,
+    "secondary_return_band_hz": [
+      260,
+      2400
+    ],
+    "room_t60": 3.1,
+    "wet_level": 1.8,
+    "duck_minimum": 0.5,
+    "output_fade_seconds": 0.65,
+    "final_quiet_seconds": 0.55
+  },
+  "effect_cues": {
+    "cues": [
+      [
+        1.7431363635137678,
+        "drumSend",
+        0.92,
+        "warp",
+        0.15
+      ],
+      [
+        1.9631363635137677,
+        "drumSend",
+        0
+      ],
+      [
+        5.382449999861419,
+        "drumSend",
+        0.82,
+        "warp",
+        0.32
+      ],
+      [
+        5.602449999861419,
+        "drumSend",
+        0
+      ],
+      [
+        7.046045454545454,
+        "musicSend",
+        1.1,
+        "warp",
+        0.78
+      ],
+      [
+        7.386045454545454,
+        "musicSend",
+        0
+      ],
+      [
+        9.014463636269793,
+        "drumSend",
+        1.05,
+        "warp",
+        0.48
+      ],
+      [
+        9.234463636269794,
+        "drumSend",
+        0
+      ],
+      [
+        12.655527272671462,
+        "drumSend",
+        0.94,
+        "warp",
+        0.25
+      ],
+      [
+        12.875527272671462,
+        "drumSend",
+        0
+      ],
+      [
+        14.318772727272727,
+        "musicSend",
+        1.25,
+        "warp",
+        1.0
+      ],
+      [
+        14.658772727272726,
+        "musicSend",
+        0
+      ]
+    ],
+    "annotations": [
+      {
+        "kind": "snare_echo_throw",
+        "seconds": 1.7431363635137678,
+        "source_node": 3007,
+        "gain": 0.92,
+        "window_seconds": 0.22
+      },
+      {
+        "kind": "snare_echo_throw",
+        "seconds": 5.382449999861419,
+        "source_node": 3051,
+        "gain": 0.82,
+        "window_seconds": 0.22
+      },
+      {
+        "kind": "snare_echo_throw",
+        "seconds": 9.014463636269793,
+        "source_node": 3093,
+        "gain": 1.05,
+        "window_seconds": 0.22
+      },
+      {
+        "kind": "snare_echo_throw",
+        "seconds": 12.655527272671462,
+        "source_node": 3136,
+        "gain": 0.94,
+        "window_seconds": 0.22
+      },
+      {
+        "kind": "lower_pitch_bloom",
+        "seconds": 7.046045454545454,
+        "beat": 14.75,
+        "gain": 1.1,
+        "window_seconds": 0.34
+      },
+      {
+        "kind": "lower_pitch_bloom",
+        "seconds": 14.318772727272727,
+        "beat": 30.75,
+        "gain": 1.25,
+        "window_seconds": 0.34
+      }
+    ]
+  },
+  "outputs": {
+    "mix": {
+      "path": "tracks/haunted-two-step/renders/dub-v4-2olkmo8c/haunted-two-step-dub-v4-mix.wav",
+      "sha256": "4bf9a5038015d4546d4d94e93d5be9f9d376a53a3b4f4b456de87bd9645a5ff6",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.7264573574066162,
+      "peak_dbfs": -2.7757974686551834,
+      "rms": 0.11098663708961717,
+      "ending_peak": 7.265477802720355e-11,
+      "active_rms": 0.13678026755171324
+    },
+    "effects": {
+      "path": "tracks/haunted-two-step/renders/dub-v4-2olkmo8c/haunted-two-step-dub-v4-effects.wav",
+      "sha256": "ff39b5c3e00cf0671ee3778bc5d71c9394dc200be104b02c7a73f2134d289026",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.42402464151382446,
+      "peak_dbfs": -7.452178086894481,
+      "rms": 0.013287960445224036,
+      "ending_peak": 7.370441063025979e-11,
+      "active_rms": 0.01632325925973099
+    },
+    "reference": {
+      "path": "tracks/haunted-two-step/renders/dub-v4-2olkmo8c/haunted-two-step-dub-v4-reference.wav",
+      "sha256": "8ed690fc4d2622c904c74a24634f789a036fad3258205b92cebcc0f334e085e6",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.6744668483734131,
+      "peak_dbfs": -3.420787841185472,
+      "rms": 0.11098152345595895,
+      "ending_peak": 5.702916004018954e-12,
+      "active_rms": 0.13678026755292033
+    },
+    "before-after": {
+      "path": "tracks/haunted-two-step/renders/dub-v4-2olkmo8c/haunted-two-step-dub-v4-before-after.wav",
+      "sha256": "b4b81f412722e8fea030a693f662c1677c7fc4fd96b83cf8af2a2e03419c25aa",
+      "seconds": 44.992,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 2159616,
+      "peak": 0.7264573574066162,
+      "peak_dbfs": -2.7757974686551834,
+      "rms": 0.1099929541814903,
+      "ending_peak": 7.265477802720355e-11,
+      "active_rms": 0.13678026755292033
+    }
+  },
+  "source_changes_since_freeze": [],
+  "source_sha256": "b98a1b01ba1f424aba0ae71cee34c2a30cf85d432144db851309e8391e736718",
+  "raw_sha256": "38f7a6e242dae25b72a74f425208e2d68b28cae32d32cb5856d795a570efec34",
+  "osc_sha256": "ba7c74891773015ce216c5ac863799099cc4755bd2ebce3576645b9fc792135b",
+  "packager_sha256": "f60456d64b323e82d661162c5b06e0d5371218bac3d57340a13561c8f68e2fc0",
+  "logs": {
+    "language.log": "503c765e085f4057c8b7cc4414ebb1e946912bddd41e4269138f1306cce6c197",
+    "render.log": "6cad71d22a1963ddfe3da3443695103c476ef1ac4a7eeda967ad9f9255cc9083"
+  },
+  "failed_attempt": "tracks/haunted-two-step/renders/dub-v4-wxu769jo",
+  "export_correction": "Parenthesized upper cue-time bound: SC evaluates binary operators left-to-right; no audio was produced by the failed export. Failed source/logs retained.",
+  "scope": "Pinned SC3.14.1 native offline effect export/render; exact dry identity and additive-return checks; finite stereo48kfloat/duration/headroom/tail/matched-level checks. No supported studio preview/compare adapter, full-song/live/Emacs/loading/reevaluation/emergency-stop/runtime-tier claim.",
+  "musical_acceptance": "V3 groove received positive feedback and is preserved. V4 effect type/amount awaits listening; specific settings are assistant choices.",
+  "rights": "Existing V3 sample/voice credits apply; no new sample, library, engine or plugin acquisition. Restricted raw one-shots stay local and ignored."
+}

@@ -1,0 +1,14 @@
+{
+  "branch": "codex/haunted-two-step-v9-checkpoint-20261114",
+  "repository": "dr-neptune/supercollider-projects",
+  "accepted_render_base": "006d44b0a7af1f762cd969c997802aec17a6ccb8",
+  "workspace_head_at_checkpoint": "76ee762ec170fb168c0429c3fa30ff2b8649f46e",
+  "source_reference": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+  "accepted_master_sha256": "519c1731ab1972996b44f0bd9b77fba6d683cb025e86a4cfae4d0842249c55b4",
+  "scope": "Haunted Two-Step current source, notes, production evidence and shaker contracts; private audio/renders/config remain local. Branch starts from published main; unrelated local commits are not published.",
+  "runtime": "Accepted render runtime files are taken from its frozen snapshot on this checkpoint branch; shared working checkout untouched.",
+  "current_runtime_changes_since_render": [
+    "flake.nix"
+  ],
+  "checkpoint_parent": "cf021940371702394ac95113c3acfb36c99ca284"
+}

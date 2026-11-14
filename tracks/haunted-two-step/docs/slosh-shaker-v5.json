@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-11-09T15:47:24.404730+00:00",
+  "run": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "source_reference": "chat:2026-11-09-shakers-liked-need-sloshy-motion-algorithm",
+  "bpm": 132,
+  "bars": 8,
+  "model": {
+    "seed": 805132,
+    "particles": 40,
+    "half_width": 0.022,
+    "travel": 0.016,
+    "drag": 4.5,
+    "restitution": 0.34,
+    "memory_seconds": 0.07,
+    "physics_rate": 2000,
+    "hand_anticipation_seconds": 0.024,
+    "strength": 1.0
+  },
+  "excitation_parameters": {
+    "scatter_seconds": 0.018,
+    "contacts_per_catch": 7,
+    "reservoir_gain": 0.55
+  },
+  "model_limit": "Independent1D bead cloud plus statistical unresolved rattle; not measured/calibrated full granular mechanics.",
+  "collision_count": 6998,
+  "gestures": 192,
+  "selected_strokes": 128,
+  "simulation_keeps_state_between_strokes": true,
+  "max_particle_position": 0.0216817095055946,
+  "shape_statistics": {
+    "old": {
+      "median_10_90_energy_span_ms": 14.375,
+      "late_third_energy_fraction": 0.012655589597519277
+    },
+    "new": {
+      "median_10_90_energy_span_ms": 79.29166666666667,
+      "late_third_energy_fraction": 0.13107163741503802
+    }
+  },
+  "non_shaker_sampled_hits_unchanged": true,
+  "source_prefix_sampled_hits": 60,
+  "kick_body_events": 24,
+  "original_phrasing_music_fixed": true,
+  "phrasing_choice": "Original phrasing held fixed; previous relaxed variant still undecided.",
+  "shaker_calibration_db": -16.920636826937663,
+  "common_drum_calibration_db": 0.14775348369412653,
+  "comparison_gain_db": {
+    "reference": -0.0061519971364649975,
+    "candidate": -0.006393646704714004,
+    "relative": -0.00024164956824936323,
+    "common_ceiling": 0.0
+  },
+  "solo_gain_db": [
+    23.275842360516705,
+    23.245970058355816
+  ],
+  "solo_edited_exit_seconds": 0.08,
+  "solo_added_silence_seconds": 0.6,
+  "solo_new_pass_seconds": 9.022729166666668,
+  "context_new_pass_seconds": 22.935458333333333,
+  "music_start": 0.35,
+  "lower_voice_entry": 7.622727272727272,
+  "active_rms": {
+    "reference": 0.1098471062593897,
+    "candidate": 0.1098471062593897
+  },
+  "outputs": {
+    "haunted-two-step-slosh-v5-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-mix.wav",
+      "sha256": "09958b73407d2bd969117d60ea4dcda96a62daae14044ed355e133b90c7b502f",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.523250162601471,
+      "peak_dbfs": -5.625812560620278,
+      "ending_peak": 3.160938732982288e-10
+    },
+    "haunted-two-step-slosh-v5-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-reference.wav",
+      "sha256": "5e86e556171bb7971811cb2251514b73216d9fd206cace8660c1204b51599d72",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.521992564201355,
+      "peak_dbfs": -5.646713669813794,
+      "ending_peak": 3.1610264406012334e-10
+    },
+    "haunted-two-step-slosh-v5-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-drums.wav",
+      "sha256": "343e4df8198c51a9e99f17e3d2560ef8fb89744e07ee6bd41035e89f35605688",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4037103056907654,
+      "peak_dbfs": -7.87860328043357,
+      "ending_peak": 6.128285812839751e-12
+    },
+    "haunted-two-step-slosh-v5-fixed-music.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-fixed-music.wav",
+      "sha256": "6e8a692865b5662561e0235101e34579f62bacd01ad6b388a772376cc68c38ed",
+      "seconds": 22.135458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.2800273299217224,
+      "peak_dbfs": -11.0559916120861,
+      "ending_peak": 3.1494565289058585e-10
+    },
+    "haunted-two-step-slosh-v5-context-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-context-before-after.wav",
+      "sha256": "177e53857f6d172fd78668d836d52d4b434b7195c59e8fe7be685029d8f85088",
+      "seconds": 45.07091666666667,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.523250162601471,
+      "peak_dbfs": -5.625812560620278,
+      "ending_peak": 3.160938732982288e-10
+    },
+    "haunted-two-step-slosh-v5-shaker-alone-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/slosh-shaker-v5-z56r3rd4/haunted-two-step-slosh-v5-shaker-alone-before-after.wav",
+      "sha256": "5a12cc4dd31974c8ac37a2e60b6b7e0efd3df0558b5e606734724190aaf23256",
+      "seconds": 17.245458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.789487361907959,
+      "peak_dbfs": -2.0530963554840005,
+      "ending_peak": 0.0
+    }
+  },
+  "source_inputs_unchanged_at_verification": true,
+  "logs": {
+    "old-worn-render.log": "36554f2c3698c1cdf0f0f7e8eaded636bb20d1460c4f891197f6880dc9281f6d",
+    "new-drums-render.log": "9d1ac11395f3168da58309ba0c78bcd60412d480e0ef96ac11cbde30033f5b05",
+    "new-worn-language.log": "c43e2e922f6607f9331cb1ec90169e0015ea46d4779ac0096b3203f5abe7a6e7",
+    "kick-return-render.log": "d15fa18753f6ea9574e2b7ae58630f486ff507e803495b4e4656f5d250b76648",
+    "old-solo-render.log": "40b0bd85b168f0a98063e27d0aafd81a909f9917e2cd4a94896f76d6ea410939",
+    "algorithm-tests.log": "a4120df0a663fc1ccc28d587ba10817d9d7bec4e67d3219a558034104c9dff8c",
+    "old-worn-language.log": "1fbf7f06b09ed21303f0e827407c8728ce3b8390c69efd5b7f34c707f863ec55",
+    "slosh-component-language.log": "6dce582553f6b9401d15fc84941a35479c66f49f02dd346610ae255abcfb212d",
+    "old-drums-render.log": "3db502abe9d79c3fdec0b1549c2fcfb4b668db66846fbba01a681cea81bf087a",
+    "new-solo-render.log": "b289ec258f116c54774ed5d6bbc8423151af30df3d4e9ef72c91c14fa75a136f",
+    "new-worn-render.log": "36554f2c3698c1cdf0f0f7e8eaded636bb20d1460c4f891197f6880dc9281f6d"
+  },
+  "scope": "Native offline shaker algorithm/audition, with behavioral tests and frozen comparison. No full-song/live/runtime/guitar engine or physical-realism certification.",
+  "inspiration": "https://github.com/thestk/stk/blob/master/include/Shakers.h",
+  "source_status": "Original model; no STK code copied or added engine/sample. Existing restricted drum recordings remain local/ignored.",
+  "musical_status": "Shaker role/pattern liked; new slosh motion/realism pending listening."
+}

@@ -1,0 +1,221 @@
+{
+  "purpose": "Original eight-bar haunted two-step prototype; title/notes/mix are assistant proposals.",
+  "sample_rate": 48000,
+  "channels": 1,
+  "format": "FLOAT WAV",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0"
+  },
+  "sources": [
+    {
+      "creator": "Wave Alchemy",
+      "title": "Free MFB Tanzbar Drums",
+      "page": "https://www.wavealchemy.co.uk/blog/free-mfb-tanzbar-drum-samples/",
+      "archive_sha256": "3aeaa0826e3f125d7921e5ec25cfa4c10659a805f1ce38c8197e64441060dee5",
+      "rights": "Royalty-free musical compositions; raw/derived library one-shots remain local and ignored.",
+      "reproduction": "Existing nix/lattice-bloom-sounds.nix fixed-hash package; prepare selected hits with this script."
+    },
+    {
+      "creator": "deadrobotmusic",
+      "title": "Crunchy Drum Breaks 1 and 2",
+      "pages": [
+        "https://freesound.org/people/deadrobotmusic/sounds/629051/",
+        "https://freesound.org/people/deadrobotmusic/sounds/629052/"
+      ],
+      "rights": "CC0 1.0",
+      "quality": "Existing fitted derivatives of HQ MP3 previews, not original upload WAVs",
+      "upstream_credits": "tracks/open-windows/samples/freesound/credits.json"
+    },
+    {
+      "creator": "MootMcnoodles",
+      "title": "Keys.wav",
+      "rights": "CC0 1.0",
+      "page": "https://freesound.org/people/MootMcnoodles/sounds/426336/"
+    },
+    {
+      "creator": "chewiesmissus",
+      "title": "DoorLatchClick.wav",
+      "rights": "CC0 1.0",
+      "page": "https://freesound.org/people/chewiesmissus/sounds/213394/"
+    },
+    {
+      "creator": "Hoshino Hanami / Lotte V",
+      "title": "Existing LoveSong DiffSinger vowel cycles",
+      "rights": "CC BY 4.0 voicebank; existing source/model/decoder provenance retained",
+      "processing": "Phase-aligned prepared single cycles, used as pitched oscillators; no new inference or words",
+      "decoder": "EZv 2.0 / TABI",
+      "upstream_credits": "tracks/between-two-steps/samples/three-flashes-v1/credits.json",
+      "generation_notes": "tracks/open-windows/samples/presence/presence-quiet-v1.json"
+    }
+  ],
+  "files": [
+    {
+      "name": "kick",
+      "source": "tracks/lattice-bloom/samples/tanzbar/wa_tanzbar_kick_10.wav",
+      "source_sha256": "da597a439e907b08c9624ebd8e36bbc5b69791e04cd6fdcc05c8ee0e107d797b",
+      "output": "tracks/haunted-two-step/samples/private-tanzbar/kick.wav",
+      "sha256": "d577ca895940bd79fc35c1bc6391b27489b2ad77d865f95a6fbc8e29823f30fb",
+      "crop_start": 0,
+      "crop_seconds": 0.348,
+      "highpass": 29,
+      "lowpass": 4000,
+      "peak": 0.85,
+      "gain": 0.9003550636239145,
+      "private": true,
+      "seconds": 0.34802083333333333
+    },
+    {
+      "name": "hat-tight",
+      "source": "tracks/lattice-bloom/samples/tanzbar/wa_tanzbar_hihat_02.wav",
+      "source_sha256": "a0cdc062ffb17f94c9228c0cbe052eb7c1de389c5694276c82ad78092d1e9d8c",
+      "output": "tracks/haunted-two-step/samples/private-tanzbar/hat-tight.wav",
+      "sha256": "cf920eaccffeff7f67fe1d81705061f7ef41e4a2248c0d300de327e88364b57d",
+      "crop_start": 0,
+      "crop_seconds": 0.09,
+      "highpass": 3200,
+      "lowpass": 12500,
+      "peak": 0.65,
+      "gain": 0.7640745566196825,
+      "private": true,
+      "seconds": 0.09
+    },
+    {
+      "name": "hat-open",
+      "source": "tracks/lattice-bloom/samples/tanzbar/wa_tanzbar_hihat_05.wav",
+      "source_sha256": "28d855171d7f45ddd7b890d7e655e15b79a5356d6c417d07172e01f51c7fd3d0",
+      "output": "tracks/haunted-two-step/samples/private-tanzbar/hat-open.wav",
+      "sha256": "e1ef79c92e7502249417ecfbc1cbdee1c46bbeb30fbfd103defe0df638590abe",
+      "crop_start": 0,
+      "crop_seconds": 0.28,
+      "highpass": 2800,
+      "lowpass": 11500,
+      "peak": 0.65,
+      "gain": 0.8942741962626658,
+      "private": true,
+      "seconds": 0.28
+    },
+    {
+      "name": "rim",
+      "source": "tracks/lattice-bloom/samples/tanzbar/wa_tanzbar_rimshot_04.wav",
+      "source_sha256": "5c8914beff86e2053cbe463ab93f28d3f71002acdc5d70ac836b84937379ec17",
+      "output": "tracks/haunted-two-step/samples/private-tanzbar/rim.wav",
+      "sha256": "8e324af13b185f489a4b2e262b4916bb48b76ab546baa41fee15d801dbf9342d",
+      "crop_start": 0,
+      "crop_seconds": 0.099,
+      "highpass": 500,
+      "lowpass": 7200,
+      "peak": 0.65,
+      "gain": 0.570018660274498,
+      "private": true,
+      "seconds": 0.09902083333333334
+    },
+    {
+      "name": "clap",
+      "source": "tracks/lattice-bloom/samples/tanzbar/wa_tanzbar_clap_02.wav",
+      "source_sha256": "ee8497bcaf3855430c7c4fc0fe36ba24718c364f9d02d154a433a071b601943b",
+      "output": "tracks/haunted-two-step/samples/private-tanzbar/clap.wav",
+      "sha256": "f763784aded4de4a16c4af7b3840bab42b7429f518f61fa0f1aa5fa5438928da",
+      "crop_start": 0,
+      "crop_seconds": 0.22,
+      "highpass": 950,
+      "lowpass": 10000,
+      "peak": 0.65,
+      "gain": 0.7484215377531451,
+      "private": true,
+      "seconds": 0.22
+    },
+    {
+      "name": "snare-air",
+      "source": "tracks/open-windows/samples/freesound/break-128-fitted-160.wav",
+      "source_sha256": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "output": "tracks/haunted-two-step/samples/prepared-v1/snare-air.wav",
+      "sha256": "0630861d1e5a7d6c33f23407ee7787a2ea53155308e9ec123c820454dc56a02a",
+      "crop_start": 0.369,
+      "crop_seconds": 0.185,
+      "highpass": 180,
+      "lowpass": 9200,
+      "peak": 0.75,
+      "gain": 1.6469630436779354,
+      "private": false,
+      "seconds": 0.185
+    },
+    {
+      "name": "snare-ghost",
+      "source": "tracks/open-windows/samples/freesound/break-128-fitted-160.wav",
+      "source_sha256": "fd64cfce42dd3d091320141f3adf183f4661f5b03610db9c83b70ca6c5f1ae31",
+      "output": "tracks/haunted-two-step/samples/prepared-v1/snare-ghost.wav",
+      "sha256": "eaf8fc3e3e6ff9fa1dde711448125324b9767c324ddad470baa1cbe6bdfff0aa",
+      "crop_start": 1.3,
+      "crop_seconds": 0.17,
+      "highpass": 340,
+      "lowpass": 6600,
+      "peak": 0.7,
+      "gain": 3.9784454263009663,
+      "private": false,
+      "seconds": 0.17
+    },
+    {
+      "name": "break-tick",
+      "source": "tracks/open-windows/samples/freesound/break-164-fitted-160.wav",
+      "source_sha256": "07e0975609782e7b1063a3391ed9c714549df3fe74f3433ae9d81cef4b960783",
+      "output": "tracks/haunted-two-step/samples/prepared-v1/break-tick.wav",
+      "sha256": "a7d6fb3313c5a0898dacea7ce046626709744f8eab2af05e1d6351aab00110bc",
+      "crop_start": 0.555,
+      "crop_seconds": 0.085,
+      "highpass": 3500,
+      "lowpass": 12000,
+      "peak": 0.6,
+      "gain": 6.39728967844211,
+      "private": false,
+      "seconds": 0.085
+    },
+    {
+      "name": "keys",
+      "source": "tracks/things-that-answer/samples/prepared-v1/keys.wav",
+      "source_sha256": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0",
+      "output": "tracks/haunted-two-step/samples/prepared-v1/keys.wav",
+      "sha256": "3d6d568e3696e187c4776e6111367f9a9c29737c270829d7510151969a666e31",
+      "crop_start": 0.13,
+      "crop_seconds": 0.105,
+      "highpass": 1900,
+      "lowpass": 9800,
+      "peak": 0.6,
+      "gain": 6618.317919603285,
+      "private": false,
+      "seconds": 0.105
+    },
+    {
+      "name": "latch",
+      "source": "tracks/things-that-answer/samples/prepared-v1/latch.wav",
+      "source_sha256": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e",
+      "output": "tracks/haunted-two-step/samples/prepared-v1/latch.wav",
+      "sha256": "4d9cb523e9a8640ff8150fd1d9353b18ff35f1953c8ea68daf69482f621b8069",
+      "crop_start": 0,
+      "crop_seconds": 0.14,
+      "highpass": 700,
+      "lowpass": 6800,
+      "peak": 0.65,
+      "gain": 1.2197556173251403,
+      "private": false,
+      "seconds": 0.14
+    },
+    {
+      "name": "vowel-uw",
+      "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-uw.wav",
+      "source_sha256": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+      "output": "tracks/haunted-two-step/samples/voice/vowel-uw.wav",
+      "sha256": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+      "processing": "Unmodified existing voice-cycle copy"
+    },
+    {
+      "name": "vowel-aa",
+      "source": "tracks/between-two-steps/samples/chord-support-v2/vowel-aa.wav",
+      "source_sha256": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+      "output": "tracks/haunted-two-step/samples/voice/vowel-aa.wav",
+      "sha256": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+      "processing": "Unmodified existing voice-cycle copy"
+    }
+  ]
+}

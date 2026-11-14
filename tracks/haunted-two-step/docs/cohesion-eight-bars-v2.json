@@ -1,0 +1,125 @@
+{
+  "created_utc": "2026-11-08T22:42:57.266061+00:00",
+  "run": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948",
+  "source_reference": "chat:2026-11-08-full-v1-misaligned-melody-arpeggiation-more-space",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "bpm": 132,
+  "bars": 8,
+  "source_passage": "original full V1 bars9\u201316",
+  "music_start": 0.35,
+  "music_end": 14.895454545454545,
+  "progression": [
+    "F#m7",
+    "Dmaj7",
+    "Amaj7",
+    "E(add9)"
+  ],
+  "original_drum_events": 175,
+  "retained_drum_events": 80,
+  "retained_role_counts": {
+    "kick": 16,
+    "shuffledHat": 32,
+    "backbeat": 16,
+    "clap": 8,
+    "breakAnswer": 4,
+    "openHat": 2,
+    "keyRattle": 1,
+    "ghostSnare": 1
+  },
+  "drum_event_controls_and_times_identical": true,
+  "kick_treatment_events_identical": true,
+  "kicks": 16,
+  "kick_settings": "Original selected V5 times/amplitudes/rates/tails/seeds retained; no added kick hits.",
+  "drum_source_gains": {
+    "worn_v3_v4_v5_db": 1.8984146696274828,
+    "added_v5_db": -0.6147843875378836
+  },
+  "arp_notes": 24,
+  "pad_notes": 16,
+  "bass_notes": 12,
+  "previous_bass_notes": 32,
+  "pitch_checks": "All actual exported arp/pad/bass pitch classes belong to stated chord. Each bar's first arp is anchored. Dry pads finish before chord changes.",
+  "sound_changes": "23ms lead attack retained;120ms release vs360ms; sends.24 vs.9; pad release.38s vs1.8s; single dotted-eighth reflection plus shorter/lower room. Existing worn processor and selective dark dub.",
+  "buffer_loads_and_frees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "gain_db": {
+    "candidate": 1.8073306592728036,
+    "reference": 0.4748552353496246,
+    "common_ceiling": 0.0
+  },
+  "active_rms": {
+    "candidate": 0.13677569251956373,
+    "reference": 0.13677569251956373
+  },
+  "comparison_new_pass_seconds": 22.896,
+  "comparison_new_music_seconds": 23.246,
+  "outputs": {
+    "haunted-two-step-cohesion-v2-mix.wav": {
+      "path": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948/haunted-two-step-cohesion-v2-mix.wav",
+      "sha256": "d9916def4fd2800c82b25acb35ff07f05061968163ffeadff9472b1ab19e3cc7",
+      "seconds": 22.096,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.8063485026359558,
+      "peak_dbfs": -1.8695443237049179,
+      "ending_peak": 1.0379636603344289e-12
+    },
+    "haunted-two-step-cohesion-v2-pitched.wav": {
+      "path": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948/haunted-two-step-cohesion-v2-pitched.wav",
+      "sha256": "4ae8d147f70c0d1b0dbaa34b4764e48422b35e7069d5e7d46e208d611d445edc",
+      "seconds": 22.096,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.37251776456832886,
+      "peak_dbfs": -8.577060237103643,
+      "ending_peak": 1.0379385068440272e-12
+    },
+    "haunted-two-step-cohesion-v2-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948/haunted-two-step-cohesion-v2-drums.wav",
+      "sha256": "621f15860bb60ef4c5fc9b24fd73f9baae4f4c845157e40ed13feda1ec964aa0",
+      "seconds": 22.096,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.6655216217041016,
+      "peak_dbfs": -3.536756608917808,
+      "ending_peak": 7.103133592379837e-17
+    },
+    "haunted-two-step-full-v1-refrain-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948/haunted-two-step-full-v1-refrain-reference.wav",
+      "sha256": "38c4b01facb565453383747d0a00ea04d14d3416a6f71b7bb3ea23beb4781adb",
+      "seconds": 22.096,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.7893896698951721,
+      "peak_dbfs": -2.054171223286341,
+      "ending_peak": 2.630669571068722e-10
+    },
+    "haunted-two-step-cohesion-v2-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/cohesion-v2-9jb9q948/haunted-two-step-cohesion-v2-before-after.wav",
+      "sha256": "b5dfb63446b0d406def7810b8cbeb925207b0332f37c0cb30474ef4f81d80fb2",
+      "seconds": 44.992,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.8063485026359558,
+      "peak_dbfs": -1.8695443237049179,
+      "ending_peak": 1.0379636603344289e-12
+    }
+  },
+  "source_inputs_unchanged": true,
+  "scope": "Pinned native offline eight-bar audition. Both reference and candidate start fresh effects; no master-excerpt identity, full-song integration or live runtime/lifecycle claim.",
+  "rights": "Existing Wave Alchemy/CC0 recordings and credited vowel cycles only. Restricted drum sources/derived sparse groove remain local in ignored render directories; no new acquisition/engine.",
+  "musical_status": "Awaiting listening; new composition, density and processing are assistant choices."
+}

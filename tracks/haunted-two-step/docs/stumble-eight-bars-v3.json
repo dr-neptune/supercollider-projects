@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-11-08T20:43:42.939347+00:00",
+  "track": "haunted-two-step",
+  "version": 3,
+  "bpm": 132,
+  "bars": 8,
+  "music_start": 0.35,
+  "music_end": 14.895454545454545,
+  "seconds": 22.096,
+  "user_feedback": "User: V2 is closer; loosen drum timing and dynamics toward a shuffling, slightly stumbling feel on the same eight bars.",
+  "source_reference": "chat:2026-11-08-haunted-two-step-v2-closer-loosen-drums",
+  "base_commit": "61faa9551372cf65e10598577c7dec0d82ca688a",
+  "input_manifest": "input-manifest.json",
+  "drum_events": 175,
+  "musical_events": 236,
+  "timing_range_ms": [
+    -25.000000139698386,
+    38.99999987334013
+  ],
+  "mean_absolute_shift_ms": 14.746285726183228,
+  "amplitude_ratio_range": [
+    0.5099999938642278,
+    1.2399999882204258
+  ],
+  "timing_choice": "Recurring role-specific pushes/drags and accents; anchored bar-opening kicks, delayed backbeats/clap, uneven hats, early/late ghost/object replies. No random jitter or new hits.",
+  "attacks_and_sources": "Original sample/envelope/rate/pan/hold/send controls and all175 drum hits retained. Only time and amplitude changed. Actual exported OSC checked by node identity.",
+  "non_drum_events_unchanged": true,
+  "source_synthdefs_unchanged": true,
+  "frozen_unprocessed_music_identical": true,
+  "worn_processor_identical_to_v2": true,
+  "processed_music_bit_identical_before_level_match": true,
+  "gain_compensation_db": 2.5759533255821907,
+  "gain_relative_to_v2_processing_db": 0.1894474116165541,
+  "matching": "One constant candidate gain matches V2's active-passage stereo RMS. Candidate stems share that gain; backing differs only by this comparison gain. Equal measured RMS does not establish equal perceived loudness.",
+  "comparison_second_pass_seconds": 22.896,
+  "second_pass_groove_seconds": 23.2495,
+  "stem_sum_max_error": 2.9802322387695312e-08,
+  "outputs": {
+    "mix": {
+      "path": "tracks/haunted-two-step/renders/stumble-v3-_3mvv5q1/haunted-two-step-stumble-v3-mix.wav",
+      "sha256": "b54858e95b29ce15817ca56e219c5e094b394389fc77d17761df4e11d1e4349c",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.6744668483734131,
+      "peak_dbfs": -3.420787841185472,
+      "rms": 0.11098152345595895,
+      "ending_peak": 5.702916004018954e-12,
+      "active_rms": 0.13678026755292033
+    },
+    "drums": {
+      "path": "tracks/haunted-two-step/renders/stumble-v3-_3mvv5q1/haunted-two-step-stumble-v3-drums.wav",
+      "sha256": "1cda1deef6155f5113bb5175758cba951307f472dd0a691ef6d75c2f0292acaf",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.4617924094200134,
+      "peak_dbfs": -6.711064199017624,
+      "rms": 0.09114913783084284,
+      "ending_peak": 5.702916004018954e-12,
+      "active_rms": 0.11234233766517701
+    },
+    "music": {
+      "path": "tracks/haunted-two-step/renders/stumble-v3-_3mvv5q1/haunted-two-step-stumble-v3-music.wav",
+      "sha256": "19fcb29e8f20e2877c13ddde52dca2314ccb804c75803e67de474e3f9b89c88e",
+      "seconds": 22.096,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1060608,
+      "peak": 0.2810145914554596,
+      "peak_dbfs": -11.025422582392018,
+      "rms": 0.06505864168949037,
+      "ending_peak": 0.0,
+      "active_rms": 0.08017580307230962
+    },
+    "before-after": {
+      "path": "tracks/haunted-two-step/renders/stumble-v3-_3mvv5q1/haunted-two-step-stumble-v3-before-after.wav",
+      "sha256": "c03bbf6ed020c4f433a1122454ca05121a69cf3b571b3766f1cf3f67c6ae4214",
+      "seconds": 44.992,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 2159616,
+      "peak": 0.6744668483734131,
+      "peak_dbfs": -3.420787841185472,
+      "rms": 0.10999032088904621,
+      "ending_peak": 5.702916004018954e-12,
+      "active_rms": 0.1367802675496802
+    }
+  },
+  "source_changes_since_freeze": [],
+  "logs": {
+    "drums-language.log": "dbabdc14503d418a93934dab2230b6142dde08988208ca525a77c65717762fec",
+    "drums-render.log": "9939dd0f20f6e88e1f73aa70ab149119f39888e2f9491ca07dcf5e890e8f07f8",
+    "worn-language.log": "8f012c5f903c52a46c1da5803bb10d908001f5e973e26b0aecd5dc3664a37407",
+    "worn-render.log": "9d8bd65676b8a2f923dd9aea5e01215cc848cf9132e76dfde9521a86e8816dfb"
+  },
+  "score_hashes": {
+    "drums-score.osc": "df525a7a8c732f95bc8b05cdc6ab3b8de5f5e5583d26df55b8aa882373f9a970",
+    "worn-score.osc": "88969982b515ce3bf021973d1fd9bbf4bfbd1dce2c49d958bc258cb36a1c90f5"
+  },
+  "rhythm_audio_sha256": "5b1aa2a6648827798ad49edde8abaa07066866e845dd771f4df052acd9d2848a",
+  "raw_processed_audio_sha256": "f9d0ae87bbf10cd7bcb62b7ea1d79088ea26ea07a57c6d70cedff13f308296d6",
+  "helper_hashes": {
+    "prepare-stumble-v3.py": "0f97e0586a111f2c142841b65fab7af886c955173c958848dfdb57b1ec33e73a",
+    "package-stumble-v3.py": "ecea48040f819ce9b41b37c7da5ce114bbcd61314beafe3066f02b96b21a2739"
+  },
+  "scope": "Pinned SC3.14.1 native offline score/render and audition checks. The new sketch has no supported studio preview/compare adapter; no whole-song/live/Emacs/loading-interruption/reevaluation/emergency-stop/runtime-tier claim.",
+  "musical_acceptance": "V2 worn production received a closer response and is retained. V3 timing/dynamics awaits user listening; exact amounts are assistant choices.",
+  "rights": "Existing sources/credits apply; no new recording, sample acquisition, engine or plugin. Restricted one-shots stay local and ignored."
+}

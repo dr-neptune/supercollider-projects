@@ -1,0 +1,18 @@
+{
+  "purpose": "Accepted drum/kick source only for full-song first draft; no pitched backing or V4 wet return embedded.",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 22.096,
+  "source_start_seconds": 0.35,
+  "eight_bar_seconds": 14.545454545454545,
+  "drum_gain": 0.9249602452916036,
+  "source_files": {
+    "tracks/haunted-two-step/renders/stumble-v3-_3mvv5q1/haunted-two-step-stumble-v3-drums.wav": "1cda1deef6155f5113bb5175758cba951307f472dd0a691ef6d75c2f0292acaf",
+    "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/haunted-two-step-filthy-kick-v5-kick-return.wav": "48b922e28339339544bc2373421187963aa7c98af47b7d0815eb7315161b8aaf",
+    "tracks/haunted-two-step/renders/dub-v4-2olkmo8c/verification.json": "177d8d7041ee0039352bb157b72c046502d729c2f6fcab63b4b5e07255432a78",
+    "tracks/haunted-two-step/renders/kick-v5-tp3hu_xa/verification.json": "cf9b2de42d2202c822e0e37933fc21ca0eb8f4f86890aa3d1824b2b6921f2917"
+  },
+  "output": "tracks/haunted-two-step/samples/private-tanzbar/full-draft-accepted-drums.wav",
+  "sha256": "4b15841f157224111281a58e0958340ec12bd1cb38eb16e43ded7cefacb80bb2",
+  "credits": "Existing samples/credits-v1.json; recorded Wave Alchemy/CC0 drum and object material, procedural V5 kick noise. Restricted derivative remains local and ignored."
+}

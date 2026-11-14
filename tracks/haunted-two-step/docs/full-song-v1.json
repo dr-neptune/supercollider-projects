@@ -1,0 +1,188 @@
+{
+  "created_utc": "2026-11-08T21:46:09.457601+00:00",
+  "track": "haunted-two-step",
+  "version": "full-song-v1",
+  "source_reference": "chat:2026-11-08-haunted-two-step-warp-form-go-ahead",
+  "base_commit": "cf021940371702394ac95113c3acfb36c99ca284",
+  "bpm": 132,
+  "bars": 128,
+  "sections": [
+    {
+      "name": "intro",
+      "start_bar": 1,
+      "bars": 8,
+      "start_seconds": 0.35,
+      "end_seconds": 14.895454545454545,
+      "mix_rms": 0.0478757587327995,
+      "drum_rms": 0.03474320114025412,
+      "tonal_plus_fx_rms": 0.03283836460444583
+    },
+    {
+      "name": "refrain",
+      "start_bar": 9,
+      "bars": 24,
+      "start_seconds": 14.895454545454545,
+      "end_seconds": 58.53181818181818,
+      "mix_rms": 0.12959433468365758,
+      "drum_rms": 0.10209421965280735,
+      "tonal_plus_fx_rms": 0.07824168244387295
+    },
+    {
+      "name": "open",
+      "start_bar": 33,
+      "bars": 16,
+      "start_seconds": 58.53181818181818,
+      "end_seconds": 87.62272727272726,
+      "mix_rms": 0.10247567099408739,
+      "drum_rms": 0.014948653925740076,
+      "tonal_plus_fx_rms": 0.10127473615478905
+    },
+    {
+      "name": "developed",
+      "start_bar": 49,
+      "bars": 24,
+      "start_seconds": 87.62272727272726,
+      "end_seconds": 131.2590909090909,
+      "mix_rms": 0.13622278756276324,
+      "drum_rms": 0.10640114242672372,
+      "tonal_plus_fx_rms": 0.08465025843617151
+    },
+    {
+      "name": "warp",
+      "start_bar": 73,
+      "bars": 16,
+      "start_seconds": 131.2590909090909,
+      "end_seconds": 160.35,
+      "mix_rms": 0.08963586223188648,
+      "drum_rms": 0.07174429030420226,
+      "tonal_plus_fx_rms": 0.05356402605041738
+    },
+    {
+      "name": "final",
+      "start_bar": 89,
+      "bars": 24,
+      "start_seconds": 160.35,
+      "end_seconds": 203.98636363636362,
+      "mix_rms": 0.13660984761848766,
+      "drum_rms": 0.11053489420201297,
+      "tonal_plus_fx_rms": 0.07876550411871715
+    },
+    {
+      "name": "coda",
+      "start_bar": 113,
+      "bars": 16,
+      "start_seconds": 203.98636363636362,
+      "end_seconds": 233.0772727272727,
+      "mix_rms": 0.07178893521312757,
+      "drum_rms": 0.05210028489230454,
+      "tonal_plus_fx_rms": 0.049768304449633274
+    }
+  ],
+  "outputs": {
+    "master": {
+      "path": "tracks/haunted-two-step/renders/full-song-v1-eiq3iaj9/haunted-two-step-full-song-v1.wav",
+      "sha256": "3c7d612d48da49304fb6fc5b3f8ee8cd02eda0c89acdab7e346b5ffa7aae75aa",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 11533312,
+      "seconds": 240.27733333333333,
+      "peak": 0.843769371509552,
+      "peak_dbfs": -1.4755248676775037,
+      "rms": 0.11948615771050312,
+      "ending_peak": 2.380018404579687e-10
+    },
+    "warp_excerpt": {
+      "path": "tracks/haunted-two-step/renders/full-song-v1-eiq3iaj9/haunted-two-step-refrain-warp-return-v1.wav",
+      "sha256": "ed8f4399a51688f2309ee016b59719080fb0064f5b03bc68156c1e9d18a9886d",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 2816727,
+      "seconds": 58.6818125,
+      "peak": 0.7630508542060852,
+      "peak_dbfs": -2.3489303427344383,
+      "rms": 0.11874826487634664,
+      "ending_peak": 0.0
+    },
+    "listening_mp3": {
+      "path": "tracks/haunted-two-step/renders/full-song-v1-eiq3iaj9/haunted-two-step-full-song-v1.mp3",
+      "sha256": "b18048b59890e13ca4770728acee8f34eade7bfab026f50fa1d74995bfe809d8",
+      "decoded_seconds": 240.27733333333333,
+      "decoded_peak": 0.8440898060798645,
+      "bytes": 4569354
+    }
+  },
+  "gain_compensation_db": 0.4687486486937359,
+  "gain_method": "One whole-song/excerpt gain targets accepted V5 first-refrain active RMS with a common0.85 peak ceiling.",
+  "musical_notes": 1113,
+  "voice_notes": 345,
+  "buffer_ids_loaded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "buffer_ids_freed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "original_palette": "Accepted drum/kick-only stem reconstructed from V3/V5 with documented gains; no old pitched backing.",
+  "new_composition": "Complete eight-bar main melody with phrase variants; long-note A-major-centred open section; F#minor/Fmajor chromatic warp with E anchors and high/low voices; gradual melodic escape; final return and coda. These exact notes/chords/balances are assistant choices.",
+  "excerpt": {
+    "source": "actual full master",
+    "start_seconds": 116.71363636363635,
+    "end_seconds": 174.89545454545453,
+    "exit_fade_seconds": 1.5,
+    "added_quiet_seconds": 0.5,
+    "warp_seconds": 14.545454545454547,
+    "return_seconds": 43.63636363636364,
+    "exact_before_exit_fade": true
+  },
+  "retained_standalone_transition": {
+    "path": "transition-raw-four-channel.wav",
+    "musical_events": 427,
+    "limitation": "Fresh initial delay/reverb state; retained as diagnostic, not delivered as an identical master excerpt."
+  },
+  "logs": {
+    "full-language.log": "96f6f9ae7bfa2452ca26d0e4fd6693df92b4eb760eb98c1dccdb67f0e6e97414",
+    "full-render.log": "1024fb81428ecb5a3720ce49dba2c44d7be8e1db2adb95c3b2e548a747d75a5f",
+    "transition-language.log": "d6d4884d9825991c3ff3ac599c4ecf740c90cf43c9f38d0875edd9ee458d97be",
+    "transition-render.log": "bb10dcd189a2141d36b773741104f97c14259849c76286f0d71e50c9b6657c05"
+  },
+  "scores": {
+    "full.osc": "c9f62f80127bbf15ff0fa6ff028456ce8fb2494580a23f9dd508ad74742ace0d",
+    "transition.osc": "49dfc6e81bd708e13b13f2f14713c392f84e8fe3e80f49c338e80e265629982d"
+  },
+  "source_changes_since_freeze": [],
+  "raw_files": {
+    "full-raw-four-channel.wav": "0fb8f3268f90786ea6f34bb7c336fcd61bad120f63f037931ba62ea6b15fc1be",
+    "transition-raw-four-channel.wav": "47cabb696b41411a0d5d0734f4f7c495710f6e69bcb01368fa172a0b47b31c5b"
+  },
+  "packager_sha256": "ce8bea375cc739265240e0a6ac0d1825c2a2794cfb8c0bcce00181bf4ce9c9f9",
+  "ffmpeg": "/nix/store/vjxi9938pbj85yzlq71hhas4wyvglp6d-ffmpeg-headless-9.0.2-bin/bin/ffmpeg",
+  "failed_export_attempt": "tracks/haunted-two-step/renders/full-song-v1-go6sqm17",
+  "export_correction": "Declared missing local score variable. Direct daemon execution stalled on compile failure; isolated code.compile probe identified it. No audio produced by original attempt.",
+  "review": "Fresh read-only reviewer checked source/export/routing/raw audio; flagged initial FX-state mismatch in standalone excerpt. Delivered excerpt is now cut from the actual master.",
+  "scope": "Pinned native offline full-song rendering and exported-event/audio integration checks. No supported studio adapter, live player, Emacs/loading-interruption/reevaluation/emergency-stop or runtime-tier claim.",
+  "musical_acceptance": "Existing palette/warp-transition direction accepted; full composition and melodic/harmonic fit await listening.",
+  "rights": "Existing credited source recordings and procedural synthesis only; restricted drum derivative stays in ignored private-tanzbar directory. No new library/engine/plugin or artist recording."
+}

@@ -1,0 +1,17 @@
+# Fugue foreground balance
+
+Latest user: “The effects help, but the mix still seems way off and the blend is not quite there.” Follow-up async answer: **“Melody too loud or upfront.”** References: `chat:2026-11-08-fugue-effects-help-mix-off` and `chat:2026-11-08-async-clarification-melody-too-loud-upfront`. Fugue notes remain accepted; effects helpful directionally; previous overall mix rejected.
+
+Diagnosis of actual V2 bars5–12 stems at mix gain: drum active RMS.029573 (−30.58dBFS), direct melody.099804 (−20.02), effects.023893 (−32.43), total music.105670 (−19.52). Music averages11.06dB above drums; strongest excess is150–600Hz/600–2000Hz. Average energy is not a universal loudness target, but supports the user's specific foreground observation. V2 changed tone/space without correcting the musical balance.
+
+One audible question: does reducing the direct fugue relative to the beat make it sit naturally, with enough sustain/space to carry the instrumental?
+
+Assistant choice: same8bars, exact V2 recorded drums/body/effect tails; direct melody−8dB, wet−5dB, drum fader unchanged before final playback matching. Thus ambience is3dB higher relative to direct melody, without altering effects, adding reverb or writing new notes. No oscillator/source/engine/preset/timing/register/pan/EQ/dynamics changes. Preserve the selected EBow direction separately; this is not a guitar-source claim.
+
+Freeze V2 raw source/delivered controls/accepted note files and current mixer/runtime files. Prepare eight channels from exact recorded V2 reference/drum/body/wet, same bars5–12/350ms lead-in/7.2s release. Pinned native offline gain-only compile/render, then compare whole mixes at matched active RMS with recorded gains/shared headroom ceiling. Final matching raises the entire candidate equally; the−8/−5dB moves are relative to its unchanged drum fader. Preserve all source takes.
+
+Checks: source/accepted note hashes; exact reconstructed V2 reference/dry drum identity; actual OSC one mixer/buffer lifecycle; expected direct and wet gain ratios; additive stem consistency; identical selected source time and endings; measured old/new music-to-drums ratio; stereo48kHz expected duration/finite/non-silent/headroom/quiet ending; output and frozen hashes. Short offline audition only. No full-song integration/live runtime/Emacs/lifecycle/new engine test or musical acceptance inferred.
+
+Completed run `renders/fugue-balance-v3-jac47z1p/`: pinned native compile/10-channel render completed. New raw music/drum RMS ratio3.373dB versus old11.061dB, a7.689dB decrease. Reference and dry drums null exactly against frozen source before final compensation; expected−8/−5dB gains and stem sum verified. Existing158-note artifacts unchanged. Six stereo48kfloat files:22.095s mixes/stems and44.991s A/B; new pass22.895s/music23.245s. Candidate peak−4.71dBFS, ending below3.41e−10, finite/non-silent/expected duration. Source/frozen hashes unchanged at verification; no failed render.
+
+Whole-mix matching gain is+2.396dB from raw versus reference−3.971dB, or candidate+6.366dB relative to old V2 delivery. This applies uniformly to candidate drum/direct/wet channels and does not undo the changed music-to-drum ratio. It prevents a quieter overall rendition being the sole basis for the user's comparison. Musical adequacy of foreground level/depth awaits listening; no whole-song integration or new source audition yet.

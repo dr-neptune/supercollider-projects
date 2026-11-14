@@ -1,0 +1,28 @@
+# Shared pulse: shaker and a less formal fugue performance
+
+User likes the fugue sound but finds the drums out of whack next to it. Asks if the fugue's formal/precise performance can loosen and if a shaker like the one they hear in Aphex Twin's minipops could solidify structure. Source: `chat:2026-11-09-fugue-sound-liked-looser-phrasing-shaker`. Preserve accepted pitches, sequence, note values, registers, tone, effects and withdrawn melodic balance. Exact new drum/performance decisions are assistant auditions, not accepted revisions.
+
+Working answer: fugal imitation and counterpoint can remain intact under elastic phrasing. A consistent, quietly accented subdivision can establish common time between floating sustained voices and dragged drum accents. Loosen related phrases intentionally rather than adding independent random timing to every note.
+
+Two matched eight-bar passes on fugue bars5–12:
+
+1. Simplified retained drum skeleton and original quiet procedural shaker; exact current melodic performance and sound from the last V3 recording.
+2. Same drums/shaker, accepted fugue played with small written phrase curves of onset offsets and note dynamics, through the same native guide/wear/body/room/delay chain and V3−8dB direct/−5dB wet balance.
+
+Drums: retain existing16 kick and16 snare events with their original loose onset/rate/hold/pan; snare−2dB and8 clap layers−8dB. Remove existing hat/break/open/key/ghost details so the shaker owns the subdivision. Preserve original V5 kick body/tails/seeds. Shaker is seeded noise/rattle synthesis through the existing native drum space and unchanged worn processing:128 quiet16ths,57% pair swing, accents1/.30/.66/.38, repeated0–3ms stroke nuance; clear quarter anchors. No new sample/engine or artist recording. Retained sampled material stays private/credited as before.
+
+Performance: each voice follows a repeating16-beat curve, using smooth interpolation over0/4/8/12/16 beats. Upper onset offsets12/−6/16/30/12ms; middle0/8/18/6/0ms; lower4/7/12/6/4ms. Accent curves differ by role, bounded.90–1.04. Pitches, number/order/written durations and instrument controls are untouched; only event onset and amp change. This is performed rubato at fixed132BPM with unchanged structural entry bars, not a rewritten score. A40ms boundary allowance catches delayed endings. Four earlier bars fill effects in both cases.
+
+Reuse accepted actual OSC/SynthDefs and source-derived stems. Compile/render the merged original drum/shaker engine, unchanged V2 drum wear, altered guide-only first12bars and unchanged V2 music-effects script. Original V5 added-kick return remains from its matching source revision. Put native audio in unique run; preserve all inputs, OSC, logs, raw and output hashes. Make same-passage comparisons at measured active-RMS levels, with reported whole-mix compensation; technical checks never imply musical fit.
+
+Checks: retained drum IDs/controls/timing except declared amp changes;128 generated shaker events, quarter anchors and swing; unchanged accepted158-note files;53 first12bar voice events and exact pitch/duration/control identity except onset/amp; no note-order inversion; stated timing/dynamic bounds and identical source engine definitions. Match the baseline music to the last delivered V3 music, same level/frame window; common drums in both new passes. Verify buffer/lifecycle/source hashes, additive stem sums, finite non-silent48kHz stereo audio, headroom, selected note placement and clean effect release. Scope is native offline short audition; no new guitar source, full-song or live-runtime integration.
+
+Reference checked: [Aphex Twin's official minipops67 track page](https://aphextwin.bandcamp.com/track/minipops-67-1202-source-field-mix). Used as the user's production reference; the page does not establish a shaker transcription or exact equipment/processing. No reference audio sampled or downloaded.
+
+## Completed listening pass
+
+Run `renders/shared-pulse-v4-odwpmhwi/`. Shaker language export, original merged drum render, unchanged wear export/render, performed guide render, unchanged music-effects export/render completed with pinned SC3.14.1. No failed render.40 retained sampled hits and128 new shaker events,16 original kick-return events,53 first12bar guide notes (46 in delivered eight bars) verified. Pitch/order/duration/controls identical except declared guide onset/amplitude or drum amplitude changes. Old native drum definitions remain identical plus one shaker definition; guide/wear/music-effect banks byte-identical to earlier renders. Accepted158-note JSON/SC/MIDI/XML hashes unchanged.
+
+Seven stereo48kfloat outputs:22.135s passes/stems and45.071s independent drum and phrasing comparisons. New second pass22.935s/music23.285s. All finite/non-silent, correctly timed, headroom and quiet endings; both new peaks below−5.29dBFS. Source/frozen hashes checked. Original-music and common-new-drum identity verified before whole-mix gains; relaxed output equals drum+music within2e−7. Actual performance offsets−6…+30ms; amp ratios.90–1.04. Timing is a phrase curve, not independent jitter. Extra40ms release allowance preserves late note endings.
+
+Keep average foreground relationship stable: new drums+0.165dB and performed music+0.180dB calibration. Whole-mix gains original+0.00493dB/relaxed+0.01455dB, relative+.00962dB; equal active RMS. Original procedural shaker is quieter in high-band energy than the replaced hat/break texture, despite more regular strokes. Musical pulse/phrasing fit remains pending. Evidence/limitations in JSON, `additional-checks.json` and frozen run. No guitar engine/source, artist sample, full-song integration or live-runtime change.

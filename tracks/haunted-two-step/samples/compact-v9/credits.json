@@ -1,0 +1,26 @@
+{
+  "source": "Accepted V7/V8 processed rhythm stems; native32-bar fugue retained",
+  "rights": "Derived Wave Alchemy/private credited drums. Local/ignored; no raw redistribution. Original native shaker and notes.",
+  "recorded_loops": true,
+  "whole_song_motion_resimulated": false,
+  "seam_reports": {
+    "core": {
+      "frames": 698182,
+      "seam_seconds": 0.006,
+      "source_start": 0.26999999999999996,
+      "rotated_frames": 349091,
+      "only_seam_samples_changed": true,
+      "max_change": 0.006358900351548817
+    },
+    "shaker": {
+      "frames": 698182,
+      "seam_seconds": 0.006,
+      "source_start": 0.26999999999999996,
+      "rotated_frames": 349091,
+      "only_seam_samples_changed": true,
+      "max_change": 0.00022869992043577465
+    }
+  },
+  "calibration_music_db": 3.2260150149829805,
+  "source_reference": "chat:2026-11-14-compact96-form-approved-build"
+}
