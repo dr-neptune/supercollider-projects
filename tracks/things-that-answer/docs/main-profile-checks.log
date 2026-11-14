@@ -1,0 +1,11 @@
+test_full_dependency_chain_is_frozen (test_tta_main_adapter.TTAMainAdapterTests.test_full_dependency_chain_is_frozen) ... ok
+test_main_defaults_to_full_accepted_song (test_tta_main_adapter.TTAMainAdapterTests.test_main_defaults_to_full_accepted_song) ... ok
+test_new_checks_use_the_frozen_contract (test_tta_main_adapter.TTAMainAdapterTests.test_new_checks_use_the_frozen_contract) ... ok
+test_new_preview_records_its_check_profile (test_tta_main_adapter.TTAMainAdapterTests.test_new_preview_records_its_check_profile) ... ok
+test_old_frozen_handover_keeps_its_original_check_profile (test_tta_main_adapter.TTAMainAdapterTests.test_old_frozen_handover_keeps_its_original_check_profile) ... ok
+test_other_adapter_defaults_stay_eight_bars (test_tta_main_adapter.TTAMainAdapterTests.test_other_adapter_defaults_stay_eight_bars) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.567s
+
+OK

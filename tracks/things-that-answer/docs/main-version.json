@@ -1,0 +1,229 @@
+{
+  "status": "Accepted moving-reverb V3 promoted to main; no musical change",
+  "date": "2026-11-14",
+  "user_feedback": "yes, I like the movement! Let\u2019s keep this version and make it the main version of the song.",
+  "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main",
+  "accepted_sound_commit": "76ee762",
+  "canonical_entry": "tracks/things-that-answer/score.scd",
+  "audio": {
+    "studio_run": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f",
+    "main_wav": "tracks/things-that-answer/renders/things-that-answer-main.wav",
+    "main_mp3": "tracks/things-that-answer/renders/things-that-answer-main.mp3",
+    "wav_sha256": "f190fc35293c7d08679da43ea368f141ca239ed4821efd59405c2fd5acf57de6",
+    "mp3_sha256": "fce0a655fd83a4839fcd8156ba4e4e1a7cdcbc26a5a18eb06645503397631134",
+    "accepted_PCM_identical": true,
+    "duration_seconds": 210.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak_dbfs": -2.884447637622392,
+    "trimmed_silent_server_frames": 32,
+    "ending200ms_peak": 0.0
+  },
+  "studio_run": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f",
+  "studio_manifest_sha256": "8ad22be74d94ecd2847eb995d004d0f1150e59433ba683e35540be6ef1c2312a",
+  "source_sha256": {
+    "tracks/things-that-answer/score.scd": "9cbf8030384b56bdc6b5786931327d7861696410e5ba22fd5191c40162fc69ed",
+    "tracks/things-that-answer/parts/handover-score-v1.scd": "643b2af4727b2ec73711c8cc900dae1e98559e27738ee8878df649c908e84761",
+    "tracks/things-that-answer/sketches/handover-eight-bars.scd": "ff5f27d240147e323e360714c8db05b4408dd9aed734f36940ab8d901a1ce453",
+    "tracks/things-that-answer/sketches/flucoma-glass-to-street.scd": "aa1954a4fcbde1b4eadda6ce2112301829ce73b4ca85c59880028d30c25bcb81",
+    "tests/things-that-answer.scd": "e2fc5bc5a157687e38750af4beae66b13bb428d7801e64c9e829613a464c1362",
+    "tests/things-that-answer-handover.scd": "1ab8133d19c1525a6d8656f5756a5c7dd1d6c182e92d44e052aeb463f10ce848",
+    "tests/things-that-answer-main.scd": "e2fc5bc5a157687e38750af4beae66b13bb428d7801e64c9e829613a464c1362",
+    "tests/things-that-answer-main-lifecycle.scd": "3637292c93f5943638827e0f2467cbaa72a6fb5fc01041001bd123f7a65664b4",
+    "tests/things-that-answer-lifecycle.scd": "3637292c93f5943638827e0f2467cbaa72a6fb5fc01041001bd123f7a65664b4",
+    "tests/things-that-answer-handover-lifecycle.scd": "035dc3e267a49e221781280d6de7ac9e3d0c6907b5a0ec75f3b9f83c65405616"
+  },
+  "checks": {
+    "canonical_contract_RED_GREEN": true,
+    "exact_full_moving_score_parity": true,
+    "main_PCM_matches_accepted": true,
+    "native_full_studio_audition": true,
+    "native_full_studio_integration": true,
+    "historical_take_integration": true,
+    "all_six_historical_contracts": true,
+    "studio_suite_49_tests": true,
+    "main_profile_6_tests": true,
+    "canonical_loading_interruption": true,
+    "source_reload_and_replay": true,
+    "full_210s_natural_completion": true,
+    "active_return_explicit_emergency_stop": true,
+    "motion_queries_and_definition_isolation": true,
+    "owned_resources_released": true,
+    "private_runtime_removed": true,
+    "fresh_read_only_review": true
+  },
+  "review_fix": {
+    "issue": "Old frozen8bar previews inherited the new100bar verification profile.",
+    "fix": "Frozen contracts on new takes; legacy8bar profile for retained historical takes; original root variable passed to legacy contract.",
+    "RED_GREEN_log": "main-profile-red.log \u2192 main-profile-checks.log",
+    "actual_old_integration_seconds": 20.902666666666665
+  },
+  "shared_tool_promotion": {
+    "scope": "Existing untracked studio work retained in current checkout; exact scoped patch committed with music rather than sweeping in all shared-tool work.",
+    "patch": "tracks/things-that-answer/docs/studio-main-promotion.patch",
+    "patch_sha256": "c7b3ca68ad1819fb454d4929dd85c05f56766a4fd34a3044f2f457d53f9cff03",
+    "tool_sources_sha256": {
+      "tools/studio/adapters.py": "c528ac2b77f1b612cfd5e7ebd0a569e92561be11e62cdc79725c7113cda82cb7",
+      "tools/studio/cli.py": "ab9698b4547a81bc52a2a605efc889a7128a609ba0a5347ff0df2b6d63a251fc",
+      "tools/studio/runner.py": "195a4b2b3dc10304698f41b586015a7072703df8865a38e71ff4dc3b688b093a",
+      "tools/studio/verification.py": "ca520e8ab680d6e6db8541b7038c16e8dd63f618667f81094a980b2c38b877fd",
+      "tests/test_tta_main_adapter.py": "dfde70680aca7d28d489fbad4ae030d9b13952a804430d2e884c239b3eb4c2a1"
+    }
+  },
+  "evidence_sha256": {
+    "main-contract-red.log": "3a1246192b6ec58fd137f13f5152e0a91fc3004e622c7902077df6aadf4a8a0a",
+    "main-contract.log": "efa72276b0ee0b2bf25e118aa732518b5d9f3ef29205ef6226da085e1f055b7f",
+    "main-adapter-red.log": "6ee6d60aa7adea1a8e0e58f66e433e81849177465aa028fa5f74856230488ffe",
+    "main-profile-red.log": "82e9f92cff0e251159d62ac26b76fd502e6f293a94cfcf59a4bb3e70e6906b32",
+    "main-profile-checks.log": "772cc0dc495db3f0a934d97d5ffbc65177faedce149dd8ea4eb5a356390ec799",
+    "main-studio-suite.log": "77c0182f348c3768a4d0f074a798a767af9ee5a2f61818999c12ff70c63fb313",
+    "main-lifecycle.log": "bf99eb21c33f291185a276a38b5ba5721b39a765120b05ac87befa1bb2d622b9",
+    "main-integration.log": "2fba7326bd3b52cb3f694c3a2d6c9e48a55f0eebf030b7307952df237f966690",
+    "main-historical-integration.log": "9d5c68b9c4875377448c1d7d9ac12b3f31855cc99eaf83b071a63e9406549e17",
+    "main-regression-handover.log": "9d81b55f3204e2dce28acbd9e2f2b61adb0adee4a468552cbf9ebfbdf6a53d88",
+    "main-regression-flucoma.log": "19a36b5686aaccc32f20c077eebc392b094df48a6ff68082a1c524f0d639dfc3",
+    "main-regression-hinge.log": "f6a56b055d570c413a9b50e34ae72e3e83bcd1812e49589cabdcff9d82730c56",
+    "main-regression-full.log": "0aa287276aa8739cc1c4de75c05dc579608fa454b965cae4081310cf6ea77098",
+    "main-regression-peak-focus.log": "6e524199ab8455b3a09bd7d3a6a15c3985f2926840bbb0ac8589426ac36a732f",
+    "main-regression-living-reverb.log": "4d8b3bf99a75e8fbe56f5155f4afea71077b80fcdbdbcb0438d8bb3380f13273"
+  },
+  "integration_result": {
+    "tier": "integration",
+    "source_manifest_sha256": "8ad22be74d94ecd2847eb995d004d0f1150e59433ba683e35540be6ef1c2312a",
+    "status": "passed",
+    "checked_at": "2026-11-14T20:55:05.101648+00:00",
+    "musical_acceptance": "unchanged",
+    "audio": {
+      "seconds": 210.00066666666666,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 10080032,
+      "peak": 0.7174268364906311,
+      "peak_dbfs": -2.884447637622392,
+      "rms": 0.09575411327525697,
+      "ending_peak": 1.1247009545911624e-08,
+      "active_rms": null
+    },
+    "integration": {
+      "commands": [
+        [
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/bin/sclang",
+          "-u",
+          "42312",
+          "-D",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/tracks/things-that-answer/score.scd"
+        ],
+        [
+          "/nix/store/cb0lgfjn3ip04w014dg919vhm042cjdn-supercollider-studio-3.14.1/bin/scsynth",
+          "-z",
+          "32",
+          "-N",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/checks/integration-440e9ccd/full.osc",
+          "_",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/checks/integration-440e9ccd/full.wav",
+          "48000",
+          "WAV",
+          "float",
+          "-i",
+          "0",
+          "-o",
+          "2",
+          "-D",
+          "0"
+        ],
+        [
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/bin/sclang",
+          "-u",
+          "35888",
+          "-D",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/tests/things-that-answer.scd"
+        ]
+      ],
+      "audio": {
+        "seconds": 210.00066666666666,
+        "rate": 48000,
+        "channels": 2,
+        "frames": 10080032,
+        "peak": 0.7174268364906311,
+        "peak_dbfs": -2.884447637622392,
+        "rms": 0.09575411327525697,
+        "ending_peak": 1.1247009545911624e-08,
+        "active_rms": null
+      },
+      "full_audio_sha256": "31fe3a42a162258b91b0bb2df5c4dda13ca3ec5f41db8e607bdb06f307278747",
+      "contract_log_sha256": "3f755fec64d9ef4e246dacb0d481f63a81637aaf1d85355ba5554c25b9a09601"
+    },
+    "seconds": 42.467195103999984
+  },
+  "historical_integration_result": {
+    "tier": "integration",
+    "source_manifest_sha256": "29463e1ed060f4c6a8805c2475d29d533031b8571663673994d7a6e68e9caace",
+    "status": "passed",
+    "checked_at": "2026-11-14T20:58:12.886957+00:00",
+    "musical_acceptance": "unchanged",
+    "audio": {
+      "seconds": 20.902666666666665,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 1003328,
+      "peak": 0.23421239852905273,
+      "peak_dbfs": -12.607802367149642,
+      "rms": 0.04914570635176482,
+      "ending_peak": 0.0,
+      "active_rms": null
+    },
+    "integration": {
+      "commands": [
+        [
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/snapshot/bin/sclang",
+          "-u",
+          "32794",
+          "-D",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/snapshot/tracks/things-that-answer/score.scd"
+        ],
+        [
+          "/nix/store/cb0lgfjn3ip04w014dg919vhm042cjdn-supercollider-studio-3.14.1/bin/scsynth",
+          "-N",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/checks/integration-b0637e13/full.osc",
+          "_",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/checks/integration-b0637e13/full.wav",
+          "48000",
+          "WAV",
+          "float",
+          "-i",
+          "0",
+          "-o",
+          "2",
+          "-D",
+          "0"
+        ],
+        [
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/snapshot/bin/sclang",
+          "-u",
+          "45437",
+          "-D",
+          "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261108T194306Z-refactor-tta-adapter-d82aeedd/snapshot/tests/things-that-answer.scd"
+        ]
+      ],
+      "audio": {
+        "seconds": 20.902666666666665,
+        "rate": 48000,
+        "channels": 2,
+        "frames": 1003328,
+        "peak": 0.23421239852905273,
+        "peak_dbfs": -12.607802367149642,
+        "rms": 0.04914570635176482,
+        "ending_peak": 0.0,
+        "active_rms": null
+      },
+      "full_audio_sha256": "c9f0c512a63931db0f715d740dee718c4e54d52b5e8787034dfd7771d762caa5",
+      "contract_log_sha256": "756995ef570b6759c33808865836ed90e9150d6054cddd51d603594fe414c03e"
+    },
+    "seconds": 11.743099818999326
+  },
+  "limits": [
+    "Main studio profile intentionally exports full100bars; older short sketches remain available.",
+    "No new Emacs desktop test; no interpreter/plugin/launcher change.",
+    "Historical experiment manifests preserve their original hashes and pending-at-the-time status."
+  ]
+}

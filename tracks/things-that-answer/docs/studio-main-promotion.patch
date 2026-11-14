@@ -1,0 +1,204 @@
+--- a/tools/studio/adapters.py
++++ b/tools/studio/adapters.py
+@@ -17,15 +17,18 @@
+     default_start: int = 1
+     fixed_passage: bool = False
+     memory_kb: int = 8192
++    default_bars: int = 8
++    block_size: int = 64
+ 
+     def render_command(self, server, score, output):
+         memory=['-m',str(self.memory_kb)] if self.memory_kb!=8192 else []
+-        return [server,*memory,'-N',str(score),'_',str(output),'48000','WAV','float',
++        block=['-z',str(self.block_size)] if self.block_size!=64 else []
++        return [server,*memory,*block,'-N',str(score),'_',str(output),'48000','WAV','float',
+                 '-i','0','-o','2','-D','0']
+ 
+     def passage(self, start, bars):
+-        if self.fixed_passage and (start != self.default_start or bars != 8):
+-            raise ValueError(f'fixed passage requires start bar {self.default_start} and 8 bars')
++        if self.fixed_passage and (start != self.default_start or bars != self.default_bars):
++            raise ValueError(f'fixed passage requires start bar {self.default_start} and {self.default_bars} bars')
+         if start < 1 or bars < 1 or start+bars-1 > self.total_bars:
+             raise ValueError(f'invalid passage: choose bars within 1..{self.total_bars}')
+         end = self.lead_in+bars*4*60/self.bpm
+@@ -57,7 +60,10 @@
+                 'parts/presence-source-data.scd','samples/freesound/*.wav','samples/freesound/credits.json',
+                 'samples/presence/presence-quiet-v1.wav','samples/presence/chopped-v2/cycle-*.wav'],
+             'between-two-steps':['parts/*.scd','samples/*/*.wav','samples/*/credits.json'],
+-            'things-that-answer':['parts/prepared-data.scd','parts/voices.scd','samples/prepared-v1/*.wav',
++            'things-that-answer':['parts/*.scd','sketches/living-reverb-v3.scd',
++                'sketches/peak-focus-v2.scd','sketches/full-song-three-thirty-v1.scd',
++                'sketches/hinge-sixteen-bars.scd','sketches/flucoma-glass-to-street.scd',
++                'samples/prepared-v1/*.wav','samples/hinge-v1/street-cell.wav',
+                 'samples/prepared-v1/preparation.json','samples/credits.md'],
+             'lattice-bloom':['parts/engine.scd','parts/fm-six-operators.scd',
+                 'sketches/dark-physical-eight-bars.scd','sketches/surge-tanzbar-eight-bars.scd',
+@@ -95,8 +101,8 @@
+     'between-two-steps-v3': Adapter('between-two-steps-v3', 'between-two-steps',
+         'tracks/between-two-steps/score.scd', 'BTS', 120, 120, 16,memory_kb=32768),
+     'things-that-answer': Adapter('things-that-answer', 'things-that-answer',
+-        'tracks/things-that-answer/score.scd', 'TTA', 116, 8, 4,
+-        lead_in=.35, fixed_passage=True),
++        'tracks/things-that-answer/score.scd', 'TTA', 116, 100, 210-.35-(400*60/116),
++        lead_in=.35, fixed_passage=True, default_bars=100, block_size=32),
+ }
+ 
+ 
+--- a/tools/studio/cli.py
++++ b/tools/studio/cli.py
+@@ -30,7 +30,7 @@
+     render = commands.add_parser('preview', help='freeze, render and check a passage')
+     render.add_argument('adapter')
+     render.add_argument('--start-bar', type=int)
+-    render.add_argument('--bars', type=int, default=8)
++    render.add_argument('--bars', type=int)
+     render.add_argument('--label', default='audition')
+     render.add_argument('--entry', help='candidate score relative to the project root')
+     commands.add_parser('doctor', help='inspect runtime and available storage')
+@@ -106,7 +106,7 @@
+             return 0
+         adapter = adapter_for(args.adapter)
+         result = preview(args.project_root, args.adapter, adapter.default_start if args.start_bar is None else args.start_bar,
+-                         args.bars, args.label, entry=args.entry)
++                         adapter.default_bars if args.bars is None else args.bars, args.label, entry=args.entry)
+         print(json.dumps({'run': str(result), 'manifest': str(result / 'manifest.json')}))
+         return 0
+     except TerminationRequested as error:
+--- a/tools/studio/runner.py
++++ b/tools/studio/runner.py
+@@ -1,5 +1,6 @@
+ """One source-bound run, retaining both success and failure evidence."""
+ from datetime import datetime, timezone
++from dataclasses import asdict
+ from pathlib import Path
+ import subprocess
+ import time
+@@ -25,7 +26,7 @@
+     work = new_run(root, adapter.track, label)
+     started = time.monotonic()
+     manifest = dict(schema_version=1, kind='preview', status='preparing',
+-        adapter=adapter.name, track=adapter.track, entry=str(entry), passage=passage,
++        adapter=adapter.name, adapter_contract=asdict(adapter), track=adapter.track, entry=str(entry), passage=passage,
+         created_at=datetime.now(timezone.utc).isoformat(), project_root=str(root),
+         musical_acceptance='pending', timings={}, commands=[], limitations=[
+             'Numerical checks do not establish musical fit.',
+--- a/tools/studio/verification.py
++++ b/tools/studio/verification.py
+@@ -6,7 +6,7 @@
+ import uuid
+ import math
+ 
+-from .adapters import adapter_for
++from .adapters import Adapter, adapter_for
+ from .audio import read_wav, validate_audio
+ from .runtime import Session, check_log, clean_environment, execute, send_osc
+ from .storage import atomic_json, sha
+@@ -125,8 +125,22 @@
+     return observation
+ 
+ 
++def integration_adapter(data):
++    """Use the frozen contract; retain pre-promotion Things That Answer takes."""
++    if data.get('adapter_contract') is not None:
++        adapter = Adapter(**data['adapter_contract'])
++        if adapter.name != data['adapter']:
++            raise ValueError('frozen adapter name does not match the take')
++        return adapter
++    if data['adapter'] == 'things-that-answer' and data['passage']['bars'] == 8:
++        return Adapter('things-that-answer', 'things-that-answer',
++            'tracks/things-that-answer/score.scd', 'TTA', 116, 8, 4,
++            lead_in=.35, fixed_passage=True)
++    return adapter_for(data['adapter'])
++
++
+ def integration_check(path, data, work):
+-    adapter = adapter_for(data['adapter'])
++    adapter = integration_adapter(data)
+     if data['entry'] != adapter.entry:
+         raise ValueError('candidate entry integration is unsupported until its musical contract is explicitly bound')
+     snapshot = path.parent/'snapshot'
+@@ -148,7 +162,8 @@
+     # Contracts run without an export environment and read the same frozen tree.
+     with Session(work/'contract-state') as session:
+         contract_command = [compiler,'-u',str(session.ports[0]), '-D', str(contract)]
+-        session.run(contract_command,work/'contract.log',cwd=snapshot,env=clean_environment({}))
++        contract_settings = {'TTA_PROJECT_ROOT': str(snapshot)} if adapter.track == 'things-that-answer' else {}
++        session.run(contract_command,work/'contract.log',cwd=snapshot,env=clean_environment(contract_settings))
+     return dict(commands=[command, render, contract_command], audio=audio,
+                 full_audio_sha256=sha(work/'full.wav'), contract_log_sha256=sha(work/'contract.log'))
+ 
+--- /dev/null
++++ b/tests/test_tta_main_adapter.py
+@@ -0,0 +1,71 @@
++"""Canonical promotion must route studio preview to the complete accepted song."""
++from pathlib import Path
++import sys
++import unittest
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / 'tools'))
++from studio.adapters import adapter_for
++from studio import verification
++
++
++class TTAMainAdapterTests(unittest.TestCase):
++    def test_main_defaults_to_full_accepted_song(self):
++        adapter = adapter_for('things-that-answer')
++        self.assertEqual(adapter.total_bars, 100)
++        self.assertEqual(adapter.default_bars, 100)
++        self.assertAlmostEqual(adapter.expected_duration(1, 100), 210)
++        with self.assertRaises(ValueError):
++            adapter.passage(1, 8)
++        command = adapter.render_command('scsynth', 'score.osc', 'main.wav')
++        self.assertEqual(command[command.index('-z') + 1], '32')
++
++    def test_full_dependency_chain_is_frozen(self):
++        adapter = adapter_for('things-that-answer')
++        files = set(map(str, adapter.dependencies(ROOT, adapter.entry)))
++        for path in [
++            'parts/handover-score-v1.scd', 'parts/living-reverb-space.scd',
++            'parts/peak-focus-space.scd', 'parts/hinge-voices.scd',
++            'sketches/living-reverb-v3.scd', 'sketches/peak-focus-v2.scd',
++            'sketches/full-song-three-thirty-v1.scd', 'sketches/hinge-sixteen-bars.scd',
++            'sketches/flucoma-glass-to-street.scd', 'samples/hinge-v1/street-cell.wav',
++        ]:
++            self.assertIn('tracks/things-that-answer/' + path, files)
++
++    def test_other_adapter_defaults_stay_eight_bars(self):
++        for name in ['open-windows', 'between-two-steps-v3', 'lattice-bloom-room']:
++            self.assertEqual(adapter_for(name).default_bars, 8)
++
++    def test_old_frozen_handover_keeps_its_original_check_profile(self):
++        data = {'adapter': 'things-that-answer', 'passage': {'start_bar': 1, 'bars': 8}}
++        adapter = verification.integration_adapter(data)
++        self.assertAlmostEqual(adapter.expected_duration(1, 8), .35 + 32 * 60 / 116 + 4)
++        self.assertNotIn('-z', adapter.render_command('server', 'score', 'out'))
++
++    def test_new_checks_use_the_frozen_contract(self):
++        from dataclasses import asdict
++        contract = asdict(adapter_for('things-that-answer'))
++        contract['tail'] = 5.0
++        adapter = verification.integration_adapter({
++            'adapter': 'things-that-answer', 'adapter_contract': contract,
++            'passage': {'start_bar': 1, 'bars': 100},
++        })
++        self.assertEqual(adapter.tail, 5.0)
++
++    def test_new_preview_records_its_check_profile(self):
++        import json
++        import tempfile
++        from test_studio_preview import project
++        from studio.runner import preview
++        with tempfile.TemporaryDirectory() as directory:
++            root = Path(directory)
++            project(root)
++            run = preview(root, 'open-windows', 17, 8, 'bound-profile')
++            data = json.loads((run / 'manifest.json').read_text())
++            self.assertEqual(data['adapter_contract']['name'], 'open-windows')
++            self.assertEqual(data['adapter_contract']['total_bars'], 232)
++            self.assertEqual(data['adapter_contract']['default_bars'], 8)
++
++
++if __name__ == '__main__':
++    unittest.main()

@@ -1,5 +1,8 @@
 # Living reverb V3 — slow colour and width
 
+Accepted by the user and promoted to `../score.scd` as the main song. The
+main audio aliases are `../renders/things-that-answer-main.mp3` and `.wav`.
+
 The user prefers peak-focus B and specifically likes its expansive reverb.
 This pass implements only the proposed slow tone-and-width movement. The
 accepted phrase, percussion reduction, send envelope, predelay, reverb time,
@@ -9,7 +12,7 @@ main room, form, hinge gap and open ending remain unchanged.
 
 - Accepted B control: `renders/things-that-answer-living-reverb-v3-control.wav`
 - With movement: `renders/things-that-answer-living-reverb-v3-motion.wav`
-- Full candidate: `renders/things-that-answer-full-song-living-reverb-v3.mp3`
+- Accepted full version: `renders/things-that-answer-full-song-living-reverb-v3.mp3`
   and `.wav`.
 - Playable entry: `sketches/living-reverb-v3.scd`; use the project helper's
   `C-c r` / `C-c C-s`. Default is moving; `~ttaAlivePlay.("still")` selects control.
@@ -22,8 +25,7 @@ the complete song's natural release is checked separately.
 
 The change is subtle and confined to the additional wet return. Listen to its
 edges and decay around the words. Focused question: **does the movement feel
-more alive while retaining the space and clarity you liked?** User preference
-on this new motion is pending.
+more alive while retaining the space and clarity you liked?** The user accepted this motion and selected it as main.
 
 ## Exact motion
 

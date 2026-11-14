@@ -1,6 +1,7 @@
 // Dedicated private-audio harness only. Never run in the user's editor server.
 (
 var root="TTA_PROJECT_ROOT".getenv,owned,fail,waitReady,checkStopped,finish;
+var acceptedDefinition;
 var failures=0,score=root+/+"tracks/things-that-answer/score.scd";
 Server.local.stopAliveThread;
 Server.local.addr=NetAddr("127.0.0.1",("TTA_UNUSED_PORT".getenv).asInteger);
@@ -28,25 +29,28 @@ checkStopped={ |label|
 finish={
     Routine({
         0.8.wait;checkStopped.("EMERGENCY_STOP");
-        owned.quit;0.3.wait;"TTA_LIFECYCLE_PASSED".postln;0.exit;
+        owned.quit;0.3.wait;"TTA_MAIN_LIFECYCLE_PASSED".postln;0.exit;
     }).play(AppClock);
 };
-~ttaSetupOnly=true;score.load;
+~ttaSetupOnly=true;score.load;acceptedDefinition=~ttaPeakBloomDef;
 Routine({
     var deadline;
     owned.bootSync;
-    ~ttaPlay.("mix");deadline=Main.elapsedTime+10;
+    ~ttaPlay.("mix");
+    if(~ttaPeakBloomDef!==acceptedDefinition) {fail.("accepted B definition changed by live variant")};deadline=Main.elapsedTime+10;
     while {~ttaResources.isNil and: {Main.elapsedTime<deadline}} {0.001.wait};
     if(~ttaResources.isNil or: {~ttaReady==true}) {fail.("missed owned loading window")};
     ~ttaStop.value;0.8.wait;checkStopped.("LOADING_INTERRUPTION");
     ~ttaPlay.("mix");waitReady.();0.5.wait;
-    ~ttaPlay.("mix");waitReady.();0.8.wait;
-    if(owned.audioBusAllocator.blocks.size!=1 or: {owned.bufferAllocator.blocks.size!=6}) {
+    ~ttaSetupOnly=true;score.load;~ttaPlay.("mix");waitReady.();0.8.wait;
+    if(owned.audioBusAllocator.blocks.size!=1 or: {owned.bufferAllocator.blocks.size!=7}) {
         fail.("reevaluation resource count")
     };
     "REEVALUATION_PASSED".postln;
+    if(~ttaResources[\group].isNil or: {~ttaResources[\bus].isNil}) {fail.("owned resource lookup")};
+    Synth.tail(~ttaResources[\group],\ttaPeakBloom,[\in,~ttaResources[\bus].index,\amount,0.1]).get(\motion,{ |v| if(v!=1) {fail.("moving definition not loaded")} {"MOVING_DEFINITION_CONFIRMED".postln} });0.2.wait;
     ~ttaStop.value;0.8.wait;checkStopped.("EXPLICIT_STOP");
     ~ttaPlay.("mix");waitReady.();(~ttaDuration+0.8).wait;checkStopped.("NATURAL_COMPLETION");
-    ~ttaPlay.("mix");waitReady.();0.6.wait;CmdPeriod.run;finish.();
+    ~ttaPlay.("mix");waitReady.();0.6.wait;Synth.tail(~ttaResources[\group],\ttaPeakBloom,[\in,~ttaResources[\bus].index,\amount,0.1]).get(\motion,{ |v| if(v!=1) {fail.("moving definition not loaded")} {"MOVING_DEFINITION_CONFIRMED".postln} });0.2.wait;CmdPeriod.run;finish.();
 }).play(AppClock);
 )

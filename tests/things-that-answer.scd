@@ -1,30 +1,22 @@
-// Score contract, without booting a server. Run via the checkout launcher.
+// Canonical score must be the accepted 210-second moving-reverb song.
 (
-var root="TTA_PROJECT_ROOT".getenv,score,notes,objects,expected,mixNotes,soloNotes;
+var root="TTA_PROJECT_ROOT".getenv ? thisProcess.nowExecutingPath.dirname.dirname;
+var actual,expected,failures=0,check;
+check={ |condition,label| if(condition.not) {failures=failures+1;["MAIN_CONTRACT_FAILED",label].postln} };
 ~ttaSetupOnly=true;
 (root+/+"tracks/things-that-answer/score.scd").load;
-score=~ttaMakeScore.("mix");
-notes=score.score.select { |e| e[1][0]==\s_new and: {
-    [\swhElectronicNote,\ttaGlass].includes(e[1][1])
-} };
-expected=[60,62,64,69,71,60,64];
-if(notes.size!=28) {Error("Expected four intact seven-note sentences").throw};
-notes.do { |e,i|
-    var msg=e[1],freq=msg[msg.indexOf(\freq)+1];
-    var at=0.35+(((i.div(7)*8)+[0,1,2.5,3.5,4.5,6,7].wrapAt(i))*(60/116));
-    if((freq.cpsmidi-expected.wrapAt(i)).abs>0.001) {Error("Phrase pitch changed").throw};
-    if((e[0]-at).abs>0.00001) {Error("Word/phrase timing changed").throw};
-    if(e[1][1]!=if(i<7,\swhElectronicNote,\ttaGlass)) {Error("Handover placement changed").throw};
+actual=~ttaMakeScore.("mix");
+check.((actual.endTime-210).abs<0.000001,"Main is full3:30, not historical handover");
+if(~ttaAliveMakeScore.isNil) {check.(false,"Accepted moving-reverb builder loaded")} {
+    expected=~ttaAliveMakeScore.("moving");
+    check.(actual.score==expected.score,"Canonical score exactly equals accepted moving version");
+    [44100,96000].do { |rate|
+        var a=~ttaMakeScore.("mix",32,3000,true,nil,[11,12,13,14,15,16,17],rate);
+        var b=~ttaAliveMakeScore.("moving",32,3000,true,nil,[11,12,13,14,15,16,17],rate);
+        check.(a.score==b.score,"Runtime IDs/rate forwarded without musical edits");
+    };
 };
-mixNotes=notes.collect { |e| [e[0],e[1].copyRange(0,1),e[1].copyRange(5,e[1].size-1)] };
-score=~ttaMakeScore.("solo");
-soloNotes=score.score.select { |e| e[1][0]==\s_new and: {
-    [\swhElectronicNote,\ttaGlass].includes(e[1][1])
-} }.collect { |e| [e[0],e[1].copyRange(0,1),e[1].copyRange(5,e[1].size-1)] };
-if(mixNotes.asCompileString!=soloNotes.asCompileString) {Error("Solo changed the foreground").throw};
-objects=score.score.select { |e| e[1][0]==\s_new and: {e[1][1]==\ttaObject} };
-if(objects.notEmpty) {Error("Solo contains scene sounds").throw};
-if((score.endTime-(0.35+(32*(60/116))+4)).abs>0.00001) {Error("Incorrect render length").throw};
-"TTA_SCORE_CONTRACT_PASSED".postln;
-0.exit;
+check.(~ttaDuration==210,"Canonical duration correct");
+check.(~ttaFiles.size==7,"Canonical sample set includes frozen street cell");
+if(failures>0) {1.exit} {"TTA_MAIN_CONTRACT_PASSED".postln;0.exit};
 )

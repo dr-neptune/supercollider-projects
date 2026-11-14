@@ -7,7 +7,7 @@ var output="TTA_MORPH_SCORE_OSC".getenv,mode="TTA_MORPH_MODE".getenv ? "morph";
 var setupOnly=~ttaMorphSetupOnly ? false;
 if(["baseline","morph"].includesEqual(mode).not) {Error("Choose baseline or morph").throw};
 ~ttaSetupOnly=true;
-(directory+/+"score.scd").load;
+(directory+/+"parts/handover-score-v1.scd").load;
 ~ttaSetupOnly=priorSetup;
 baseMake=~ttaMakeScore;files=~ttaFiles;
 (directory+/+"parts/glass-street-voice.scd").load;

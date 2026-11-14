@@ -1,0 +1,68 @@
+{
+  "tier": "integration",
+  "source_manifest_sha256": "8ad22be74d94ecd2847eb995d004d0f1150e59433ba683e35540be6ef1c2312a",
+  "status": "passed",
+  "checked_at": "2026-11-14T20:55:05.101648+00:00",
+  "musical_acceptance": "unchanged",
+  "audio": {
+    "seconds": 210.00066666666666,
+    "rate": 48000,
+    "channels": 2,
+    "frames": 10080032,
+    "peak": 0.7174268364906311,
+    "peak_dbfs": -2.884447637622392,
+    "rms": 0.09575411327525697,
+    "ending_peak": 1.1247009545911624e-08,
+    "active_rms": null
+  },
+  "integration": {
+    "commands": [
+      [
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/bin/sclang",
+        "-u",
+        "42312",
+        "-D",
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/tracks/things-that-answer/score.scd"
+      ],
+      [
+        "/nix/store/cb0lgfjn3ip04w014dg919vhm042cjdn-supercollider-studio-3.14.1/bin/scsynth",
+        "-z",
+        "32",
+        "-N",
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/checks/integration-440e9ccd/full.osc",
+        "_",
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/checks/integration-440e9ccd/full.wav",
+        "48000",
+        "WAV",
+        "float",
+        "-i",
+        "0",
+        "-o",
+        "2",
+        "-D",
+        "0"
+      ],
+      [
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/bin/sclang",
+        "-u",
+        "35888",
+        "-D",
+        "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/snapshot/tests/things-that-answer.scd"
+      ]
+    ],
+    "audio": {
+      "seconds": 210.00066666666666,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 10080032,
+      "peak": 0.7174268364906311,
+      "peak_dbfs": -2.884447637622392,
+      "rms": 0.09575411327525697,
+      "ending_peak": 1.1247009545911624e-08,
+      "active_rms": null
+    },
+    "full_audio_sha256": "31fe3a42a162258b91b0bb2df5c4dda13ca3ec5f41db8e607bdb06f307278747",
+    "contract_log_sha256": "3f755fec64d9ef4e246dacb0d481f63a81637aaf1d85355ba5554c25b9a09601"
+  },
+  "seconds": 42.467195103999984
+}

@@ -1,0 +1,33 @@
+test_full_dependency_chain_is_frozen (test_tta_main_adapter.TTAMainAdapterTests.test_full_dependency_chain_is_frozen) ... FAIL
+test_main_defaults_to_full_accepted_song (test_tta_main_adapter.TTAMainAdapterTests.test_main_defaults_to_full_accepted_song) ... FAIL
+test_other_adapter_defaults_stay_eight_bars (test_tta_main_adapter.TTAMainAdapterTests.test_other_adapter_defaults_stay_eight_bars) ... ERROR
+
+======================================================================
+ERROR: test_other_adapter_defaults_stay_eight_bars (test_tta_main_adapter.TTAMainAdapterTests.test_other_adapter_defaults_stay_eight_bars)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/neptune/Documents/supercollider/tests/test_tta_main_adapter.py", line 36, in test_other_adapter_defaults_stay_eight_bars
+    self.assertEqual(adapter_for(name).default_bars, 8)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Adapter' object has no attribute 'default_bars'
+
+======================================================================
+FAIL: test_full_dependency_chain_is_frozen (test_tta_main_adapter.TTAMainAdapterTests.test_full_dependency_chain_is_frozen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/neptune/Documents/supercollider/tests/test_tta_main_adapter.py", line 32, in test_full_dependency_chain_is_frozen
+    self.assertIn('tracks/things-that-answer/' + path, files)
+AssertionError: 'tracks/things-that-answer/parts/handover-score-v1.scd' not found in {'nix/make-presets.py', 'flake.lock', 'nix/orca/default.nix', 'nix/lattice-bloom-sounds.nix', 'nix/runtime.nix', 'nix/flucoma.nix', 'nix/make-drum-samples.py', 'tracks/copper-current/score.scd', 'nix/orca/project-startup.js', 'flake.nix', 'tracks/things-that-answer/samples/prepared-v1/glass.wav', 'nix/sfizz-thread-priority.patch', 'tests/things-that-answer.scd', 'tracks/things-that-answer/parts/prepared-data.scd', 'tracks/things-that-answer/samples/credits.md', 'tracks/things-that-answer/score.scd', 'nix/instruments.nix', 'tracks/things-that-answer/samples/prepared-v1/bus.wav', 'nix/orca/electron-compat.patch', 'tracks/things-that-answer/parts/voices.scd', 'tracks/things-that-answer/samples/prepared-v1/keys.wav', 'nix/equation-drums/EquationDrums.sc', 'nix/lattice-bloom-harp.nix', 'nix/after/default.nix', 'nix/vstplugin.nix', 'bin/sclang', 'nix/orca/project-protocol.js', 'tracks/things-that-answer/samples/prepared-v1/latch.wav', 'nix/after/render.py', 'tools/orca-session/session.py', 'nix/orca/package-lock.json', 'tracks/things-that-answer/samples/prepared-v1/preparation.json', 'nix/equation-drums/default.nix', 'nix/equation-drums/EquationDrums.cpp', 'nix/openutau.nix', 'nix/install-ezv.nix', 'tracks/things-that-answer/samples/prepared-v1/steps.wav', 'tracks/things-that-answer/samples/prepared-v1/paper.wav', 'instruments/electronic-voice.scd', 'nix/hanami-en-xsampa.yaml', 'nix/orca/package.json', 'nix/make-lattice-bloom-sounds.py', 'nix/drums.nix'}
+
+======================================================================
+FAIL: test_main_defaults_to_full_accepted_song (test_tta_main_adapter.TTAMainAdapterTests.test_main_defaults_to_full_accepted_song)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/neptune/Documents/supercollider/tests/test_tta_main_adapter.py", line 14, in test_main_defaults_to_full_accepted_song
+    self.assertEqual(adapter.total_bars, 100)
+AssertionError: 8 != 100
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+FAILED (failures=2, errors=1)

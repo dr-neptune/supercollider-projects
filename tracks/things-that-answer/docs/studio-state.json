@@ -1,22 +1,25 @@
 {
   "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-  "stage": "living reverb V3 rendered; motion comparison awaiting listening",
+  "stage": "accepted main song \u2014 3:30 moving-reverb version",
   "accepted_checkpoint": {
-    "summary": "User prefers phrase B / peak focus V2 and explicitly likes its expansive reverb. Preserve full form, hinge, phrase clarity and spaciousness.",
+    "summary": "User accepted reverb movement and selected the complete moving-reverb V3 as main; canonical score/render is identical to the approved music.",
     "source_hashes": {
-      "tracks/things-that-answer/sketches/peak-focus-v2.scd": "0fb5a992800c652377bde2af174e160b83cd6e6b64f30246fc25304398d0bfdf",
-      "tracks/things-that-answer/parts/peak-focus-space.scd": "a6f1320d20e43ae8e8443e935aa90197e162b71b3360d2b66501ccedb861129d"
+      "tracks/things-that-answer/score.scd": "9cbf8030384b56bdc6b5786931327d7861696410e5ba22fd5191c40162fc69ed",
+      "tracks/things-that-answer/sketches/living-reverb-v3.scd": "1d36b945199500caad1a42d08ec26229848ce819bfcd76eeb580f31f826c469d",
+      "tracks/things-that-answer/parts/living-reverb-space.scd": "c65ebfba85b06fcfa35b523f47d90bc52536a323944c19822647533696464950"
     },
-    "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
+    "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main",
+    "accepted_sound_commit": "76ee762"
   },
   "active_experiment": {
+    "status": "accepted-main",
     "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-    "summary": "Slow bounded wet-tail tone/width contours around2:29; accepted B gain, phrase/rhythm/form and expansiveness preserved.",
-    "entry": "tracks/things-that-answer/sketches/living-reverb-v3.scd",
-    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-living-reverb-v3.mp3",
-    "comparison_control": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-control.wav",
-    "comparison_motion": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-motion.wav",
-    "evidence": "tracks/things-that-answer/docs/living-reverb-v3.json"
+    "summary": "No new experiment pending; complete accepted3:30 main version, with expansive moving reverb.",
+    "entry": "tracks/things-that-answer/score.scd",
+    "preview": "tracks/things-that-answer/renders/things-that-answer-main.mp3",
+    "wav": "tracks/things-that-answer/renders/things-that-answer-main.wav",
+    "evidence": "tracks/things-that-answer/docs/main-version.json",
+    "verified_run": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f"
   },
   "preserved_choices": {
     "sample-world": {
@@ -88,14 +91,33 @@
       "verdict": "accepted",
       "note": "User: sounds good, please implement. Authorizes the proposed slow tone-and-width movement only; new motion audio preference remains pending.",
       "source": "chat:2026-11-14-user-authorizes-living-reverb-motion"
+    },
+    "reverb-motion": {
+      "id": "f49d0c331aaf45c5900a7f01bac0b5f0",
+      "timestamp": "2026-11-14T20:55:25.277407+00:00",
+      "dimension": "reverb-motion",
+      "verdict": "accepted",
+      "note": "User: yes, I like the movement! Accepts the slow wet-tail tone and width movement while retaining accepted B space and clarity.",
+      "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main"
+    },
+    "main-version": {
+      "id": "2734e0641e8f44cf86a8734369afb4f3",
+      "timestamp": "2026-11-14T20:55:25.340100+00:00",
+      "dimension": "main-version",
+      "verdict": "accepted",
+      "note": "User: Let\u2019s keep this version and make it the main version of the song. Promotes the accepted complete210s moving-reverb V3; canonical main render is PCM-identical.",
+      "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main",
+      "run": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/manifest.json",
+      "run_manifest_sha256": "8ad22be74d94ecd2847eb995d004d0f1150e59433ba683e35540be6ef1c2312a",
+      "audio_sha256": "579e9f3438340919da20b54e4b1587937d024fa2b5f55741b139a783069d73ed"
     }
   },
-  "pending_question": "Does the movement feel more alive while retaining the space and clarity you liked? Listen from4.14s in both clips; same gain.",
-  "next_action": "Collect chat feedback on subtle wet-tail movement; keep accepted peak-focus B as control until preference is known.",
+  "pending_question": null,
+  "next_action": "Use main score for playback and full render; preserve accepted music until the user requests another revision.",
   "schema_version": 1,
   "track": "things-that-answer",
-  "updated_at": "2026-11-14T18:36:14.709309+00:00",
-  "provenance": "Actual authorization plus frozen audio/score/playback evidence; new motion remains musically pending.",
+  "updated_at": "2026-11-14T21:02:24.332289+00:00",
+  "provenance": "Actual acceptance/main-version request plus fresh canonical score/audio/integration/playback checks.",
   "current_direction_source": "https://linear.app/kolmogorov/issue/KOL-36",
   "source_updated_at": "2026-11-08T19:58:46.242Z",
   "latest_observations": {
@@ -158,6 +180,25 @@
       "verdict": "accepted",
       "note": "User: sounds good, please implement. Authorizes the proposed slow tone-and-width movement only; new motion audio preference remains pending.",
       "source": "chat:2026-11-14-user-authorizes-living-reverb-motion"
+    },
+    "reverb-motion": {
+      "id": "f49d0c331aaf45c5900a7f01bac0b5f0",
+      "timestamp": "2026-11-14T20:55:25.277407+00:00",
+      "dimension": "reverb-motion",
+      "verdict": "accepted",
+      "note": "User: yes, I like the movement! Accepts the slow wet-tail tone and width movement while retaining accepted B space and clarity.",
+      "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main"
+    },
+    "main-version": {
+      "id": "2734e0641e8f44cf86a8734369afb4f3",
+      "timestamp": "2026-11-14T20:55:25.340100+00:00",
+      "dimension": "main-version",
+      "verdict": "accepted",
+      "note": "User: Let\u2019s keep this version and make it the main version of the song. Promotes the accepted complete210s moving-reverb V3; canonical main render is PCM-identical.",
+      "source": "chat:2026-11-14-user-accepts-motion-and-promotes-main",
+      "run": "/home/neptune/Documents/supercollider/tracks/things-that-answer/renders/studio/20261114T205256Z-accepted-main-ae7a0d3f/manifest.json",
+      "run_manifest_sha256": "8ad22be74d94ecd2847eb995d004d0f1150e59433ba683e35540be6ef1c2312a",
+      "audio_sha256": "579e9f3438340919da20b54e4b1587937d024fa2b5f55741b139a783069d73ed"
     }
   }
 }

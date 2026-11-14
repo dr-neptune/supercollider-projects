@@ -1,0 +1,28 @@
+test_full_dependency_chain_is_frozen (test_tta_main_adapter.TTAMainAdapterTests.test_full_dependency_chain_is_frozen) ... ok
+test_main_defaults_to_full_accepted_song (test_tta_main_adapter.TTAMainAdapterTests.test_main_defaults_to_full_accepted_song) ... ok
+test_new_checks_use_the_frozen_contract (test_tta_main_adapter.TTAMainAdapterTests.test_new_checks_use_the_frozen_contract) ... ERROR
+test_old_frozen_handover_keeps_its_original_check_profile (test_tta_main_adapter.TTAMainAdapterTests.test_old_frozen_handover_keeps_its_original_check_profile) ... ERROR
+test_other_adapter_defaults_stay_eight_bars (test_tta_main_adapter.TTAMainAdapterTests.test_other_adapter_defaults_stay_eight_bars) ... ok
+
+======================================================================
+ERROR: test_new_checks_use_the_frozen_contract (test_tta_main_adapter.TTAMainAdapterTests.test_new_checks_use_the_frozen_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/neptune/Documents/supercollider/tests/test_tta_main_adapter.py", line 49, in test_new_checks_use_the_frozen_contract
+    adapter = verification.integration_adapter({
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'studio.verification' has no attribute 'integration_adapter'
+
+======================================================================
+ERROR: test_old_frozen_handover_keeps_its_original_check_profile (test_tta_main_adapter.TTAMainAdapterTests.test_old_frozen_handover_keeps_its_original_check_profile)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/neptune/Documents/supercollider/tests/test_tta_main_adapter.py", line 41, in test_old_frozen_handover_keeps_its_original_check_profile
+    adapter = verification.integration_adapter(data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'studio.verification' has no attribute 'integration_adapter'
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+FAILED (errors=2)
