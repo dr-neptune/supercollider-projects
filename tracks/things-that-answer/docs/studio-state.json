@@ -1,22 +1,22 @@
 {
   "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-  "stage": "peak focus v2 rendered; comparison awaiting listening",
+  "stage": "living reverb V3 rendered; motion comparison awaiting listening",
   "accepted_checkpoint": {
-    "summary": "User accepted the full 3:30 arrangement and confirmed the expanded return around2:29 feels earned, November14. Earlier hinge, phrase and source choices remain accepted.",
+    "summary": "User prefers phrase B / peak focus V2 and explicitly likes its expansive reverb. Preserve full form, hinge, phrase clarity and spaciousness.",
     "source_hashes": {
-      "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613"
+      "tracks/things-that-answer/sketches/peak-focus-v2.scd": "0fb5a992800c652377bde2af174e160b83cd6e6b64f30246fc25304398d0bfdf",
+      "tracks/things-that-answer/parts/peak-focus-space.scd": "a6f1320d20e43ae8e8443e935aa90197e162b71b3360d2b66501ccedb861129d"
     },
-    "source": "chat:2026-11-14-full-song-listening-feedback"
+    "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
   },
   "active_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-36",
-    "summary": "Local key/paper gain0.70 and quiet wide return at2:29; accepted full form/hinge/notes/rhythm unchanged.",
-    "entry": "tracks/things-that-answer/sketches/peak-focus-v2.scd",
-    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-peak-focus-v2.mp3",
-    "comparison_a": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-a-current.wav",
-    "comparison_b": "tracks/things-that-answer/renders/things-that-answer-peak-focus-v2-b-focus.wav",
-    "evidence": "tracks/things-that-answer/docs/peak-focus-v2.json",
-    "backup_commit": "006d44b0a7af1f762cd969c997802aec17a6ccb8"
+    "summary": "Slow bounded wet-tail tone/width contours around2:29; accepted B gain, phrase/rhythm/form and expansiveness preserved.",
+    "entry": "tracks/things-that-answer/sketches/living-reverb-v3.scd",
+    "preview": "tracks/things-that-answer/renders/things-that-answer-full-song-living-reverb-v3.mp3",
+    "comparison_control": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-control.wav",
+    "comparison_motion": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-motion.wav",
+    "evidence": "tracks/things-that-answer/docs/living-reverb-v3.json"
   },
   "preserved_choices": {
     "sample-world": {
@@ -64,14 +64,38 @@
       "verdict": "accepted",
       "note": "User authorized implementing the proposed peak version after backing up accepted progress to Git. This accepts the experiment direction; the new audio still needs listening feedback.",
       "source": "chat:2026-11-14-user-authorizes-peak-focus-after-git-backup"
+    },
+    "peak-focus": {
+      "id": "043c544a458a48fdb62d28e0616687eb",
+      "timestamp": "2026-11-14T18:14:09.256798+00:00",
+      "dimension": "peak-focus",
+      "verdict": "accepted",
+      "note": "User: phrase B is better. Chooses peak-focus V2 over the accepted-v1 control.",
+      "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
+    },
+    "reverb-space": {
+      "id": "7a96cf48eb054d8cabca8f5c010da48f",
+      "timestamp": "2026-11-14T18:14:09.306694+00:00",
+      "dimension": "reverb-space",
+      "verdict": "accepted",
+      "note": "User: I like the expansiveness of the reverb. Preserve V2 spaciousness while discussing ways to make the return feel more alive; no new motion variant heard yet.",
+      "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
+    },
+    "reverb-motion-direction": {
+      "id": "a5675459fb32430e841fa87b329d41e5",
+      "timestamp": "2026-11-14T18:34:52.776246+00:00",
+      "dimension": "reverb-motion-direction",
+      "verdict": "accepted",
+      "note": "User: sounds good, please implement. Authorizes the proposed slow tone-and-width movement only; new motion audio preference remains pending.",
+      "source": "chat:2026-11-14-user-authorizes-living-reverb-motion"
     }
   },
-  "pending_question": "Does B bring the phrase forward without losing momentum? Phrase enters4.14s into both clips; same gain.",
-  "next_action": "Collect chat listening response on peak focus; keep accepted v1 as reference until preference is known.",
+  "pending_question": "Does the movement feel more alive while retaining the space and clarity you liked? Listen from4.14s in both clips; same gain.",
+  "next_action": "Collect chat feedback on subtle wet-tail movement; keep accepted peak-focus B as control until preference is known.",
   "schema_version": 1,
   "track": "things-that-answer",
-  "updated_at": "2026-11-14T18:08:42.349607+00:00",
-  "provenance": "Actual authorization and source-bound render/checks; new sound is pending listening preference.",
+  "updated_at": "2026-11-14T18:36:14.709309+00:00",
+  "provenance": "Actual authorization plus frozen audio/score/playback evidence; new motion remains musically pending.",
   "current_direction_source": "https://linear.app/kolmogorov/issue/KOL-36",
   "source_updated_at": "2026-11-08T19:58:46.242Z",
   "latest_observations": {
@@ -110,6 +134,30 @@
       "verdict": "accepted",
       "note": "User authorized implementing the proposed peak version after backing up accepted progress to Git. This accepts the experiment direction; the new audio still needs listening feedback.",
       "source": "chat:2026-11-14-user-authorizes-peak-focus-after-git-backup"
+    },
+    "peak-focus": {
+      "id": "043c544a458a48fdb62d28e0616687eb",
+      "timestamp": "2026-11-14T18:14:09.256798+00:00",
+      "dimension": "peak-focus",
+      "verdict": "accepted",
+      "note": "User: phrase B is better. Chooses peak-focus V2 over the accepted-v1 control.",
+      "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
+    },
+    "reverb-space": {
+      "id": "7a96cf48eb054d8cabca8f5c010da48f",
+      "timestamp": "2026-11-14T18:14:09.306694+00:00",
+      "dimension": "reverb-space",
+      "verdict": "accepted",
+      "note": "User: I like the expansiveness of the reverb. Preserve V2 spaciousness while discussing ways to make the return feel more alive; no new motion variant heard yet.",
+      "source": "chat:2026-11-14-user-prefers-peak-b-and-expansive-reverb"
+    },
+    "reverb-motion-direction": {
+      "id": "a5675459fb32430e841fa87b329d41e5",
+      "timestamp": "2026-11-14T18:34:52.776246+00:00",
+      "dimension": "reverb-motion-direction",
+      "verdict": "accepted",
+      "note": "User: sounds good, please implement. Authorizes the proposed slow tone-and-width movement only; new motion audio preference remains pending.",
+      "source": "chat:2026-11-14-user-authorizes-living-reverb-motion"
     }
   }
 }

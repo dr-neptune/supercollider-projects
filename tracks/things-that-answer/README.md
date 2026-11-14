@@ -1,11 +1,18 @@
 # Things That Answer
 
-The accepted complete draft is backed up in Git at **006d44b**. The current
-audition is a focused refinement of the peak around2:29: lower key/paper accents
+The user prefers peak-focus B and its expansive reverb. The current listening
+experiment adds slow wet-tail colour and width movement around the same peak.
+See the [living-reverb comparison](docs/living-reverb-v3.md) and play
+`sketches/living-reverb-v3.scd`. Candidate audio is
+`renders/things-that-answer-full-song-living-reverb-v3.mp3`; accepted B remains
+the control until feedback on this motion.
+
+The accepted complete draft is backed up in Git at **006d44b**. The accepted
+peak-focus version is a refinement around2:29: lower key/paper accents
 and a quiet wide return near the word gaps. See the [A/B guide](docs/peak-focus-v2.md)
-and play `sketches/peak-focus-v2.scd`. Revised full audio is
-`renders/things-that-answer-full-song-peak-focus-v2.mp3`; the accepted version
-below remains the listening reference until feedback on this revision.
+and play `sketches/peak-focus-v2.scd`. Its full audio is
+`renders/things-that-answer-full-song-peak-focus-v2.mp3`; Git **5eb9b95** preserves
+this accepted peak version.
 
 The current listening draft is the **complete 3:30 song** at 116 BPM. The user
 accepted the hinge and asked for the surrounding song to be filled in. See the

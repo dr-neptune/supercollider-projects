@@ -1,0 +1,187 @@
+{
+  "status": "Living reverb motion rendered; user preference pending",
+  "date": "2026-11-14",
+  "base_revision": "5eb9b951861353c74ce6419823b251392c45d329",
+  "accepted_peak_commit": "5eb9b95",
+  "run_directory": "/tmp/tta-alive-v3-1lqyv_at",
+  "source_sha256": {
+    "tracks/things-that-answer/parts/voices.scd": "cd2c4fb7d57fc6234c51f5700bb017cb441acb7ac3d144f2f0d5207b1940a860",
+    "tracks/things-that-answer/parts/peak-focus-space.scd": "a6f1320d20e43ae8e8443e935aa90197e162b71b3360d2b66501ccedb861129d",
+    "tracks/things-that-answer/parts/living-reverb-space.scd": "c65ebfba85b06fcfa35b523f47d90bc52536a323944c19822647533696464950",
+    "tracks/things-that-answer/parts/glass-street-voice.scd": "8c2e47f040c42328780f0811379f7cdfbeb3e83bce7bad621dfbfe556a8596ee",
+    "tracks/things-that-answer/parts/hinge-voices.scd": "a036ac3cef5899e1f11d8a0521d387858602bcb43da28500b008f7b5300998ba",
+    "tracks/things-that-answer/parts/prepared-data.scd": "35a1b174f872c2d66bd9110bfba4b7e15bcac6a00cae1f1fd0e53393df866ed7",
+    "tracks/things-that-answer/sketches/peak-focus-v2.scd": "0fb5a992800c652377bde2af174e160b83cd6e6b64f30246fc25304398d0bfdf",
+    "tracks/things-that-answer/sketches/handover-eight-bars.scd": "0a2f5a479181cd2cb0f469e4904eecd5293b40fa7107452f8ede5abddf28df8e",
+    "tracks/things-that-answer/sketches/flucoma-glass-to-street.scd": "5207af557db948784a8152d89431b74f13ae165e35fdcaefe84c89d280f52bfa",
+    "tracks/things-that-answer/sketches/hinge-sixteen-bars.scd": "a4f504e828874a6586e5f23bbc1c6d2280643d4c7c321d72fa96a3cb0ef5d613",
+    "tracks/things-that-answer/sketches/full-song-three-thirty-v1.scd": "9a9b4b46863943f40745662896e86ed7a9a3336f55ef086918fe41344c5f3a83",
+    "tracks/things-that-answer/sketches/living-reverb-v3.scd": "1d36b945199500caad1a42d08ec26229848ce819bfcd76eeb580f31f826c469d",
+    "tracks/things-that-answer/sketches/hinge-street-cell.scd": "66bdf49e67c30c6bdb8a76609c2364560e903ae7b7c69f0c6892617a6c00e981",
+    "tracks/things-that-answer/score.scd": "1a89d551292fe40f37e97b1a7e6d294ebd836905672f4723ea17067c8936e77e",
+    "instruments/electronic-voice.scd": "b36be2c7ef2f8c2461d648b8a6f5c063916c6e9d13463adf54b1fdef9dcb8fb4",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "flake.nix": "f66cc1f224d78acdf00e7ddfe850c827738f22e1ad7829053a280b3ce45ce751",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tests/things-that-answer-living-reverb.scd": "6b4e0c43a427cfbb78c028089e121445d83dc847f5295feb2cd5411cd495c7fe",
+    "tests/things-that-answer-living-reverb-lifecycle.scd": "1adb467562a58b307eca5c51e33495ed6473968c80f0fcac41877a229508295a",
+    "tests/things-that-answer-peak-focus.scd": "7d927aa994bf2c08101ced67e159033b99d88ad64ed651e42ba3120d09360945",
+    "tracks/things-that-answer/samples/prepared-v1/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/things-that-answer/samples/prepared-v1/bus.wav": "844786b3c2ebba4b2d33fefbe609f36e943e7583c564246169c34550a5aee34b",
+    "tracks/things-that-answer/samples/prepared-v1/keys.wav": "892c7fb7d27dc75bc1c57549006eeaf94ee066d3f9010296733b19480e7debc0",
+    "tracks/things-that-answer/samples/prepared-v1/paper.wav": "460c64592f41fdfa325f9e9d1dbf44d4acac031466bd7e378adde21818ade2c0",
+    "tracks/things-that-answer/samples/prepared-v1/steps.wav": "a2cb321fdb363850b46c089d1ec3220ed37ddc84dc0fcc3ad13269103cba72c0",
+    "tracks/things-that-answer/samples/prepared-v1/latch.wav": "83bbdebebbe750587ad5b4f0108b4b254a9b955e85f6ab33872e44aee0b1743e",
+    "tracks/things-that-answer/samples/hinge-v1/street-cell.wav": "576969c77316ed0bc84a4b3d04f042ab7d3d50199185416f6be47a221a293b5b"
+  },
+  "audio": {
+    "files": {
+      "full": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-full-song-living-reverb-v3.wav",
+        "sha256": "10c987385c37f670c1362b9b1d6f6841e74584ce69d7cc6a84f98038d9ae8288",
+        "duration_seconds": 210.0,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -2.884447637622392,
+        "rms_dbfs": -20.37683743540805,
+        "finite": true,
+        "last_sample_peak": 0.0
+      },
+      "control": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-control.wav",
+        "sha256": "080c4006b654a0a0ead2ef92c0e8c2eb3d054a6eb7e220b74775dc407a82a392",
+        "duration_seconds": 16.551729166666668,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -4.965893342860639,
+        "rms_dbfs": -18.848103899291473,
+        "finite": true,
+        "last_sample_peak": 0.0
+      },
+      "motion": {
+        "path": "tracks/things-that-answer/renders/things-that-answer-living-reverb-v3-motion.wav",
+        "sha256": "270ce7fa4f0cb0fa04fd0dfb9e9bf8e1d74379dc61af27e802512dfdff0abdc1",
+        "duration_seconds": 16.551729166666668,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -4.966007973827882,
+        "rms_dbfs": -18.848091180087184,
+        "finite": true,
+        "last_sample_peak": 0.0
+      }
+    },
+    "accepted_B_control_pcm_identical": true,
+    "pre_return_pcm_identical": true,
+    "comparison_start_seconds": 145.17758333333333,
+    "comparison_end_seconds": 161.7293125,
+    "bars": 8,
+    "phrase_entry_seconds": 4.137933908045966,
+    "comparison_gain_control": 1.0,
+    "comparison_gain_motion": 1.0,
+    "rms_difference_db": 1.2677104219704916e-05,
+    "fades_seconds": [
+      0.008,
+      0.35
+    ],
+    "raw_frame_count": 10080032,
+    "trimmed_silent_block_frames": 32,
+    "gap_peak": 0.0,
+    "full_final200ms_peak": 0.0,
+    "max_motion_difference": 0.0004884861409664154
+  },
+  "mp3": {
+    "path": "tracks/things-that-answer/renders/things-that-answer-full-song-living-reverb-v3.mp3",
+    "sha256": "fce0a655fd83a4839fcd8156ba4e4e1a7cdcbc26a5a18eb06645503397631134",
+    "decoded_duration_seconds": 210.0,
+    "channels": 2,
+    "sample_rate": 48000,
+    "decoded_peak_dbfs": -2.87772389320921,
+    "final200ms_peak": 0.0,
+    "codec": "libmp3lame 320kbps"
+  },
+  "motion": {
+    "tone_hz": [
+      4800,
+      5800,
+      3900,
+      5200,
+      4800
+    ],
+    "tone_times_seconds": [
+      0,
+      2.6,
+      5.5,
+      7.8,
+      10
+    ],
+    "width": [
+      1.25,
+      1.38,
+      1.17,
+      1.31,
+      1.25
+    ],
+    "width_times_seconds": [
+      0,
+      3.4,
+      6.2,
+      8.7,
+      10.2
+    ],
+    "curve": "sine segments, non-looping",
+    "gain_sends_predelay_decay_unchanged": true
+  },
+  "checks": {
+    "final_frozen_contract": true,
+    "v2_contract": true,
+    "all_non_definition_rows_identical": true,
+    "alternate_ids_and_sample_rates": true,
+    "full_paired_native_renders": true,
+    "final_OSC_identical_to_rendered_scores": true,
+    "accepted_B_pcm_identical_control": true,
+    "pre_return_pcm_identical": true,
+    "finite_stereo_48k_headroom": true,
+    "full_210_seconds_and_clean_tail": true,
+    "original_gap": true,
+    "decoded_mp3_210_seconds_clean": true,
+    "same_gain_comparison": true,
+    "loading_interruption": true,
+    "playback_restart": true,
+    "explicit_stop_active_return": true,
+    "natural_210s_completion": true,
+    "emergency_stop_active_return": true,
+    "moving_definition_query_twice": true,
+    "accepted_control_definition_preserved": true,
+    "owned_resources_released": true,
+    "private_runtime_removed": true,
+    "fresh_read_only_review": true
+  },
+  "review_fix": {
+    "finding": "Initial live wrapper left a moving definition in the accepted V2 interpreter control.",
+    "regression": "Actual private test failed on accepted B definition changed; corrected run passed.",
+    "fix": "Separate explicit selected-definition/player adapter using the established V2 ownership pattern. V2 original source unchanged.",
+    "NRT_impact": "None: final compiled OSC bytes identical to already rendered scores.",
+    "failed_log": "alive-v3-lifecycle-isolation-red.log"
+  },
+  "evidence_sha256": {
+    "alive-v3-contract-red.log": "b48cecd410378cbd1fd89aa4b0ba125aaf286dc5ff7404538d0882ce3f82eae2",
+    "alive-v3-contract-final.log": "10f0532b3ab11e6eddb4f04ee64256f25ad16b2e7e4183eebab55a183a15e5f1",
+    "alive-v3-v2-regression.log": "63f326b3ebe8474cc3615099083d38774411c181c268ac1e9b9e3316ba42be38",
+    "alive-v3-still-language.log": "10b99d83e29c927b9543b594fe9b623944ef35b225f765fa454bcf3c155cc2e6",
+    "alive-v3-still-render.log": "16ff445bc894eec9f6fbdc092819ac4752d78834571df3a605c5676d97ddeffc",
+    "alive-v3-moving-language.log": "0074eedbdb1fa79a6d6b40370ddf936f5c7bd9a92ca738e1b31ec9fc146d0e53",
+    "alive-v3-moving-render.log": "16ff445bc894eec9f6fbdc092819ac4752d78834571df3a605c5676d97ddeffc",
+    "alive-v3-still-final-language.log": "6706fc428e0e234a1bae721cb9836d1870676cfd666ccdaf7f48507d32d20d2f",
+    "alive-v3-moving-final-language.log": "299fb48f6aeeb8652cb7365dbff3e6c15645d41d3f158d22ce7a582343e2a3be",
+    "alive-v3-lifecycle-isolation-red.log": "a54c6a901a9be172a5b35f4d24cacb3c51e0e90d3d4718f271a62456750798fc",
+    "alive-v3-lifecycle.log": "1c948c0f7584d15b93519a25b04a0e1ad72b8725fa37f6c71f438bdc48b9f493"
+  },
+  "limits": [
+    "Motion is deliberately subtle; user listening determines preference.",
+    "Eight-bar comparison has common8ms/350ms fades; full release checked separately.",
+    "Playback restart tested, not a new desktop Emacs reload. No engine/plugin/launcher change.",
+    "Only tone and width move; no new final-word gesture or alternate call/reply send shapes."
+  ]
+}
