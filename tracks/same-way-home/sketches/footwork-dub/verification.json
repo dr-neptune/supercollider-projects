@@ -1,0 +1,109 @@
+{
+  "status": "technically verified listening draft",
+  "seconds": 40.001333333333335,
+  "sample_rate": 48000,
+  "channels": 2,
+  "peak": 0.4840836524963379,
+  "peak_dbfs": -6.301591664699631,
+  "rms_dbfs": -20.645240962779134,
+  "ending_half_second_peak": 0.0,
+  "audio_sha256": "e221ffa79bde1e1f7beebe808b6f474fb66951ebc4820b0936a9d949ab0a535f",
+  "section_levels": [
+    {
+      "name": "cloud",
+      "first_beat": 0,
+      "last_beat": 16,
+      "rms_dbfs": -20.755238508191916
+    },
+    {
+      "name": "chops",
+      "first_beat": 16,
+      "last_beat": 24,
+      "rms_dbfs": -20.259299942814977
+    },
+    {
+      "name": "footwork",
+      "first_beat": 24,
+      "last_beat": 48,
+      "rms_dbfs": -19.3654885604944
+    },
+    {
+      "name": "dub dropout",
+      "first_beat": 48,
+      "last_beat": 56,
+      "rms_dbfs": -34.67439162125673
+    },
+    {
+      "name": "return",
+      "first_beat": 56,
+      "last_beat": 88,
+      "rms_dbfs": -18.971017176176517
+    },
+    {
+      "name": "tail",
+      "first_beat": 88,
+      "last_beat": 104,
+      "rms_dbfs": -44.36751864230927
+    }
+  ],
+  "lifecycle": {
+    "inputs_sha256": "020b43c44497cc4bd18090028c8979cf29f6792eb5443f26f30774d810dad52a",
+    "log_sha256": "13241bd4801871224133e4297f7b180eedd4dec0983deca5b3c4bacc7384be2d",
+    "audio_sha256": "3ef6b61c43d34ebd1345151ab25e224e3d856f1fe74238297f82fe36e50463fa",
+    "audio_peak": 0.3179754614830017,
+    "audio_seconds": 8.0,
+    "command": [
+      "/home/neptune/Documents/supercollider/bin/sclang",
+      "-u",
+      "32999",
+      "-D",
+      "/home/neptune/Documents/supercollider/tracks/same-way-home/renders/footwork-dub-v3/snapshot/tracks/same-way-home/sketches/footwork-dub/live-check.scd"
+    ],
+    "lifecycle_seconds": 61.32993906000047,
+    "passed": true,
+    "interactive_emacs_keypress": false
+  },
+  "take": "tracks/same-way-home/renders/footwork-dub-v3",
+  "bpm": 156,
+  "integrated_lufs": -19.1,
+  "parent_revision": "8600b849bc3295968e5db9b62d44f33682e34ac4",
+  "source_hashes": {
+    "tracks/same-way-home/sketches/footwork-dub/score.scd": "96642f7f71a11dccbf30c051fb344dc1064764f9d84a63f405f8d2b403956220",
+    "tracks/same-way-home/sketches/footwork-dub/rhythm.scd": "6b924a83a871738a8171d1bf1367bf20471a893b00587d52956f6c8a82ae4e54",
+    "tracks/same-way-home/sketches/footwork-dub/voices.scd": "2488fe866acf5412d643a857c270f34c61a8d53a758d845be8043582cf711a3f",
+    "tracks/same-way-home/sketches/footwork-dub/print-motif.scd": "4a483a64350dd43de9ea2a710669ec88f1e87585d1fd907cc04976fcf64da042",
+    "tracks/same-way-home/sketches/footwork-dub/render.py": "18d046e98438b7be73746b5df567d83e7c0e29f7ea8e2d5f9cdd962dd866d60d",
+    "tracks/same-way-home/sketches/footwork-dub/live-check.scd": "05289a02618cfd53adb036b79af4a30aec646753736e33c05eb078e7c2452fd2",
+    "tracks/same-way-home/sketches/cloud-remix/voices.scd": "5a9f8d1045e6657da39c0df9547e01fb869847151a5f68d3aac367b07496a2c2",
+    "tracks/same-way-home/sketches/long-way-remix/voices.scd": "b386feeb5c93a741b3ee43d55aebc22bef3293789a7df181ff2d4a712a4894d8",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "tracks/same-way-home/samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e",
+    "tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav": "5ff260ac03b6033ad47c0c8005bda66dbc082eced53c4e2ba9ad471112f0ee1e"
+  },
+  "listening_status": "Awaiting user feedback",
+  "source_checks": {
+    "vocal_crop_start": 1.78,
+    "vocal_crop_hold": 7.75,
+    "vocal_crop_end": 9.53,
+    "first_phrase_end_approx": 7.72,
+    "second_phrase_start_approx": 10.288,
+    "cut_positions": [
+      2.5,
+      6.2
+    ],
+    "measured_cut_pitch_hz": 292.68,
+    "transpositions_semitones": [
+      0,
+      7
+    ],
+    "effect_creation_seconds": [
+      0.04,
+      0.042,
+      0.044,
+      0.046,
+      0.048,
+      0.05
+    ]
+  },
+  "verification_scope": "Frozen offline audition plus isolated project-interpreter lifecycle. Interactive Emacs keys were not exercised."
+}

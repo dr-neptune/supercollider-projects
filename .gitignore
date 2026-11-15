@@ -68,3 +68,6 @@ __pycache__/
 # The licensed Tanzbar kit is restored locally by the track setup command.
 /tracks/the-day-doubles-back/samples/tanzbar/*
 !/tracks/the-day-doubles-back/samples/tanzbar/credits.json
+
+# Required printed cloud melody for the footwork and dub audition.
+!/tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav

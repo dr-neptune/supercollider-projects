@@ -1,0 +1,139 @@
+{
+  "description": "A4-E5-D5 cloud melody printed with the approved chorus, delay and JPverb before footwork sampling.",
+  "created_utc_date": "2026-11-15",
+  "source_commit": "8600b849bc3295968e5db9b62d44f33682e34ac4",
+  "source": "tracks/same-way-home/sketches/footwork-dub/print-motif.scd",
+  "source_sha256": "4a483a64350dd43de9ea2a710669ec88f1e87585d1fd907cc04976fcf64da042",
+  "voices_source": "tracks/same-way-home/sketches/cloud-remix/voices.scd",
+  "voices_sha256": "5a9f8d1045e6657da39c0df9547e01fb869847151a5f68d3aac367b07496a2c2",
+  "audio_sha256": "5ff260ac03b6033ad47c0c8005bda66dbc082eced53c4e2ba9ad471112f0ee1e",
+  "raw_audio_sha256": "0502f17369159ee5840d000bb4b67d4f6d579cfc207d2b28443609ed7997784f",
+  "format": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "sample_type": "float32",
+    "frames": 578432,
+    "duration_seconds": 12.050666666666666
+  },
+  "postprocess": {
+    "operation": "uniform peak calibration",
+    "raw_peak": 0.17792463302612305,
+    "gain": 2.248142897342785,
+    "target_peak": 0.4,
+    "peak": 0.4000000059604645
+  },
+  "notes": [
+    {
+      "midi": 69,
+      "start_seconds": 0.12,
+      "hold_seconds": 1.8620689655172413,
+      "release_seconds": 1.8,
+      "amplitude": 0.075
+    },
+    {
+      "midi": 76,
+      "start_seconds": 1.6717241379310344,
+      "hold_seconds": 1.396551724137931,
+      "release_seconds": 1.8,
+      "amplitude": 0.065
+    },
+    {
+      "midi": 74,
+      "start_seconds": 2.8096551724137933,
+      "hold_seconds": 1.5517241379310345,
+      "release_seconds": 1.8,
+      "amplitude": 0.07
+    }
+  ],
+  "effects": {
+    "wet": 0.78,
+    "echo": 0.32,
+    "width": 0.95,
+    "voice_send": 0.92,
+    "voice_pan": -0.05,
+    "voice_attack_seconds": 0.015,
+    "voice_cutoff_hz": 6200
+  },
+  "ending": {
+    "fade_start_seconds": 9.03,
+    "fade_end_seconds": 12.03,
+    "last_100ms_peak": 3.1820734875509515e-05,
+    "last_20ms_peak": 0.0
+  },
+  "rights": "New synthesis from the project melody. No third-party samples or generated voices in this print. Retains the project composition rights.",
+  "compile_command": "SWP_MOTIF_OSC=\"$PWD/motif.osc\" QT_QPA_PLATFORM=offscreen ./bin/sclang -D tracks/same-way-home/sketches/footwork-dub/print-motif.scd",
+  "render_command": "scsynth -N motif.osc _ motif-raw.wav 48000 WAV float -i 0 -o 2 -m 131072 -D 0 -V -1",
+  "normalization_python": "rate, audio = scipy.io.wavfile.read(\"motif-raw.wav\"); audio = (audio * (0.4 / numpy.max(numpy.abs(audio)))).astype(numpy.float32); scipy.io.wavfile.write(\"cloud-motif-wet.wav\", rate, audio)",
+  "logs_directory": "/tmp/swh-wet-motif-v2-HYkzRn",
+  "language_log_tail": [
+    "*** Welcome to SuperCollider 3.14.1. *** For help type ctrl-c ctrl-h (Emacs) or :SChelp (vim).",
+    "Couldn't set realtime scheduling priority 1: Operation not permitted",
+    "Cloud motif OSC export complete",
+    "cleaning up OSC"
+  ],
+  "render_log": "Found 0 LADSPA plugins\nVSTPlugin 0.6.2\n",
+  "ordering_correction": {
+    "superseded_sample_sha256": "11f378558a4c6b80bd2266ba8eedc14741007e4cb395cd01b66ad953a6503c9e",
+    "superseded_take": "/tmp/swh-wet-motif-tmOvzj",
+    "finding": "Equal-time sorting placed swpMotifPrint before swfSpace. This discarded the wet return. The old take had source chorus but no space return and became exactly silent by 7 seconds.",
+    "old_creation_order": [
+      [
+        "swpMotifPrint",
+        0.04
+      ],
+      [
+        "swfSpace",
+        0.04
+      ]
+    ],
+    "new_creation_order": [
+      [
+        "swfSpace",
+        0.04
+      ],
+      [
+        "swpMotifPrint",
+        0.05
+      ]
+    ],
+    "correction": "Separate creation timestamps ensure source voices run before swfSpace, which runs before the print mixer."
+  },
+  "wet_tail_checks": [
+    {
+      "start_seconds": 6,
+      "duration_seconds": 0.5,
+      "rms": 0.04576892405748367,
+      "peak": 0.12445296347141266
+    },
+    {
+      "start_seconds": 7,
+      "duration_seconds": 0.5,
+      "rms": 0.025244276970624924,
+      "peak": 0.06586745381355286
+    },
+    {
+      "start_seconds": 8,
+      "duration_seconds": 0.5,
+      "rms": 0.014822405762970448,
+      "peak": 0.048082929104566574
+    },
+    {
+      "start_seconds": 9,
+      "duration_seconds": 0.5,
+      "rms": 0.0072006769478321075,
+      "peak": 0.019229179248213768
+    },
+    {
+      "start_seconds": 10,
+      "duration_seconds": 0.5,
+      "rms": 0.0012832367792725563,
+      "peak": 0.003580311546102166
+    },
+    {
+      "start_seconds": 11,
+      "duration_seconds": 0.5,
+      "rms": 0.00032356521114706993,
+      "peak": 0.0010084628593176603
+    }
+  ]
+}
