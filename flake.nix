@@ -71,6 +71,7 @@
           inherit studio instruments drums vstPlugin openutau orca;
           lattice-bloom-sounds = latticeBloomSounds;
           lattice-bloom-harp = pkgs.callPackage ./nix/lattice-bloom-harp.nix { };
+          the-day-doubles-back-vibraphone = pkgs.callPackage ./nix/the-day-doubles-back-vibraphone.nix { };
           orca-session = orcaSession;
           inherit (pkgs) rubberband reaper chow-phaser sooperlooper;
           sclang = pkgs.writeShellScriptBin "sclang" ''

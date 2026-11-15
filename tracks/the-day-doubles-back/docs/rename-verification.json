@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-11-15T01:35:24.909723+00:00",
+  "track": "the-day-doubles-back",
+  "title": "The Day Doubles Back",
+  "previous_track": "throat-current",
+  "source": "tracks/the-day-doubles-back/parts/the-day-doubles-back.scd",
+  "source_sha256": "a7256244f024966eaeffe06f700bd291dc06593f72e4712ae9e78f313cdcc61a",
+  "main_entry": "tracks/the-day-doubles-back/score.scd",
+  "main_sha256": "45e5b8b47e88806052b76aba3e55e5dafd81bee128e34709bfdc3f28e213a9d1",
+  "audio": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo/the-day-doubles-back.wav",
+  "audio_sha256": "73b7ca6a57a64ad61fc848538bc18d0c3d2cbdcccd18d60598dc9f2072964897",
+  "checks": {
+    "clean_index_checkout": true,
+    "drum_preparation": true,
+    "compiled_events_match_accepted": true,
+    "rendered_samples_match_accepted": true,
+    "delivered_master_byte_identical": true,
+    "stereo_48000_finite_headroom_clean_ending": true,
+    "seconds": 180,
+    "retained_historical_files": 1738,
+    "journal_prior_entries_preserved": true,
+    "read_only_review": "No actionable findings"
+  },
+  "historical_runtime_evidence": "Full loading, reload, manual/emergency stop and natural-completion tests belong to the accepted V14 before the path/title rename. This rename changes only entry paths and title comments in current synthesis source.",
+  "historical_paths": "docs/path-migrations.json"
+}

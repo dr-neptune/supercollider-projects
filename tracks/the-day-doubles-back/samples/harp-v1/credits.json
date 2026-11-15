@@ -1,0 +1,41 @@
+{
+  "id": "vsco2ce-harp-throat-current-v9",
+  "source": {
+    "library": "VS Chamber Orchestra 2: Community Edition",
+    "publisher": "Versilian Studios LLC",
+    "recording_credit": "Sam Gossner and Simon Dalzell (upstream repository credits)",
+    "sample_cutting_credit": "Elan Hickler / Soundemote (upstream repository credits)",
+    "attribution": "Harp samples from VSCO 2 Community Edition, Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell. Sample cutting by Elan Hickler / Soundemote. https://versilian-studios.com/vsco-community/",
+    "homepage": "https://versilian-studios.com/vsco-community/",
+    "repository": "https://github.com/sgossner/VSCO-2-CE",
+    "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "pinned_sample_directory": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp",
+    "sample_selection": "A4, C5, E5, G5, B5, D6, all mf; nearest-root coverage MIDI 68\u201386 within two semitones",
+    "acquired_date_utc": "2026-11-14"
+  },
+  "license": {
+    "spdx": "CC0-1.0",
+    "local_text": "LICENSE-CC0.txt",
+    "pinned_license_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+    "official_license_statement": "https://versilian-studios.com/vsco-community/",
+    "redistribution": "The raw WAV samples may be redistributed, modified, and used commercially under the upstream CC0 1.0 public-domain dedication. Attribution is retained as an upstream courtesy request.",
+    "upstream_readme_note": "Readme.txt says ANY purpose, asks that the samples not be sold directly, and requests credit. The repository's complete CC0 license and official publisher page explicitly grant unrestricted sample use; retain the readme and courtesy credit.",
+    "rights_verified_from": "Official publisher raw-WAV description and the pinned upstream LICENSE; not a third-party library mirror."
+  },
+  "source_audio": "Exact existing project WAV bytes, stereo 44.1 kHz PCM16. Playback uses measured-root tuning from map.tsv.",
+  "copied_from": "tracks/lattice-bloom/samples/harp-v1",
+  "files_sha256": {
+    "KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+    "KSHarp_C5_mf.wav": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517",
+    "KSHarp_A4_mf.wav": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+    "KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+    "KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+    "KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2",
+    "map.tsv": "d8eed8262b2329175cb6ba12e50c822073ff9c0547904920f772143dea6a9508",
+    "LICENSE-CC0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "upstream-Readme.txt": "101ddb88eb013900cc911834ecbdfbd49497bcd913bf09417160b9677952bb38",
+    "upstream-README.md": "8fbf399338661e6c76585ad9e75eb10324f823935168e0567553293a83f200a0"
+  },
+  "integration": "V9 accepted bright freak-folk audition and V10 three-minute form. Native stereo PlayBuf uses measured-root tuning, forward damping and reversed excerpts. V10 whole-song balance awaits listening.",
+  "redistribution": "CC0-1.0 source WAV redistribution permitted. Existing Tanzbar raw sources remain restricted to local use."
+}

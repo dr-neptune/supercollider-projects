@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "track": "the-day-doubles-back",
+  "issue": "https://linear.app/kolmogorov/issue/KOL-48",
+  "stage": "accepted full song",
+  "accepted_checkpoint": {
+    "commit": null,
+    "summary": "Accepted complete V14 arrangement and mix, with the approved title The Day Doubles Back.",
+    "source_hashes": {
+      "tracks/the-day-doubles-back/parts/the-day-doubles-back.scd": "a7256244f024966eaeffe06f700bd291dc06593f72e4712ae9e78f313cdcc61a"
+    },
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo/the-day-doubles-back.wav",
+    "feedback_source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v14-requests-title"
+  },
+  "active_experiment": {
+    "label": "the-day-doubles-back-v14",
+    "entry": "tracks/the-day-doubles-back/score.scd",
+    "arrangement": "tracks/the-day-doubles-back/parts/the-day-doubles-back.scd",
+    "run": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo",
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo/the-day-doubles-back.wav",
+    "seconds": 180,
+    "source_sha256": "a7256244f024966eaeffe06f700bd291dc06593f72e4712ae9e78f313cdcc61a",
+    "verification": "Renamed entry compiled and rendered from a clean index checkout. Score events and complete audio match the accepted V14 exactly. See docs/rename-verification.json. Prior full runtime lifecycle evidence is preserved with the V14 take.",
+    "listening": "Full V14 arrangement and mix accepted",
+    "assistant_choices": [
+      "Apply the accepted four-bar arpeggio voicings wherever harmonic indices 0\u20133 recur, including the stretched 9/4 passage",
+      "Preserve later developmental chord pools and all original scatter, reverse and vocal events",
+      "Preserve original tempo, form, effects automation, instrument definitions and bass level"
+    ],
+    "accepted_dimensions": [
+      "chord-harmony",
+      "chord-timbre"
+    ]
+  },
+  "preserved_choices": {
+    "vocal-texture": {
+      "id": "b1fa6b5c02a2414d997afb9b6c06c4c1",
+      "timestamp": "2026-11-14T19:09:28.007385+00:00",
+      "dimension": "vocal-texture",
+      "verdict": "accepted",
+      "note": "User listened to barely-human-v2 and said: I like this direction. Requested a longer passage with a slow, heavy drum groove and evolving feedback, keeping the vocals barely recognizable. Preserve the V2 vocal texture while auditioning the new arrangement.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-likes-v2-requests-longer-groove"
+    },
+    "distortion-tone": {
+      "id": "7180d255f1f943e1954ad0a50a52fee8",
+      "timestamp": "2026-11-14T20:54:57.285044+00:00",
+      "dimension": "distortion-tone",
+      "verdict": "accepted",
+      "note": "User prefers B (warm-feedback-v5) for the main distorted piece. Preserve its main riff and distortion balance while developing the exposed feedback section.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-b-main-a-feedback"
+    },
+    "feedback-tone": {
+      "id": "212474ba6e404f50bf2b621d12d8653b",
+      "timestamp": "2026-11-14T20:54:57.340425+00:00",
+      "dimension": "feedback-tone",
+      "verdict": "accepted",
+      "note": "User likes the feedback / reverb / delay self-reference at the end of A (softened-fuzz-v4, bars 9\u201310 in the comparison) and requests heavier, more interesting and dynamic effects processing on that material.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-b-main-a-feedback"
+    },
+    "feedback-processing": {
+      "id": "5d5785bdfd2947f6945184cacde373c2",
+      "timestamp": "2026-11-14T21:06:52.687034+00:00",
+      "dimension": "feedback-processing",
+      "verdict": "accepted",
+      "note": "User likes the processed V6 version and asks to expand it into a three-minute song with an extremely ornate structure combining experimental musique concrete and prog structuring.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v6-three-minute-ornate-song"
+    },
+    "after-study-composition": {
+      "id": "3ccd989b8aff4c8a8584e52496dd3b8d",
+      "timestamp": "2026-11-14T21:18:54.404688+00:00",
+      "dimension": "after-study-composition",
+      "verdict": "accepted",
+      "note": "For the standalone Folded Light V1 duet, Michael said \u201cThat is way cooler!\u201d and requested an exciting expansion. This accepts the overall two-synth arpeggio direction; no individual handoff, mix choice, or Throat Current arrangement was judged.",
+      "source": "chat:this-thread/Folded-Light-V1-expansion-feedback-2026-11-14"
+    },
+    "stylistic-direction": {
+      "id": "05cafdcb83d643aeaa0f645577f45a4b",
+      "timestamp": "2026-11-14T21:47:02.733880+00:00",
+      "dimension": "stylistic-direction",
+      "verdict": "accepted",
+      "note": "Michael likes the V9 bright freak-folk direction and requests a three-minute expansion, ornate form, more tape cuts, evolving feedback and an interesting bass part that may include sub bass.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v9-three-minute-bass-expansion"
+    },
+    "full-song-direction": {
+      "id": "8808d76f1b7846018d5c4a9dd73975ef",
+      "timestamp": "2026-11-15T01:32:25.219609+00:00",
+      "dimension": "full-song-direction",
+      "verdict": "accepted",
+      "note": "Michael says the full V14 song is great and requests a better name informed by the Linear project. This accepts the complete V14 arrangement and mix. The Day Doubles Back is the assistant-chosen title in response to that naming request.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v14-requests-title"
+    },
+    "chord-harmony": {
+      "id": "cffba28c9a8f4eab9223f46c636383ef",
+      "timestamp": "2026-11-15T01:12:31.987043+00:00",
+      "dimension": "chord-harmony",
+      "verdict": "accepted",
+      "note": "Michael says the V13 pitch-only revision sounds great and asks for the whole song to be rendered. Apply its accepted main arpeggio pitch changes to corresponding passages in the full three-minute arrangement, preserving the original pluck performance, effects and swirls.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v13-render-whole-song"
+    },
+    "chord-timbre": {
+      "id": "07c1c31c60144bf3aacc05c81d88b3b4",
+      "timestamp": "2026-11-15T01:08:13.815463+00:00",
+      "dimension": "chord-timbre",
+      "verdict": "accepted",
+      "note": "Michael asks to return to A-current-plucks and change just the main notes to D6/9, Gmaj9, Dmaj9/F-sharp, A13sus4 and A13 while preserving the original effects and swirls. This selects the original plucked sound and arrangement as the baseline. The revised pitch-only pass awaits listening.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-return-to-a-pitches-only"
+    },
+    "folded-light-full-mix": {
+      "id": "b13e895b7a9d4deabf1555261dd4d183",
+      "timestamp": "2026-11-15T01:15:09.620639+00:00",
+      "dimension": "folded-light-full-mix",
+      "verdict": "accepted",
+      "note": "Michael says \u201cI dig the full song\u201d about the Folded Light body take, then requests more dynamic stereo room, some bouncing elements and a sharper treatment of fuzzy interpolation residue. This accepts the complete body take as the mix reference.",
+      "source": "chat:this-thread/Folded-Light-room-feedback"
+    },
+    "title": {
+      "id": "1df4b6fa164f43dc8714f5de1c501e45",
+      "timestamp": "2026-11-15T01:34:34.009566+00:00",
+      "dimension": "title",
+      "verdict": "accepted",
+      "note": "Michael likes The Day Doubles Back and requests renaming the track folder and files to match, followed by a commit of the accepted version.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-title-rename-and-commit"
+    }
+  },
+  "pending_question": null,
+  "next_action": "Use The Day Doubles Back as the working title. Continue from any further listening feedback.",
+  "updated_at": "2026-11-15T01:34:34.009566+00:00",
+  "provenance": "Michael accepted the full V14 song. The assistant chose The Day Doubles Back in response to his naming request.",
+  "latest_observations": {
+    "vocal-texture": {
+      "id": "b1fa6b5c02a2414d997afb9b6c06c4c1",
+      "timestamp": "2026-11-14T19:09:28.007385+00:00",
+      "dimension": "vocal-texture",
+      "verdict": "accepted",
+      "note": "User listened to barely-human-v2 and said: I like this direction. Requested a longer passage with a slow, heavy drum groove and evolving feedback, keeping the vocals barely recognizable. Preserve the V2 vocal texture while auditioning the new arrangement.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-likes-v2-requests-longer-groove"
+    },
+    "distortion-tone": {
+      "id": "7180d255f1f943e1954ad0a50a52fee8",
+      "timestamp": "2026-11-14T20:54:57.285044+00:00",
+      "dimension": "distortion-tone",
+      "verdict": "accepted",
+      "note": "User prefers B (warm-feedback-v5) for the main distorted piece. Preserve its main riff and distortion balance while developing the exposed feedback section.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-b-main-a-feedback"
+    },
+    "feedback-tone": {
+      "id": "212474ba6e404f50bf2b621d12d8653b",
+      "timestamp": "2026-11-14T20:54:57.340425+00:00",
+      "dimension": "feedback-tone",
+      "verdict": "accepted",
+      "note": "User likes the feedback / reverb / delay self-reference at the end of A (softened-fuzz-v4, bars 9\u201310 in the comparison) and requests heavier, more interesting and dynamic effects processing on that material.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-b-main-a-feedback"
+    },
+    "feedback-processing": {
+      "id": "5d5785bdfd2947f6945184cacde373c2",
+      "timestamp": "2026-11-14T21:06:52.687034+00:00",
+      "dimension": "feedback-processing",
+      "verdict": "accepted",
+      "note": "User likes the processed V6 version and asks to expand it into a three-minute song with an extremely ornate structure combining experimental musique concrete and prog structuring.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v6-three-minute-ornate-song"
+    },
+    "after-study-composition": {
+      "id": "3ccd989b8aff4c8a8584e52496dd3b8d",
+      "timestamp": "2026-11-14T21:18:54.404688+00:00",
+      "dimension": "after-study-composition",
+      "verdict": "accepted",
+      "note": "For the standalone Folded Light V1 duet, Michael said \u201cThat is way cooler!\u201d and requested an exciting expansion. This accepts the overall two-synth arpeggio direction; no individual handoff, mix choice, or Throat Current arrangement was judged.",
+      "source": "chat:this-thread/Folded-Light-V1-expansion-feedback-2026-11-14"
+    },
+    "distortion-beauty": {
+      "id": "1544fcf93eaa4981944457c7aa7a7e9a",
+      "timestamp": "2026-11-14T21:16:05.003254+00:00",
+      "dimension": "distortion-beauty",
+      "verdict": "pending",
+      "note": "User asks what would happen if the distorted part sounded beautiful while retaining its intensity and gruffness. Explore a short in-context treatment and await listening feedback.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-beauty-with-gruffness"
+    },
+    "stylistic-direction": {
+      "id": "05cafdcb83d643aeaa0f645577f45a4b",
+      "timestamp": "2026-11-14T21:47:02.733880+00:00",
+      "dimension": "stylistic-direction",
+      "verdict": "accepted",
+      "note": "Michael likes the V9 bright freak-folk direction and requests a three-minute expansion, ornate form, more tape cuts, evolving feedback and an interesting bass part that may include sub bass.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v9-three-minute-bass-expansion"
+    },
+    "folded-light-harmony": {
+      "id": "61a8706a2cd14e9a83f7ead7e6a210fb",
+      "timestamp": "2026-11-14T21:49:09.602796+00:00",
+      "dimension": "folded-light-harmony",
+      "verdict": "pending",
+      "note": "For the standalone Folded Light expanded duet, Michael asks for a deeper dive into the harmonic and melodic structure and to tighten it up. He hears potential for beauty. The gap and any particular reharmonization are still open.",
+      "source": "chat:this-thread/Folded-Light-expanded-harmony-request-2026-11-14"
+    },
+    "bass-weight": {
+      "id": "83ca7770e5d44dea849e0beff4f8984f",
+      "timestamp": "2026-11-14T21:49:54.308628+00:00",
+      "dimension": "bass-weight",
+      "verdict": "pending",
+      "note": "Michael listened to the initial V10 bass-in-context preview and requested More sub weight. Raise the direct sub return by 4.506 dB for the next full-song render and await listening to the revised balance.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-more-sub-weight"
+    },
+    "folded-light-opening-rhythm": {
+      "id": "d576b74c88484d71929f288abe42e508",
+      "timestamp": "2026-11-14T22:52:00.880375+00:00",
+      "dimension": "folded-light-opening-rhythm",
+      "verdict": "rejected",
+      "note": "For the standalone Folded Light pulse take, Michael says verse 1 is way too rigid and clarifies that he only wanted to clean up the odd metric dissonance early on. This rejects the regridded verse. He did not reject the later form.",
+      "source": "chat:this-thread/Folded-Light-rigid-verse-2026-11-14"
+    },
+    "full-song-direction": {
+      "id": "8808d76f1b7846018d5c4a9dd73975ef",
+      "timestamp": "2026-11-15T01:32:25.219609+00:00",
+      "dimension": "full-song-direction",
+      "verdict": "accepted",
+      "note": "Michael says the full V14 song is great and requests a better name informed by the Linear project. This accepts the complete V14 arrangement and mix. The Day Doubles Back is the assistant-chosen title in response to that naming request.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v14-requests-title"
+    },
+    "folded-light-tone-and-transfer": {
+      "id": "31979688fc01410b9624283a412324c9",
+      "timestamp": "2026-11-15T00:50:38.100357+00:00",
+      "dimension": "folded-light-tone-and-transfer",
+      "verdict": "pending",
+      "note": "For the standalone Folded Light duet, Michael requests slightly thicker synth tone and more intense machine-learning mutations. His request does not include a new rhythm or form change.",
+      "source": "chat:this-thread/Folded-Light-tone-and-transfer"
+    },
+    "chord-harmony": {
+      "id": "cffba28c9a8f4eab9223f46c636383ef",
+      "timestamp": "2026-11-15T01:12:31.987043+00:00",
+      "dimension": "chord-harmony",
+      "verdict": "accepted",
+      "note": "Michael says the V13 pitch-only revision sounds great and asks for the whole song to be rendered. Apply its accepted main arpeggio pitch changes to corresponding passages in the full three-minute arrangement, preserving the original pluck performance, effects and swirls.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-v13-render-whole-song"
+    },
+    "chord-timbre": {
+      "id": "07c1c31c60144bf3aacc05c81d88b3b4",
+      "timestamp": "2026-11-15T01:08:13.815463+00:00",
+      "dimension": "chord-timbre",
+      "verdict": "accepted",
+      "note": "Michael asks to return to A-current-plucks and change just the main notes to D6/9, Gmaj9, Dmaj9/F-sharp, A13sus4 and A13 while preserving the original effects and swirls. This selects the original plucked sound and arrangement as the baseline. The revised pitch-only pass awaits listening.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-return-to-a-pitches-only"
+    },
+    "folded-light-full-mix": {
+      "id": "b13e895b7a9d4deabf1555261dd4d183",
+      "timestamp": "2026-11-15T01:15:09.620639+00:00",
+      "dimension": "folded-light-full-mix",
+      "verdict": "accepted",
+      "note": "Michael says \u201cI dig the full song\u201d about the Folded Light body take, then requests more dynamic stereo room, some bouncing elements and a sharper treatment of fuzzy interpolation residue. This accepts the complete body take as the mix reference.",
+      "source": "chat:this-thread/Folded-Light-room-feedback"
+    },
+    "title": {
+      "id": "1df4b6fa164f43dc8714f5de1c501e45",
+      "timestamp": "2026-11-15T01:34:34.009566+00:00",
+      "dimension": "title",
+      "verdict": "accepted",
+      "note": "Michael likes The Day Doubles Back and requests renaming the track folder and files to match, followed by a commit of the accepted version.",
+      "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-title-rename-and-commit"
+    }
+  },
+  "installed_song": {
+    "label": "the-day-doubles-back-v14",
+    "entry": "tracks/the-day-doubles-back/score.scd",
+    "arrangement": "tracks/the-day-doubles-back/parts/the-day-doubles-back.scd",
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo/the-day-doubles-back.wav",
+    "seconds": 180,
+    "listening": "Full V14 arrangement and mix accepted",
+    "source_sha256": "a7256244f024966eaeffe06f700bd291dc06593f72e4712ae9e78f313cdcc61a",
+    "title": "The Day Doubles Back"
+  },
+  "instrument_proposals": {
+    "status": "Original pluck sound selected by latest feedback",
+    "options": [
+      "Harmonium or small reed organ",
+      "Tape-flute ensemble",
+      "Soft electric piano or FM tines",
+      "Soft-mallet vibraphone",
+      "Tuned glass resonators"
+    ],
+    "recommended_first_comparison": [
+      "Tuned glass resonators",
+      "Soft-mallet vibraphone"
+    ],
+    "selected": "A-current-plucks"
+  },
+  "previous_chord_audition": {
+    "label": "compound-chords-v11",
+    "entry": "tracks/the-day-doubles-back/sketches/compound-chords-v11.scd",
+    "run": "tracks/the-day-doubles-back/renders/2026-11-14-compound-chords-v11-af70pup1",
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-compound-chords-v11-af70pup1/B-compound-chords.wav",
+    "comparison_audio": "tracks/the-day-doubles-back/renders/2026-11-14-compound-chords-v11-af70pup1/A-current-plucks.wav",
+    "seconds": 20,
+    "source_sha256": "ca4e2904d3620e6b3e6a67fc0fb7b48ed9324a4a936c1bcac25c893e3c26613a",
+    "verification": "Matched stereo 48 kHz previews, headroom/endings, all 62 frozen hashes, exact V10 control audio, identical six SynthDefs and non-harp events, 16 chord voicings/strums, release placement and private full lifecycle checks passed.",
+    "listening": "Chord harmony accepted; instrument timbre open",
+    "assistant_choices": [
+      "Target upper harp arpeggios and leading plucks",
+      "Spread five-note extended chords",
+      "Four strokes per bar on original accented onsets",
+      "Alternating 44 ms upward/downward strums",
+      "580 ms hold and 500 ms release",
+      "A13 suspension resolves in the last half of bar four"
+    ],
+    "accepted_dimensions": [
+      "chord-harmony"
+    ]
+  },
+  "previous_instrument_audition": {
+    "label": "glass-vibraphone-v12",
+    "entry": "tracks/the-day-doubles-back/sketches/glass-vibraphone-v12.scd",
+    "run": "tracks/the-day-doubles-back/renders/2026-11-14-glass-vibraphone-v12-9yoz_nlk",
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-glass-vibraphone-v12-9yoz_nlk/A-tuned-glass.wav",
+    "comparison_audio": "tracks/the-day-doubles-back/renders/2026-11-14-glass-vibraphone-v12-9yoz_nlk/B-soft-vibraphone.wav",
+    "seconds": 20,
+    "source_sha256": "ca0fd92b310b5b7903a4ba7dea1f6992a1d65ead69e80aea1ddc7fb87a2562fc",
+    "verification": "Both 20-second stereo 48 kHz WAVs passed finite/non-silent/headroom/ending checks. Active RMS matched. 80 chord notes and all background events checked against V11, six existing SynthDefs identical. All 78 frozen inputs verified. Both private loading/reload/manual/emergency/natural completion checks passed. Direct audition harness used.",
+    "listening": "Awaiting glass versus soft vibraphone response",
+    "assistant_choices": [
+      "Same V11 chord onsets, voicings, amplitudes and damped 580 ms hold / 500 ms release",
+      "Glass recording excites 1, 2.71 and 5.4 frequency-ratio resonators with restrained upper partials",
+      "VCSL recorded soft mallet velocity 1, selected round robins and measured-pitch key mapping",
+      "Whole-mix playback gain matching after render"
+    ],
+    "accepted_dimensions": [
+      "chord-harmony"
+    ]
+  },
+  "previous_pitch_audition": {
+    "label": "original-plucks-reharm-v13",
+    "entry": "tracks/the-day-doubles-back/sketches/original-plucks-reharm-v13.scd",
+    "run": "tracks/the-day-doubles-back/renders/2026-11-14-original-plucks-reharm-v13-6ofop_12",
+    "audio": "tracks/the-day-doubles-back/renders/2026-11-14-original-plucks-reharm-v13-6ofop_12/B-original-plucks-new-harmony.wav",
+    "comparison_audio": "tracks/the-day-doubles-back/renders/2026-11-14-original-plucks-reharm-v13-6ofop_12/A-original-plucks.wav",
+    "seconds": 20,
+    "source_sha256": "bc4e11a042478bd31f8787d5fe16a0bbf16dba2df9bac4e35bdde8437ecb972a",
+    "verification": "Fresh A render matches original A-current-plucks audio sample-for-sample. Only ten arpeggio pitches differ in the revised score. Timing, envelopes, sends, all six SynthDefs, master automation and every other event match. Both stereo 48 kHz renders passed audio checks and all 64 frozen hashes match. Same +2.43108755 dB gain used for both. No new lifecycle claim.",
+    "listening": "Original pluck timbre selected, revised pitches await listening",
+    "assistant_choices": [
+      "Keep A-current-plucks arpeggio event pattern and all main melody notes",
+      "Preserve original pitch contour where compatible with the requested harmony",
+      "D6/9 [69,74,78,83,76], Gmaj9 [67,71,74,78,81], Dmaj9/F# [66,73,74,76,81], A13sus4 [69,74,79,83,78], then D74 resolves to C#73 from beat 3 of bar four",
+      "Effects process the revised notes using the original settings and gestures"
+    ],
+    "accepted_dimensions": [
+      "chord-harmony",
+      "chord-timbre"
+    ]
+  },
+  "title": "The Day Doubles Back",
+  "title_note": {
+    "chosen_by": "assistant proposal accepted by user",
+    "previous_titles": [
+      "Throat Current",
+      "Sunlit Splices"
+    ],
+    "rationale": "Bright folk character and evolving tape returns, alongside the plainspoken titles in the EP project.",
+    "source": "chat:01a1db70-f1dc-7890-8349-3137cdd9801c/2026-11-14/user-accepts-title-rename-and-commit"
+  },
+  "rename": {
+    "from": "throat-current",
+    "to": "the-day-doubles-back",
+    "source_identity": "Historical hashes refer to original bytes. Resolve old paths through docs/path-migrations.json.",
+    "previous_arrangement_sha256": "72f829033da631a52a1aa0c011a4376cdaaba25f15ab09ffcda4893cfcd554bd",
+    "current_arrangement_sha256": "a7256244f024966eaeffe06f700bd291dc06593f72e4712ae9e78f313cdcc61a",
+    "audio_sha256": "73b7ca6a57a64ad61fc848538bc18d0c3d2cbdcccd18d60598dc9f2072964897",
+    "verification": "tracks/the-day-doubles-back/docs/rename-verification.json",
+    "historical_v14_run": "tracks/the-day-doubles-back/renders/2026-11-14-sunlit-form-v14-0o7k92yo",
+    "new_verification_run": "tracks/the-day-doubles-back/renders/2026-11-14-title-rename-3ruv1h1t"
+  }
+}

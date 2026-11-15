@@ -59,3 +59,12 @@ __pycache__/
 
 # Required CC0 VSCO 2 CE harp recordings; pinned sources and license beside them.
 !/tracks/lattice-bloom/samples/harp-v1/*.wav
+
+# The Day Doubles Back source recordings, credited under CC0.
+!/tracks/the-day-doubles-back/samples/reverbera-850916-mono.wav
+!/tracks/the-day-doubles-back/samples/harp-v1/*.wav
+!/tracks/the-day-doubles-back/samples/glass-resonator-v1/*.wav
+!/tracks/the-day-doubles-back/samples/vibraphone-v1/*.wav
+# The licensed Tanzbar kit is restored locally by the track setup command.
+/tracks/the-day-doubles-back/samples/tanzbar/*
+!/tracks/the-day-doubles-back/samples/tanzbar/credits.json

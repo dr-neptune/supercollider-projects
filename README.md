@@ -56,6 +56,7 @@ dedicated Orca window; closing it stops this session.
 | [Lattice Bloom](tracks/lattice-bloom/README.md) | Finished 4:18 track. A glass phrase passes from bowed strings to three rolled harp chords over a warm, fixed A-flat. |
 | [Same Way Home](tracks/same-way-home/README.md) | 120-bar EP opener: AM lead, synth bass, synthetic drums, and DiffSinger vocals. |
 | [Open Windows](tracks/open-windows/README.md) | Approved six-minute liquid jungle / DnB track: restless Freesound breaks, Reese answers, spacious synth chords and an A-major bridge. |
+| [The Day Doubles Back](tracks/the-day-doubles-back/README.md) | Accepted three-minute experimental folk song with plucked harmony, deep bass and evolving tape echoes. |
 | [Afterglow](tracks/afterglow/score.scd) | Bell-like keys over a C-minor groove. |
 | [Neon Stairwell](tracks/neon-stairwell/score.scd) | A plucked riff through five effects treatments. |
 | [Copper Current](tracks/copper-current/score.scd) | Interlocking metallic mallets and bass rhythms. |
