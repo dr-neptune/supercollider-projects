@@ -1,0 +1,133 @@
+{
+  "title": "Same Way Home \u2014 Cloud remix",
+  "issue": "https://linear.app/kolmogorov/issue/KOL-13",
+  "date": "2026-11-14",
+  "user_direction": "Approved cloud-pass-v5 melody and bass treatment across the full song, retaining the lighter cloudlike feel.",
+  "feedback_source": "chat:2026-11-14-approved-cloud-treatment-full-song",
+  "musical_status": "Cloud treatment accepted. Complete integration rendered for listening.",
+  "entry": "tracks/same-way-home/sketches/cloud-remix/score.scd",
+  "take": "tracks/same-way-home/renders/cloud-remix-v2",
+  "wav": "tracks/same-way-home/renders/cloud-remix-v2/full.wav",
+  "mp3": "tracks/same-way-home/renders/cloud-remix-v2/same-way-home-cloud-remix.mp3",
+  "bars": 128,
+  "bpm": 116,
+  "lead_notes": 105,
+  "bass_notes": 92,
+  "all_events": 1384,
+  "seconds": 276.948,
+  "peak_dbfs": -4.114298310100648,
+  "lufs": -18.7,
+  "wav_sha256": "d785dfcd5488d642cb8ed85ecdd4994db4b1cd91b244ce4bede7a377a5a91a7c",
+  "mp3_sha256": "18508c466fea2690a06ab586129413d2ed19eb0efc31a4a1725172e446115546",
+  "source_hashes": {
+    "tracks/same-way-home/sketches/cloud-remix/score.scd": "4d7ba95f36e5e650ad93562db91ffa92ede22d469500ac0a2ef88bc8c51e5d94",
+    "tracks/same-way-home/sketches/cloud-remix/form.scd": "64ce94b93baa6209dc4a41d49f5f3f2def46acb2c661d4e1940eb7a55ef7df14",
+    "tracks/same-way-home/sketches/cloud-remix/voices.scd": "5a9f8d1045e6657da39c0df9547e01fb869847151a5f68d3aac367b07496a2c2",
+    "tracks/same-way-home/sketches/cloud-remix/live-check.scd": "02167cd64164e28dd06b2aa243735d55ad422cd9efdf9c1b4064d6fad9de660b",
+    "tracks/same-way-home/sketches/cloud-remix/checks.scd": "732f8fc9f67a83fb221d825097332c58849ccc6e4790b644f4769ebce7f2ea4c",
+    "tracks/same-way-home/sketches/cloud-remix/render.py": "e62c3016ef31e822c1e088d42240674298a24743e0c7dbbbf62e5c518d71f692",
+    "tracks/same-way-home/sketches/long-way-remix/score.scd": "a75c3b12eaab385bb0d52d8112524ca52d0188e8826c8c18f9f6f64fe51a9c75",
+    "tracks/same-way-home/sketches/long-way-remix/form.scd": "0cf8080eefa123853217a0169d40d7e0c64f4e69230472818b0c7f003a9ee30f",
+    "tracks/same-way-home/sketches/long-way-remix/voices.scd": "b386feeb5c93a741b3ee43d55aebc22bef3293789a7df181ff2d4a712a4894d8",
+    "tracks/same-way-home/sketches/cloud-pass.scd": "75a1ce68753fb12eace4112c49bdccb140fab2f4a7042c9daa6ac557996c6463",
+    "instruments/round-bass.scd": "9b43901bdb6c2314c86824799f8bbeeb891415fba9dd71a4fc7e8bc5352065eb",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "tracks/same-way-home/samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e",
+    "tracks/same-way-home/samples/same-way-home-lamp-answer.wav": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+    "tracks/same-way-home/samples/same-way-home-swell-return.wav": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+    "tracks/same-way-home/samples/same-way-home-door-echo.wav": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+    "tracks/same-way-home/samples/tape/global-piano-d5.wav": "48332e46b89deace1a679e0031232785c7e275510404c7595f3744f92d192684"
+  },
+  "checks": {
+    "score_assertions": 21335,
+    "complete_offline_audio": "passed",
+    "decoded_mp3": "passed",
+    "private_playback_lifecycle": {
+      "inputs_sha256": "e7505ddf7c9a4ea974e0e527169c40518e2f87da44ba0e175e2e590819e9dedb",
+      "log_sha256": "2c1541d2346615e4e00fb9d958477bff2e5578e0b418b834dee84f26156abdc4",
+      "audio_sha256": "fb954d227b19d56a91e000ad25cb2bc535bb000ed5c86ec7a90ba462f89f0ff4",
+      "audio_peak": 0.3210335969924927,
+      "audio_seconds": 8.0,
+      "command": [
+        "/home/neptune/Documents/supercollider/bin/sclang",
+        "-u",
+        "37930",
+        "-D",
+        "/home/neptune/Documents/supercollider/tracks/same-way-home/renders/cloud-remix-v2/snapshot/tracks/same-way-home/sketches/cloud-remix/live-check.scd"
+      ],
+      "lifecycle_seconds": 41.287692721001804,
+      "passed": true,
+      "interactive_emacs_keypress": false
+    },
+    "approved_passage": {
+      "passage_bars": [
+        9,
+        20
+      ],
+      "active_interval_seconds": [
+        0.12,
+        24.947586206896553
+      ],
+      "comparison_gain_db": 0,
+      "files": {
+        "approved": {
+          "path": "/home/neptune/Documents/supercollider/tracks/same-way-home/renders/cloud-pass-v5/cloud-matched.wav",
+          "sha256": "9719e3118e537e53c0f29854b3728fd3f709bedb7373039fa3dd42dc8d43358c",
+          "seconds": 36.948,
+          "sample_rate": 48000,
+          "channels": 2,
+          "finite": true,
+          "peak": 0.43674951791763306,
+          "peak_dbfs": -7.195351314345499,
+          "active_rms_dbfs": -20.883294838080158,
+          "active_lufs": -19.3,
+          "ending_half_second_peak": 0.0,
+          "segments_rms_dbfs": {
+            "0.12-8.4": -19.437124723654595,
+            "8.4-16.7": -21.508694013481154,
+            "16.7-24.9475862": -22.20110110050049
+          }
+        },
+        "full_arrangement_passage": {
+          "path": "/home/neptune/Documents/supercollider/tracks/same-way-home/renders/cloud-remix-approved-passage-v2/full.wav",
+          "sha256": "24e288ee2e0839e0155c88931a4019284592c363178727ec42d51f394a0cd770",
+          "seconds": 36.948,
+          "sample_rate": 48000,
+          "channels": 2,
+          "finite": true,
+          "peak": 0.43674948811531067,
+          "peak_dbfs": -7.195351907041498,
+          "active_rms_dbfs": -20.873928263882505,
+          "active_lufs": -19.3,
+          "ending_half_second_peak": 0.0,
+          "segments_rms_dbfs": {
+            "0.12-8.4": -19.436849036236868,
+            "8.4-16.7": -21.508143621397544,
+            "16.7-24.9475862": -22.164198109588796
+          }
+        }
+      },
+      "active_lufs_delta": 0.0,
+      "active_rms_db_delta": 0.009366574197652966,
+      "sample_difference_rms_dbfs": -43.26129637012586,
+      "waveform_correlation": 0.9957119624083147
+    }
+  },
+  "choices": [
+    "Preserve the approved passage exactly in notes, gain and effect settings.",
+    "Develop higher connected melodic answers throughout the form.",
+    "Use longer bass root/fifth holds and deliberate gaps around the hinge and ending.",
+    "Apply the approved -1.7dB listening compensation to the shared master gain.",
+    "Automate room and delay depth by section while protecting the complete vocal phrases."
+  ],
+  "failed_attempts": [
+    {
+      "take": "tracks/same-way-home/renders/cloud-remix-v1",
+      "reason": "Score check caught two simultaneous hat events sharing a beat/kind lookup key. Per-event source shade annotation preserves both hits in v2."
+    }
+  ],
+  "credits": "tracks/same-way-home/sketches/cloud-remix/README.md",
+  "limitations": [
+    "The full song was rendered offline. Private playback checks cover loading, restart, stop and natural completion using selected passages. Interactive Emacs keypresses were not simulated."
+  ]
+}
