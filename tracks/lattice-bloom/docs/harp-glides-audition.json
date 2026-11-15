@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-14",
+  "issue": "KOL-47",
+  "question": "Do broad harp glides and softly rolled chords fit better than individual plucks?",
+  "passage": {
+    "bars": [
+      77,
+      84
+    ],
+    "tempo": 72,
+    "common_pre_roll_bars": [
+      73,
+      76
+    ],
+    "crop_frames": 640000,
+    "comparison": "Matching offline reconstructions with common pre-roll, not exact full-song crops."
+  },
+  "level_reference": {
+    "path": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.wav",
+    "sha256": "dfd79bb834b2297b1cf0873104ac5801f102301110a377cd6bca8634fab12187",
+    "sample_rate": 48000,
+    "start_frame": 12176800,
+    "frames": 1280000,
+    "active_rms": 0.0586396237446253
+  },
+  "runtime_source": "/nix/store/r7dhybhd3s2a94s7jj7yfvxsp9znv5mi-supercollider-runtime-source",
+  "inputs_sha256": {
+    "tracks/lattice-bloom/score.scd": "fc2c4bf4be85a878a5649930f46065d97735dc3345a86bf0ce00608449269bb5",
+    "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+    "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.tsv": "635f95c31c4c5fb00ff7c49e9aa75be70aa6b5011cc97577c94c8890fd627976",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.json": "9c0c8d77b5f8f1107d31551ff127b72ff8598e94c9115088220c240c78c2e1f9",
+    "tracks/lattice-bloom/docs/harp-build-trace.tsv": "65bde729dc697dee6af876574480655be4be971ea1fc439beec7bd4d199889ca",
+    "tracks/lattice-bloom/docs/harp-build-trace.json": "e85adf0faf609e79c5928501c3ec7784e40cf3f9fee2fe859c54244f3a9b65f3",
+    "tracks/lattice-bloom/docs/harp-glides-plan.md": "1b1863021ca3f5745ad4ccb0c388c756507bd9e262894316212d8628fbc05736",
+    "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+    "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+    "tracks/lattice-bloom/parts/bloom-voices.scd": "001c8683c91a8fff5aaa4107c4be084cdcd36cea6ec12a8d4847fc84afbb7ba8",
+    "tracks/lattice-bloom/parts/calm-bowed-pad.scd": "704557044a694e2f599262cd33db2f4a9b1bb368345abda14735683769362855",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "tracks/lattice-bloom/parts/gentle-bloom.scd": "deb2c3381cc8e9b6c9c28bba0d9cc4192e7b80ae7288c7dde139f5b024aa83f6",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/sketches/harp-glides-audition.scd": "2701ee41fb7fad8df83507be1fc996f609062ef7030699401e41aca5822c28d3",
+    "tracks/lattice-bloom/sketches/harp-build.orca": "556fdfdca8ba7098f217c18402d0de7db6d06f6f4671d059710cfc36abe06e3f",
+    "tracks/lattice-bloom/sketches/make-harp-build.py": "953b00812ac5c195041fcd4a0c6df28e9983c25b3777c06b81be04226daa9ee5",
+    "tracks/lattice-bloom/sketches/bowed-pad-growth.orca": "6f9dd70ea1eba45b1202c264f9155d6f362325f6966c92961d52cab9c9803c04",
+    "tracks/lattice-bloom/sketches/make-bowed-pad-growth.py": "5c93d80131ff91ab9bf1f1c7294283ff3faac7246f145853b0e7fa26c1756fc7",
+    "tracks/lattice-bloom/sketches/render-harp-glides.py": "b5f6fd39062f056b934dda0ddb33b86621b2273a88dfc73595c135359fb37eeb",
+    "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+    "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+    "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+    "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_A4_mf.wav": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_C5_mf.wav": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+    "tracks/lattice-bloom/samples/harp-v1/LICENSE-CC0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "tracks/lattice-bloom/samples/harp-v1/credits.json": "d15fcfa3eea544617937c1179d49c8eb7b3e9e9be5b43e696296285cccd08060",
+    "tracks/lattice-bloom/samples/harp-v1/download-manifest.json": "d3a45ef2295edfb2258de11be8ddebbfbb8b14ad4561d49c949d02023cbd9b1f",
+    "tracks/lattice-bloom/samples/harp-v1/map.tsv": "d8eed8262b2329175cb6ba12e50c822073ff9c0547904920f772143dea6a9508",
+    "tracks/lattice-bloom/samples/harp-v1/measurements.json": "da5700b5be3815f5fef044296b308d4a36513e9e6fbf4e152d8da6080ea4670b",
+    "tracks/lattice-bloom/samples/harp-v1/prep.py": "30a230f01dfa3eac3a5481cb0e3a4e336b370ad939be64701b88854c26d45c14",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-README.md": "8fbf399338661e6c76585ad9e75eb10324f823935168e0567553293a83f200a0",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-Readme.txt": "101ddb88eb013900cc911834ecbdfbd49497bcd913bf09417160b9677952bb38",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-harp-tree.json": "c1bb900682443676f512ea2ef8455f0eb9e569c8ab5ee2b2d990ae6ea2347b5e"
+  },
+  "pre_roll_null_peak": 0.0,
+  "harp_full_vs_solo_null_peak": 0.0,
+  "non_harp_dry_backing_null_peak": 2.2351741790771484e-08,
+  "takes": {
+    "control-mix": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-control-mix-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-control-mix-v2.mp3",
+      "seconds": 44.217333333333336,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.3061687648296356,
+      "peak_dbfs": -10.280782357279477,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0705964696965362,
+      "mix_gain_db": 0.5925161391802455,
+      "raw_mix_active_rms": 0.054772853642275576,
+      "wav_sha256": "dcc256343efbb878407fd06b1945bce2f96a0504b3d3e9b0b64740c1a8a62ed4",
+      "mp3_sha256": "4217480e6de5bc9a8bae5e896b8572ee8364d969d5459d4b6119b8e58c00d7a3"
+    },
+    "candidate-mix": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-candidate-mix-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-candidate-mix-v2.mp3",
+      "seconds": 44.217333333333336,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.3290237486362457,
+      "peak_dbfs": -9.65545507872445,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0582388428090364,
+      "mix_gain_db": 0.4916739666013269,
+      "raw_mix_active_rms": 0.055412465855977915,
+      "wav_sha256": "8d0b3d35fca7c7103d66b192bcbe3c0da3e5f11141df7b948bb89508a4620b35",
+      "mp3_sha256": "3ad97dd51d9e35785bf0fdd2f70152885eda23fb409c4f13475cb487793cb455"
+    },
+    "candidate-harp-solo": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-candidate-harp-solo-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-candidate-harp-solo-v2.mp3",
+      "seconds": 44.217333333333336,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.12429297715425491,
+      "peak_dbfs": -18.111068186510362,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0582388428090364,
+      "mix_gain_db": 0.4916739666013269,
+      "raw_mix_active_rms": 0.055412465855977915,
+      "wav_sha256": "c778b091724d29bb9026ed1a61c71ab678f1bd67e2c2cdb0c1040fa18920ccc2",
+      "mp3_sha256": "1175548b4651462ccfc8d45578d8a8329a3c4fe0c41ca59ce1249c15afafe15f"
+    }
+  },
+  "scope": "Uncommitted offline sketch. Canonical arrangement unchanged. Musical acceptance pending; no live performance claim.",
+  "feedback": {
+    "source": "chat:2026-11-14:user:harp-glides-chords-not-undercurrent-plucks",
+    "prior_gesture": "not the intended undercurrent of separate plucks",
+    "new_audio_response": "pending"
+  },
+  "arrangement": {
+    "gestures": {
+      "opening-roll": {
+        "note_count": 4,
+        "entry_seconds": 1.0166666666666657,
+        "span_seconds": 0.41999999999999993
+      },
+      "first-upward-glide": {
+        "note_count": 8,
+        "entry_seconds": 5.7666666666666675,
+        "span_seconds": 0.9199999999999982
+      },
+      "answering-chord": {
+        "note_count": 5,
+        "entry_seconds": 9.516666666666667,
+        "span_seconds": 0.3200000000000003
+      },
+      "bloom-glide": {
+        "note_count": 10,
+        "entry_seconds": 13.099999999999666,
+        "span_seconds": 1.1799999999999997
+      },
+      "bloom-rolled-chord": {
+        "note_count": 6,
+        "entry_seconds": 14.599999999999666,
+        "span_seconds": 0.35999999999999943
+      },
+      "returning-glide": {
+        "note_count": 8,
+        "entry_seconds": 19.516666666666666,
+        "span_seconds": 1.0499999999999972
+      },
+      "open-final-chord": {
+        "note_count": 5,
+        "entry_seconds": 23.683333333333664,
+        "span_seconds": 0.4799999999999969
+      }
+    },
+    "voice": "Same six CC0 VSCO2CE harp WAVs, stereo sampler, measured-root tuning, source gain3, HP85/LP4800; long overlapping natural decay and existing quiet reflections.",
+    "control": "Prior individual-pluck articulation in same bars77\u201384;25 native trace events. Both versions use identical base sources and pad automation.",
+    "candidate": "Seven authored sweeps/rolled chords with46string attacks clustered into0.32\u20131.18second gestures; no recurring pluck lane. Original Orca-driven main melody/pad motion retained unchanged.",
+    "prominence": "Gestures move forward while existing pad retreat is identical in both versions; warm voicings are a provisional composer choice."
+  },
+  "verification_scope": {
+    "NRT": "Three actual score compilations/renders with clean logs. Notes grouped/timed/sample mapped, three output WAVs and MP3 format checked.",
+    "backing_null_peak": 2.2351741790771484e-08,
+    "preroll_null_peak": 0.0,
+    "solo_diagnostic_null_peak": 0.0,
+    "failed_attempt": "v1 retained: copied obsolete control-silence assertion failed after audio rendered. Corrected to test the now-audible control and null-check shared non-harp backing, then complete v2 rerun passed.",
+    "integration": "Isolated offline test; no canonical arrangement, runtime, engine or sample edits. Shared studio adapter tiers, live/Emacs and whole-song integration not tested. Prior live limitation remains open.",
+    "source": "Uncommitted; frozen source/runtime/logs/commands in renders/.lattice-bloom-harp-glides-v2/; all producing inputs still match at check time."
+  }
+}

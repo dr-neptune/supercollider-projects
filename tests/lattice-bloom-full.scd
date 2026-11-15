@@ -1,8 +1,8 @@
-// Behavioral composition/export checks for the new 72 BPM song.
+// Behavioral composition/export checks for the original 104-bar ecology edition.
 (
 var root=thisProcess.nowExecutingPath.dirname.dirname;
 var check={ |condition,message| if(condition.not) {Error(message).throw} };
-~lbBloomSetupOnly=true;
+~lbBloomSetupOnly=true;~lbBloomEdition=\ecology;
 (root+/+"tracks/lattice-bloom/score.scd").load;
 check.(~lbBloomEvents.notNil,"New full-song event form is missing");
 check.(~lbBloomSections.size==8,"Eight distinct form regions required");

@@ -1,0 +1,259 @@
+{
+  "issue": "https://linear.app/kolmogorov/issue/KOL-46",
+  "status": "Gentler candidate rendered; listening response pending",
+  "feedback": {
+    "quote": "hmm, it's coming across with a bit of tension -- is there any way to not increase the tension?",
+    "source": "chat:2026-11-08:user:bowed-pads-add-tension-can-we-avoid-it",
+    "scope": "Previous added bowed treatment increased perceived tension. Full accepted ecology v2 remains the checkpoint."
+  },
+  "question": "Can the bloom gain a soft living body while preserving its relaxed warmth?",
+  "interpretation": "Upper-note emphasis, brighter bowed partials and moving grain emphasis may contribute; this is a hypothesis, not a proven causal explanation.",
+  "changes": {
+    "original_music": "Existing pitches, envelopes, notes, voices and effects retained as comparison control.",
+    "added_pitch_class_weights": {
+      "C": 1,
+      "Eb": 0.8,
+      "F": 0.75,
+      "Ab": 1,
+      "Bb": 0.15,
+      "G": 0.1,
+      "D": 0,
+      "other": 0.1
+    },
+    "added_register_weight": "Multiply by.25 atMIDI72 and above. These weights affect only the new body; original upper colour stays in the choir.",
+    "growth_smoothing_seconds": 6,
+    "amplitude_shape": "0.68+0.08*growth, near steady instead of the earlier0.18+0.82*growth",
+    "grains": {
+      "duration_seconds": 0.95,
+      "density_hz": "14+voice*.07",
+      "rate": "Exact written pitch ratio; previous added pitch drift removed",
+      "position": "0.34+growth*.04 plus slow\u00b1.006 wander",
+      "pan": "pan*.4 plus slow\u00b1.10 drift",
+      "max_grains": 32
+    },
+    "filters": "Cascaded LPF: body750+150*growthHz, surface100Hzhigher; same source HPFs110/140Hz.",
+    "center_surface_mix": [
+      0.65,
+      0.25
+    ],
+    "source": "Existing CC0 Ironface C3loop, root130.808230907031Hz; no new source/engine/runtime change."
+  },
+  "verification": {
+    "issue": "KOL-46",
+    "passage": {
+      "bars": [
+        81,
+        88
+      ],
+      "tempo": 72,
+      "common_pre_roll_bars": [
+        77,
+        80
+      ],
+      "crop_frames": 640000,
+      "comparison": "Both are matching offline reconstructions, not exact crops of the prior full performance."
+    },
+    "level_reference": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.wav",
+      "sha256": "f713381773b560b3b609d6898ffc15310fd6225dab72f6d18bee096f83cb21a2",
+      "sample_rate": 48000,
+      "start_frame": 12816800,
+      "frames": 1280000,
+      "active_rms": 0.063050747086928
+    },
+    "runtime_source": "/nix/store/vzrx8jm3rry6cbrvamlp1zmp25cwd7gv-supercollider-runtime-source",
+    "matched_active_rms": 0.063050747086928,
+    "non_pad_dry_backing_null_peak": 2.2351741790771484e-08,
+    "inputs_sha256": {
+      "tracks/lattice-bloom/score.scd": "50dcbd4361af45f6a8b690b2e03abd78a2fcadde1680fde3e9b9c89627c1b75f",
+      "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+      "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+      "tracks/lattice-bloom/docs/bowed-pad-growth-trace.tsv": "635f95c31c4c5fb00ff7c49e9aa75be70aa6b5011cc97577c94c8890fd627976",
+      "tracks/lattice-bloom/docs/bowed-pad-growth-trace.json": "9c0c8d77b5f8f1107d31551ff127b72ff8598e94c9115088220c240c78c2e1f9",
+      "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+      "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+      "tracks/lattice-bloom/parts/bloom-voices.scd": "19e17b5adca1110dc938cb9d8e13b6910c765fa5bb60d6d36a72fe21b40abff9",
+      "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+      "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+      "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+      "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+      "tracks/lattice-bloom/sketches/calm-bowed-pad-voice.scd": "561dad34a6af3bc5dd7e7629486ffd76fbcc434a1824168796da9d86c50a095f",
+      "tracks/lattice-bloom/sketches/calm-bowed-pad-audition.scd": "b56cf168cbd281e217148ed63197e98bf62eecffba284b26b7f9197892dafa8e",
+      "tracks/lattice-bloom/sketches/bowed-pad-growth.orca": "6f9dd70ea1eba45b1202c264f9155d6f362325f6966c92961d52cab9c9803c04",
+      "tracks/lattice-bloom/sketches/make-bowed-pad-growth.py": "5c93d80131ff91ab9bf1f1c7294283ff3faac7246f145853b0e7fa26c1756fc7",
+      "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+      "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+      "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+      "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+      "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+      "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+      "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+      "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+      "tracks/lattice-bloom/sketches/render-calm-pads.py": "01ba1022a482fb763ee515458e1d2c7b1597bbf037e5d1d1400278dd314b94eb"
+    },
+    "takes": {
+      "control-mix": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-control-mix-v1.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-control-mix-v1.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.33468765020370483,
+        "peak_dbfs": -9.507206251639593,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0645638562567132,
+        "whole_mix_gain_db": 0.5434343410981988,
+        "raw_mix_active_rms": 0.05922683427242309,
+        "wav_sha256": "0f309023ea0f06a798979bb7e3e4d1e26e83fe54a82c663cba623e4d312a2325",
+        "mp3_sha256": "faa39567dbeeaa944df15eb139be560bde9502115ffec96103e6ebeb26071340"
+      },
+      "control-pad-solo": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-control-pad-solo-v1.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-control-pad-solo-v1.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.2138320505619049,
+        "peak_dbfs": -13.398543986383867,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0645638562567132,
+        "whole_mix_gain_db": 0.5434343410981988,
+        "raw_mix_active_rms": 0.05922683427242309,
+        "wav_sha256": "d2a2e9256a323d0d45c72156bcf1d70cacb0b98a0de167eb4a02a6b8a0e9d2e0",
+        "mp3_sha256": "7d891d74b6b7bac38c6f2303cefc8915d9b193cf3650971233e726ba80eb0d0d"
+      },
+      "candidate-mix": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-candidate-mix-v1.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-candidate-mix-v1.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.35824787616729736,
+        "peak_dbfs": -8.916327511790715,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0423659137866834,
+        "whole_mix_gain_db": 0.3604040230776678,
+        "raw_mix_active_rms": 0.06048811291025305,
+        "wav_sha256": "9c69fbde1eb3ba4d8068eaf1c51bd4ad50690b12ae47cefebb2358a991ffaab7",
+        "mp3_sha256": "10bce496794ae9abcb12a3d089bfdbb0f5cf58c40a403d05dbc2895f37fc1f7d"
+      },
+      "candidate-pad-solo": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-candidate-pad-solo-v1.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-candidate-pad-solo-v1.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.21703416109085083,
+        "peak_dbfs": -13.269438059840205,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0423659137866834,
+        "whole_mix_gain_db": 0.3604040230776678,
+        "raw_mix_active_rms": 0.06048811291025305,
+        "wav_sha256": "b901e61b79ea181591eb6dc9d44e55125def2089ba30f43dd2d9618a15854794",
+        "mp3_sha256": "cce7c21e09f8ad6ae50242f730fbec39a93a5914e9d0c1651735e9784bf0caa7"
+      }
+    },
+    "source_state": "Uncommitted audition; accepted cf02194 score and engines unchanged."
+  },
+  "additional_checks": {
+    "control_pcm_identical_to_prior_control": true,
+    "original_synths_and_controls_identical_to_prior_audition": true,
+    "candidate_control_only_amount_differences": 13,
+    "body_instances": [
+      {
+        "midi": 70,
+        "amp": 0.016200000420212746
+      },
+      {
+        "midi": 74,
+        "amp": 0.0
+      },
+      {
+        "midi": 67,
+        "amp": 0.01080000028014183
+      },
+      {
+        "midi": 63,
+        "amp": 0.08640000224113464
+      },
+      {
+        "midi": 82,
+        "amp": 0.003037499962374568
+      },
+      {
+        "midi": 65,
+        "amp": 0.08100000023841858
+      },
+      {
+        "midi": 60,
+        "amp": 0.1080000028014183
+      },
+      {
+        "midi": 79,
+        "amp": 0.002025000052526593
+      },
+      {
+        "midi": 82,
+        "amp": 0.003037499962374568
+      },
+      {
+        "midi": 67,
+        "amp": 0.01080000028014183
+      },
+      {
+        "midi": 77,
+        "amp": 0.015187500044703484
+      },
+      {
+        "midi": 65,
+        "amp": 0.08100000023841858
+      },
+      {
+        "midi": 84,
+        "amp": 0.020250000059604645
+      }
+    ],
+    "reference_recorded": {
+      "path": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.wav",
+      "sha256": "f713381773b560b3b609d6898ffc15310fd6225dab72f6d18bee096f83cb21a2",
+      "sample_rate": 48000,
+      "start_frame": 12816800,
+      "frames": 1280000,
+      "active_rms": 0.063050747086928
+    },
+    "current_inputs_match_frozen": true
+  },
+  "spectral_observation": {
+    "method": "Added body isolated by subtracting original pad-solo dry diagnostic; same8bar activewindow and unnormalized samples. FFT/Hann bandpower ratios.",
+    "earlier_added_rms": 0.00525179612927237,
+    "gentle_added_rms": 0.003924234491769544,
+    "earlier_upper_to_warm_band_db": -4.409610143764931,
+    "gentle_upper_to_warm_band_db": -25.700447761574882,
+    "bands_hz": {
+      "warm": [
+        150,
+        900
+      ],
+      "upper": [
+        900,
+        6500
+      ]
+    },
+    "scope": "Confirms a softer spectrum; does not measure emotional tension."
+  },
+  "check_scope": "Four actual pinned NRT exports, allfinite/stereo48kFLOAT/44.217333s/zeroending; headroomverified; exactcontrolPCMmatchespreviouscontrol; originalsourcecommandsidentical; candidateonly13newamountvalues; nativegridunchanged. No full-projectsuite/lifecycle/desktop/Emacs or full-song integration claim.",
+  "sources": [
+    "sketches/calm-bowed-pad-voice.scd",
+    "sketches/calm-bowed-pad-audition.scd",
+    "sketches/render-calm-pads.py"
+  ],
+  "source_state": "Uncommitted listening sketch; cf02194 main score and earlier candidates preserved."
+}

@@ -1,0 +1,290 @@
+{
+  "track": "Lattice Bloom",
+  "subject": "72-bar complete rework",
+  "date": "2026-11-14",
+  "issue": "https://linear.app/kolmogorov/issue/KOL-47",
+  "parent": "https://linear.app/kolmogorov/issue/KOL-18",
+  "musical_question": "Does hearing the opening figure in the glass and bowed strings make the first foreground harp arrival feel earned?",
+  "user_feedback": {
+    "source": "chat:2026-11-14:user:deep-look-rework-song",
+    "text": "can you take a deep look at these directions and rework the song?",
+    "context": "The user preferred broad harp glides and rolled chords, then called the local wood-to-breath effect possibly too subtle. The overall song needed momentum while retaining its warmth.",
+    "state": "The earlier request led to the full take approved in final_acceptance."
+  },
+  "musical_choices": {
+    "tempo": 72,
+    "meter": "4/4",
+    "bars": 72,
+    "release_included_seconds": 257.55066666666664,
+    "score_leadin_s": 0.35,
+    "tail_s": 17.2,
+    "tuning": "A-flat Lydian with D-flat in the clearing; fixed A-flat 2 until bar 71.",
+    "native_material": "Orca /p frames 4, 10 and 20 give C5, E-flat5 and B-flat5. The original ordered-pair trace also supplies the falling and high answers. /g supplies the changing shared bowed-body weights. The 72-bar orchestration selects and times these traces in SuperCollider.",
+    "form": [
+      "0:00 original eight-bar glass opening",
+      "0:27 bowed answer an octave lower",
+      "0:54 branches at two speeds",
+      "1:20 two harp foreshadowings",
+      "1:47 D-flat clearing, thinning to a single upper note over the floor",
+      "2:14 return in fragments and a rest",
+      "2:40 harp arrival, with the three melodic landings at 160.35, 161.60 and 163.683 s; a single granular afterimage starts at 164.642 s",
+      "3:08 a higher response raises the first two notes by an octave and keeps the third in place",
+      "3:34 coda; the final B-flat5 glass attack is at 237.642 s, after the floor starts to release at 233.683 s"
+    ],
+    "event_counts": {
+      "pad": 52,
+      "floor": 1,
+      "lead": 46,
+      "reflection": 33,
+      "rootlet": 35,
+      "water": 5,
+      "pollen": 3,
+      "harp": 51,
+      "halo": 3
+    },
+    "articulation": "Only marked upper strings open into the same-pitch bowed/vowel sustain. The first 120 ms of their sampled attack are intact. Interior strings stay primarily wooden. One overlapping set of three 3.8-second granular voices follows the first B-flat landing."
+  },
+  "sources": {
+    "register": "six credited stereo VSCO 2 Community Edition mf harp recordings; measured roots used for tuning",
+    "harp": "tracks/lattice-bloom/samples/harp-v1/credits.json",
+    "harp_map": "tracks/lattice-bloom/samples/harp-v1/map.tsv",
+    "support": "tracks/lattice-bloom/samples/ecology-v1/credits.json",
+    "choir_floor": "tracks/lattice-bloom/samples/warm-corridor/credits.json",
+    "glass": "tracks/lattice-bloom/samples/corridor-glass/credits.json",
+    "integration": "All material was already present in this checkout. The CC0 harp and Ironface body use the existing recorded sources and pinned runtime. Existing glass, vowel and water credits apply."
+  },
+  "artifacts": {
+    "wav": "tracks/lattice-bloom/renders/lattice-bloom-full-rework-v1.wav",
+    "mp3": "tracks/lattice-bloom/renders/lattice-bloom-full-rework-v1.mp3",
+    "wav_sha256": "3dcfbcc44af24e4b1c5cab34573f96b40987f1d775eddd38c9538ec634786f9c",
+    "mp3_sha256": "b43c75c04aeacd6538cbafdae5feea72bc69643b33e2172a0a1af51094f1317e",
+    "score_osc_sha256": "f9f5aaf47cd64235f1a2650e3b90f5a1ab542ffafa5bd9d7f7ddcdf2e4d60e25",
+    "working_tree_base": "debfb1258980249c2e851c1d4d108fea75a581e8",
+    "frozen_input_count": 83,
+    "sources": {
+      "tracks/lattice-bloom/score.scd": "ac7a1307404b3ed7c5dc4d82bb330a007d997441a2a10abecc47669cd95b3233",
+      "tracks/lattice-bloom/parts/rework-form.scd": "83605730ff5b95bf921604606935e74c6a9e8943daf5d13eb25071dfbb766828",
+      "tracks/lattice-bloom/parts/rework-harp.scd": "04a4156bf1439df225d9e11a2f8c52e4d557a8e45fca2e8155a7700b0b2ebe80",
+      "tracks/lattice-bloom/parts/bloom-score.scd": "76454a8971c8f16bd69f10280a582a3417a49a6bcf2e1133132cad145f8e346d",
+      "tracks/lattice-bloom/parts/gentle-bloom.scd": "327885b1ff4e9ac116614a7a6f155d30d82bcc2c91a15ba2e04663da0e826f01",
+      "tracks/lattice-bloom/parts/bloom-voices.scd": "001c8683c91a8fff5aaa4107c4be084cdcd36cea6ec12a8d4847fc84afbb7ba8",
+      "tracks/lattice-bloom/parts/bloom-player.scd": "774f080abc92345417c5b13382d38f646d5706bf49e824e1ed27a308b6b6dc4c"
+    },
+    "frozen_inputs": "tracks/lattice-bloom/renders/.lattice-bloom-full-rework-v1/inputs.json",
+    "render_verification": "tracks/lattice-bloom/renders/.lattice-bloom-full-rework-v1/verification.json",
+    "actual_commands": "tracks/lattice-bloom/renders/.lattice-bloom-full-rework-v1/commands.json",
+    "render_command": "python3 tracks/lattice-bloom/parts/render-bloom.py --name lattice-bloom-full-rework-v1 --diagnostics"
+  },
+  "offline": {
+    "channels": 2,
+    "sample_rate": 48000,
+    "format": "WAV float32",
+    "finite": true,
+    "frames": 12362432,
+    "seconds": 257.55066666666664,
+    "last_half_second_peak": 0.0,
+    "mp3_fully_decoded": true,
+    "mp3_last_half_second_peak": 0.0,
+    "diagnostics": {
+      "dry": {
+        "channels": [
+          2,
+          3
+        ],
+        "peak": 0.16318365931510925,
+        "rms": 0.01855395354737565
+      },
+      "wet": {
+        "channels": [
+          4,
+          5
+        ],
+        "peak": 0.1961667388677597,
+        "rms": 0.019668649543740195
+      }
+    },
+    "stereo_wav_matches_diagnostic_pair_sample_for_sample": true,
+    "short_audition_bars": [
+      47,
+      54
+    ],
+    "short_take_source": "before the uniform 2 dB mix lift; eight bars plus release, 44.217 s, stereo mix and two diagnostic pairs",
+    "final_sections": {
+      "Seed": {
+        "bars": [
+          1,
+          8
+        ],
+        "stereo_rms_dbfs": -24.04,
+        "mono_fold_relative_db": -2.37
+      },
+      "Roots": {
+        "bars": [
+          9,
+          16
+        ],
+        "stereo_rms_dbfs": -25.02,
+        "mono_fold_relative_db": -2.45
+      },
+      "Branches": {
+        "bars": [
+          17,
+          24
+        ],
+        "stereo_rms_dbfs": -24.62,
+        "mono_fold_relative_db": -2.72
+      },
+      "Pollination": {
+        "bars": [
+          25,
+          32
+        ],
+        "stereo_rms_dbfs": -24.28,
+        "mono_fold_relative_db": -3.08
+      },
+      "Clearing": {
+        "bars": [
+          33,
+          40
+        ],
+        "stereo_rms_dbfs": -29.29,
+        "mono_fold_relative_db": -0.69
+      },
+      "Intake": {
+        "bars": [
+          41,
+          48
+        ],
+        "stereo_rms_dbfs": -27.06,
+        "mono_fold_relative_db": -1.79
+      },
+      "Bloom": {
+        "bars": [
+          49,
+          64
+        ],
+        "stereo_rms_dbfs": -21.86,
+        "mono_fold_relative_db": -3.24
+      },
+      "Dispersal": {
+        "bars": [
+          65,
+          72
+        ],
+        "stereo_rms_dbfs": -25.85,
+        "mono_fold_relative_db": -2.88
+      },
+      "First two bars of Bloom": {
+        "bars": [
+          49,
+          50
+        ],
+        "stereo_rms_dbfs": -19.22,
+        "mono_fold_relative_db": -3.28
+      }
+    }
+  },
+  "album_context": {
+    "measurement": "FFmpeg EBU R128 with true-peak scanning, each complete stereo WAV",
+    "current": {
+      "file": "tracks/lattice-bloom/renders/lattice-bloom-full-rework-v1.wav",
+      "sha256": "3dcfbcc44af24e4b1c5cab34573f96b40987f1d775eddd38c9538ec634786f9c",
+      "integrated_lufs": -21.7,
+      "range_lu": 9.9,
+      "true_peak_dbtp": -5.8
+    },
+    "comparators": [
+      {
+        "file": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.wav",
+        "sha256": "dfd79bb834b2297b1cf0873104ac5801f102301110a377cd6bca8634fab12187",
+        "integrated_lufs": -23.2,
+        "range_lu": 4.3,
+        "true_peak_dbtp": -9.7
+      },
+      {
+        "file": "tracks/things-that-answer/renders/things-that-answer-main.wav",
+        "sha256": "f190fc35293c7d08679da43ea368f141ca239ed4821efd59405c2fd5acf57de6",
+        "integrated_lufs": -18.7,
+        "range_lu": 10.3,
+        "true_peak_dbtp": -2.9
+      }
+    ],
+    "choice": "A constant 2 dB master lift positions this quieter piece 3 LU below Things That Answer. No further gain or compression was applied to create the deliverables. Album sequencing remains open.",
+    "largest_sample_deviation_from_first_balance_times_2dB": 5.960464477539063e-08
+  },
+  "integration_checks": {
+    "rework": {
+      "test": "tests/lattice-bloom-rework.scd",
+      "result": "LATTICE_BLOOM_REWORK_PASS",
+      "sha256": "5336dce2c66c655df0438088acb789b0c6f2e3bc759709f4ae9355462ebc2da2"
+    },
+    "earlier_form": [
+      "LATTICE_BLOOM_FULL_CHECKS_PASSED",
+      "LATTICE_BLOOM_BOWED_FULL_CHECKS_PASSED"
+    ],
+    "native_orca": [
+      "tests/lattice-bloom-orca.mjs passed, 1664 clocks and 156 attacks",
+      "tests/lattice-bloom-bowed-growth.mjs passed, 60 handoffs with a conserved weight of 35"
+    ],
+    "private_live_final_source": {
+      "lifecycle": "tracks/lattice-bloom/renders/.rework-live-v4dwNb5N/rework-20261114T163158.171009/run.json",
+      "arrival_bars": [
+        49,
+        50
+      ],
+      "arrival": "tracks/lattice-bloom/renders/.rework-live-v4dwNb5N/arrival-20261114T163158.171151/run.json",
+      "arrival_audio_measurements": "tracks/lattice-bloom/renders/.rework-live-v4dwNb5N/arrival-20261114T163158.171151/arrival-output-and-halo-route.json",
+      "arrival_harp_and_halo_nodes": [
+        10,
+        3
+      ],
+      "scope": "Short live arrival and final bar, natural completion, change of edition, interrupted loading, repeat evaluation and emergency stop. Full-song playback verification is offline. Emacs and a full live performance were outside this run."
+    },
+    "historical_sketches": {
+      "comparison_from_before_the_final_rework_only_gain": "tracks/lattice-bloom/renders/.rework-live-v4dwNb5N/historical-exports.json",
+      "exact_after_path_relocation": 5
+    }
+  },
+  "older_complete_edition": {
+    "selector": "LB_EDITION=ecology",
+    "bars": 104,
+    "earlier_version": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.wav",
+    "metadata": "tracks/lattice-bloom/docs/full-gentle-bloom.json"
+  },
+  "final_acceptance": {
+    "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap",
+    "decision_id": "fb093bcbfa134f25a5a01aedfea06f37",
+    "timestamp": "2026-11-15T01:18:14.211893+00:00",
+    "feedback": "yes this is stunning, let's please make it a wrap",
+    "wav": "tracks/lattice-bloom/renders/lattice-bloom-final.wav",
+    "wav_sha256": "3dcfbcc44af24e4b1c5cab34573f96b40987f1d775eddd38c9538ec634786f9c",
+    "mp3": "tracks/lattice-bloom/renders/lattice-bloom-final.mp3",
+    "mp3_sha256": "b43c75c04aeacd6538cbafdae5feea72bc69643b33e2172a0a1af51094f1317e",
+    "accepted_take": "tracks/lattice-bloom/renders/lattice-bloom-full-rework-v1.wav",
+    "accepted_listening_file": "tracks/lattice-bloom/renders/lattice-bloom-full-rework-v1.mp3",
+    "bars": 72,
+    "tempo_bpm": 72,
+    "seconds": 257.55066666666664,
+    "final_checks": {
+      "final_files_match_approved_take_bytes": true,
+      "both_formats_decoded_completely": true,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frames": 12362432,
+      "last_half_second_peak": 0.0,
+      "clean_checkout": {
+        "reproduced_audio_frames_per_channel": 12362432,
+        "pcm_sha256_float32le_interleaved": "30c7869f6997c33e97a698e116c6f874fb2925bd8c8b78a725a45a01199846e8",
+        "mp3_byte_identical": true,
+        "wav_all_samples_identical": true,
+        "wav_container_difference": "Only the PEAK chunk creation timestamp differs in the newly rendered WAV.",
+        "runtime_source": "/nix/store/r7dhybhd3s2a94s7jj7yfvxsp9znv5mi-supercollider-runtime-source",
+        "score_test": "LATTICE_BLOOM_REWORK_PASS",
+        "native_orca_checks": [
+          "LATTICE_BLOOM_ORCA_PASS",
+          "LATTICE_BLOOM_BOWED_GROWTH_PASS"
+        ]
+      }
+    }
+  }
+}

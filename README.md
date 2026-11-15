@@ -45,7 +45,7 @@ To play Orca and SuperCollider together, with a complete generative IDM draft:
 ./bin/orca-track
 ```
 
-This loads [Lattice Bloom](tracks/lattice-bloom/README.md), including Orca's
+This loads the early FM sketch for [Lattice Bloom](tracks/lattice-bloom/README.md), including Orca's
 evolving pattern and a six-operator FM synth. **Space** pauses/resumes the
 dedicated Orca window; closing it stops this session.
 
@@ -53,7 +53,7 @@ dedicated Orca window; closing it stops this session.
 
 | Track | Description |
 | --- | --- |
-| [Lattice Bloom](tracks/lattice-bloom/README.md) | Generative IDM: an evolving Orca hook, interlocking rhythms and six-operator FM. |
+| [Lattice Bloom](tracks/lattice-bloom/README.md) | Finished 4:18 track. A glass phrase passes from bowed strings to three rolled harp chords over a warm, fixed A-flat. |
 | [Same Way Home](tracks/same-way-home/README.md) | 120-bar EP opener: AM lead, synth bass, synthetic drums, and DiffSinger vocals. |
 | [Open Windows](tracks/open-windows/README.md) | Approved six-minute liquid jungle / DnB track: restless Freesound breaks, Reese answers, spacious synth chords and an A-major bridge. |
 | [Afterglow](tracks/afterglow/score.scd) | Bell-like keys over a C-minor groove. |

@@ -1,0 +1,42 @@
+// The 72-bar edition. Run from the checkout with QT_QPA_PLATFORM=offscreen ./bin/sclang -D.
+(
+var root=thisProcess.nowExecutingPath.dirname.dirname,check,between,phrase,events,full,old,private;
+var master={ |s| s.score.detect { |r| r[1][0]==\s_new and: {r[1][1]==\lbBloomSpace} }[1] };
+var control={ |msg,key| msg[msg.indexOf(key)+1] };
+check={ |condition,message| if(condition!=true) {Error(message).throw} };
+~lbBloomSetupOnly=true; ~lbBloomEdition=\rework;
+(root+/+"tracks/lattice-bloom/score.scd").load;
+events=~lbBloomEvents;
+between={ |event,a,b| event[\beat]>=a and: {event[\beat]<b} };
+phrase={ |kind,a,b| events.select { |e| (e[\kind]==kind) and: {between.(e,a,b)} } };
+check.(~lbBloomSections.collect(_[\first])==[0,8,16,24,32,40,48,64],"Section entry bars");
+check.(~lbBloomFields.size==36 and: {~lbBloomFields.last==[70]},"Two-bar fields and the last held ninth");
+check.(~lbBloomFiles.size==11 and: {~lbBloomFiles.every(File.exists(_))},"Five corridor sources and six stereo harps");
+check.(phrase.(\lead,0,32).collect(_[\pitch])==[72,75,82,79,77,75,72,75,82,86,84,82],"Original opening");
+check.(phrase.(\rootlet,32,40).collect(_[\pitch])==[60,63,70],"First bowed answer");
+check.(phrase.(\rootlet,32,40).collect(_[\sourceFrame])==[4,10,20],"Answer provenance");
+check.(~lbBloomFields[19]==[68] and: {phrase.(\lead,136,160).isEmpty},"Harmonic and melodic clearing");
+check.(phrase.(\harp,191,200).select(_[\landing]).collect(_[\beat])==[192,193.5,196],"First three harp landings");
+check.(phrase.(\harp,191,200).select(_[\landing]).collect(_[\pitch])==[72,75,82],"Harp sings the incipit");
+check.(phrase.(\lead,191,202).isEmpty,"Glass withdraws at the arrival");
+check.(phrase.(\halo,0,288).collect(_[\pitch])==[72,75,82],"One three-note afterimage");
+check.(phrase.(\harp,224,234).select(_[\landing]).collect(_[\pitch])==[84,87,82],"Second crest changes register");
+check.(phrase.(\floor,0,288).collect(_[\pitch])==[44],"The floor stays at A-flat 2");
+check.(phrase.(\lead,275,288).collect(_[\beat])==[275,278.75,284.75],"Closing phrase breathes more widely");
+check.(phrase.(\lead,275,288).last[\pitch]==82 and: {phrase.(\floor,0,288).last[\until]==280},"Ninth outlasts the floor");
+full=~lbBloomMakeScore.();
+check.((full.endTime-257.55).abs<0.002,"Complete duration including release");
+check.((control.(master.(full),\gain)/1.72).ampdb.round(0.01)==2,"Rework album gain");
+check.(control.(master.(full),\dryOut)==if("LB_MIX_DIAGNOSTICS".getenv=="1",2,26),"Offline diagnostic routing");
+private=~lbBloomMakeScore.(48,2,56,1000,false,nil,Array.series(11,101));
+check.(control.(master.(private),\dryOut)==66 and: {control.(master.(private),\wetOut)==68},"Live auxiliary outputs stay private");
+check.(private.score.count { |r| r[1][1]==\lbPetalHalo }==3,"All halo nodes scheduled");
+check.((~lbBloomMakeScore.(71,8).endTime-(0.35+(4*60/72)+17.2)).abs<0.002,"Excerpt clips to final bar");
+old=~lbBloomMakeScore;
+~lbBloomEdition=\ecology;
+(root+/+"tracks/lattice-bloom/score.scd").load;
+check.((~lbBloomMakeScore.().endTime-364.216667).abs<0.002,"104-bar ecology recall");
+check.((old.().endTime-full.endTime).abs<0.002,"Reloading ecology preserves captured rework scheduler");
+"LATTICE_BLOOM_REWORK_PASS".postln;
+0.exit;
+)

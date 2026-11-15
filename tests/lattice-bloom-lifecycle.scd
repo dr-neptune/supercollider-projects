@@ -3,7 +3,8 @@
 (
 var root="LB_BLOOM_PROJECT_ROOT".getenv,owned,score,player,fail,waitReady,checkStopped;
 var failures=0,sentinel,sentinelGroup,sentinelFreed=false,afterRace,afterRepeat,finish;
-var expectedBuffers,loadScore,waitForShutdown,afterScopedEmergency,mode="LB_BLOOM_FIXTURE".getenv=="1";
+var totalBars,expectedChannels,expectedDuration,loadScore,checkEditionReload,waitForShutdown,afterScopedEmergency;
+var mode="LB_BLOOM_FIXTURE".getenv=="1",edition=("LB_EDITION".getenv ? "rework").asSymbol;
 fail={ |message|
     ["LB_BLOOM_LIFECYCLE_FAILED",message].postln;
     if(owned.notNil) {owned.quit};1.exit;Error(message.asString).throw;
@@ -45,25 +46,55 @@ waitForShutdown={
 loadScore={
     ~lbBloomSetupOnly=true;
     if(mode) {
-        // Real SC buffers, synth, clock and server exercise ownership before
-        // the canonical score is available. The default run always uses music.
+        // A deliberately different form and buffer set exercise dynamic bounds.
+        totalBars=7;expectedChannels=#[2,1,1];
+        ~lbBloomSections=[(first:0,last:totalBars)];
         ~lbBloomDefinitions=[SynthDef(\lbBloomLifecycleProbe,{ |out=0,buf=0|
             Out.ar(out,PlayBuf.ar(2,buf,BufRateScale.kr(buf),loop:1)*0.001)
         })];
         ~lbBloomFiles=["piano-d5.wav","vowel-aa.wav","vowel-uw.wav"].collect {
             |name| root+/+"tracks/lattice-bloom/samples/warm-corridor"+/+name
         };
-        ~lbBloomMakeScore={ |first=0,count=104,bus=16,group=1000,createGroup=true,nextID,bufferIDs|
-            var rows=List.new,performance,id=nextID.();
+        ~lbBloomMakeScore={ |first=0,count,bus=16,group=1000,createGroup=true,nextID,bufferIDs|
+            var rows=List.new,performance,id=nextID.(),duration=0.6+(count*0.05);
+            if(first<0 or: {count<=0 or: {(first+count)>totalBars}}) {
+                Error("Player gave the fixture an out-of-range passage").throw
+            };
             if(createGroup) {rows.add([0,[\g_new,group,0,0]])};
             rows.add([0.02,[\s_new,\lbBloomLifecycleProbe,id,0,group,\buf,bufferIDs[0]]]);
-            rows.add([0.6,[\n_free,group]]);rows.add([0.65,[0]]);
+            rows.add([duration-0.05,[\n_free,group]]);rows.add([duration,[0]]);
             performance=Score.new;performance.score=rows.asArray;performance.sort;performance
         };
         player.load;
-    } {score.load};
+    } {
+        totalBars=if(edition==\ecology,104,72);
+        expectedChannels=#[1,1,1,1,1];
+        if(edition==\rework) {expectedChannels=expectedChannels++#[2,2,2,2,2,2]};
+        score.load;
+    };
     if(~lbBloomPlay.isKindOf(Function).not) {fail.("native play function is missing")};
-    expectedBuffers=~lbBloomFiles.size;
+    if(~lbBloomSections.last[\last]!=totalBars or: {~lbBloomFiles.size!=expectedChannels.size}) {
+        fail.(["incorrect test form or source count",edition,totalBars,~lbBloomFiles.size])
+    };
+};
+expectedDuration={ |first,count|
+    if(mode,{0.6+(count*0.05)},{~lbBloomMakeScore.(first,count).endTime})
+};
+checkEditionReload={
+    var reworkPlay=~lbBloomPlay,oldRequest=~lbBloomEdition,priorTake;
+    ~lbBloomEdition=\ecology;
+    {score.load}.protect {~lbBloomEdition=oldRequest};
+    // A previously saved player still owns the captured factory, form and files.
+    reworkPlay.(71);waitReady.();priorTake=~lbBloomResources;
+    if(priorTake[\buffers].collect(_.numChannels)!=expectedChannels) {
+        fail.("Reload changed a saved rework player's sample set")
+    };
+    ~lbBloomPlay.(103);waitReady.();
+    if(priorTake[\phase]!=\freed or: {~lbBloomResources[\buffers].size!=5}) {
+        fail.("Switching from the running rework to ecology failed to replace the take")
+    };
+    ~lbBloomStop.value;0.8.wait;checkStopped.("CROSS_EDITION_RELOAD",1);
+    loadScore.();
 };
 finish={
     Routine({
@@ -77,7 +108,11 @@ afterRepeat={
     Routine({
         var deadline;
         0.8.wait;checkStopped.("REPEATED_EMERGENCY_STOP");
-        ~lbBloomPlay.(103,1);waitReady.();
+        // Omitting count on the last bar must play that one bar and all its release.
+        ~lbBloomPlay.(totalBars-1);waitReady.();
+        if((~lbBloomResources[\score].endTime-expectedDuration.(totalBars-1,1)).abs>0.001) {
+            fail.("Final-bar playback used the wrong duration")
+        };
         deadline=Main.elapsedTime+40;
         while {~lbBloomResources.notNil and: {Main.elapsedTime<deadline}} {0.05.wait};
         checkStopped.("NATURAL_COMPLETION");
@@ -122,7 +157,7 @@ if(owned.serverRunning or: {~lbBloomResources.notNil or: {~lbBloomReady==true}})
 };
 "SETUP_ONLY_DID_NOT_AUTOPLAY".postln;
 Routine({
-    var deadline,oldStop,previous,rejected,memory,wires;
+    var deadline,oldStop,previous,rejected,memory,wires,sections;
     ~lbBloomPlay.(0,1);deadline=Main.elapsedTime+15;
     while {(~lbBloomResources.isNil or: {~lbBloomResources[\bus].isNil}) and: {
         Main.elapsedTime<deadline}} {0.001.wait};
@@ -142,12 +177,20 @@ Routine({
     Server.default=Server.local;s=owned;~lbBloomPlay.(0,1);waitReady.();
     if(~lbBloomResources[\server]!==owned) {fail.("playback changed server ownership")};
     previous=~lbBloomResources;
-    [[104,1],[-1,1],[0,0],[0,-1],[0,1.5],["0",1]].do { |args|
-        rejected=false;try {~lbBloomPlay.(*args)} {rejected=true};
-        if(rejected.not or: {~lbBloomResources!==previous or: {~lbBloomReady!=true}}) {
-            fail.(["invalid input changed active take",args])
-        };
+    if(previous[\buffers].collect(_.numChannels)!=expectedChannels or: {previous[\bus].numChannels!=16}) {
+        fail.(["incorrect live buffer channels or private bus width",previous[\buffers].collect(_.numChannels)])
     };
+    ["LIVE_SOURCE_CHANNELS_AND_PRIVATE_BUS",previous[\buffers].collect(_.numChannels),previous[\bus].numChannels].postln;
+    sections=~lbBloomSections;
+    ~lbBloomSections=[(first:0,last:totalBars+8)];
+    {
+        [[totalBars,1],[-1,1],[0,0],[0,-1],[0,1.5],["0",1]].do { |args|
+            rejected=false;try {~lbBloomPlay.(*args)} {rejected=true};
+            if(rejected.not or: {~lbBloomResources!==previous or: {~lbBloomReady!=true}}) {
+                fail.(["invalid input changed active take",args])
+            };
+        };
+    }.protect {~lbBloomSections=sections};
     memory=owned.options.memSize;wires=owned.options.numWireBufs;
     owned.options.memSize=8192;rejected=false;try {~lbBloomPlay.(0,1)} {rejected=true};
     if(rejected.not or: {~lbBloomResources!==previous}) {fail.("running low-memory guard")};
@@ -156,15 +199,19 @@ Routine({
     if(rejected.not or: {~lbBloomResources!==previous}) {fail.("running low-wire guard")};
     owned.options.numWireBufs=wires;
     "INVALID_INPUT_AND_RUNNING_OPTIONS_PRESERVED_ACTIVE_TAKE".postln;
-    oldStop=~lbBloomStop;loadScore.();~lbBloomPlay.(0,1);waitReady.();
+    oldStop=~lbBloomStop;loadScore.();~lbBloomPlay.value;waitReady.();
+    if((~lbBloomResources[\score].endTime-expectedDuration.(0,totalBars)).abs>0.001) {
+        fail.("Default playback did not schedule the whole edition")
+    };
     oldStop.value;0.1.wait;
     if(~lbBloomReady!=true or: {owned.audioBusAllocator.blocks.size!=1 or: {
-        owned.bufferAllocator.blocks.size!=expectedBuffers}}) {fail.("reevaluation resource ownership")};
+        owned.bufferAllocator.blocks.size!=expectedChannels.size}}) {fail.("reevaluation resource ownership")};
     "REEVALUATION_AND_STALE_STOP_PASSED".postln;
     ~lbBloomStop.value;~lbBloomStop.value;0.8.wait;
     checkStopped.("EXPLICIT_STOP",1);
     if(sentinelFreed or: {owned.serverRunning.not}) {fail.("explicit stop touched unrelated work")};
     "UNRELATED_GROUP_AND_SYNTH_SURVIVED_EXPLICIT_STOP".postln;
+    if(mode.not and: {edition==\rework}) {checkEditionReload.()};
     ~lbBloomPlay.(0,1);waitReady.();0.2.wait;
     CmdPeriod.freeServers=false;CmdPeriod.run;afterScopedEmergency.();
 }).play(AppClock);

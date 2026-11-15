@@ -56,3 +56,6 @@ __pycache__/
 !/tracks/things-that-answer/samples/street-source/*.mp3
 !/tracks/things-that-answer/samples/prepared-v1/*.wav
 !/tracks/things-that-answer/samples/hinge-v1/*.wav
+
+# Required CC0 VSCO 2 CE harp recordings; pinned sources and license beside them.
+!/tracks/lattice-bloom/samples/harp-v1/*.wav

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "vsco2ce-harp-v1",
+  "title": "VSCO 2 Community Edition harp \u2014 six unmodified mf recordings",
+  "status": "rendered-source-candidate; musical response pending",
+  "musical_question": "Can a recognizable sampled harp make quiet replies, then longer overlapping phrases during Lattice Bloom's warm bloom?",
+  "source": {
+    "library": "VS Chamber Orchestra 2: Community Edition",
+    "publisher": "Versilian Studios LLC",
+    "recording_credit": "Sam Gossner and Simon Dalzell (upstream repository credits)",
+    "sample_cutting_credit": "Elan Hickler / Soundemote (upstream repository credits)",
+    "attribution": "Harp samples from VSCO 2 Community Edition, Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell. Sample cutting by Elan Hickler / Soundemote. https://versilian-studios.com/vsco-community/",
+    "homepage": "https://versilian-studios.com/vsco-community/",
+    "repository": "https://github.com/sgossner/VSCO-2-CE",
+    "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "pinned_sample_directory": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp",
+    "sample_selection": "A4, C5, E5, G5, B5, D6, all mf; nearest-root coverage MIDI 68\u201386 within two semitones",
+    "acquired_date_utc": "2026-11-14"
+  },
+  "license": {
+    "spdx": "CC0-1.0",
+    "local_text": "LICENSE-CC0.txt",
+    "pinned_license_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+    "official_license_statement": "https://versilian-studios.com/vsco-community/",
+    "redistribution": "The raw WAV samples may be redistributed, modified, and used commercially under the upstream CC0 1.0 public-domain dedication. Attribution is retained as an upstream courtesy request.",
+    "upstream_readme_note": "Readme.txt says ANY purpose, asks that the samples not be sold directly, and requests credit. The repository's complete CC0 license and official publisher page explicitly grant unrestricted sample use; retain the readme and courtesy credit.",
+    "rights_verified_from": "Official publisher raw-WAV description and the pinned upstream LICENSE; not a third-party library mirror."
+  },
+  "preparation": {
+    "script": "prep.py",
+    "download_manifest": "download-manifest.json",
+    "map": "map.tsv",
+    "measurements": "measurements.json",
+    "audio_changes": "None. Exact upstream stereo PCM16 WAV bytes at 44.1 kHz, with complete natural tails.",
+    "gain": "No normalization, per-note gain changes, compression, EQ, resampling, or trimming. Native part should use a common gain and the original relative levels.",
+    "measurement_environment": "result-lb-python: Python 3.14.10, NumPy 2.5.4, SciPy 1.18.1. Preparation only needs NumPy/SciPy and Python's standard library.",
+    "pitch_estimate": "Fundamental median from three post-attack FFT windows. Source notes are approximately 5\u201311 cents flat. Use target MIDI frequency / measuredHz as playback ratio; slight natural beating remains.",
+    "channels": "Keep stereo. C5 and G5 have partly negative interchannel correlation; a naive arithmetic mono downmix loses body. No mono derivative was made.",
+    "tail_policy": "Preserve 3.90\u201312.15 second natural source tails; account for playback-rate changes. Sources finish at or near 16-bit quantization noise. Avoid a short ADSR that truncates their rings."
+  },
+  "audition_recommendation": {
+    "integration": "Native stereo PlayBuf; no new plugin, host, or sample engine required.",
+    "gain": "A common source boost near +9 to +10 dB is a starting point, with the musical part gain set in context. A4 is the loudest single source at roughly -15.68 dBFS; overlapping notes still require mix measurement.",
+    "filter": "Start with only a gentle high-pass around 70\u201390 Hz. If necessary for warmth, audition a gentle low-pass around 6\u20138 kHz without removing the recognisable harp attack. These are proposed settings, not an accepted sound.",
+    "phrasing": "Quiet answers before the bloom; longer overlapping figures during growth. Preserve natural attack and allow independent note tails.",
+    "musical_acceptance": "Not established by acquisition, license review, or source measurements. Evaluate in the current Lattice Bloom mix."
+  },
+  "verification_scope": "prep.py verified all nine source-file SHA-256 hashes and byte lengths; six stereo WAV formats, finite non-silent samples, peak/RMS levels, full durations, endings, pitch estimates, and stereo correlation. Target-score compilation, rendering, and musical fit remain for the integrator.",
+  "git_policy": "The explicit /tracks/lattice-bloom/samples/harp-v1/*.wav Git exception now permits these CC0 source files. The audition and sample addition are uncommitted.",
+  "integration": "Native stereo PlayBuf offline audition compiled and rendered, bars73\u201388 at72BPM, with measured-root tuning and one common +9.542dB source gain. Current exact settings/evidence: ../../docs/harp-build-audition.json. No new plugin or main-score integration."
+}

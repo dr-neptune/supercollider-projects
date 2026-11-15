@@ -1,11 +1,11 @@
-// Lattice Bloom — warm corridor ecology, 104 bars at 72 BPM.
+// Lattice Bloom, 72 bars at 72 BPM. LB_EDITION=ecology recalls the 104-bar form.
 // LB_SCORE_OSC exports; LB_START_BAR / LB_BAR_COUNT select a 1-based passage.
 // Historical ./bin/orca-track sessions retain their original receiver.
 (
 var directory=thisProcess.nowExecutingPath.dirname;
 var output="LB_SCORE_OSC".getenv,setupOnly=(~lbBloomSetupOnly ? false);
 var first=("LB_START_BAR".getenv ? "1").asInteger-1;
-var count=("LB_BAR_COUNT".getenv ? "104").asInteger;
+var count,total,edition=(~lbBloomEdition ? ("LB_EDITION".getenv ? "rework")).asSymbol;
 if("LB_OSC_PORT".getenv.notNil or: {"LB_LEGACY".getenv=="1" or: {
     "LB_TRACE".getenv.notNil or: {"LB_ENGINE_PATH".getenv.notNil or: {"LB_SETUP_ONLY".getenv=="1"}}
 }}) {
@@ -17,13 +17,26 @@ if("LB_OSC_PORT".getenv.notNil or: {"LB_LEGACY".getenv=="1" or: {
             Error("Choose bars using integer values for "++key).throw
         };
     };
+    if([\rework,\ecology].includes(edition).not) {Error("Choose rework or ecology for LB_EDITION").throw};
     (directory+/+"parts/bloom-voices.scd").load;
     ~lbBloomFiles=["samples/corridor-glass/glass.wav",
         "samples/warm-corridor/vowel-uw.wav","samples/warm-corridor/vowel-aa.wav",
         "samples/ecology-v1/ironface-c3-body-loop.wav","samples/ecology-v1/water-step-soft.wav"
     ].collect { |name| directory+/+name };
-    ~lbBloomFiles.do { |path| if(File.exists(path).not) {Error("Missing source: "++path).throw} };
     (directory+/+"parts/bloom-form.scd").load;
+    ~lbBloomBodyWaypoints=nil;
+    ~lbBloomMasterGain=nil;
+    ~lbBloomStemCapture=(edition==\rework) and: {"LB_MIX_DIAGNOSTICS".getenv=="1"};
+    if(edition==\rework) {
+        (directory+/+"parts/rework-harp.scd").load;
+        ~lbBloomDefinitions=~lbBloomDefinitions++~lbReworkHarpDefs;
+        (directory+/+"parts/rework-form.scd").load;
+    };
+    ~lbBloomFiles.do { |path| if(File.exists(path).not) {Error("Missing source: "++path).throw} };
+    total=~lbBloomSections.last[\last];
+    count=("LB_BAR_COUNT".getenv ? total.asString).asInteger;
+    (directory+/+"parts/bloom-score.scd").load;
+    (directory+/+"parts/gentle-bloom.scd").load;
     (directory+/+"parts/bloom-player.scd").load;
     if(setupOnly.not) {
         if(output.notNil) {
@@ -33,7 +46,7 @@ if("LB_OSC_PORT".getenv.notNil or: {"LB_LEGACY".getenv=="1" or: {
                 (["LB_BLOOM_PLAN_EVENT",e[\beat],e[\kind],e[\pitch] ? -1,
                     e[\amp],e[\sourceFrame] ? -1]).postln;
             };
-            ["LB_BLOOM_EXPORTED",first+1,count,score.endTime,"fullPlanEvents",~lbBloomEvents.size].postln;
+            ["LB_BLOOM_EXPORTED",first+1,count.min(total-first),score.endTime,"edition",edition].postln;
             0.exit;
         } {~lbBloomPlay.(first,count)};
     };

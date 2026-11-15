@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-14",
+  "issue": "KOL-47",
+  "question": "Does a growing harp line create momentum without increasing tension?",
+  "passage": {
+    "bars": [
+      73,
+      88
+    ],
+    "tempo": 72,
+    "common_pre_roll_bars": [
+      69,
+      72
+    ],
+    "crop_frames": 640000,
+    "comparison": "Matching offline reconstructions with common pre-roll, not exact full-song crops."
+  },
+  "level_reference": {
+    "path": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.wav",
+    "sha256": "dfd79bb834b2297b1cf0873104ac5801f102301110a377cd6bca8634fab12187",
+    "sample_rate": 48000,
+    "start_frame": 11536800,
+    "frames": 2560000,
+    "active_rms": 0.05893846842042461
+  },
+  "runtime_source": "/nix/store/r7dhybhd3s2a94s7jj7yfvxsp9znv5mi-supercollider-runtime-source",
+  "inputs_sha256": {
+    "tracks/lattice-bloom/score.scd": "fc2c4bf4be85a878a5649930f46065d97735dc3345a86bf0ce00608449269bb5",
+    "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+    "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.tsv": "635f95c31c4c5fb00ff7c49e9aa75be70aa6b5011cc97577c94c8890fd627976",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.json": "9c0c8d77b5f8f1107d31551ff127b72ff8598e94c9115088220c240c78c2e1f9",
+    "tracks/lattice-bloom/docs/harp-build-trace.tsv": "65bde729dc697dee6af876574480655be4be971ea1fc439beec7bd4d199889ca",
+    "tracks/lattice-bloom/docs/harp-build-trace.json": "e85adf0faf609e79c5928501c3ec7784e40cf3f9fee2fe859c54244f3a9b65f3",
+    "tracks/lattice-bloom/docs/harp-build-plan.md": "a73119caac88e2925d05781f0ddd9be2d24f8de6d4fa81a9209f7f86e3b00963",
+    "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+    "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+    "tracks/lattice-bloom/parts/bloom-voices.scd": "001c8683c91a8fff5aaa4107c4be084cdcd36cea6ec12a8d4847fc84afbb7ba8",
+    "tracks/lattice-bloom/parts/calm-bowed-pad.scd": "704557044a694e2f599262cd33db2f4a9b1bb368345abda14735683769362855",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "tracks/lattice-bloom/parts/gentle-bloom.scd": "deb2c3381cc8e9b6c9c28bba0d9cc4192e7b80ae7288c7dde139f5b024aa83f6",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/sketches/harp-build-audition.scd": "64d24ce44d87d1d12a1e9b8b45865681ddf2601a13fa2ff7ab967fd6899817fd",
+    "tracks/lattice-bloom/sketches/harp-build.orca": "556fdfdca8ba7098f217c18402d0de7db6d06f6f4671d059710cfc36abe06e3f",
+    "tracks/lattice-bloom/sketches/make-harp-build.py": "953b00812ac5c195041fcd4a0c6df28e9983c25b3777c06b81be04226daa9ee5",
+    "tracks/lattice-bloom/sketches/bowed-pad-growth.orca": "6f9dd70ea1eba45b1202c264f9155d6f362325f6966c92961d52cab9c9803c04",
+    "tracks/lattice-bloom/sketches/make-bowed-pad-growth.py": "5c93d80131ff91ab9bf1f1c7294283ff3faac7246f145853b0e7fa26c1756fc7",
+    "tracks/lattice-bloom/sketches/render-harp-build.py": "0a0d635f455ad1dbed2d64021c93e2793d9c83cd0f0db737c1e2d5d221cbfac9",
+    "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+    "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+    "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+    "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_A4_mf.wav": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_C5_mf.wav": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+    "tracks/lattice-bloom/samples/harp-v1/KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+    "tracks/lattice-bloom/samples/harp-v1/LICENSE-CC0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "tracks/lattice-bloom/samples/harp-v1/credits.json": "a6cd060e0490798a3fc9b740ecb8a853c17f08821247744a55899fe41a3ea2ab",
+    "tracks/lattice-bloom/samples/harp-v1/download-manifest.json": "d3a45ef2295edfb2258de11be8ddebbfbb8b14ad4561d49c949d02023cbd9b1f",
+    "tracks/lattice-bloom/samples/harp-v1/map.tsv": "d8eed8262b2329175cb6ba12e50c822073ff9c0547904920f772143dea6a9508",
+    "tracks/lattice-bloom/samples/harp-v1/measurements.json": "da5700b5be3815f5fef044296b308d4a36513e9e6fbf4e152d8da6080ea4670b",
+    "tracks/lattice-bloom/samples/harp-v1/prep.py": "30a230f01dfa3eac3a5481cb0e3a4e336b370ad939be64701b88854c26d45c14",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-README.md": "8fbf399338661e6c76585ad9e75eb10324f823935168e0567553293a83f200a0",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-Readme.txt": "101ddb88eb013900cc911834ecbdfbd49497bcd913bf09417160b9677952bb38",
+    "tracks/lattice-bloom/samples/harp-v1/upstream-harp-tree.json": "c1bb900682443676f512ea2ef8455f0eb9e569c8ab5ee2b2d990ae6ea2347b5e"
+  },
+  "pre_roll_null_peak": 0.0,
+  "harp_full_vs_solo_null_peak": 0.0,
+  "takes": {
+    "control-mix": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-control-mix-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-control-mix-v2.mp3",
+      "seconds": 70.884,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.30793753266334534,
+      "peak_dbfs": -10.23074748629635,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0183663004278545,
+      "mix_gain_db": 0.1580803859602756,
+      "raw_mix_active_rms": 0.0578755094268755,
+      "wav_sha256": "8b082c01750ccee08a5a652771a4cc16bf38d978978f69a0324837c9a1474695",
+      "mp3_sha256": "f5b062f22d28518f2e3d54c74f3f0d98ff796fca4b401dde0fc67e6cdb2422a2"
+    },
+    "candidate-mix": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-candidate-mix-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-candidate-mix-v2.mp3",
+      "seconds": 70.884,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.31452441215515137,
+      "peak_dbfs": -10.046912813416053,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0522810231006505,
+      "mix_gain_db": 0.44263476752338154,
+      "raw_mix_active_rms": 0.056010197966657765,
+      "wav_sha256": "648a0d75d85275d96ff6e2b9b61aae42032b9fd563458186d011438bb456185e",
+      "mp3_sha256": "0c0068c340a43d3e0e9a938c668397e67f34deb8907a1273d7e5c44f954ceb8d"
+    },
+    "candidate-harp-solo": {
+      "wav": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-candidate-harp-solo-v2.wav",
+      "mp3": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-candidate-harp-solo-v2.mp3",
+      "seconds": 70.884,
+      "channels": 2,
+      "sample_rate": 48000,
+      "format": "FLOAT",
+      "finite": true,
+      "peak": 0.11532434821128845,
+      "peak_dbfs": -18.76157982505781,
+      "ending_half_second_peak": 0.0,
+      "mix_gain": 1.0522810231006505,
+      "mix_gain_db": 0.44263476752338154,
+      "raw_mix_active_rms": 0.056010197966657765,
+      "wav_sha256": "1c68317c607b3bc28111920be7e178249266f8e30fb9a4aaf43291811ae8f43c",
+      "mp3_sha256": "42e3c2ab19e029c752a1beee4ad24e85b459aba6f32db40d9a2b3a5d3a210e49"
+    }
+  },
+  "scope": "Uncommitted offline sketch. Canonical arrangement unchanged. Musical acceptance pending; no live performance claim.",
+  "musical_choices": {
+    "source": "VSCO 2 Community Edition harp, six unmodified CC0 stereo mf recordings, commit440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "native_cells": "A=[2,4,0], B=[1,5,4], C=[4,2,8]; stage pairs AB,BA,AC,CA; original Ab Lydian mapping",
+    "main_attacks_by_four_bar_stage": [
+      4,
+      9,
+      13,
+      9
+    ],
+    "native_memory_echoes": 4,
+    "native_release_spans_sixteenths": [
+      10,
+      14,
+      18,
+      14
+    ],
+    "natural_tail_policy": "Span sets the beginning of a long fade; the recorded natural decay remains available. Final17.2seconds include master release.",
+    "source_gain_db": 9.542425094393248,
+    "main_voice_amp_by_stage": [
+      0.06,
+      0.086,
+      0.17,
+      0.122
+    ],
+    "native_echo_amp_multiplier": 0.55,
+    "source_filter_hz": {
+      "highpass": 85,
+      "lowpass": 4800
+    },
+    "effect_reflections": [
+      {
+        "seconds": 0.625,
+        "gain": 0.14
+      },
+      {
+        "seconds": 1.4583333,
+        "gain": 0.055
+      }
+    ],
+    "orchestration": "Pad level .96 untilbar77, .96*.94 atbar77, 1.06*.82 atbar81 and 1.06*.88 atbar85. Existing3.8second smoothing. Original glass pitches/attacks/levels and all other source events preserved. Harp uses register panning and measured tuning.",
+    "prominence": "Quiet replies, joined phrases, brief foreground at0:27, easing after0:40.35. Assistant choice under user delegation."
+  },
+  "checks": {
+    "actual_NRT_compilation_and_audio": "PASS for control, candidate and harp solo",
+    "native_grid_test": "PASS tests/lattice-bloom-harp.mjs; deterministic trace, actual live motif edit, echo causality",
+    "original_native_grid_test": "PASS tests/lattice-bloom-orca.mjs",
+    "additional_audio_checks": "renders/.lattice-bloom-harp-build-v2/additional-audio-checks.json",
+    "independent_review": "No Critical or Important findings; actual score packets/source/mapping/audio checked. Two Minor documentation/encoder portability issues corrected after render.",
+    "shared_studio_tiers": "Unsupported for this current native corridor contract; no shared adapter tier claimed.",
+    "live_and_whole_song": "Not tested in this isolated offline experiment. Previous live processing limitation remains open."
+  },
+  "reproduction_notes": {
+    "v1": "Preserved diagnostic before the final native AC crest correction and final prominence. Do not use as current audition.",
+    "frozen_v2": "source/ is the exact source that produced this audio, including its then-hardcoded encoder path and pre-render credits.",
+    "after_render_changes": "Renderer now realizes FFmpeg binary from frozen pinned nixpkgs rather than assuming a store path. Source credits now state integration and the new Git exception. These change neither score nor sample audio; reproducible encoder check documented separately.",
+    "encoder_resolution_check": "renders/.lattice-bloom-harp-build-v2/encoder-resolution-check.json",
+    "nix_sample_package": "lattice-bloom-harp; /nix/store/y6f4fb6dm3k29971wwzn89hkxdp6ychf-lattice-bloom-vsco2ce-harp-4403009",
+    "nix_fetch_scope": "Daemon could not connect to upstream; SHA-verified upstream downloads seeded fixed-output cache, then Nix package built and all six WAV/license hashes matched.",
+    "canonical": "No canonical musical source edits in this pass; six-minute form is still intact.",
+    "source_revision": "cf021940371702394ac95113c3acfb36c99ca284 plus uncommitted prior gentle-bloom integration and this isolated sketch."
+  },
+  "feedback": {
+    "source": "chat:2026-11-14:user:test-harp-prominence-your-decision",
+    "approach_approved": true,
+    "new_audio_response": "pending",
+    "duration": "open; no shorter form selected or implemented"
+  }
+}

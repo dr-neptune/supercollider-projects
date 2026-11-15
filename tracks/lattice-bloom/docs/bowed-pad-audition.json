@@ -1,0 +1,237 @@
+{
+  "issue": "https://linear.app/kolmogorov/issue/KOL-46",
+  "status": "Rendered listening candidate; audio acceptance pending",
+  "approved_request": "User likes bowed warmth plus interdependent motion and authorizes the proposed short comparison.",
+  "accepted_checkpoint": "cf021940371702394ac95113c3acfb36c99ca284 / full ecology v2 remains the accepted song.",
+  "question": "Does the bowed body and shared movement give the pads a fuller living texture while keeping the warm open identity?",
+  "implementation": {
+    "new_files": [
+      "sketches/bowed-pad-voice.scd",
+      "sketches/bowed-pad-audition.scd",
+      "sketches/render-bowed-pad-audition.py",
+      "sketches/bowed-pad-growth.orca"
+    ],
+    "source": "Existing CC0 Ironface C3 loop; measured130.808230907031Hz. Credits and exact prepared sample unchanged.",
+    "engine": "Native GrainBuf plus soft loop; no VST/download/runtime change. Pad envelope/pitch/pan reused; body amp=3xoriginalpadamp before quiet bounded growth weighting.",
+    "grains": {
+      "duration_seconds": "0.52 +0.12*growth",
+      "density_hz": "9.1 +0.113*voice",
+      "rate": "writtenMidi.midicps/130.808230907031, tiny0.9994..1.0006 drift",
+      "source_position": "0.16+0.52*growth plus slow\u00b1.065 wander, bounded.06...88",
+      "seed": "131107 +nodeID*31 +midi*17",
+      "body_surface_gains": [
+        0.45,
+        0.6
+      ],
+      "lowpass_hz": "1500+700*growth; surface+150Hz"
+    },
+    "native_growth": {
+      "frames": 1664,
+      "handoffs": 60,
+      "step_frames": 28,
+      "beat_period": 7,
+      "weights": [
+        [
+          24,
+          8,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          24,
+          8,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          24,
+          8,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          24,
+          8
+        ],
+        [
+          8,
+          2,
+          0,
+          1,
+          24
+        ]
+      ],
+      "budget": 35,
+      "meaning": "Constant native control-weight sum, not a claim of constant acoustic energy. Mapped to sorted current chord pitches; released tones settle to zero activity.",
+      "smoothing_seconds": 2.5,
+      "audition_handoff_seconds": [
+        2.0166666666666666,
+        7.85,
+        13.683333333333334,
+        19.51666666666667,
+        25.35
+      ],
+      "max_concurrent_bowed_instances": 7
+    }
+  },
+  "verification": {
+    "issue": "KOL-46",
+    "passage": {
+      "bars": [
+        81,
+        88
+      ],
+      "tempo": 72,
+      "common_pre_roll_bars": [
+        77,
+        80
+      ],
+      "crop_frames": 640000,
+      "comparison": "Both are matching offline reconstructions, not exact crops of the prior full performance."
+    },
+    "runtime_source": "/nix/store/vzrx8jm3rry6cbrvamlp1zmp25cwd7gv-supercollider-runtime-source",
+    "matched_active_rms": 0.063050747086928,
+    "non_pad_dry_backing_null_peak": 2.2351741790771484e-08,
+    "inputs_sha256": {
+      "tracks/lattice-bloom/score.scd": "50dcbd4361af45f6a8b690b2e03abd78a2fcadde1680fde3e9b9c89627c1b75f",
+      "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+      "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+      "tracks/lattice-bloom/docs/bowed-pad-growth-trace.tsv": "635f95c31c4c5fb00ff7c49e9aa75be70aa6b5011cc97577c94c8890fd627976",
+      "tracks/lattice-bloom/docs/bowed-pad-growth-trace.json": "9c0c8d77b5f8f1107d31551ff127b72ff8598e94c9115088220c240c78c2e1f9",
+      "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+      "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+      "tracks/lattice-bloom/parts/bloom-voices.scd": "19e17b5adca1110dc938cb9d8e13b6910c765fa5bb60d6d36a72fe21b40abff9",
+      "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+      "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+      "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+      "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+      "tracks/lattice-bloom/sketches/bowed-pad-voice.scd": "e8dd3c31a1224c3dad53e6b7213662772687b63b2b83846b6b93eb5c1b2236ee",
+      "tracks/lattice-bloom/sketches/bowed-pad-audition.scd": "7ef228421ccae5ec3e5f83a35f7fd2dc89b0ef05242926758dac180cf3e7234c",
+      "tracks/lattice-bloom/sketches/bowed-pad-growth.orca": "6f9dd70ea1eba45b1202c264f9155d6f362325f6966c92961d52cab9c9803c04",
+      "tracks/lattice-bloom/sketches/make-bowed-pad-growth.py": "5c93d80131ff91ab9bf1f1c7294283ff3faac7246f145853b0e7fa26c1756fc7",
+      "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+      "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+      "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+      "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+      "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+      "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+      "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+      "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+      "tracks/lattice-bloom/sketches/render-bowed-pad-audition.py": "2d0d5e56295dbc24c0cfdfcb6c4cc67676e9ddb54401add2149c98230a0c8801"
+    },
+    "takes": {
+      "control-mix": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-control-mix-v2.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-control-mix-v2.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.33468765020370483,
+        "peak_dbfs": -9.507206251639593,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0645638562567132,
+        "whole_mix_gain_db": 0.5434343410981988,
+        "raw_mix_active_rms": 0.05922683427242309,
+        "wav_sha256": "7b5040c3c547239a1c8ab5de7c2a4f3d8138ef7160296f3daf5e333fb1ace4bd",
+        "mp3_sha256": "faa39567dbeeaa944df15eb139be560bde9502115ffec96103e6ebeb26071340"
+      },
+      "control-pad-solo": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-control-pad-solo-v2.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-control-pad-solo-v2.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.2138320505619049,
+        "peak_dbfs": -13.398543986383867,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0645638562567132,
+        "whole_mix_gain_db": 0.5434343410981988,
+        "raw_mix_active_rms": 0.05922683427242309,
+        "wav_sha256": "70fc1dbba110f206a4480edd4577c2798138f0027b2b184dbe6dac78011849b7",
+        "mp3_sha256": "7d891d74b6b7bac38c6f2303cefc8915d9b193cf3650971233e726ba80eb0d0d"
+      },
+      "candidate-mix": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-candidate-mix-v2.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-candidate-mix-v2.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.3347460627555847,
+        "peak_dbfs": -9.505690448146067,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0254674881437826,
+        "whole_mix_gain_db": 0.2184379173236246,
+        "raw_mix_active_rms": 0.06148488159391313,
+        "wav_sha256": "bfaafbfda8c06705dec94425a4c9887d01df48c781f730fe1bbe1a1dc91ef622",
+        "mp3_sha256": "112245ea90cff2a2997879e2ba34a2f17ad79269ecd9388c4094518b74c2f9b8"
+      },
+      "candidate-pad-solo": {
+        "wav": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-candidate-pad-solo-v2.wav",
+        "mp3": "tracks/lattice-bloom/renders/lattice-bloom-bowed-pads-candidate-pad-solo-v2.mp3",
+        "seconds": 44.217333333333336,
+        "channels": 2,
+        "sample_rate": 48000,
+        "format": "FLOAT",
+        "finite": true,
+        "peak": 0.23982293903827667,
+        "peak_dbfs": -12.402185580599767,
+        "ending_half_second_peak": 0.0,
+        "whole_mix_gain": 1.0254674881437826,
+        "whole_mix_gain_db": 0.2184379173236246,
+        "raw_mix_active_rms": 0.06148488159391313,
+        "wav_sha256": "e79f234daa0cd10341d33e3db5fa9ef3db250d1fbc464ef6cf7d6c78dd2c96e4",
+        "mp3_sha256": "5263fde1cdf5b87e485b0e067aa80c6690faaca67788501289c52eee67e0957a"
+      }
+    },
+    "source_state": "Uncommitted audition; accepted cf02194 score and engines unchanged."
+  },
+  "level_reference": {
+    "path": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.wav",
+    "sha256": "f713381773b560b3b609d6898ffc15310fd6225dab72f6d18bee096f83cb21a2",
+    "sample_rate": 48000,
+    "start_frame": 12816800,
+    "frames": 1280000,
+    "channels": 2,
+    "active_rms": 0.063050747086928,
+    "gain_method": "Single scalar per full mix, same scalar on its pad solo; match eight musical bars, exclude release. Captured after render; reference hash matches accepted source."
+  },
+  "checks": {
+    "native": "PASS: 1664clocks,60exacthandoffs,5states,sum35,determinism,trace agreement,liveoperand causality. Original native melody test also passes.",
+    "score_review": "Independent read-only decoded allfour OSC scores. Control/candidate differ only in13amount values; solos omit onlynonpadstarts; all60activityupdates target livingnodes. No Critical/Important findings.",
+    "headroom_release": "All4WAVs44.217333s/stereo48kFLOAT/finite/nonzero; allendinghalfsecondzero; fullmixpeaks-9.51dBFS.",
+    "backing": "Nonpad dry backing difference2.2351741790771484e-08 peak before fullmix level compensation.",
+    "pad_source_level": "Raw newbodyRMS.005251796 relativeoriginalpad.011696306 (-6.95dB); candidatepadRMS+0.70848dB before match. This is measurement, not musical acceptance.",
+    "reference_provenance": "Minor review note resolved for this take by retained level-reference.json, acceptedhashmatch and exactrecomputedRMS; no audio rerender needed.",
+    "current_inputs_match_frozen": true,
+    "accepted_source_files_unchanged": true,
+    "broad_suite": {
+      "result": "79tests,3errors,4skipped in concurrent untracked BetweenTwoSteps adapter work. Outside this audition; left untouched.",
+      "errors": [
+        "test_legacy_eight_minute_contract_remains_available: missing Adapter.expected_duration",
+        "test_new_parts_and_sample_family_are_frozen_dependencies: unknown between-two-steps-v3 adapter",
+        "test_v3_written_release_is_not_appended_twice: unknown between-two-steps-v3 adapter"
+      ],
+      "log": "tracks/lattice-bloom/renders/.kol46-bowed-pad-v2/checks/concurrent-python-suite.log"
+    },
+    "not_claimed": [
+      "Fullsong integration or acceptance",
+      "Live desktop Orca/Emacs/lifecycle execution",
+      "Supported shared studio adapter tiers"
+    ],
+    "initial_failed_take": "v1 retained validvariant String identity validation failure; corrected with value equality, v2 exports/renders pass. No audio server was booted in v1."
+  },
+  "outputs": "FullmixA/B use same4bar preroll and same8bar reconstructed passage; both match original accepted fullmix activeRMS. Pad solos retain their corresponding mix gain.",
+  "next": "Listen to candidate/control and optional candidatepadsolo; integrate only after actual listening response."
+}

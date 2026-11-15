@@ -1,18 +1,21 @@
-// Scoped native playback for the 104-bar warm-corridor Bloom arrangement.
-// The entry point supplies definitions, absolute sample paths and makeScore.
+// Scoped native playback for the selected Lattice Bloom arrangement.
+// The entry point supplies sections, definitions, sample paths and makeScore.
 // Loading this file installs functions only; it never starts or quits a server.
 (
 var definitions=~lbBloomDefinitions.copy,files=~lbBloomFiles.copy,makeScore=~lbBloomMakeScore;
+var totalBars=~lbBloomSections.last[\last];
 ~lbBloomReady=~lbBloomReady ? false;
 ~lbBloomStop=~lbBloomStop ?? {{}};
-~lbBloomPlay={ |first=0,count=104|
+~lbBloomPlay={ |first=0,count=(totalBars)|
     var owned=s ? Server.default,bus,group,buffers=[],performance,loading,cleanup;
     var stopped=false,freed=false,groupEnded=false,started=0,resource,stop,emergency;
     var finalize,scheduleCleanup,previousResource=~lbBloomResources;
     // Validate before stopping a useful existing take or changing its globals.
     if(first.isInteger.not or: {count.isInteger.not}) {Error("Choose integer bar indices and counts").throw};
-    if(first<0 or: {first>=104 or: {count<=0}}) {Error("Choose Bloom bars within 1..104").throw};
-    count=count.min(104-first);
+    if(first<0 or: {first>=totalBars or: {count<=0}}) {
+        Error("Choose Bloom bars within 1.."++totalBars).throw
+    };
+    count=count.min(totalBars-first);
     if(makeScore.isKindOf(Function).not or: {definitions.isNil or: {definitions.isEmpty}}) {
         Error("Load the complete Bloom score before playback").throw
     };

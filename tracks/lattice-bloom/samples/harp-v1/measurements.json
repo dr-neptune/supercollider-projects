@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "source_commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "prep_sha256": "30a230f01dfa3eac3a5481cb0e3a4e336b370ad939be64701b88854c26d45c14",
+  "audio_processing": "none; exact upstream stereo PCM16 WAV bytes",
+  "pitch_method": "median of three Hann FFT fundamental peaks, left channel; 0.05-0.55, 0.12-0.85, 0.25-1.25 seconds; +/-3% of nominal root; log-parabolic interpolation",
+  "map_format": "no header; filename<TAB>nominal MIDI root<TAB>measured fundamental Hz",
+  "mapping_range_midi": [
+    68,
+    86
+  ],
+  "maximum_transposition_semitones_in_range": 2,
+  "normalization": "none; use a common voice gain, preserving source dynamics",
+  "verification_scope": "source integrity and sample measurements only; no in-context musical acceptance or server playback test",
+  "files": [
+    {
+      "filename": "KSHarp_A4_mf.wav",
+      "sha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+      "midi_root": 69,
+      "nominal_hz": 440.0,
+      "measured_hz": 437.5206855066493,
+      "measured_windows_hz": [
+        437.5206855066493,
+        437.84287247341234,
+        437.08308033023127
+      ],
+      "measured_cents_from_nominal": -9.782755350289822,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 535893,
+      "duration_seconds": 12.151768707482994,
+      "peak_linear": 0.164520263671875,
+      "peak_dbfs": -15.675612062621633,
+      "rms_full_dbfs": -47.47731202370315,
+      "rms_first_second_dbfs": -36.78557851443031,
+      "tail_last_100ms_rms_dbfs": -94.34539688269943,
+      "first_frame": [
+        -6.103515625e-05,
+        3.0517578125e-05
+      ],
+      "last_frame": [
+        0.0,
+        0.0
+      ],
+      "stereo_correlation": 0.7397679993948636,
+      "finite": true,
+      "non_silent": true
+    },
+    {
+      "filename": "KSHarp_C5_mf.wav",
+      "sha256": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517",
+      "midi_root": 72,
+      "nominal_hz": 523.2511306011972,
+      "measured_hz": 519.8853042517954,
+      "measured_windows_hz": [
+        519.8969707758639,
+        519.8853042517954,
+        519.8650342021772
+      ],
+      "measured_cents_from_nominal": -11.172178838585463,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 309274,
+      "duration_seconds": 7.013015873015873,
+      "peak_linear": 0.138702392578125,
+      "peak_dbfs": -17.158320948034632,
+      "rms_full_dbfs": -42.374472864026544,
+      "rms_first_second_dbfs": -34.05076197539032,
+      "tail_last_100ms_rms_dbfs": -86.61658762096081,
+      "first_frame": [
+        -3.0517578125e-05,
+        3.0517578125e-05
+      ],
+      "last_frame": [
+        6.103515625e-05,
+        0.0
+      ],
+      "stereo_correlation": -0.38007498716079136,
+      "finite": true,
+      "non_silent": true
+    },
+    {
+      "filename": "KSHarp_E5_mf.wav",
+      "sha256": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+      "midi_root": 76,
+      "nominal_hz": 659.2551138257398,
+      "measured_hz": 654.914516440212,
+      "measured_windows_hz": [
+        655.0470528267623,
+        654.914516440212,
+        654.3955339464842
+      ],
+      "measured_cents_from_nominal": -11.436297324925611,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 292885,
+      "duration_seconds": 6.6413832199546485,
+      "peak_linear": 0.102203369140625,
+      "peak_dbfs": -19.810695748397023,
+      "rms_full_dbfs": -41.80767008898631,
+      "rms_first_second_dbfs": -33.74954053656826,
+      "tail_last_100ms_rms_dbfs": -89.80250978913969,
+      "first_frame": [
+        0.0,
+        0.000152587890625
+      ],
+      "last_frame": [
+        0.0,
+        3.0517578125e-05
+      ],
+      "stereo_correlation": 0.8226009838897983,
+      "finite": true,
+      "non_silent": true
+    },
+    {
+      "filename": "KSHarp_G5_mf.wav",
+      "sha256": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+      "midi_root": 79,
+      "nominal_hz": 783.9908719634985,
+      "measured_hz": 781.555599750246,
+      "measured_windows_hz": [
+        781.5078792268066,
+        781.555599750246,
+        781.9988922652382
+      ],
+      "measured_cents_from_nominal": -5.386016513757374,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 262433,
+      "duration_seconds": 5.950861678004535,
+      "peak_linear": 0.088165283203125,
+      "peak_dbfs": -21.094047862310422,
+      "rms_full_dbfs": -47.745945212297016,
+      "rms_first_second_dbfs": -40.036098444180055,
+      "tail_last_100ms_rms_dbfs": -94.74898382950843,
+      "first_frame": [
+        -6.103515625e-05,
+        0.0
+      ],
+      "last_frame": [
+        0.0,
+        3.0517578125e-05
+      ],
+      "stereo_correlation": -0.5120479424142871,
+      "finite": true,
+      "non_silent": true
+    },
+    {
+      "filename": "KSHarp_B5_mf.wav",
+      "sha256": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+      "midi_root": 83,
+      "nominal_hz": 987.7666025122483,
+      "measured_hz": 982.9109047847273,
+      "measured_windows_hz": [
+        982.9109047847273,
+        983.0408490588864,
+        982.9078207277821
+      ],
+      "measured_cents_from_nominal": -8.531447909575814,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 194753,
+      "duration_seconds": 4.416167800453515,
+      "peak_linear": 0.0543212890625,
+      "peak_dbfs": -25.30059865301648,
+      "rms_full_dbfs": -47.65807956740369,
+      "rms_first_second_dbfs": -41.222691752148826,
+      "tail_last_100ms_rms_dbfs": -94.37166855757128,
+      "first_frame": [
+        9.1552734375e-05,
+        0.0
+      ],
+      "last_frame": [
+        -3.0517578125e-05,
+        -3.0517578125e-05
+      ],
+      "stereo_correlation": 0.7930895256193596,
+      "finite": true,
+      "non_silent": true
+    },
+    {
+      "filename": "KSHarp_D6_mf.wav",
+      "sha256": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2",
+      "midi_root": 86,
+      "nominal_hz": 1174.6590716696303,
+      "measured_hz": 1170.0767048791838,
+      "measured_windows_hz": [
+        1169.3632322934354,
+        1170.2017551190368,
+        1170.0767048791838
+      ],
+      "measured_cents_from_nominal": -6.76678335544871,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "encoding": "PCM16",
+      "frames": 171926,
+      "duration_seconds": 3.898548752834467,
+      "peak_linear": 0.081695556640625,
+      "peak_dbfs": -21.756031275455708,
+      "rms_full_dbfs": -46.803057716129175,
+      "rms_first_second_dbfs": -40.899485905784886,
+      "tail_last_100ms_rms_dbfs": -95.08908345543992,
+      "first_frame": [
+        -6.103515625e-05,
+        -3.0517578125e-05
+      ],
+      "last_frame": [
+        -3.0517578125e-05,
+        0.0
+      ],
+      "stereo_correlation": 0.6275072726146174,
+      "finite": true,
+      "non_silent": true
+    }
+  ]
+}

@@ -70,6 +70,7 @@
         in {
           inherit studio instruments drums vstPlugin openutau orca;
           lattice-bloom-sounds = latticeBloomSounds;
+          lattice-bloom-harp = pkgs.callPackage ./nix/lattice-bloom-harp.nix { };
           orca-session = orcaSession;
           inherit (pkgs) rubberband reaper chow-phaser sooperlooper;
           sclang = pkgs.writeShellScriptBin "sclang" ''

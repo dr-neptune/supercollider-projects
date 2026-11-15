@@ -2,6 +2,7 @@
 (
 var directory=thisProcess.nowExecutingPath.dirname;
 (directory+/+"../sketches/warm-corridor-glass-voices.scd").load;
+(directory+/+"calm-bowed-pad.scd").load;
 ~lbBloomDefinitions=~lbCorridorDefinitions.select { |d| d.name==\lbCorridorGlass }++[
     SynthDef(\lbBloomVowel,{ |out=16,cycleA=1,cycleB=2,midi=60,amp=0.036,
         attack=2.5,hold=10,release=5.5,phaseAt=0,pan=0,voice=0,hp=110,cutoff=2250,detune=0.0012|
@@ -34,9 +35,10 @@ var directory=thisProcess.nowExecutingPath.dirname;
         Out.ar(out,(Pan2.ar(sound,pan)+halo)*env*amp);
     }),
     SynthDef(\lbBloomSpace,{ |out=0,pad=16,floor=18,lead=20,support=22,texture=24,
-        dryOut=26,wetOut=28,gate=1,body=346.6667,width=1.45,air=1,gain=1.72,padLevel=1,phaseAt=0|
+        dryOut=26,wetOut=28,bowed=30,bowLevel=0,gate=1,body=346.6667,width=1.45,air=1,gain=1.72,padLevel=1,phaseAt=0|
         var open=Line.kr((phaseAt/26.666667).clip(0,1),1,(26.666667-phaseAt).max(0.001));
-        var p=In.ar(lead,2),v=In.ar(pad,2)*Lag.kr(padLevel,3.8),ground=In.ar(floor,2);
+        var p=In.ar(lead,2),v=(In.ar(pad,2)+(In.ar(bowed,2)*Lag.kr(bowLevel,6)))*Lag.kr(padLevel,3.8);
+        var ground=In.ar(floor,2);
         var roots=In.ar(support,2),water=In.ar(texture,2),source=p+v;
         var feed=LPF.ar(HPF.ar(source+(roots*0.62)+(water*0.75),200),3500);
         var early=AllpassC.ar(DelayC.ar(feed,0.3,[0.081,0.137]),0.3,[0.127,0.173],2.4);
@@ -56,5 +58,5 @@ var directory=thisProcess.nowExecutingPath.dirname;
         // Diagnostics use owned private buses during two-channel playback.
         Out.ar(dryOut,dry*env);Out.ar(wetOut,spacious*env);
     })
-];
+]++[~lbBloomBowedDefinition];
 )

@@ -1,0 +1,312 @@
+{
+  "issue": "https://linear.app/kolmogorov/issue/KOL-47",
+  "status": "Complete gentle-bloom version rendered; whole-song listening response pending",
+  "latest_user_request": {
+    "quote": "sounds great! Let's make the whole song :)",
+    "source": "chat:2026-11-08:user:gentle-pads-sounds-great-make-whole-song",
+    "scope": "Accepts the calm pad audition and authorizes full-song integration."
+  },
+  "accepted_ingredients": {
+    "original_song": "cf021940371702394ac95113c3acfb36c99ca284 / KOL-45",
+    "gentle_pad_preview": "KOL-46, lattice-bloom-calm-pads-candidate-mix-v1.mp3, SHA10bce496794ae9abcb12a3d089bfdbb0f5cf58c40a403d05dbc2895f37fc1f7d"
+  },
+  "integration": {
+    "engine": "Accepted calm SynthDef promoted verbatim into parts/calm-bowed-pad.scd; only binding/comment changed.",
+    "form": "parts/gentle-bloom.scd wraps the unchanged original form. Existing source IDs/commands stay intact; allocate74newbodies onlyafteroriginalnodes.",
+    "routing": "Bowed stereo bus base+14, within existing16ownedchannels; mixed with choir before existingpadLevel and space.",
+    "section_presence": [
+      {
+        "name": "Seed",
+        "first_bar": 1,
+        "last_bar": 8,
+        "body_level": 0,
+        "start_seconds": 0.35,
+        "rms": 0.049604608089937705,
+        "peak": 0.24210387468338013
+      },
+      {
+        "name": "Roots",
+        "first_bar": 9,
+        "last_bar": 24,
+        "body_level": 0.25,
+        "start_seconds": 27.01666666666667,
+        "rms": 0.049925139337039806,
+        "peak": 0.26918554306030273
+      },
+      {
+        "name": "Branches",
+        "first_bar": 25,
+        "last_bar": 40,
+        "body_level": 0.45,
+        "start_seconds": 80.35,
+        "rms": 0.050475693507129,
+        "peak": 0.27368834614753723
+      },
+      {
+        "name": "Pollination",
+        "first_bar": 41,
+        "last_bar": 56,
+        "body_level": 0.5,
+        "start_seconds": 133.68333333333334,
+        "rms": 0.04535204068392682,
+        "peak": 0.24864497780799866
+      },
+      {
+        "name": "Clearing",
+        "first_bar": 57,
+        "last_bar": 64,
+        "body_level": 0.12,
+        "start_seconds": 187.01666666666665,
+        "rms": 0.038389598121292945,
+        "peak": 0.19942301511764526
+      },
+      {
+        "name": "Canopy",
+        "first_bar": 65,
+        "last_bar": 80,
+        "body_level": 0.7,
+        "start_seconds": 213.68333333333334,
+        "rms": 0.054609662780542835,
+        "peak": 0.28893378376960754
+      },
+      {
+        "name": "Bloom",
+        "first_bar": 81,
+        "last_bar": 96,
+        "body_level": 1,
+        "start_seconds": 267.0166666666667,
+        "rms": 0.06394392574013404,
+        "peak": 0.32709768414497375
+      },
+      {
+        "name": "Dispersal",
+        "first_bar": 97,
+        "last_bar": 104,
+        "body_level": 0.4,
+        "start_seconds": 320.35,
+        "rms": 0.05177064864660775,
+        "peak": 0.2722984254360199
+      }
+    ],
+    "extra_waypoints": [
+      {
+        "bar": 77,
+        "level": 1
+      },
+      {
+        "bar": 101,
+        "level": 0.16
+      },
+      {
+        "bar": 103,
+        "level": 0
+      }
+    ],
+    "presence_smoothing_seconds": 6,
+    "musical_choice_scope": "Section presence is an assistant orchestration choice within the requested full integration.",
+    "native_motion": "Same actual1664-frame/60handoff Orca trace, fixedcontrolbudget35 and7beatstep, accepted6secondgrowthsmoothing and middlepitchweights.",
+    "continuity": "Seed has zero newlayer, clearing lighter, acceptedfullbody bybloom, and layer dissolvesbefore finalchoirrelease.",
+    "compatibility": "~lbBloomBowedEnabled capturedatload; scopedfalseinoldauditionwrappers avoids doubling. OriginaldesktopOrca legacy dispatch retained."
+  },
+  "audio": {
+    "name": "lattice-bloom-full-gentle-bloom-v1",
+    "start_bar": 1,
+    "bars": 104,
+    "sample_rate": 48000,
+    "channels": 2,
+    "format": "FLOAT",
+    "frames": 17482432,
+    "seconds": 364.21733333333333,
+    "peak": 0.32709768414497375,
+    "peak_dbfs": -9.706450613472192,
+    "rms": 0.050669838258895025,
+    "ending_half_second_peak": 0.0,
+    "finite": true,
+    "wav": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.wav",
+    "wav_sha256": "dfd79bb834b2297b1cf0873104ac5801f102301110a377cd6bca8634fab12187",
+    "score_sha256": "298353d3af020a1b5b61c8f7f70484ed01e08bb410a73e072ba87195d1a0bf3d",
+    "frozen_runtime_source": "/nix/store/vzrx8jm3rry6cbrvamlp1zmp25cwd7gv-supercollider-runtime-source",
+    "raw_peak": 0.32906538248062134,
+    "raw_active_rms": 0.05216296500165901,
+    "active_rms": 0.05185104827880793,
+    "applied_gain": 0.9940203413889307,
+    "applied_gain_db": -0.052094564315780835,
+    "level_reference": {
+      "path": "/home/neptune/Documents/supercollider/tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.wav",
+      "sha256": "f713381773b560b3b609d6898ffc15310fd6225dab72f6d18bee096f83cb21a2",
+      "sample_rate": 48000,
+      "channels": 2,
+      "start_frame": 16800,
+      "frames": 16640000,
+      "active_rms": 0.05185104827880793
+    },
+    "timings_seconds": {
+      "language": 2.3684739169984823,
+      "render": 271.39285940399714
+    },
+    "musical_acceptance": "pending user listening",
+    "mp3": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.mp3",
+    "mp3_sha256": "ed946aa37b0af2f9e4e6b587035952899ab281ef08bfe1fdd826645e332fa11c"
+  },
+  "audio_checks": {
+    "current_inputs_match_frozen": true,
+    "opening_before_level_match_peak_difference": 0.0,
+    "active_rms_match_error": 7.43501579747452e-11,
+    "sections": [
+      {
+        "name": "Seed",
+        "first_bar": 1,
+        "last_bar": 8,
+        "body_level": 0,
+        "start_seconds": 0.35,
+        "rms": 0.049604608089937705,
+        "peak": 0.24210387468338013
+      },
+      {
+        "name": "Roots",
+        "first_bar": 9,
+        "last_bar": 24,
+        "body_level": 0.25,
+        "start_seconds": 27.01666666666667,
+        "rms": 0.049925139337039806,
+        "peak": 0.26918554306030273
+      },
+      {
+        "name": "Branches",
+        "first_bar": 25,
+        "last_bar": 40,
+        "body_level": 0.45,
+        "start_seconds": 80.35,
+        "rms": 0.050475693507129,
+        "peak": 0.27368834614753723
+      },
+      {
+        "name": "Pollination",
+        "first_bar": 41,
+        "last_bar": 56,
+        "body_level": 0.5,
+        "start_seconds": 133.68333333333334,
+        "rms": 0.04535204068392682,
+        "peak": 0.24864497780799866
+      },
+      {
+        "name": "Clearing",
+        "first_bar": 57,
+        "last_bar": 64,
+        "body_level": 0.12,
+        "start_seconds": 187.01666666666665,
+        "rms": 0.038389598121292945,
+        "peak": 0.19942301511764526
+      },
+      {
+        "name": "Canopy",
+        "first_bar": 65,
+        "last_bar": 80,
+        "body_level": 0.7,
+        "start_seconds": 213.68333333333334,
+        "rms": 0.054609662780542835,
+        "peak": 0.28893378376960754
+      },
+      {
+        "name": "Bloom",
+        "first_bar": 81,
+        "last_bar": 96,
+        "body_level": 1,
+        "start_seconds": 267.0166666666667,
+        "rms": 0.06394392574013404,
+        "peak": 0.32709768414497375
+      },
+      {
+        "name": "Dispersal",
+        "first_bar": 97,
+        "last_bar": 104,
+        "body_level": 0.4,
+        "start_seconds": 320.35,
+        "rms": 0.05177064864660775,
+        "peak": 0.2722984254360199
+      }
+    ],
+    "finite": true,
+    "end_peak": 0.0
+  },
+  "frozen_inputs_sha256": {
+    "tracks/lattice-bloom/score.scd": "fc2c4bf4be85a878a5649930f46065d97735dc3345a86bf0ce00608449269bb5",
+    "tracks/lattice-bloom/bloom.orca": "7b99ea9b49154c631c6c6c25209e66b9057f0b2381eb7e8aae1566a19e30795f",
+    "tracks/lattice-bloom/docs/bloom-trace.tsv": "d700df278ca94946e3dcd84049c295743ed57ade9d6cc232f481d8bd812a39f1",
+    "tracks/lattice-bloom/docs/bloom-trace.json": "b2b9971d75befccc4a6bfed4862c921799299b9cab4f068cc5c2d60c3210a4f5",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.tsv": "635f95c31c4c5fb00ff7c49e9aa75be70aa6b5011cc97577c94c8890fd627976",
+    "tracks/lattice-bloom/docs/bowed-pad-growth-trace.json": "9c0c8d77b5f8f1107d31551ff127b72ff8598e94c9115088220c240c78c2e1f9",
+    "tracks/lattice-bloom/parts/bloom-form.scd": "31a09430f4fff0c9a1135f0a585e78cf87c89cec1df62768ab864eebb70c76fd",
+    "tracks/lattice-bloom/parts/bloom-player.scd": "6e720b0a7174f5ad1743c5d850a6380d284a321bae6dff9f7448c6eda7195ef7",
+    "tracks/lattice-bloom/parts/bloom-voices.scd": "001c8683c91a8fff5aaa4107c4be084cdcd36cea6ec12a8d4847fc84afbb7ba8",
+    "tracks/lattice-bloom/parts/calm-bowed-pad.scd": "704557044a694e2f599262cd33db2f4a9b1bb368345abda14735683769362855",
+    "tracks/lattice-bloom/parts/engine.scd": "4a640be5ca5bbf7b4ad3e110bd79352c10abe35d53977aa01f25fda3b3dac277",
+    "tracks/lattice-bloom/parts/fm-six-operators.scd": "df2e72cfb1ec267a7c68cbd3d3bcdf83d398363aeecfc7828b6c11f41d54fa4b",
+    "tracks/lattice-bloom/parts/gentle-bloom.scd": "deb2c3381cc8e9b6c9c28bba0d9cc4192e7b80ae7288c7dde139f5b024aa83f6",
+    "tracks/lattice-bloom/sketches/warm-corridor-glass-voices.scd": "f3812a4cc9678a447159960b35e65d0006582c47d66edca89faf4ae3def405d2",
+    "tracks/lattice-bloom/sketches/warm-corridor-voices.scd": "dfb6fde92a4339421db7adf68bc3222fb2bf2d5b6fee6acb88cff4eb05e558c1",
+    "tracks/lattice-bloom/sketches/bowed-pad-growth.orca": "6f9dd70ea1eba45b1202c264f9155d6f362325f6966c92961d52cab9c9803c04",
+    "tracks/lattice-bloom/sketches/make-bowed-pad-growth.py": "5c93d80131ff91ab9bf1f1c7294283ff3faac7246f145853b0e7fa26c1756fc7",
+    "tracks/lattice-bloom/samples/corridor-glass/glass.wav": "dd8be513c7e9c051fde37551543b22f205e0b17f9e9cf62ba6c5cd60b4063835",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-uw.wav": "d530e42da586b37c6285e86d452299028e5014a586e540cbf8cda47de51c2c4c",
+    "tracks/lattice-bloom/samples/warm-corridor/vowel-aa.wav": "280614d263a49946e75d3f213d610f93c7c8a669f1fd1f2a1974d63d7783d0f4",
+    "tracks/lattice-bloom/samples/ecology-v1/ironface-c3-body-loop.wav": "a9d96b2580d12ebcf0ce74006fde7f9d2a33fe99ef9f59f3a18eccaa2bdf6754",
+    "tracks/lattice-bloom/samples/ecology-v1/water-step-soft.wav": "0642b2fcfdca3e26cb132b07e073aeacd05507be2dd8e460bc3d6991c6e0b33c",
+    "tracks/lattice-bloom/samples/breaks/credits.json": "a02a3405da71e244872b448d81504f11fa1160530fc72b821e3f9623ba48122a",
+    "tracks/lattice-bloom/samples/corridor-glass/credits.json": "209c6aaa13fc20b9f4b83c838cc79f96ad2f82e38136590c7e6ecdd18fa4bdfb",
+    "tracks/lattice-bloom/samples/ecology-v1/credits.json": "9830f5ff9d9850444840e0c2e388ca8d66ccf5a4316f37bd98cdf9cd3fc49569",
+    "tracks/lattice-bloom/samples/tanzbar/credits.json": "b042cdfbc59f4344ccab8dd5e1970a96bb2d958ecb233b3819e07421d4a436a1",
+    "tracks/lattice-bloom/samples/warm-corridor/credits.json": "bfac2cf28a1d7452fc593a1f0c217ada24d6141cb23ac5cb3e8bca019924d564",
+    "flake.nix": "9e12f497caeb75aaca74b21cb98a20460c9737800a35ab6bfd1cf39bca421147",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "nix/flucoma.nix": "18df7c07a178027a3fba5fed95b7bf41c6e06cb46cb078edfa5255daa554dcf9",
+    "tracks/lattice-bloom/parts/render-bloom.py": "d9f5ed00a88e0376d683de47328645cbee2c969b3549757ff5a7c317f3c27600"
+  },
+  "verification": {
+    "original_form": "PASS tests/lattice-bloom-full.scd; melody/harmony/floor/reprise/durations/lateecho.",
+    "bowed_form": {
+      "result": "PASS74matchedvoices,553boundednativeupdates,7previewranges,customIDs/group/buffers/bus,acceptedpitchweighting andcaptured enable/disable.",
+      "run": "tracks/lattice-bloom/renders/.gentle-full-lifecycle/behavior-20261108T170654/run.json"
+    },
+    "native": "Both originalmelody and bowedgrowth actualnative tests pass; deterministictiming/sourcecausality preserved.",
+    "live_lifecycle": {
+      "result": "PASS loadinterruption,reevaluation,staleclosureguards,explicit/scoped/repeatedstop,unrelatedsiblingpreserved,naturalbar104fullrelease,zeroownedleaks/failures.",
+      "run": "tracks/lattice-bloom/renders/.gentle-full-lifecycle/lifecycle-20261108T170706/run.json"
+    },
+    "independent_review": "No Critical/Important/Minor findings. Acceptedengine sourceverbatim;541originalnondefinition OSCcommands identicalafterexcludingintentionalnewcontrols/bodies andnormalizingfrozen samplepaths. FouroriginalinstrumentSynthDefblobs byte-identical; onlyspace changedandcalmbodyadded.",
+    "whole_audio": "364.217333s/17482432frames,stereo48kFLOAT,finite/nonzero,peak-9.70645dBFS,finalhalfsecondzero. MP3 format/duration verified.",
+    "level_match": "OriginalfullreferenceactiveRMS.0518510483; newraw.052162965, applied-.0520946dB. Exactreferencehash/slice retained.",
+    "opening": "Firsteightbars of raw output are sample-identical to accepted originalfull before scalarcompensation.",
+    "current_sources_match_frozen": true,
+    "not_claimed": [
+      "Newcompleteversionmusicalacceptance",
+      "Full-song live/Emacs execution",
+      "Sharedstudioadaptertiers",
+      "FullworkspacePythontestpass"
+    ],
+    "dense_live_probe": {
+      "result": "Insufficient real-time headroom in private probe; not an audio-render failure.",
+      "evidence": "tracks/lattice-bloom/renders/.gentle-full-lifecycle/bloom-load-20261108T171322/",
+      "passage": "Bars81\u201388 and fullrelease",
+      "status_average_cpu_mean": 77.21,
+      "status_average_cpu_max": 100.01,
+      "peak_cpu_percent": 102.3,
+      "late_warning": "late 0.138909139",
+      "score_seconds": 44.216666666667,
+      "recorded_seconds": 36.8213,
+      "sample_rate": 48000,
+      "sc_block": 64,
+      "jack_block": 1024,
+      "max_bowed_bodies": 7,
+      "max_glass_voices": 7,
+      "bowed_bus_nonzero": true,
+      "finite_recording": true,
+      "cleanup": "Zero nodes/buses/buffers remaining, no fail replies, private runtime removed.",
+      "interpretation": "Native lifecycle succeeds but dense realtime playback timing failed this probe. No causality attributed solely to the new layer; original-source commands remain unchanged. Offline full render is complete and unaffected."
+    }
+  },
+  "source_state": "Uncommittedintegration in sharedcheckout; earlierpublishedcf02194 and all listening alternatives preserved. Runtime unchanged and pinned in frozen filteredrecipes.",
+  "next_question": "Does the accepted gentler bloom keep its relaxed character across the complete arc?"
+}

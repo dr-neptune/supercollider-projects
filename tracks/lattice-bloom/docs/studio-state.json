@@ -1,20 +1,19 @@
 {
   "issue": "https://linear.app/kolmogorov/issue/KOL-18",
-  "stage": "full song accepted \u2014 blooming pad texture discussion next",
+  "stage": "finished \u2014 approved 4:18 master",
   "accepted_checkpoint": {
-    "issue": "https://linear.app/kolmogorov/issue/KOL-45",
-    "scope": "Full6:04arrangement accepted as beautiful; retain v2 while brainstorming fuller blooming pads.",
-    "audio": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.mp3",
-    "audio_sha256": "94d507e034df5fe69c9c810f00b9db39063ef50c4512630d810a8ffe77f580dd",
-    "source": "chat:2026-11-08:user:beautiful-commit-push-brainstorm-fuller-blooming-pads"
+    "issue": "https://linear.app/kolmogorov/issue/KOL-18",
+    "scope": "Final 72-bar arrangement and mix at 72 BPM, selected on November 14, 2026.",
+    "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap",
+    "decision_id": "fb093bcbfa134f25a5a01aedfea06f37",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-final.mp3",
+    "audio_sha256": "b43c75c04aeacd6538cbafdae5feea72bc69643b33e2172a0a1af51094f1317e",
+    "wav": "tracks/lattice-bloom/renders/lattice-bloom-final.wav",
+    "wav_sha256": "3dcfbcc44af24e4b1c5cab34573f96b40987f1d775eddd38c9538ec634786f9c",
+    "metadata": "tracks/lattice-bloom/docs/full-rework.json",
+    "seconds": 257.55066666666664
   },
-  "active_experiment": {
-    "issue": "https://linear.app/kolmogorov/issue/KOL-45",
-    "summary": "Accepted full song checkpoint with source, credited samples and render instructions; further pad texturing remains a discussion.",
-    "metadata": "tracks/lattice-bloom/docs/full-bloom.json",
-    "audio": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.mp3",
-    "audio_sha256": "94d507e034df5fe69c9c810f00b9db39063ef50c4512630d810a8ffe77f580dd"
-  },
+  "active_experiment": null,
   "preserved_choices": {
     "emotional-direction": {
       "id": "872549b95c8c4cb18bacb7d618e003a1",
@@ -34,20 +33,92 @@
       "source": "chat:2026-11-08:user:it-does-scale-full-song-combinatorics-ecological"
     },
     "full-song": {
-      "id": "66f1d4415c554e3bb3cb2ae9e549c8b8",
-      "timestamp": "2026-11-08T21:12:22.857846+00:00",
+      "id": "fb093bcbfa134f25a5a01aedfea06f37",
+      "timestamp": "2026-11-15T01:18:14.211893+00:00",
       "dimension": "full-song",
       "verdict": "accepted",
-      "note": "User says this is beautiful about the 6:04 full ecology render, requests commit/push, then brainstorming fuller and more beautifully textured blooming pads. Preserve the complete v2 song as the accepted checkpoint; pad enrichment is an open next experiment.",
-      "source": "chat:2026-11-08:user:beautiful-commit-push-brainstorm-fuller-blooming-pads"
+      "note": "\u201cyes this is stunning, let's please make it a wrap\u201d selects the complete 72-bar Lattice Bloom rework as the finished song. The approved WAV is lattice-bloom-full-rework-v1.wav, also saved as lattice-bloom-final.wav.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "pad-approach": {
+      "id": "940f12d88eb142538425ad52bcb533e8",
+      "timestamp": "2026-11-08T21:36:17.454462+00:00",
+      "dimension": "pad-approach",
+      "verdict": "accepted",
+      "note": "User likes the proposed bowed warmth with interdependent motion and says lets do it. This approves a short listening experiment, not acceptance of its still-unheard audio.",
+      "source": "chat:2026-11-08:user:like-suggestion-lets-do-it-bowed-warmth"
+    },
+    "pad-tension": {
+      "id": "0ad2c3152b5a4153890cad0815b3a67e",
+      "timestamp": "2026-11-08T21:57:47.165814+00:00",
+      "dimension": "pad-tension",
+      "verdict": "accepted",
+      "note": "User says sounds great to the gentler middle-weighted bowed pad audition and requests extending it to the whole song. Accept this revised texture/tension balance; preserve the original full-song structure while integrating it.",
+      "source": "chat:2026-11-08:user:gentle-pads-sounds-great-make-whole-song"
+    },
+    "harp-build-approach": {
+      "id": "cffbd18bb6ec480cbad1f3cc0a0fbb34",
+      "timestamp": "2026-11-14T18:11:16.292151+00:00",
+      "dimension": "harp-build-approach",
+      "verdict": "accepted",
+      "note": "User approves the proposed short growing harp/plucked build test and leaves prominence to the composer. Approval covers making the audition; the unheard sound and overall duration remain open.",
+      "source": "chat:2026-11-14:user:test-harp-prominence-your-decision"
+    },
+    "harp-gesture": {
+      "id": "c2c126345b9446239c5d2ba5ab0bf879",
+      "timestamp": "2026-11-14T19:04:51.778658+00:00",
+      "dimension": "harp-gesture",
+      "verdict": "accepted",
+      "note": "User says the glides/rolled chords in harp-glides v2 are closer to the intended gesture. Preserve that gesture direction for further development, not final whole-song acceptance. They find a harp alone stereotypical and ask for effects that make it more interesting without ruining the warm vibe.",
+      "source": "chat:2026-11-14:user:harp-glides-closer-effects-without-ruining-vibe"
+    },
+    "harp-effects-approach": {
+      "id": "87f1aa7055bd4039bf7f4c881f177feb",
+      "timestamp": "2026-11-14T20:49:34.735550+00:00",
+      "dimension": "harp-effects-approach",
+      "verdict": "accepted",
+      "note": "User approves trying the wood-to-breath transformation with a little granular afterimage at the bloom and explicitly requests an eight-bar rendered preview. This approves the listening experiment, not its unheard result.",
+      "source": "chat:2026-11-14:user:render-wood-to-breath-granular-eight-bars"
+    },
+    "full-rework-approach": {
+      "id": "77f518c0ad0a4b58adff4790fd62609f",
+      "timestamp": "2026-11-14T21:23:56.476374+00:00",
+      "dimension": "full-rework-approach",
+      "verdict": "accepted",
+      "note": "After finding the harp treatment maybe too subtle and discussing what the song needs to feel finished, the user asks to take a deep look at those directions and rework the song. This approves trying a shorter, more shaped full arrangement. Listening to the resulting edit and judging its balance are pending.",
+      "source": "chat:2026-11-14:user:deep-look-rework-song"
+    },
+    "momentum": {
+      "id": "ca41118dcae445b58194948a9017a3e8",
+      "timestamp": "2026-11-15T01:18:14.264625+00:00",
+      "dimension": "momentum",
+      "verdict": "accepted",
+      "note": "The user answered yes to whether the harp entrance at 2:40 feels earned and chose the complete take as final.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "duration": {
+      "id": "258646a10d6b418196a0b75861274568",
+      "timestamp": "2026-11-15T01:18:14.312524+00:00",
+      "dimension": "duration",
+      "verdict": "accepted",
+      "note": "The user's final selection is the 4:18 edition, resolving the earlier question about the six-minute running time.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "harp-effects-presence": {
+      "id": "737221d1c2fb417fbb656b6ad525c88e",
+      "timestamp": "2026-11-15T01:18:14.363648+00:00",
+      "dimension": "harp-effects-presence",
+      "verdict": "accepted",
+      "note": "The full-song sign-off selects the rolled chords, sustained upper strings and single afterimage as heard together in the approved mix. The earlier eight-bar effects study retains its own listening feedback.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
     }
   },
-  "pending_question": "How should the accepted blooming pads become fuller and more beautifully textured?",
-  "next_action": "Brainstorm fuller and more beautifully textured blooming pads; preserve accepted v2 music while choosing a short comparison.",
+  "pending_question": null,
+  "next_action": "Use the approved final master for the album.",
   "schema_version": 1,
   "track": "lattice-bloom",
-  "updated_at": "2026-11-08T21:14:10.242954+00:00",
-  "provenance": "Latest chat accepts KOL-43 sound; full-song form/support are assistant composition choices pending user response. Decision journal retained.",
+  "updated_at": "2026-11-15T01:18:14.363648+00:00",
+  "provenance": "The user approved the complete 72-bar listening take in chat. The final WAV and MP3 are byte-identical to that take.",
   "historical_checkpoint": {
     "summary": "96 BPM Flawed Science chords and expansive room sound accepted for development",
     "source_hashes": {
@@ -67,8 +138,8 @@
       "source": "https://linear.app/kolmogorov/issue/KOL-38"
     }
   },
-  "current_direction_source": "https://linear.app/kolmogorov/issue/KOL-45",
-  "source_updated_at": "2026-11-08T19:57:28.237Z",
+  "current_direction_source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap",
+  "source_updated_at": "2026-11-15T01:18:14.211893+00:00",
   "latest_observations": {
     "emotional-direction": {
       "id": "872549b95c8c4cb18bacb7d618e003a1",
@@ -88,12 +159,119 @@
       "source": "chat:2026-11-08:user:it-does-scale-full-song-combinatorics-ecological"
     },
     "full-song": {
-      "id": "66f1d4415c554e3bb3cb2ae9e549c8b8",
-      "timestamp": "2026-11-08T21:12:22.857846+00:00",
+      "id": "fb093bcbfa134f25a5a01aedfea06f37",
+      "timestamp": "2026-11-15T01:18:14.211893+00:00",
       "dimension": "full-song",
       "verdict": "accepted",
-      "note": "User says this is beautiful about the 6:04 full ecology render, requests commit/push, then brainstorming fuller and more beautifully textured blooming pads. Preserve the complete v2 song as the accepted checkpoint; pad enrichment is an open next experiment.",
-      "source": "chat:2026-11-08:user:beautiful-commit-push-brainstorm-fuller-blooming-pads"
+      "note": "\u201cyes this is stunning, let's please make it a wrap\u201d selects the complete 72-bar Lattice Bloom rework as the finished song. The approved WAV is lattice-bloom-full-rework-v1.wav, also saved as lattice-bloom-final.wav.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "pad-approach": {
+      "id": "940f12d88eb142538425ad52bcb533e8",
+      "timestamp": "2026-11-08T21:36:17.454462+00:00",
+      "dimension": "pad-approach",
+      "verdict": "accepted",
+      "note": "User likes the proposed bowed warmth with interdependent motion and says lets do it. This approves a short listening experiment, not acceptance of its still-unheard audio.",
+      "source": "chat:2026-11-08:user:like-suggestion-lets-do-it-bowed-warmth"
+    },
+    "pad-tension": {
+      "id": "0ad2c3152b5a4153890cad0815b3a67e",
+      "timestamp": "2026-11-08T21:57:47.165814+00:00",
+      "dimension": "pad-tension",
+      "verdict": "accepted",
+      "note": "User says sounds great to the gentler middle-weighted bowed pad audition and requests extending it to the whole song. Accept this revised texture/tension balance; preserve the original full-song structure while integrating it.",
+      "source": "chat:2026-11-08:user:gentle-pads-sounds-great-make-whole-song"
+    },
+    "duration": {
+      "id": "258646a10d6b418196a0b75861274568",
+      "timestamp": "2026-11-15T01:18:14.312524+00:00",
+      "dimension": "duration",
+      "verdict": "accepted",
+      "note": "The user's final selection is the 4:18 edition, resolving the earlier question about the six-minute running time.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "momentum": {
+      "id": "ca41118dcae445b58194948a9017a3e8",
+      "timestamp": "2026-11-15T01:18:14.264625+00:00",
+      "dimension": "momentum",
+      "verdict": "accepted",
+      "note": "The user answered yes to whether the harp entrance at 2:40 feels earned and chose the complete take as final.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "harp-build-approach": {
+      "id": "cffbd18bb6ec480cbad1f3cc0a0fbb34",
+      "timestamp": "2026-11-14T18:11:16.292151+00:00",
+      "dimension": "harp-build-approach",
+      "verdict": "accepted",
+      "note": "User approves the proposed short growing harp/plucked build test and leaves prominence to the composer. Approval covers making the audition; the unheard sound and overall duration remain open.",
+      "source": "chat:2026-11-14:user:test-harp-prominence-your-decision"
+    },
+    "harp-gesture": {
+      "id": "c2c126345b9446239c5d2ba5ab0bf879",
+      "timestamp": "2026-11-14T19:04:51.778658+00:00",
+      "dimension": "harp-gesture",
+      "verdict": "accepted",
+      "note": "User says the glides/rolled chords in harp-glides v2 are closer to the intended gesture. Preserve that gesture direction for further development, not final whole-song acceptance. They find a harp alone stereotypical and ask for effects that make it more interesting without ruining the warm vibe.",
+      "source": "chat:2026-11-14:user:harp-glides-closer-effects-without-ruining-vibe"
+    },
+    "harp-effects-approach": {
+      "id": "87f1aa7055bd4039bf7f4c881f177feb",
+      "timestamp": "2026-11-14T20:49:34.735550+00:00",
+      "dimension": "harp-effects-approach",
+      "verdict": "accepted",
+      "note": "User approves trying the wood-to-breath transformation with a little granular afterimage at the bloom and explicitly requests an eight-bar rendered preview. This approves the listening experiment, not its unheard result.",
+      "source": "chat:2026-11-14:user:render-wood-to-breath-granular-eight-bars"
+    },
+    "harp-effects-presence": {
+      "id": "737221d1c2fb417fbb656b6ad525c88e",
+      "timestamp": "2026-11-15T01:18:14.363648+00:00",
+      "dimension": "harp-effects-presence",
+      "verdict": "accepted",
+      "note": "The full-song sign-off selects the rolled chords, sustained upper strings and single afterimage as heard together in the approved mix. The earlier eight-bar effects study retains its own listening feedback.",
+      "source": "chat:2026-11-14:user:yes-stunning-make-it-a-wrap"
+    },
+    "full-rework-approach": {
+      "id": "77f518c0ad0a4b58adff4790fd62609f",
+      "timestamp": "2026-11-14T21:23:56.476374+00:00",
+      "dimension": "full-rework-approach",
+      "verdict": "accepted",
+      "note": "After finding the harp treatment maybe too subtle and discussing what the song needs to feel finished, the user asks to take a deep look at those directions and rework the song. This approves trying a shorter, more shaped full arrangement. Listening to the resulting edit and judging its balance are pending.",
+      "source": "chat:2026-11-14:user:deep-look-rework-song"
     }
+  },
+  "accepted_full_song_baseline": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-45",
+    "scope": "Full6:04arrangement accepted as beautiful; retain v2 while brainstorming fuller blooming pads.",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-full-ecology-v2.mp3",
+    "audio_sha256": "94d507e034df5fe69c9c810f00b9db39063ef50c4512630d810a8ffe77f580dd",
+    "source": "chat:2026-11-08:user:beautiful-commit-push-brainstorm-fuller-blooming-pads"
+  },
+  "preserved_full_gentle_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-47",
+    "summary": "Gentler acceptedpads integratedacrossfull104barform; source,lifecycleandfullaudiocheckspassed; whole-songlisteningpending.",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-full-gentle-bloom-v1.mp3",
+    "audio_sha256": "ed946aa37b0af2f9e4e6b587035952899ab281ef08bfe1fdd826645e332fa11c",
+    "metadata": "tracks/lattice-bloom/docs/full-gentle-bloom.json"
+  },
+  "previous_harp_plucks_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-47",
+    "summary": "Isolated16bar harp build bars73\u201388. Sampled warm harp, native Orca joined cells and causal memory answers; harp briefly foreground, pads ease back. Actual matched control/candidate/solo rendered. Musical response pending. Canonical length unchanged.",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-harp-build-candidate-mix-v2.mp3",
+    "audio_sha256": "0c0068c340a43d3e0e9a938c668397e67f34deb8907a1273d7e5c44f954ceb8d",
+    "metadata": "tracks/lattice-bloom/docs/harp-build-audition.json"
+  },
+  "preserved_harp_gesture_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-47",
+    "summary": "User says the glide/rolled-chord gesture is closer to their intent. Preserve its phrasing for development; harp-alone timbre feels stereotypical. Effects ideas under discussion; no new processing selected or rendered.",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-harp-glides-candidate-mix-v2.mp3",
+    "audio_sha256": "3ad97dd51d9e35785bf0fdd2f70152885eda23fb409c4f13475cb487793cb455",
+    "metadata": "tracks/lattice-bloom/docs/harp-glides-audition.json"
+  },
+  "accepted_gentle_pad_checkpoint": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-46",
+    "scope": "Calm padtexture/tensionbalance acceptedforfull-songintegration; originalKOL-45formalsoaccepted. Newcompleteversionlisteningpending.",
+    "audio": "tracks/lattice-bloom/renders/lattice-bloom-calm-pads-candidate-mix-v1.mp3",
+    "audio_sha256": "10bce496794ae9abcb12a3d089bfdbb0f5cf58c40a403d05dbc2895f37fc1f7d",
+    "source": "chat:2026-11-08:user:gentle-pads-sounds-great-make-whole-song"
   }
 }
