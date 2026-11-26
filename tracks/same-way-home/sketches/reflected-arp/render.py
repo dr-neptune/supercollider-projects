@@ -15,7 +15,8 @@ TRACK = SKETCH.parent.parent
 
 
 # Edit lengths are checked against the bar map by the SuperCollider entry.
-EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152, "half-light-bridge": 102}
+EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152,
+             "half-light-bridge": 102, "half-light-extended": 110}
 
 
 def dependencies(arrangement="reflected-arp"):
@@ -37,10 +38,11 @@ def dependencies(arrangement="reflected-arp"):
                     "encounter-pulse/phrase.scd", "encounter-heat/line.scd")]
     if arrangement in EDIT_BARS:
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
-    if arrangement in ("crossing-lines-short", "half-light-bridge"):
+    if arrangement in EDIT_BARS and arrangement != "crossing-lines-album":
         sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
-    if arrangement == "half-light-bridge":
-        sources += [sketches / arrangement / name for name in ("score.scd", "melody.scd", "backing.scd")]
+    if arrangement in ("half-light-bridge", "half-light-extended"):
+        entry_files = ("extended.scd", "answer.scd") if arrangement == "half-light-extended" else ("score.scd",)
+        sources += [sketches / "half-light-bridge" / name for name in (*entry_files, "melody.scd", "backing.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
@@ -68,6 +70,8 @@ def main():
     snapshot = work / "snapshot"
     folder = "crossing-lines-edit" if args.arrangement in ("crossing-lines-short", "crossing-lines-album") else args.arrangement
     entry = SKETCH.parent / folder / "score.scd"
+    if args.arrangement == "half-light-extended":
+        entry = SKETCH.parent / "half-light-bridge" / "extended.scd"
     hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies(args.arrangement))
     compiler, server = binaries(project, work)
     runtime_hashes = {name: sha(project / name) for name in

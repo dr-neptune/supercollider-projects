@@ -5,7 +5,7 @@
 var directory = thisProcess.nowExecutingPath.dirname;
 var maps = (directory +/+ "map.scd").load;
 var version = ("SWE_VERSION".getenv ? "short").asSymbol;
-var spans = maps[version], length, first, count;
+var spans = ~swhEditSpans ? maps[version], length, first, count;
 var savedSetup = ~swsSetupOnly, savedExport = "SWS_SCORE_OSC".getenv;
 var savedBacking = ~swhReflectionBackingArrange;
 var output = "SWE_SCORE_OSC".getenv, sourceScore, sourcePlay, barSeconds = 4 * 60 / 156;
@@ -13,10 +13,13 @@ var checkRange, clipSpans, assemble, play;
 
 if(spans.isNil or: { spans.isEmpty }) { Error("Choose SWE_VERSION=short or album").throw };
 spans.do { |pair|
-    if(pair.size != 2 or: { pair[0] != pair[0].asInteger or: { pair[1] != pair[1].asInteger
+    if([2,3].includes(pair.size).not or: { pair[0] != pair[0].asInteger or: { pair[1] != pair[1].asInteger
         or: { pair[0] < 0 or: { pair[1] > 160 or: { pair[0] >= pair[1] } } } } }) {
         Error("Invalid source span in crossing-lines-edit/map.scd").throw
-    }
+    };
+    if(pair.size == 3 and: { pair[2] != pair[2].asInteger or: { pair[2].inclusivelyBetween(0,159).not } }) {
+        Error("Invalid mix position for inserted phrase").throw
+    };
 };
 length = spans.sum { |pair| pair[1] - pair[0] };
 first = ("SWE_START_BAR".getenv ? "1").asInteger - 1;
@@ -53,9 +56,9 @@ clipSpans = { |start, bars|
         var left = cursor.max(start), right = next.min(start + bars);
         if(right > left) {
             var a = pair[0] + (left - cursor), b = pair[0] + (right - cursor);
-            if(runs.notEmpty and: { runs.last[1] == a }) {
+            if(runs.notEmpty and: { runs.last[1] == a and: { runs.last[2] == pair[2] } }) {
                 runs.last[1] = b
-            } { runs.add([a,b]) }
+            } { runs.add([a,b,pair[2]]) }
         };
         cursor = next
     };
@@ -75,7 +78,9 @@ assemble = { |start = 0, bars, bus = 16, group = 1000, createGroup = true, nextI
         var spanBars = pair[1] - pair[0], startTime = elapsedBars * barSeconds;
         var musicEnd = 0.12 + (spanBars * barSeconds), idMap = Dictionary.new;
         var last = index == (segments.size - 1), freshChord;
-        var source = sourceScore.(pair[0], spanBars, bus, group, createGroup and: { index == 0 }, allocate);
+        // An inserted phrase uses the mix at the split. Keep that mix live through both joins.
+        var sameMix = index > 0 and: { pair[2].notNil or: { segments[index-1][2] == pair[0] } };
+        var source = sourceScore.(pair[0], spanBars, bus, group, createGroup and: { index == 0 }, allocate, pair[2]);
         freshChord = ~swiChordSpans.any { |chord| chord[\beat] == (pair[0] * 4) };
         source.score.do { |row|
             var time = row[0], cmd = row[1], op = cmd[0], keep = true;
@@ -85,7 +90,7 @@ assemble = { |start = 0, bars, bus = 16, group = 1000, createGroup = true, nextI
                     var name = cmd[1], sourceId = cmd[2], keys = resetKeys[name] ? [];
                     if(index == 0) { lastingNodes[name] = sourceId };
                     idMap[sourceId] = lastingNodes[name];
-                    if(index > 0 and: { keys.notEmpty }) {
+                    if(index > 0 and: { sameMix.not and: { keys.notEmpty } }) {
                         var update = List[\n_set,lastingNodes[name]];
                         keys.do { |key| update.add(key); update.add(cmd[cmd.indexOf(key) + 1]) };
                         rows.add([startTime + 0.118, update.asArray])

@@ -50,7 +50,7 @@ dubStates = [
 ];
 
 makeScore = { |first = 0, bars = 160, bus = 16, group = 1000,
-    createGroup = true, nextID, bufferIDs|
+    createGroup = true, nextID, bufferIDs, initialMixBar|
     var rows = List.new, serial = 10000, allocate, append, buffers;
     var begin, end, finish, section, initialDub, ids = (), performance, bassEvents, carriedBass;
     if(first != first.asInteger or: {bars != bars.asInteger or: {
@@ -71,8 +71,9 @@ makeScore = { |first = 0, bars = 160, bus = 16, group = 1000,
     definitions.do { |def| append.(0, [\d_recv, def.asBytes]) };
     if(bufferIDs.isNil) { files.do { |path, i| append.(0, [\b_allocRead, buffers[i], path]) } };
     if(createGroup) { append.(0.02, [\g_new, group, 0, 0]) };
-    section = ~swiSections.detect { |part| first >= part[\first] and: {first < part[\last]} };
-    initialDub = dubStates.select { |state| state[0] <= begin }.last;
+    initialMixBar = initialMixBar ? first;
+    section = ~swiSections.detect { |part| initialMixBar >= part[\first] and: {initialMixBar < part[\last]} };
+    initialDub = dubStates.select { |state| state[0] <= (initialMixBar * 4) }.last;
     [
         [\s_new, \swfBass, ids[\bass], 1, group, \out, bus, \amp, 0],
         [\s_new, \swrDrumSpace, ids[\drums], 1, group,

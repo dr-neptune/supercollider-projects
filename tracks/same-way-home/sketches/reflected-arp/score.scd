@@ -35,13 +35,13 @@ require.(notes.size > 0 and: { notes.every { |note|
     and: { note[\send].inclusivelyBetween(0, 1) }
 } }, "Invalid reflection notes");
 
-makeScore = { |start = 0, count = 160, bus = 16, group = 1000, createGroup = true, nextID|
+makeScore = { |start = 0, count = 160, bus = 16, group = 1000, createGroup = true, nextID, initialMixBar|
     var serial = 10000, allocate = nextID ?? { { serial = serial + 1; serial } };
     var begin = start * 4, end = (start + count) * 4, grainBus = bus + 14;
     var inheritedEvents = ~swiAllEvents, score, rows, voiceReturn, voiceID;
     {
         ~swiAllEvents = if(layer == \lead, { [] }, { backing });
-        score = inheritedScore.(start, count, bus, group, createGroup, allocate);
+        score = inheritedScore.(start, count, bus, group, createGroup, allocate, nil, initialMixBar);
     }.protect { ~swiAllEvents = inheritedEvents };
     voiceReturn = score.score.detect { |row| row[1][0] == \s_new and: { row[1][1] == \swiVocalSpace } };
     voiceID = voiceReturn[1][2];
