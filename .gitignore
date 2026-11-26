@@ -74,3 +74,6 @@ __pycache__/
 
 # Original electric-string pickup used by the Same Way Home granular sampler.
 !/tracks/same-way-home/samples/grains/opening-c6.wav
+
+# Four original tape strips cut from the Same Way Home opening.
+!/tracks/same-way-home/samples/rondo-tape/splice-reel.wav

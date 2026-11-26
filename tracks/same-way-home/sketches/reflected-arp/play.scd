@@ -1,5 +1,6 @@
 // Emacs and the offline renderer share the same performance score.
 (
+var channels = ~swhReflectionBusChannels ? 16;
 ~swhReflectionStop = { ~swiStop.tryPerform(\value) };
 ~swhReflectionPlay = { |first = 0, bars = 160|
     var server = s, makeScore = ~swhReflectionScore;
@@ -46,7 +47,7 @@
             while { previous.notNil and: { ~swiResources === previous } } { 0.01.wait };
             server.bootSync;
             if(stopped.not) {
-                bus = Bus.audio(server, 16);
+                bus = Bus.audio(server, channels);
                 group = Group.head(server.defaultGroup);
                 resource = (server: server, bus: bus, group: group);
                 ~swiResources = resource;
