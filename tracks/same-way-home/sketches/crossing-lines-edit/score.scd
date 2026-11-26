@@ -8,6 +8,7 @@ var version = ("SWE_VERSION".getenv ? "short").asSymbol;
 var spans = ~swhEditSpans ? maps[version], length, first, count;
 var savedSetup = ~swsSetupOnly, savedExport = "SWS_SCORE_OSC".getenv;
 var savedBacking = ~swhReflectionBackingArrange;
+var finishScore = ~swhEditFinishScore;
 var output = "SWE_SCORE_OSC".getenv, sourceScore, sourcePlay, barSeconds = 4 * 60 / 156;
 var checkRange, clipSpans, assemble, play;
 
@@ -122,7 +123,9 @@ assemble = { |start = 0, bars, bus = 16, group = 1000, createGroup = true, nextI
         };
         elapsedBars = elapsedBars + spanBars
     };
-    performance = Score.new; performance.score = rows.asArray; performance.sort;
+    performance = Score.new; performance.score = rows.asArray;
+    if(finishScore.notNil) { finishScore.(performance, start, bars, bus, group, allocate) };
+    performance.sort;
     performance
 };
 play = { |start = 0, bars|
