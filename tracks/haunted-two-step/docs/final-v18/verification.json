@@ -1,0 +1,226 @@
+{
+  "run": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w",
+  "bpm": 132,
+  "bars": 96,
+  "seconds": 185.13545833333333,
+  "master_trim_db": 0.0,
+  "loudness": {
+    "integrated_lufs": -18.0,
+    "loudness_range_lu": 4.9,
+    "true_peak_dbtp": -2.8
+  },
+  "levels": {
+    "section_rms_dbfs": {
+      "arrival": -24.594295167502914,
+      "groove": -18.857022470248687,
+      "dub": -21.24517350534337,
+      "development": -19.159339340585355,
+      "warp": -20.415887187576296,
+      "return": -18.83144623949645,
+      "dissolve": -21.342316113697223
+    },
+    "bar_rms_dbfs": [
+      -26.182993494288077,
+      -25.718845049951003,
+      -27.54234375061911,
+      -26.40608413938,
+      -25.04894396974352,
+      -24.049220163390217,
+      -24.712231389998305,
+      -20.86364404469881,
+      -19.355934170169515,
+      -19.11144830445055,
+      -19.420662492763388,
+      -19.3299129648415,
+      -19.025858322233024,
+      -18.950344938829943,
+      -19.020502256929234,
+      -18.87519627414679,
+      -18.65635826954295,
+      -18.472256612071412,
+      -18.50421693434021,
+      -18.426395240056095,
+      -18.58066801058514,
+      -18.585566238115597,
+      -19.506393199875877,
+      -18.17254332834387,
+      -21.227628700806328,
+      -21.339976986824468,
+      -21.759522116088483,
+      -21.04711513330303,
+      -21.42103485872973,
+      -21.30541747627077,
+      -21.2180635839051,
+      -20.715258350258182,
+      -19.271439568974436,
+      -18.992851987601508,
+      -19.035566568005976,
+      -19.162568472686225,
+      -18.992950776215476,
+      -19.07404495967134,
+      -18.98060474757385,
+      -18.591426566184634,
+      -19.775061066689492,
+      -19.52852276482014,
+      -19.35128632002038,
+      -18.918632969550004,
+      -18.943110309613065,
+      -18.889327340133804,
+      -18.60082066666794,
+      -20.930330392414696,
+      -20.105676360105722,
+      -21.386801009770913,
+      -20.323605418124803,
+      -20.75849383816907,
+      -20.56955330209447,
+      -21.801843831925925,
+      -20.357306496245506,
+      -20.82334233058564,
+      -20.127828185489957,
+      -20.427630388686985,
+      -20.06572967956535,
+      -20.8171966980876,
+      -19.682244933495628,
+      -20.53665004191319,
+      -19.643384883302026,
+      -19.802266818867036,
+      -19.782462381265248,
+      -19.34652048119223,
+      -19.668364241246323,
+      -19.54721557844212,
+      -19.094643130434207,
+      -18.92961777557248,
+      -19.17172140281398,
+      -18.5191364827607,
+      -18.67316872060448,
+      -18.092096065571663,
+      -18.642914470915485,
+      -18.364648181672067,
+      -18.42427328287036,
+      -18.582678145609638,
+      -18.700366151577605,
+      -18.23708648933827,
+      -19.16049654340336,
+      -18.972960098082694,
+      -19.11005247902878,
+      -18.171571648731614,
+      -19.14890576781142,
+      -19.196228764775242,
+      -18.912146885730138,
+      -18.130654168744865,
+      -20.034040845306077,
+      -19.104476366274177,
+      -20.064696881357552,
+      -19.879754005438013,
+      -22.028753648408973,
+      -22.05122466848409,
+      -25.983202136594457,
+      -28.66506079250227
+    ],
+    "active_section_range_db": 2.4137272658469193,
+    "max_adjacent_active_bar_change_db": 3.0550853724624574,
+    "largest_bar_change_into_bar": 25,
+    "peak": 0.725784182548523,
+    "ending_peak": 1.1920928955078125e-07
+  },
+  "note_events": 451,
+  "arrangement": [
+    {
+      "name": "two opening knocks",
+      "seconds": 2.4591041666666666
+    },
+    {
+      "name": "low subject and high answer",
+      "seconds": 43.986354166666665
+    },
+    {
+      "name": "platform reflections and first laugh",
+      "seconds": 69.54454166666666
+    },
+    {
+      "name": "answering laugh",
+      "seconds": 76.80454166666667
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 102.1681875
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 103.53183333333334
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 104.89545833333334
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 105.80454166666667
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 107.1681875
+    },
+    {
+      "name": "warp rim accent",
+      "seconds": 108.53183333333334
+    },
+    {
+      "name": "close statement of fugue",
+      "seconds": 116.71364583333333
+    },
+    {
+      "name": "single stereo reply from the upper voice",
+      "seconds": 125.913625
+    },
+    {
+      "name": "high subject and opening fifth",
+      "seconds": 145.80454166666667
+    },
+    {
+      "name": "lone closing knock",
+      "seconds": 176.04545833333333
+    }
+  ],
+  "source_sha256": {
+    "tracks/haunted-two-step/sketches/render-carriage-draft-v18.py": "50291827b3dcad335d1404f87b625fb4bb4c37b6c6be82672a6ab1137e0a75a3",
+    "tracks/haunted-two-step/parts/carriage-form-v18.py": "a3632b91495569fbb7e276ab7eb43ca640f509d4d50c460f9298e921018c307e",
+    "tracks/haunted-two-step/sketches/fugue-blend-v2.scd": "b791b63327da0cfa114e09b197b3399abd7a5c257d39fc518b3a99c374868ed3",
+    "tracks/haunted-two-step/sketches/compact-levels-v14.scd": "8f6726fd0f426262b19f63460991bdae3f1cb0a271533c4af3d95e4e1a55eb36",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/cues.scd": "3618b858ba54eeab0b8bc586786ba249ee1f4474579993cc54a066fad2c8c175",
+    "tracks/haunted-two-step/sketches/render-cohesion-v2.py": "3e820636799d2b7f4cbfa9158ad3830e078a533f215f028f967c0b76d0ee53db",
+    "tracks/haunted-two-step/sketches/render-mix-levels-v14.py": "e65c7c4d4fe34e56006a4d56456f4e8ce62060c79e3467bccc82d660efc8b952",
+    "tracks/haunted-two-step/sketches/check-mix-levels-v14.py": "82daaa6e448e03a64c042277c464919601466d26a066efa66d1517d714cbbd78",
+    "bin/sclang": "f8f79e3f6e52bbf421af5154a4459a243ed06060782198478ff2395113dd47ce",
+    "flake.lock": "bd5d3e84b824c37045df67d2198fde2cc8f8a02341a8c13a6e531df9d290f2bd",
+    "flake.nix": "806cb6412a4d0375e85b1e88341fe515a9daf0a5afa063db70447a0693421d28",
+    "nix/runtime.nix": "f0a7ce932ea5c534c6e719a1f0cff7afb57060b4cb0d1b05a658788d855b5667",
+    "tracks/haunted-two-step/samples/private-tanzbar/rim.wav": "8e324af13b185f489a4b2e262b4916bb48b76ab546baa41fee15d801dbf9342d",
+    "tracks/haunted-two-step/samples/credits-v1.json": "f1f2d4eba5ef82d95e20874f488a88d98bd931e597704f508cc9e19ba498b429",
+    "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/arranged-notes.json": "46eee5c8f92a46adb4ab8ec33a2f075433f0c4a208fb46fc6b56aeee80e5b31c",
+    "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/guide.osc": "e4231b8b5a5633314b93ed18ca30cd427db64fdeb76832c25cfff9cc615d4e74",
+    "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/blend.wav": "d63fec19cb7d69662fc6df49dfbebbf9929e3a54b4787f4a78aa69971a998600",
+    "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/verification.json": "5447935fd4ccc2493a1ca02eded283e8beaadb9fdf55f2c542cb797d35435e24",
+    "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/verification.json": "afee9fa9e30183f852e49b53a172e5c0a2eeb0a91ed648378af83463ede6c30f",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/foundation.wav": "fe3b3c06d74d17286ccffab9d9f9a89b3e07509824878b5950f21fd815f816b5",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/sources/shaker.wav": "22f0da95e53d5585a817e1a3f29c0af4cbd8426ac0adaa21a24d1c80dc47cf39",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/sources/core.wav": "19196f82d39e1b59979d508a38d41f124b076a7c093d4e180f7c4edc08de524b",
+    "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19/platform.wav": "8def6cc7d8b536639ea845fe61b73ad4c0dbb565ba33494520fb26e79d71fcfa",
+    "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19/verification.json": "1a9910a75046b3f80ce3a1b23f0dbd731e67d4138ceee96605018ec1ef513941",
+    "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/carriage-cackle.wav": "fdf21b607479b10c07a2655e580b0b0cb6b5b47f93e1a5b14a3d85b2a373325e",
+    "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/isolated-cackle.wav": "383fdfd7e606548a53842e572f851e0c8d12f87e2872b40b275c0eacd233f1bf",
+    "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/verification.json": "f88e6cb2f585b6f9b5d9b4ef20c8310526c46bddd5a1828f0b2f3e0bf89839cd",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/verification.json": "83b4b53831fc7289c9929b89f1e490609c1fbbea25304a09fdacaaeb13bec0f1",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-full.wav": "cb2e444d5997c26729d7768e955b59f5e3964fce87f8825295bedccbc100c464",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-shared-room.wav": "8aa479ee324b0c66444411dadcbad5945b9c440d58b1688a4e2a668bedfd20e2",
+    "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-rainbow.wav": "21e4788d9bcad59106b6bca77d0984b9ad1879b85e0731110393f002689343a4"
+  },
+  "outputs": {
+    "haunted-two-step-v18-full.wav": "8c90b9abf3c233019a1de43bd7b9870636e48a43b3be56c188b9f504f3878db5",
+    "haunted-two-step-v18-full.mp3": "2d7d5fb00d6284137c96cb6b0990e2747cf01296913c7b05375369516751d5d9",
+    "theme-in-dub-and-return.wav": "5a61013a4e91697888ca4192015dfecde54a6e96ae540b84916b38728fc92abc"
+  },
+  "decoded_peak": 0.7255898714065552,
+  "edit_origin": "Own recorded track sources and original V17 laugh. Rim is the existing private Tanzbar kit item.",
+  "reference": "chat:2026-11-14-implement-full-structural-draft"
+}

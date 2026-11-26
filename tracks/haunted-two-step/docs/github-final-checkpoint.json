@@ -1,0 +1,24 @@
+{
+  "repository": "dr-neptune/supercollider-projects",
+  "branch": "codex/haunted-two-step-final-20261126",
+  "branch_url": "https://github.com/dr-neptune/supercollider-projects/tree/codex/haunted-two-step-final-20261126",
+  "checkpoint_parent": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+  "workspace_head_at_checkpoint": "cfdc871148e46e7fa5185dc2cdfea56ce594b542",
+  "decision_id": "ab4547b6962d4de48667f36969779fcd",
+  "approved_audio": {
+    "wav": {
+      "path": "tracks/haunted-two-step/renders/haunted-two-step-final.wav",
+      "sha256": "8c90b9abf3c233019a1de43bd7b9870636e48a43b3be56c188b9f504f3878db5",
+      "original": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/haunted-two-step-v18-full.wav",
+      "byte_identical": true
+    },
+    "mp3": {
+      "path": "tracks/haunted-two-step/renders/haunted-two-step-final.mp3",
+      "sha256": "2d7d5fb00d6284137c96cb6b0990e2747cf01296913c7b05375369516751d5d9",
+      "original": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/haunted-two-step-v18-full.mp3",
+      "byte_identical": true
+    }
+  },
+  "scope": "Source, credits, listening decisions and final-version evidence for Haunted Two-Step only. Audio, private kit and intermediate prints remain local. Shared main branch and index untouched.",
+  "runtime": "Parent retains V9 runtime recipe. Final V18 records exact runtime/input hashes; shared flake.nix has since changed and its V18 contents were not frozen. This is a source checkpoint, not a standalone reproduction bundle."
+}

@@ -1,5 +1,42 @@
 # Haunted Two-Step
 
+**Final version approved November 26, 2026: V18, 3:05 at 132 BPM.**
+[Listen to the final MP3](renders/haunted-two-step-final.mp3) or
+[download the 24-bit, 48 kHz stereo WAV](renders/haunted-two-step-final.wav).
+These files are byte-identical copies of the full V18 draft the user selected.
+The original run and earlier alternatives remain available.
+
+The user heard the low/high theme connection, liked this version and explicitly
+chose it as the final song. [Final-version record](docs/final-version.json)
+identifies the exact audio, listening decision, source inputs and fresh checks.
+The full arrangement, mix, transitions and ghost accents are accepted together.
+
+## Selected full song (V18)
+
+Play `renders/carriage-draft-v18-u34vbm4w/haunted-two-step-v18-full.mp3` or
+the adjacent 24-bit WAV. `theme-in-dub-and-return.wav` pairs two four-bar
+excerpts from the full master.
+
+The low F♯–D–E–C♯ at 0:44 gets a distant two-note answer. The theme returns two
+octaves higher at 2:26 over a held A, followed by the middle voice's F♯–C♯
+leap. The song includes the accepted cackle and platform space in bars 37–44,
+two cycles of 3+3+2 rim accents from 1:42, a close return at 1:57 and a stereo
+reply at 2:06. The kit rim plays twice at the beginning and once after the final
+cadence.
+
+Build from this checkout with `sketches/render-carriage-draft-v18.py` using the
+project's scientific Python and native offline runtime. The renderer uses
+retained song prints identified in the run's `inputs.json`. The written
+counterpoint is in `parts/carriage-form-v18.py`. Full-mix and decoded MP3
+checks are in `verification.json`. A separate audio check verified the marked
+note pitches, all six rim accents and the accepted cackle inside the master.
+The 185.14-second master measures −18.0 LUFS and −2.8 dBTP, confirmed again
+at finalization. Source and arrangement evidence is preserved in `docs/final-v18/`.
+Rebuilding requires the retained audio inputs and private kit; a source checkout
+alone does not contain those recordings. `score.scd` remains the historical V9
+offline exporter; use the final recordings above for the selected song and the
+V18 Python renderer for its assembled arrangement.
+
 An original **haunted two-step track at 132 BPM**, developed in eight-bar passes
 after the user chose
 haunted two-step and singled out the shuffling drums in Burial's *Archangel*.
@@ -12,13 +49,290 @@ The V4 dub effects were then accepted (“this sounds great!”), followed by V5
 filthier kick (“That sounds great!!”). The accepted eight-bar palette is now
 the basis for the compact fugue-led arrangement below.
 
-## Current full-song audition — compact96-bar arrangement
+## Historical audition — Phantom train reflections
+
+The user likes the song and wants a ghostly sense of distance. Some reverb
+reminds them of a low bitrate encode. Decision `130bd982ad3d484c9b242371ffd00e88`
+records the open question of reverb character.
+
+V15 uses bars 37–44 of the V14 development section. The original fugue body
+and effects are available separately in the V9 blend recording. Reduce the
+printed effects by 8 dB, the shared room by 9 dB and the Rainbow by 3.5 dB.
+Add a 48/75 ms stereo reflection and a 1.35 s room. Selected held-note endings
+feed two quieter echoes across the stereo field at 341 and 568 ms. All input
+audio comes from this track's existing recordings.
+
+In `renders/phantom-platform-v15-wple1f19/`, play
+`current-then-phantom-platform.wav`. Each pass is 14.55 s, with the revision at
+15.30 s. Both stereo 48 kHz PCM24 excerpts measure −17.3 LUFS after a +0.2 dB
+comparison trim. Revised peak is −3.0 dBTP. The native render includes four
+bars of preroll. Source hashes, reconstruction check and levels are in
+`verification.json`. The revision is an eight-bar audition.
+
+## Previous full mix — V14 whole-song level rebalance
+
+User reports sudden drops/gains throughout the song and asks to normalize/fix
+the mix. Decision `cb8ea46b17a34605a98754a2aed21023`, source
+`chat:2026-11-14-whole-song-sudden-drops-gains-normalize`. Whole-song level
+consistency is reopened; preserve the notes, groove and accepted warp character.
+This feedback does not separately accept the V13 dub revision.
+
+Diagnosis in V9: groove−19.33dBFS RMS, dub−28.43, development−20.04;
+simultaneous section gain changes plus thinned voicing caused a9.17dB active
+section range and10.22dB adjacent-bar jump. Arrival was−33.59dBFS RMS and the
+full kit entered abruptly. Peak normalization alone would retain those gaps.
+
+V14 re-renders the same recorded fugue/core/shaker through the retained native
+DSP with revised gain cues and180/220/300ms core/shaker/music smoothing,
+300ms FX-level smoothing. Raises arrival/dub/warp, restrains full-kit sections,
+reduces beat cutouts and the pre-return full mute. The existing kit fades up
+across the last two arrival bars on its original sample clock. No note, engine,
+rhythm pattern, pitch, filter/warp setting or sample replacement.
+
+The full audition includes the accepted V12 warp tape gesture with linked
+first-image−1.6dB/answer+1.4dB rides, and the provisional V13 gentler dub gesture.
+Those are explicit mix choices under the latest whole-song request. Original
+V12/13 files and the V9 GitHub checkpoint remain intact. Apply one constant
+master trim+1.3dB to reach−18.0LUFS; no fast AGC, limiter or blanket compression.
+
+Final run `renders/mix-levels-v14-lbuv3i3a/`, prefix
+`haunted-two-step-mix-v14-`:
+
+- `full.wav` / `full.mp3`: entire96bar/132BPM song,185.135s with natural tail.
+- `dub-boundary-before-after.wav`: bars21–28, V9→V14,0.8s gap. Revised pass
+  begins15.345s; dub doorway18.982s, dub landing22.618s. Also
+  `dub-development-before-after.wav` and `warp-boundary-before-after.wav`.
+- Reference gain+0.8dB, new mix0dB: matched by whole-song integrated loudness,
+  not separately per excerpt/section. This preserves the changed internal level
+  relationships for comparison. Stems and `three-boundaries.wav` retained.
+
+Measured V9→V14: active-section RMS span9.17→2.56dB; largest active adjacent-bar
+change10.22→3.25dB; arrival→groove bar step13.10→1.51dB; loudness range10.5→5.0LU.
+True peak−2.8dBTP. New section RMS: arrival−24.59, groove−18.86, dub−21.30,
+development−19.15, warp−20.42, return−18.74, dissolve−21.34dBFS. Numerical
+continuity targets passed; these measurements do not establish musical fit.
+
+Independent full-song verification:56 frozen/current inputs,61 actual control
+events,3 buffer loads/frees; unchanged source audio/473-note map, exact
+half-speed/return phase times, additive stems(max error6.24e−8), bounded
+transition edits,14 stereo48k float WAVs, durations/finite audio/headroom/tail,
+fresh loudness scan, MP3 decode and original V9/warp identities. Retained note
+recording used; original guide synthesis and its historical V9 tests were not
+rerun. No live/plugin/routing lifecycle change. See run
+`input-manifest.json`, `verification.json`, `checks/integration.json`.
+
+Earlier trials retained: `mix-levels-v14-zwmpqj37` failed a4.86dB warp-image
+step; `mix-levels-v14-ch9xmtum` passed active-section targets but still had
+a4.84dB arrival step. Exact reports retained. The plan draft says5.02dB for
+the latter; this is a documentation estimate error, corrected by the measured
+4.8417888684dB in `arrival-target-failure.json`. Final source snapshot preserved.
+Plan/results: `docs/mix-levels-v14-plan.md/json`; source/checkers in `sketches/`.
+Current score.scd remains the saved V9 entry; new full mix is a separate listening
+version awaiting feedback. Question: do the sections now flow without distracting
+volume jumps?
+
+## Previous audition — V13 dub continuity; V12 warp accepted
+
+User: “the warp sounds great, the into dub is maybe a bit too much of a drop.”
+Accept the specific V12 warp-fold transition (decision
+`2368c21193f64f3aadf9fe00d2733ab8`); preserve its exact audio/timing/balances.
+Reopen only the dub doorway's energy loss (decision
+`fc895872297a42bcb676eca073139818`), not the accepted V9 dub section or all
+reversal. Source `chat:2026-11-14-v12-warp-great-dub-too-much-drop`.
+
+V13 keeps more forward fugue and groove under the exact same reverse cue:
+drum floor60→92%, music10→68%, duck entry0.160→0.455s, recovery0.100→0.200s;
+reverse print5dB quieter. These related mix choices are assistant proposals.
+No note/source/engine/effect change. Same bars21–28, edit23–24 into25.
+
+Run `renders/interlude-dub-v13-audixx9w/`, prefix
+`haunted-two-step-dub-v13-`: `continuity.wav` (14.545s),
+`v12-reference.wav`, `before-after.wav` (29.891s, old→new with0.8s gap),
+`bed.wav`, `reverse-solo.wav`. Scene begins3.636s/lands7.273s per pass; revised
+pass starts15.345s in A/B. Levels matched: previous V12 at0dB, V13+0.07583dB;
+no ceiling attenuation. First interlude bar RMS+1.539dB versus previous edit
+at matched whole-passage level. Candidate peak−3.346dBFS.20ms entry/200ms
+editorial exit fade. Listening question: does this keep enough momentum?
+
+Unchanged native V12 engine compiled/rendered for this short pass;1 tape node,
+5 buffer loads/frees checked. Reference/bed playback exact; raw reverse signal
+sample-identical to V12 before gain.5 delivered48k stereo float WAVs verified
+for duration/finite non-silent audio/headroom/zero endpoints. Frozen/current
+inputs, bounded edit, seams, accepted warp and V9 score/arrangement/master
+identities checked. See run `verification.json`, `input-manifest.json`,
+`delivery-check.json`; plan/results `docs/interlude-dub-v13-plan.md/json`.
+Private own-song print rights retained from V12. No full-song integration or
+live lifecycle test; V13 is awaiting listening.
+
+## Previous audition — V12 warp accepted; dub energy revised
+
+User asks to continue the transition pieces after the harp rejection. V12 uses
+this song's accepted V9 fugue + shared-room + Rainbow prints at their existing
+relative levels. Stereo/native pitch and playback speed are preserved; the
+edits introduce reversal and fades. No new instrument or added granular,
+resonator, flutter or reverb treatment. These are assistant choices for listening.
+
+Run `renders/interlude-tape-v12-j3t2ykiy/`, filename prefix
+`haunted-two-step-tape-v12-`:
+
+- `reverse-room.wav`: bars21–28. A rising reverse print of incoming dub music
+  replaces23–24 while the drums pull back to60%; accepted dub returns at25.
+- `warp-fold.wav`: bars45–52. During47–48, one reversed outgoing bar leads to
+  half a bar forward and half a bar backward from the incoming warp. Existing
+  drums recede, then the accepted warp returns at49.
+- Matching `-reference.wav`, `-before-after.wav`, `-tape-solo.wav` and `-bed.wav`
+  files retained. Each pass is14.545s with a20ms entry/200ms editorial exit fade;
+  A/B pairs have0.8s between passes. The interlude begins3.636s into each pass,
+  handing off at7.273s. Comparison gains: reverse-room +0.08467dB, warp-fold
+  −0.00094dB; references0dB. Whole-passage RMS matched; no ceiling attenuation.
+
+One native six-channel compile/render,4 tape nodes and5 buffer loads/frees
+verified.10 delivered stereo48k float WAVs checked for duration, finite non-silent
+audio, headroom and zero endpoints. In-context peaks −3.50/−4.14dBFS. Stored
+reference/bed playback exact; changes bounded to the two-bar edits before gain
+matching.42 frozen/current input hashes,5 generated sources, edit/handoff sample
+continuity and accepted score/arrangement/master identity rechecked. See
+`verification.json`, `input-manifest.json` and `delivery-check.json` in the run.
+No main-score integration, full-song render or live lifecycle test in this pass.
+
+Plan/results: `docs/interlude-tape-v12-plan.md`, `docs/interlude-tape-v12.json`.
+Source prints/credits: `samples/interlude-tape-v12/`; these include private drum
+room spill and remain local/ignored. V9 remains the accepted GitHub checkpoint.
+V10 quality and V11 harp direction remain rejected. Listening question: do these
+full stereo edits feel more connected and substantial? Subsequent feedback
+accepts warp-fold and asks for less of a drop into dub; see V13 above.
+
+## Context boundary — this track's own direction
+
+User explicitly rejects the harp: “harp definitely does not fit here,” and
+flags possible bleed from the Orca chat. The assistant did borrow the harp
+source from separate Lattice Bloom work and let that availability steer this
+song; this was an artistic-context error. Decision
+`5343e4cec0764acd9a7f425470564fa5`, source
+`chat:2026-11-14-harp-rejected-cross-chat-context-contamination`.
+
+Accepted V9/GitHub checkpoint remains the baseline; main entry/arrangement
+still match it. V10's source/effect quality remains rejected and V11 harp
+direction is rejected. Neither is integrated. Harp source/diagnostic files
+remain as historical local alternatives; their temporary audio Git exception
+has been removed. V12 now auditions the existing song prints; no replacement
+instrument has been selected.
+
+Future musical decisions must be grounded in this chat, Haunted Two-Step and
+KOL-44. Another track's chosen instrument/Orca plan is not evidence of a
+preference here. Shared engine availability can inform implementation only
+after a musical reason from this song exists. Keep the haunted/psychedelic
+references, accepted notes/groove/mix and compact arc as the authority.
+
+## Rejected direction — recorded-harp interlude V11
+
+User says V10's idea is there, but the samples/effects are too low quality; in
+clarification explicitly answers **Both** (sources and grainy/warbly effects).
+Quality rejected, decision`a405503366de4360a3b48b8c146ef983`, source
+`chat:2026-11-14-v10-idea-there-both-sources-and-processing-low-quality`.
+Keep accepted V9 and its GitHub checkpoint; no V10 scene is integrated.
+
+V11 rebuilds only the fairground slot31–32 in the same29–36 context. It uses
+four unmodified stereo VSCO2CE harp recordings already present in the project,
+CC0/pinned440300901dfe9275fd84e0b7763af1f8443ae62e. Seven notes follow the
+fugue subject compressed into2bars, octave up so playback stays within about
+2semitones of the measured recorded roots. Original stereo, relative source
+levels and natural3.9–6.6s sample tails retained. No new plugin/library version.
+
+Run `renders/interlude-quality-v11-587vtup5/`, prefix
+`haunted-two-step-interlude-quality-v11-`:
+
+- `natural.wav`:15.545s, real recorded phrase over the fixed original ducked bed.
+- `ghosted.wav`:same source/notes, short0.75s/12ms room and quiet reversed string
+  breath into the landing. Room−18dB/reverse−20dB RMS relative to direct harp.
+- Both enter3.636s/land7.273s, same20ms entry/150ms bed exit plus1s release.
+  Natural/ghosted playback−0.1530/−0.1532dB; old reference−0.1410dB. All complete
+  contexts match RMS0.07297954. No ceiling attenuation. New peak−4.94dBFS.
+- `natural-vs-ghosted.wav`, `old-vs-rebuilt.wav`:new pass16.345s; old/new control,
+  direct strings, treated strings, room, reverse and fixed-bed stems retained.
+
+One native10-channel export/render,7 actual measured-root sampled notes and6
+buffer frees checked. Old reference/bed sample-identical; additive stems, room/
+reverse ratios, matching levels, four byte-identical44.1kHz stereo PCM16 source
+files, all note tails fitting the render and10 finite48k stereo outputs with
+headroom/quiet endings verified.49 frozen input hashes rechecked;48 current
+inputs match. One unrelated optional After renderer changed concurrently after
+the take; it is outside this studio/devShell and its frozen copy remains intact.
+First yxmxba0a pass's source-identity check compared float64 edits to float32
+stored input; actual native playback was exact. Reloading stored inputs fixes
+the check; final source/evidence belongs to587vtup5. Diagnostics retained.
+
+Sources/plan/results: `sketches/interlude-harp-v11.scd`,
+`sketches/render-interlude-quality-v11.py`, `docs/interlude-quality-v11-plan.md/json`.
+Required original samples/license/map/credits in `samples/interlude-harp-v11/`
+remain as ignored historical material; the temporary Git exception was removed
+after rejection. Existing Nix source pin reused; shared
+Lattice files untouched. No main-score integration/live test, and no claim that
+sample metadata establishes musical quality. The harp source direction was
+subsequently rejected; neither version is a candidate for integration.
+
+## Previous audition — three interlude scenes; sound quality rejected
+
+User on V9: “I really dig this.” Requests saving the current code to GitHub and
+trying interlude-style transitions inspired by psychedelic rock/folk and Olivia
+Tremor Control. V9 is now the accepted full-song checkpoint, decision
+`1123b6a2aa05417f8b9a702d3b4a4eb5`, source
+`chat:2026-11-14-v9-really-dig-save-github-try-interludes`.
+
+**Saved before new music edits:** [V9 source checkpoint ff7abf6](https://github.com/dr-neptune/supercollider-projects/commit/ff7abf64a5e775b06c34224e45c20aff271887fe),
+branch `codex/haunted-two-step-v9-checkpoint-20261114`.86 source/note/document
+files, remote SHA verified; media/private sources remain local. The isolated
+index/branch preserved the shared main checkout and unrelated local commits.
+Accepted runtime pins are frozen on that branch. Receipt and source hashes:
+`docs/github-v9-checkpoint*.json`.
+
+The band's own [Black Foliage notes](https://oliviatremorcontrol.bandcamp.com/album/black-foliage-animation-music-vol-1)
+describe reshaping song fragments into related electronic miniatures. V10 tries
+that connection using this track's stems and an existing CC0 latch, keeping
+96bars and the accepted V9 score/master intact. No artist recording sampled.
+Assistant choices below await listening; no main-score integration yet.
+
+Final run `renders/interludes-v10-ccgc2iwx/`, with filename prefix
+`haunted-two-step-interludes-v10-`:
+
+- `reverse-postcard.wav`:14.545s, bars21–28. A backwards octave-up subject grows
+  into a little room during23–24, then lands in the dub section25.
+- `pocket-fairground.wav`:14.545s, bars29–36. During31–32, slosh excites tuned
+  F#minor7 resonators, with octave-related subject grains and quiet latch clicks;
+  development33 arrives as the room opens.
+- `tape-trapdoor.wav`:14.545s, bars45–52. During47–48, the kit slows/darkens,
+  a reversed subject halo hangs behind it, then the accepted warp49 arrives.
+- In each preview the scene starts3.636s and the handoff7.273s.20ms entry and
+  150ms edited exit. Candidate playback compensation+0.376/−0.141/+0.503dB;
+  each reference0dB. Separate matched references and before/after files retained.
+- `three-scenes.wav`:45.236s montage; scenes' passages start0/15.345/30.691s.
+- `full-alternative.wav`:185.135s, all three in context. Original reference,
+  ducked bed and scene-only stems retained, no common ceiling attenuation.
+
+One native10-channel render/export. Actual three nodes/scene times, six buffer
+loads/frees, reference sample identity, bounded windows/releases, source/return
+levels and45 frozen/current input hashes checked. Independent delivery checks
+verify14 stereo48k finite non-silent WAVs, additive stems, matched previews,
+headroom/clean full ending and unchanged checkpoint score/note/master. Full
+alternative peak−3.184dBFS. First qlpe1miw pass rendered but timing checks
+caught control-block-early scene output; OffsetOut corrected sample placement.
+Failed raw/source/logs preserved; final evidence belongs to ccgc2iwx.
+
+Sources/plan/results: `sketches/interlude-scenes-v10.scd`,
+`sketches/render-interludes-v10.py`, `docs/interludes-v10-plan.md/json`.
+Generated short snippets and credits remain locally under
+`samples/interludes-v10/` and frozen in run. Native existing UGens only; no
+new engine/library, runtime-framework change, live test or musical acceptance
+of these scenes is claimed. Listening question: which interludes should we keep?
+
+## Accepted full song — compact V9 checkpoint
 
 User approved the compact form and instructed “Let's make it happen,” decision
 `c925da4387464fd7895a2fe47ac0baf9`, source
 `chat:2026-11-14-compact96-form-approved-build`. The first realization now uses
-the accepted notes, dirty/slosh groove and V8 ghostly blend throughout. Exact
-section weights, edits and warp treatment are assistant choices for listening.
+the accepted notes, dirty/slosh groove and V8 ghostly blend throughout. User
+subsequently accepted this realization (“I really dig this”); it is the saved
+baseline for the interlude auditions above.
 
 Final run `renders/compact-song-v9-_5b9ix4g/`:
 
@@ -74,10 +388,10 @@ is `sketches/render-compact-song-v9.py`; independent checker is adjacent.
 Approved design/plan and current results are `docs/compact-song-v9-*` and
 `docs/compact-song-v9.json`. Prepared rhythm sources/credits are retained in
 `samples/compact-v9/` and frozen in the run; restricted derivatives stay local
-and ignored. No new engine/sample acquisition, runtime or Emacs change, commit
-or merge. Previous full drafts and listening passes remain intact.
+and ignored. No new engine/sample acquisition, runtime or Emacs change. The
+later source checkpoint is linked above; previous drafts and passes remain intact.
 
-**Listening question:** does the warp make the return land with enough lift?
+Listening response: “I really dig this”; save V9 and try local interlude scenes.
 
 ## Previous stage — whole-song structure discussion
 

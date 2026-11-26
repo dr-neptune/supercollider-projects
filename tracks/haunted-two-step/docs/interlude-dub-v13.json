@@ -1,0 +1,114 @@
+{
+  "created_utc": "2026-11-14T20:29:28.253195+00:00",
+  "run": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w",
+  "source_reference": "chat:2026-11-14-v12-warp-great-dub-too-much-drop",
+  "checkpoint_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+  "bpm": 132,
+  "bars": [
+    21,
+    28
+  ],
+  "interlude_seconds": 3.6363636363636362,
+  "handoff_seconds": 7.2727272727272725,
+  "editorial_fades_seconds": [
+    0.02,
+    0.2
+  ],
+  "changes": {
+    "drums_floor": [
+      0.6,
+      0.92
+    ],
+    "forward_music_floor": [
+      0.1,
+      0.68
+    ],
+    "duck_entry_seconds": [
+      0.16,
+      0.45454545454545453
+    ],
+    "recovery_seconds": [
+      0.1,
+      0.2
+    ],
+    "reverse_gain_change_db": -5
+  },
+  "reverse_signal_identical_before_gain": true,
+  "native_reference_and_bed_exact": true,
+  "scene_gain_db": 7.957692189684316,
+  "comparison_gain_db": {
+    "reference": 0.0,
+    "candidate": 0.07583274230312186
+  },
+  "first_interlude_bar_rms_change_db": 1.5387414947522995,
+  "edit_boundary_deltas": [
+    {
+      "seconds": 3.6363636363636362,
+      "adjacent_sample_delta": 0.021398443644332667
+    },
+    {
+      "seconds": 7.2727272727272725,
+      "adjacent_sample_delta": 0.0026239158095342
+    }
+  ],
+  "actual_tape_nodes": 1,
+  "buffer_allocations_frees": 5,
+  "frozen_input_count": 48,
+  "accepted_warp_sha256": "59ed0d84c81ac56e98286d25be94ea33bad27e7ab03cef661686bcf755f6500d",
+  "accepted_v9_master_sha256": "519c1731ab1972996b44f0bd9b77fba6d683cb025e86a4cfae4d0842249c55b4",
+  "all_frozen_and_current_inputs_match": true,
+  "outputs": {
+    "haunted-two-step-dub-v13-continuity.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-continuity.wav",
+      "sha256": "23474326301d3bf7c48ae15f7d54677d7849b7b3bb2dda030a05eee33a0a21b8",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.34571817533021,
+      "rms_dbfs": -21.763362614376092
+    },
+    "haunted-two-step-dub-v13-v12-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-v12-reference.wav",
+      "sha256": "8bf1957f1b864d383762b59144bfd21810835a1bdc06fc7a73431ae127c570ee",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.497595313288657,
+      "rms_dbfs": -21.763362614289804
+    },
+    "haunted-two-step-dub-v13-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-before-after.wav",
+      "sha256": "171ea16ca450ca6c1bb2ef298303f453021390b3cb4144d10cde25fb38f81a86",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.34571817533021,
+      "rms_dbfs": -21.881180889544613
+    },
+    "haunted-two-step-dub-v13-bed.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-bed.wav",
+      "sha256": "8cf8fa238fe4ee9d1449696cfc15cccb0fdb5926630d13f2804cf06a0d692fed",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.5064335688643435,
+      "rms_dbfs": -22.175041088073225
+    },
+    "haunted-two-step-dub-v13-reverse-solo.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-reverse-solo.wav",
+      "sha256": "657d3e1ecb1d80e8542f5b05b7fbcf0c8d0df3e054b15cfe0a8bd3d251815ec5",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -14.07904595652898,
+      "rms_dbfs": -32.01777795299743
+    }
+  },
+  "logs": {
+    "dub-language.log": "2b4338f0190454bad99bde1718b2055cd5c1b3d61431765d70d450cf957e4148",
+    "dub-render.log": "197d513a004cfbb47a651fea23ebc8e75727b22e3947780e5e1d925b3a974a56"
+  },
+  "credits": "Same V12 own-song stereo prints and rights; source-credits.json retained from V12. No new source/library.",
+  "scope": "One six-channel native offline compile/render of eight bars. Buffer/event/source/audio/level/continuity checks. V12 warp preserved; no full-song integration or live lifecycle test.",
+  "musical_status": "V12 warp accepted. V12 dub energy drop rejected; V13 continuity revision awaits listening."
+}

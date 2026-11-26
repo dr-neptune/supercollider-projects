@@ -1,0 +1,16 @@
+{
+  "library": "VSCO2CE",
+  "publisher": "Versilian Studios / Sam Gossner, Simon Dalzell; cutting Elan Hickler",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "license": "CC0-1.0",
+  "source": "Existing pinned four stereo recordings from Lattice Bloom; unmodified byte copies.",
+  "map": "Measured root Hz, maximum2semitone nominal transposition; natural stereo/tails retained.",
+  "processing": "Native stereo PlayBuf; gentle70Hz/8.5k filters. No new plugin/library version.",
+  "sample_hashes": {
+    "KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+    "KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+    "KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+    "KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2"
+  },
+  "status": "Audition only; target-track musical fit pending."
+}

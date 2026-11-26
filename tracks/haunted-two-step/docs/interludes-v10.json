@@ -1,0 +1,236 @@
+{
+  "created_utc": "2026-11-14T18:51:15.773635+00:00",
+  "run": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx",
+  "source_reference": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+  "checkpoint_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+  "bpm": 132,
+  "bars": 96,
+  "scenes": [
+    {
+      "name": "reverse-postcard",
+      "bar": 22,
+      "preview": 20,
+      "synth": "htsReversePostcardV10",
+      "duck": 0.56,
+      "target_db": -3,
+      "start_seconds": 40.35,
+      "end_seconds": 43.986363636363635,
+      "effect_gain_db": 7.1946714539043635,
+      "actual_effect_vs_reference_rms_db": -3.0000000000000018,
+      "preview_start_seconds": 36.71363636363636,
+      "interlude_in_preview_seconds": 3.6363636363636362,
+      "handoff_in_preview_seconds": 7.2727272727272725,
+      "comparison_gain_db": {
+        "reference": 0.0,
+        "candidate": 0.37633847073998894
+      }
+    },
+    {
+      "name": "pocket-fairground",
+      "bar": 30,
+      "preview": 28,
+      "synth": "htsPocketFairgroundV10",
+      "duck": 0.45,
+      "target_db": 1,
+      "start_seconds": 54.89545454545455,
+      "end_seconds": 58.53181818181818,
+      "effect_gain_db": -7.282109310080571,
+      "actual_effect_vs_reference_rms_db": 0.9999999999999976,
+      "preview_start_seconds": 51.25909090909091,
+      "interlude_in_preview_seconds": 3.6363636363636362,
+      "handoff_in_preview_seconds": 7.2727272727272725,
+      "comparison_gain_db": {
+        "reference": 0.0,
+        "candidate": -0.14100510231742994
+      }
+    },
+    {
+      "name": "tape-trapdoor",
+      "bar": 46,
+      "preview": 44,
+      "synth": "htsTapeTrapdoorV10",
+      "duck": 0.4,
+      "target_db": -3,
+      "start_seconds": 83.98636363636363,
+      "end_seconds": 87.62272727272727,
+      "effect_gain_db": 18.067057926234195,
+      "actual_effect_vs_reference_rms_db": -2.9999999999999987,
+      "preview_start_seconds": 80.35,
+      "interlude_in_preview_seconds": 3.6363636363636362,
+      "handoff_in_preview_seconds": 7.2727272727272725,
+      "comparison_gain_db": {
+        "reference": 0.0,
+        "candidate": 0.5026945233659511
+      }
+    }
+  ],
+  "outputs": {
+    "haunted-two-step-interludes-v10-full-alternative.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-full-alternative.wav",
+      "sha256": "66fb0052048b443e2edc76bcf4dcd1574173b29b22dd17b7bfbee9344a4e61a4",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6930940747261047,
+      "peak_dbfs": -3.1841562785697706,
+      "edited_exit_seconds": null
+    },
+    "haunted-two-step-interludes-v10-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-reference.wav",
+      "sha256": "4bd05cf33898256ff254e449cbf35f98914bc1b427fdb14e210b900b1480af62",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6930940747261047,
+      "peak_dbfs": -3.1841562785697706,
+      "edited_exit_seconds": null
+    },
+    "haunted-two-step-interludes-v10-new-scenes.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-new-scenes.wav",
+      "sha256": "156635d0e25fd4906acb6281bdafb4a970eda3852e3c2a03eaf5bb6dca3a0fc3",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.42128807306289673,
+      "peak_dbfs": -7.50841671712082,
+      "edited_exit_seconds": null
+    },
+    "haunted-two-step-interludes-v10-ducked-bed.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-ducked-bed.wav",
+      "sha256": "10579d71ba83391b613184efa3a34f4ecd0d42a6b877f47e421b1491c26fc79f",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6930940747261047,
+      "peak_dbfs": -3.1841562785697706,
+      "edited_exit_seconds": null
+    },
+    "haunted-two-step-interludes-v10-reverse-postcard.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-reverse-postcard.wav",
+      "sha256": "57a1c34f519ab49728ebffbf2466593683e8b9bb914fc5ebf201b80c8dfd3579",
+      "seconds": 14.5454375,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6913589835166931,
+      "peak_dbfs": -3.2059277912370816,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-reverse-postcard-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-reverse-postcard-reference.wav",
+      "sha256": "68b021a43ce55b92649dd50040bfc18f43daa44229ea47f6760fa3871d6a35cf",
+      "seconds": 14.5454375,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6833450794219971,
+      "peak_dbfs": -3.3071985693470216,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-reverse-postcard-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-reverse-postcard-before-after.wav",
+      "sha256": "f78ab49ecb3046c07d2a779cf7fbe72cd6b9f9a40263fec23ff9cbb366c3a0d7",
+      "seconds": 29.890875,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6913589835166931,
+      "peak_dbfs": -3.2059277912370816,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-pocket-fairground.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-pocket-fairground.wav",
+      "sha256": "04619fe544c9cbb9e1dfb5d6ff6d361fafaea8d35b9117076f9d4060fbae3a08",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.567227303981781,
+      "peak_dbfs": -4.924857443551277,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-pocket-fairground-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-pocket-fairground-reference.wav",
+      "sha256": "966d3653edfffcc92f29522b957defb4994a88b72bea465f668f90231635311a",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5765107274055481,
+      "peak_dbfs": -4.783852143458855,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-pocket-fairground-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-pocket-fairground-before-after.wav",
+      "sha256": "3e3483706964280a5e7c559e5f607510cfecf27da9ac054fa2ce87747102d32f",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5765107274055481,
+      "peak_dbfs": -4.783852143458855,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-tape-trapdoor.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-tape-trapdoor.wav",
+      "sha256": "38f9edb614ea1bf4a6a8fb67a8a798ed6931996d5784e308720e060a767901ad",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6577336192131042,
+      "peak_dbfs": -3.6389991833231843,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-tape-trapdoor-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-tape-trapdoor-reference.wav",
+      "sha256": "420c29708b50edf4bb917dc8189a47d5a63d4780e2bd05835d794a88bbff24e4",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.620747983455658,
+      "peak_dbfs": -4.14169365215754,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-tape-trapdoor-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-tape-trapdoor-before-after.wav",
+      "sha256": "14ff62412c3871503347304de605771dc4405dacd5bb1e9f272d22971a78cc00",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6577336192131042,
+      "peak_dbfs": -3.6389991833231843,
+      "edited_exit_seconds": 0.15
+    },
+    "haunted-two-step-interludes-v10-three-scenes.wav": {
+      "path": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-three-scenes.wav",
+      "sha256": "701ef2cd12b5756108302d90ff85a1373c24440757240179777a755d62bc8c34",
+      "seconds": 45.236354166666665,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.6913589835166931,
+      "peak_dbfs": -3.2059277912370816,
+      "edited_exit_seconds": 0.15
+    }
+  },
+  "common_ceiling_db": 0.0,
+  "original_reference_audio_identical": true,
+  "changes_bounded_to_declared_scenes_and_releases": true,
+  "preserved_score_entry_and_fugue_artifacts": true,
+  "source_hashes_unchanged": true,
+  "actual_scene_nodes": 3,
+  "buffer_allocations_frees": 6,
+  "logs": {
+    "scenes-language.log": "7c5361db3d6f50105f730fa1fcb9b79042c86e7105613cb3435920e8716989b8",
+    "scenes-render.log": "14b10a84e3d394dbf6fa6e4015c3804ba70e5dd9ca61359cc7f8c6476b84dcdc"
+  },
+  "scope": "One native10-channel offline render/export; exact reference, scene timing/routing, source/hash/audio/level checks. Main V9 score/master protected; new full alternative is not integrated or accepted.",
+  "musical_status": "V9 accepted and saved to GitHub; three interlude scene auditions await listening.",
+  "credits": {
+    "source_reference": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+    "preparations_db": {
+      "reverse": 5.6572453489368915,
+      "grain": 5.830893386846377,
+      "slosh": 22.44047820572402,
+      "tape": 0.8901975436855624
+    },
+    "sources": "Accepted V9 native-fugue/core/shaker stems; existing credited CC0 latch.",
+    "rights": "Original transformed fugue/shaker; restricted drum derivatives remain local/ignored. Latch is CC0. No artist recordings sampled.",
+    "sample_paths": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/sources"
+  },
+  "independent_delivery_check": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/delivery-check.json",
+  "source_samples": "tracks/haunted-two-step/samples/interludes-v10"
+}

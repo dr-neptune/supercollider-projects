@@ -1,0 +1,239 @@
+{
+  "created_utc": "2026-11-14T19:18:58.618359+00:00",
+  "run": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5",
+  "source_reference": "chat:2026-11-14-v10-idea-there-both-sources-and-processing-low-quality",
+  "source_passage": "Same bars29\u201336, recorded phrase in31\u201332;1s extra release",
+  "notes": [
+    {
+      "seconds": 3.6363636363636362,
+      "source_subject_beat": 0,
+      "midi": 78,
+      "source": "KSHarp_G5_mf.wav",
+      "buffer": 3,
+      "rate": 0.9468153582717196,
+      "source_seconds": 5.950861678004535,
+      "amp": 0.85,
+      "source_root_hz": 781.5556
+    },
+    {
+      "seconds": 4.318181818181818,
+      "source_subject_beat": 3,
+      "midi": 85,
+      "source": "KSHarp_D6_mf.wav",
+      "buffer": 5,
+      "rate": 0.9475708078859174,
+      "source_seconds": 3.898548752834467,
+      "amp": 0.68,
+      "source_root_hz": 1170.0767
+    },
+    {
+      "seconds": 4.545454545454545,
+      "source_subject_beat": 4,
+      "midi": 83,
+      "source": "KSHarp_B5_mf.wav",
+      "buffer": 4,
+      "rate": 1.00494012479895,
+      "source_seconds": 4.416167800453515,
+      "amp": 0.72,
+      "source_root_hz": 982.9109
+    },
+    {
+      "seconds": 5.0,
+      "source_subject_beat": 6,
+      "midi": 81,
+      "source": "KSHarp_G5_mf.wav",
+      "buffer": 3,
+      "rate": 1.1259595606505794,
+      "source_seconds": 5.950861678004535,
+      "amp": 0.75,
+      "source_root_hz": 781.5556
+    },
+    {
+      "seconds": 5.909090909090908,
+      "source_subject_beat": 10,
+      "midi": 85,
+      "source": "KSHarp_D6_mf.wav",
+      "buffer": 5,
+      "rate": 0.9475708078859174,
+      "source_seconds": 3.898548752834467,
+      "amp": 0.62,
+      "source_root_hz": 1170.0767
+    },
+    {
+      "seconds": 6.136363636363637,
+      "source_subject_beat": 11,
+      "midi": 76,
+      "source": "KSHarp_E5_mf.wav",
+      "buffer": 2,
+      "rate": 1.0066277257461627,
+      "source_seconds": 6.6413832199546485,
+      "amp": 0.7,
+      "source_root_hz": 654.91452
+    },
+    {
+      "seconds": 6.363636363636363,
+      "source_subject_beat": 12,
+      "midi": 78,
+      "source": "KSHarp_G5_mf.wav",
+      "buffer": 3,
+      "rate": 0.9468153582717196,
+      "source_seconds": 5.950861678004535,
+      "amp": 0.9,
+      "source_root_hz": 781.5556
+    }
+  ],
+  "source_family": "Recorded stereo harp",
+  "source_artifacts_unchanged": true,
+  "old_reference_and_bed_identical": true,
+  "processing": {
+    "room_t60": 0.75,
+    "predelay": 0.012,
+    "room_rms_relative_direct_db": -18,
+    "reverse_rms_relative_direct_db": -20,
+    "room_calibration_db": -18.56072685784538,
+    "reverse_calibration_db": -6.901571047352744
+  },
+  "gains_db": {
+    "natural_scene": 11.754893607262623,
+    "treated_scene": 11.360950147227229,
+    "old_playback": -0.14100510231742994,
+    "natural_playback": -0.1529977651378526,
+    "ghosted_playback": -0.15316343295978488,
+    "ceiling": 0.0
+  },
+  "matched_rms": {
+    "old": 0.07297954242759619,
+    "natural": 0.07297954242759619,
+    "ghosted": 0.07297954242759619
+  },
+  "scene_start_seconds": 3.6363636363636362,
+  "handoff_seconds": 7.2727272727272725,
+  "comparison_second_pass_seconds": 16.345458333333333,
+  "outputs": {
+    "haunted-two-step-interlude-quality-v11-old.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-old.wav",
+      "sha256": "2fa5a787449c71f26e8cf1b7c27288e13bb03d3c49f7d6627ded5c599915eb6e",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.567227303981781,
+      "peak_dbfs": -4.924857443551277,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-interlude-quality-v11-natural.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-natural.wav",
+      "sha256": "91c6bcb147a925da85cbbb6be4f0b3b53e40c20f9d66aa9a9392795763897127",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5661452412605286,
+      "peak_dbfs": -4.94144277601476,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-interlude-quality-v11-ghosted.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-ghosted.wav",
+      "sha256": "2f5ca397b846b015fa991f6e8e3f84eeab0694adbe3d33d982f66100055a9d30",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5661294460296631,
+      "peak_dbfs": -4.941685112319996,
+      "ending_peak": 1.2596497178662958e-09
+    },
+    "haunted-two-step-interlude-quality-v11-dry-strings.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-dry-strings.wav",
+      "sha256": "38da6a9818d5bd4104049d5995b17d1273ae28bdd0c3e1271cd41c198924ab85",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4498652517795563,
+      "peak_dbfs": -6.938351021027542,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-interlude-quality-v11-new-room.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-new-room.wav",
+      "sha256": "ce77cd46f8d25c18807181824e5a2b8325108506a2e2bee304fc7ff61f4851ff",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.037918951362371445,
+      "peak_dbfs": -28.42287362912287,
+      "ending_peak": 1.2596497178662958e-09
+    },
+    "haunted-two-step-interlude-quality-v11-reverse-breath.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-reverse-breath.wav",
+      "sha256": "c03309e70252ea9ca4ecafc55bb1919f81f467c9b513ac28f49fdaf5300d1bee",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.09781498461961746,
+      "peak_dbfs": -20.19189218050231,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-interlude-quality-v11-fixed-bed.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-fixed-bed.wav",
+      "sha256": "391367e1eb8773f299be203bb6d474ec2168783d7d87242b89e0fa86471a25f7",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5664339065551758,
+      "peak_dbfs": -4.93701515618656,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-interlude-quality-v11-treated-strings.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-treated-strings.wav",
+      "sha256": "199692d68826959f5bcf22c610b7f535aa19ff22be1de0b45a6508590f604c24",
+      "seconds": 15.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.4534665048122406,
+      "peak_dbfs": -6.869095729407285,
+      "ending_peak": 1.2596497178662958e-09
+    },
+    "haunted-two-step-interlude-quality-v11-old-vs-rebuilt.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-old-vs-rebuilt.wav",
+      "sha256": "acca7b5dd884e27f3d3545279a3979a7fccafe00d575eba1cd9c5ea037d6e44e",
+      "seconds": 31.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.567227303981781,
+      "peak_dbfs": -4.924857443551277,
+      "ending_peak": 1.2596497178662958e-09
+    },
+    "haunted-two-step-interlude-quality-v11-natural-vs-ghosted.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-natural-vs-ghosted.wav",
+      "sha256": "e5c94830aefab7b12a9e2c56b8f9ca69f529657a7e0e3abfff571bf74eb1c201",
+      "seconds": 31.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak": 0.5661452412605286,
+      "peak_dbfs": -4.94144277601476,
+      "ending_peak": 1.2596497178662958e-09
+    }
+  },
+  "source_hashes_unchanged_at_verification": true,
+  "credits": {
+    "library": "VSCO2CE",
+    "publisher": "Versilian Studios / Sam Gossner, Simon Dalzell; cutting Elan Hickler",
+    "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+    "license": "CC0-1.0",
+    "source": "Existing pinned four stereo recordings from Lattice Bloom; unmodified byte copies.",
+    "map": "Measured root Hz, maximum2semitone nominal transposition; natural stereo/tails retained.",
+    "processing": "Native stereo PlayBuf; gentle70Hz/8.5k filters. No new plugin/library version.",
+    "sample_hashes": {
+      "KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+      "KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+      "KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+      "KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2"
+    },
+    "status": "Audition only; target-track musical fit pending."
+  },
+  "logs": {
+    "harp-language.log": "39af5fa0cb5083f9ff9d20403cab9bc591d8f7019ad2186553aa459ef1f2ec06",
+    "harp-render.log": "a8cb9ed6291f0f7e8d4d6fbb896f573fb99571334d61dd72ac3a95d8d5160f24"
+  },
+  "scope": "One native10-channel render/export with7 sampled notes, exact old context/bed, source/rate/buffer/audio/hash checks. Short quality audition only, main V9/master/GitHub checkpoint unchanged.",
+  "musical_status": "V10 source/effect quality rejected by user; recorded-source and restrained-processing V11 await listening.",
+  "delivery_check": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/delivery-check.json",
+  "current_input_note": "Optional After renderer edited after this take; not part of studio/devShell. Frozen snapshot intact; all target/runtime entry/audio/code inputs match."
+}

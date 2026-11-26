@@ -1,37 +1,21 @@
 {
   "schema_version": 1,
   "track": "haunted-two-step",
-  "updated_at": "2026-11-14T18:25:00.261015+00:00",
+  "updated_at": "2026-11-26T19:43:04.248085+00:00",
   "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-  "stage": "Compact96-bar full song rendered and checked; first arrangement listening pending",
+  "stage": "Final V18 selected by user — 2026-11-26",
   "accepted_checkpoint": {
-    "run": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o",
-    "preview": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-mix.wav",
-    "audio_sha256": "bb3022f748bcce9f0a6c0c68e13eea740126ee1160a3ee1e636621b9fa8ff0f2",
-    "decision_id": "ea52f7b362a1430eb0a295c6a5c78939",
-    "source_reference": "chat:2026-11-14-v8-much-better-whole-song-excitement",
-    "scope": "User accepts improved blend as current eight-bar basis; whole-song integration unperformed.",
-    "audio": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-mix.wav",
-    "source": "chat:2026-11-14-v8-much-better-whole-song-excitement",
-    "summary": "V8 ghostly blend/lower fugue, accepted notes/basic sound, dirty/slosh groove and approved96-bar compact form. New full-song realization awaits listening."
+    "summary": "Final full V18 song accepted, including low/high theme connection, arrangement, mix and ghost accents. Exact approved audio preserved.",
+    "run": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w",
+    "audio": "tracks/haunted-two-step/renders/haunted-two-step-final.wav",
+    "audio_sha256": "8c90b9abf3c233019a1de43bd7b9870636e48a43b3be56c188b9f504f3878db5",
+    "preview": "tracks/haunted-two-step/renders/haunted-two-step-final.mp3",
+    "source": "chat:2026-11-26-v18-connection-liked-finalize",
+    "decision_id": "ab4547b6962d4de48667f36969779fcd",
+    "verification": "tracks/haunted-two-step/docs/final-version.json",
+    "status": "final — user selected"
   },
-  "active_experiment": {
-    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-    "summary": "First approved96-bar arrangement: arrival/groove/dub/development/warp/return/dissolve, using accepted fugue and V8 ghostly palette. Native full song and actual-master excerpt checked; musical realization pending listening.",
-    "run": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g",
-    "preview": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.wav",
-    "listening_copy": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.mp3",
-    "transition_preview": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-warp-return.wav",
-    "full_seconds": 185.13545833333333,
-    "warp_full_seconds": 87.62272727272726,
-    "return_full_seconds": 116.71363636363635,
-    "warp_excerpt_seconds": 7.2727272727272725,
-    "return_excerpt_seconds": 36.36363636363637,
-    "source_reference": "chat:2026-11-14-compact96-form-approved-build",
-    "integration_check": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/checks/integration.json",
-    "master_gain_db": 0.011283863833757271,
-    "scope": "Full native96-bar arrangement/render and independent actual-score/source/audio checks passed; no live/Emacs or unsupported studio tier claim."
-  },
+  "active_experiment": null,
   "preserved_choices": {
     "style-reference": {
       "id": "57d8b0d68e1e490ea2b1d9f6c335390c",
@@ -169,10 +153,58 @@
       "verdict": "accepted",
       "note": "User on compact V9: I really dig this. Requests saving the current code version to GitHub, then trying psychedelic-rock/folk-style transition interludes inspired by Olivia Tremor Control. Accept current96-bar full-song realization as the checkpoint; keep its groove, notes, mix and warp/return while auditioning local interlude alternatives.",
       "source": "chat:2026-11-14-v9-really-dig-save-github-try-interludes"
+    },
+    "interlude-warp": {
+      "id": "2368c21193f64f3aadf9fe00d2733ab8",
+      "timestamp": "2026-11-14T20:27:46.380264+00:00",
+      "dimension": "interlude-warp",
+      "verdict": "accepted",
+      "note": "User on V12: the warp sounds great. Accept the specific warp-fold transition in renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold.wav (context45–52, edit47–48 into49); preserve sound/timing/balances. Local transition acceptance; no full-song integration has occurred. Custom native audition, no studio-run manifest.",
+      "source": "chat:2026-11-14-v12-warp-great-dub-too-much-drop"
+    },
+    "ghost-laugh-placement": {
+      "id": "95107e63a1154b62a529fa9e18e7af64",
+      "timestamp": "2026-11-15T01:30:23.939376+00:00",
+      "dimension": "ghost-laugh-placement",
+      "verdict": "accepted",
+      "note": "User says the V16 laugh sits nicely. Retain the two positions and their subtle balance while auditioning a more game-like ghost cackle, citing Game Boy Color and the Phantom Train scene from FFVI.",
+      "source": "chat:2026-11-14-v16-sits-nicely-ffvi-phantom-train"
+    },
+    "ghost-laugh-character": {
+      "id": "4c322ea513864351a6bd3aeb4c89f849",
+      "timestamp": "2026-11-15T01:33:40.193731+00:00",
+      "dimension": "ghost-laugh-character",
+      "verdict": "accepted",
+      "note": "User says “sounds great!” about the V17 carriage cackle in bars 37–44 and asks what to add or remove across the song. Keep this laugh and its prior placement/level. Whole-song refinements are proposals for discussion.",
+      "source": "chat:2026-11-14-v17-sounds-great-whole-song-ideas"
+    },
+    "structural-preference": {
+      "id": "d26be20bed7f4eb08d8af2cebf877c18",
+      "timestamp": "2026-11-15T01:35:54.482930+00:00",
+      "dimension": "structural-preference",
+      "verdict": "accepted",
+      "note": "User likes the earlier whole-song suggestions and says they have always liked intricate parts and contrasting segments. This establishes a structural preference for this track. The specific new sections and rewrites are open for discussion.",
+      "source": "chat:2026-11-14-intricate-parts-contrasting-segments"
+    },
+    "structural-draft-direction": {
+      "id": "9bc87cd1d3b9455691b75a46e431e21d",
+      "timestamp": "2026-11-15T01:39:16.587012+00:00",
+      "dimension": "structural-draft-direction",
+      "verdict": "accepted",
+      "note": "User likes the structural ideas and asks for a full-song draft with all of them implemented. Build the low/high dub theme and fugue answer, 3+3+2 warp, close return, opening/closing knocks and accepted ghost accents. Listening will decide the realization.",
+      "source": "chat:2026-11-14-implement-full-structural-draft"
+    },
+    "full-song-final-version": {
+      "id": "ab4547b6962d4de48667f36969779fcd",
+      "timestamp": "2026-11-26T19:41:41.181002+00:00",
+      "dimension": "full-song-final-version",
+      "verdict": "accepted",
+      "note": "User: yes, I can hear the connection! I really like this version — can you finalize this version as the one we are going with? Accepts the complete V18 realization, including the low-to-high theme connection, arrangement, mix and ghost accents. Select the exact existing WAV/MP3 in tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w as the final version; preserve its audio unchanged.",
+      "source": "chat:2026-11-26-v18-connection-liked-finalize"
     }
   },
-  "pending_question": "Does the warp make the return land with enough lift?",
-  "next_action": "Collect full-song/warp-return listening feedback before revising the first arrangement. Preserve approved compact form and accepted notes/groove/slosh/ghostly blend; exact section weights and edits can be adjusted from listening.",
+  "pending_question": null,
+  "next_action": "Use the final V18 recording as the chosen song. Further musical revisions require new listening direction.",
   "provenance": "Created from the explicit current-chat eight-bar request and actual rendered evidence. No musical acceptance of the take inferred.",
   "latest_observations": {
     "style-reference": {
@@ -343,6 +375,94 @@
       "verdict": "accepted",
       "note": "User on compact V9: I really dig this. Requests saving the current code version to GitHub, then trying psychedelic-rock/folk-style transition interludes inspired by Olivia Tremor Control. Accept current96-bar full-song realization as the checkpoint; keep its groove, notes, mix and warp/return while auditioning local interlude alternatives.",
       "source": "chat:2026-11-14-v9-really-dig-save-github-try-interludes"
+    },
+    "interlude-source-effects-quality": {
+      "id": "a405503366de4360a3b48b8c146ef983",
+      "timestamp": "2026-11-14T19:09:01.793102+00:00",
+      "dimension": "interlude-source-effects-quality",
+      "verdict": "rejected",
+      "note": "User: the idea is there, but interlude samples/effects are too low quality to work well. In focused clarification explicitly answers Both (source sounds and grainy/warbly processing). Preserve the interlude concept and accepted V9 song; replace the exposed guide-tone/granular/resonator miniature with a richer recorded-source audition and lighter processing. No V10 interlude accepted.",
+      "source": "chat:2026-11-14-v10-idea-there-both-sources-and-processing-low-quality"
+    },
+    "interlude-source-direction": {
+      "id": "5343e4cec0764acd9a7f425470564fa5",
+      "timestamp": "2026-11-14T20:04:40.293322+00:00",
+      "dimension": "interlude-source-direction",
+      "verdict": "rejected",
+      "note": "User: harp definitely does not fit here, thinks info is leaking from the Orca chat. Reject the harp direction. Assistant acknowledges borrowing it from separate Lattice Bloom shared files and letting availability/context from that work steer this song. Future musical choices must be justified by this chat and Haunted Two-Step evidence; another song’s instrument preference is not a preference here. Keep accepted V9 checkpoint; V10 source/effect quality still rejected. No new replacement source chosen.",
+      "source": "chat:2026-11-14-harp-rejected-cross-chat-context-contamination"
+    },
+    "interlude-warp": {
+      "id": "2368c21193f64f3aadf9fe00d2733ab8",
+      "timestamp": "2026-11-14T20:27:46.380264+00:00",
+      "dimension": "interlude-warp",
+      "verdict": "accepted",
+      "note": "User on V12: the warp sounds great. Accept the specific warp-fold transition in renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold.wav (context45–52, edit47–48 into49); preserve sound/timing/balances. Local transition acceptance; no full-song integration has occurred. Custom native audition, no studio-run manifest.",
+      "source": "chat:2026-11-14-v12-warp-great-dub-too-much-drop"
+    },
+    "interlude-dub-continuity": {
+      "id": "fc895872297a42bcb676eca073139818",
+      "timestamp": "2026-11-14T20:27:46.516174+00:00",
+      "dimension": "interlude-dub-continuity",
+      "verdict": "rejected",
+      "note": "User on V12: the into dub is maybe a bit too much of a drop. Revise energy loss in renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room.wav (23–24 into25), retaining the song palette/notes/groove. Does not reject the warp, all reversal or accepted V9 dub section. Custom native audition, no studio-run manifest.",
+      "source": "chat:2026-11-14-v12-warp-great-dub-too-much-drop"
+    },
+    "whole-song-level-consistency": {
+      "id": "cb8ea46b17a34605a98754a2aed21023",
+      "timestamp": "2026-11-14T20:42:54.036395+00:00",
+      "dimension": "whole-song-level-consistency",
+      "verdict": "rejected",
+      "note": "User reports consistent weirdness across the entire song: sudden drops/gains in volume, and explicitly requests normalization/fixing the mix. Reopen whole-song level automation and dynamic consistency while preserving accepted notes/groove/tones and V12 warp character. V13 dub is not separately accepted by this message.",
+      "source": "chat:2026-11-14-whole-song-sudden-drops-gains-normalize"
+    },
+    "reverb-character": {
+      "id": "d3a883197f4d490bb6402b203d346f5b",
+      "timestamp": "2026-11-15T01:26:00.145092+00:00",
+      "dimension": "reverb-character",
+      "verdict": "pending",
+      "note": "User says the phantom-train reverb is a bit better and asks for tiny, translucent ghost-laugh accents over the current track. Use the V15 passage as the bed for this audition. Accent placement, tone and level are still open.",
+      "source": "chat:2026-11-14-v15-a-bit-better-ghost-laugh"
+    },
+    "ghost-laugh-placement": {
+      "id": "95107e63a1154b62a529fa9e18e7af64",
+      "timestamp": "2026-11-15T01:30:23.939376+00:00",
+      "dimension": "ghost-laugh-placement",
+      "verdict": "accepted",
+      "note": "User says the V16 laugh sits nicely. Retain the two positions and their subtle balance while auditioning a more game-like ghost cackle, citing Game Boy Color and the Phantom Train scene from FFVI.",
+      "source": "chat:2026-11-14-v16-sits-nicely-ffvi-phantom-train"
+    },
+    "ghost-laugh-character": {
+      "id": "4c322ea513864351a6bd3aeb4c89f849",
+      "timestamp": "2026-11-15T01:33:40.193731+00:00",
+      "dimension": "ghost-laugh-character",
+      "verdict": "accepted",
+      "note": "User says “sounds great!” about the V17 carriage cackle in bars 37–44 and asks what to add or remove across the song. Keep this laugh and its prior placement/level. Whole-song refinements are proposals for discussion.",
+      "source": "chat:2026-11-14-v17-sounds-great-whole-song-ideas"
+    },
+    "structural-preference": {
+      "id": "d26be20bed7f4eb08d8af2cebf877c18",
+      "timestamp": "2026-11-15T01:35:54.482930+00:00",
+      "dimension": "structural-preference",
+      "verdict": "accepted",
+      "note": "User likes the earlier whole-song suggestions and says they have always liked intricate parts and contrasting segments. This establishes a structural preference for this track. The specific new sections and rewrites are open for discussion.",
+      "source": "chat:2026-11-14-intricate-parts-contrasting-segments"
+    },
+    "structural-draft-direction": {
+      "id": "9bc87cd1d3b9455691b75a46e431e21d",
+      "timestamp": "2026-11-15T01:39:16.587012+00:00",
+      "dimension": "structural-draft-direction",
+      "verdict": "accepted",
+      "note": "User likes the structural ideas and asks for a full-song draft with all of them implemented. Build the low/high dub theme and fugue answer, 3+3+2 warp, close return, opening/closing knocks and accepted ghost accents. Listening will decide the realization.",
+      "source": "chat:2026-11-14-implement-full-structural-draft"
+    },
+    "full-song-final-version": {
+      "id": "ab4547b6962d4de48667f36969779fcd",
+      "timestamp": "2026-11-26T19:41:41.181002+00:00",
+      "dimension": "full-song-final-version",
+      "verdict": "accepted",
+      "note": "User: yes, I can hear the connection! I really like this version — can you finalize this version as the one we are going with? Accepts the complete V18 realization, including the low-to-high theme connection, arrangement, mix and ghost accents. Select the exact existing WAV/MP3 in tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w as the final version; preserve its audio unchanged.",
+      "source": "chat:2026-11-26-v18-connection-liked-finalize"
     }
   },
   "previous_cohesion_experiment": {
@@ -366,7 +486,7 @@
   },
   "previous_fugue_composition_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-    "summary": "32-bar F# minor three-voice fugue: four-bar subject, fifth-up answer, invertible counterline, descending episode, tonal inversion, exact two-bar stretto over half-speed bass subject, prepared4\u20133 suspension and tonic cadence. Plain sustained composition guide; EBow timbre deferred. Exact notes/form are assistant choices.",
+    "summary": "32-bar F# minor three-voice fugue: four-bar subject, fifth-up answer, invertible counterline, descending episode, tonal inversion, exact two-bar stretto over half-speed bass subject, prepared4–3 suspension and tonic cadence. Plain sustained composition guide; EBow timbre deferred. Exact notes/form are assistant choices.",
     "run": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3",
     "preview": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-exposition-bars05-12.wav",
     "full": "tracks/haunted-two-step/renders/fugue-v1-gglwnia3/haunted-two-step-fugue-v1-in-context.wav",
@@ -378,7 +498,7 @@
   },
   "previous_fugue_effects_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-    "summary": "Exact accepted fugue recording, bars5\u201312, with shared dark room, tempo echoes, restrained stereo motion and soft body/EQ. Native effects-first audition; no new engine or recorded EBow source.",
+    "summary": "Exact accepted fugue recording, bars5–12, with shared dark room, tempo echoes, restrained stereo motion and soft body/EQ. Native effects-first audition; no new engine or recorded EBow source.",
     "run": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz",
     "preview": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-mix.wav",
     "comparison": "tracks/haunted-two-step/renders/fugue-blend-v2-o5rpskjz/haunted-two-step-fugue-blend-v2-before-after.wav",
@@ -388,7 +508,7 @@
   },
   "previous_fugue_balance_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-    "summary": "User clarified melody too loud/upfront. Exact V2 recorded tone/effects/drums; direct melody\u22128dB, wet\u22125dB relative to drums. Same accepted notes and passage. New mix balance pending listening.",
+    "summary": "User clarified melody too loud/upfront. Exact V2 recorded tone/effects/drums; direct melody−8dB, wet−5dB relative to drums. Same accepted notes and passage. New mix balance pending listening.",
     "run": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p",
     "preview": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-mix.wav",
     "comparison": "tracks/haunted-two-step/renders/fugue-balance-v3-jac47z1p/haunted-two-step-fugue-balance-v3-before-after.wav",
@@ -398,7 +518,7 @@
   },
   "previous_shared_pulse_experiment": {
     "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
-    "summary": "Same accepted notes/tone; simpler original kick/snare skeleton plus quiet procedural shaker, comparing current versus phrase-shaped delayed/accented fugue performance on bars5\u201312. New choices pending listening.",
+    "summary": "Same accepted notes/tone; simpler original kick/snare skeleton plus quiet procedural shaker, comparing current versus phrase-shaped delayed/accented fugue performance on bars5–12. New choices pending listening.",
     "run": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi",
     "preview": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-relaxed-phrasing.wav",
     "original_phrasing": "tracks/haunted-two-step/renders/shared-pulse-v4-odwpmhwi/haunted-two-step-shaker-v4-original-phrasing.wav",
@@ -649,5 +769,265 @@
       8
     ],
     "scope": "Form approved; exact first rendered arrangement/section balances await listening."
+  },
+  "previous_compact_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "First approved96-bar arrangement: arrival/groove/dub/development/warp/return/dissolve, using accepted fugue and V8 ghostly palette. Native full song and actual-master excerpt checked; musical realization pending listening.",
+    "run": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g",
+    "preview": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.wav",
+    "listening_copy": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.mp3",
+    "transition_preview": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-warp-return.wav",
+    "full_seconds": 185.13545833333333,
+    "warp_full_seconds": 87.62272727272726,
+    "return_full_seconds": 116.71363636363635,
+    "warp_excerpt_seconds": 7.2727272727272725,
+    "return_excerpt_seconds": 36.36363636363637,
+    "source_reference": "chat:2026-11-14-compact96-form-approved-build",
+    "integration_check": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/checks/integration.json",
+    "master_gain_db": 0.011283863833757271,
+    "scope": "Full native96-bar arrangement/render and independent actual-score/source/audio checks passed; no live/Emacs or unsupported studio tier claim.",
+    "listening_result": "User: I really dig this. Requests saving current code to GitHub and trying psychedelic transition/interlude moments.",
+    "feedback_source": "chat:2026-11-14-v9-really-dig-save-github-try-interludes"
+  },
+  "previous_blend_checkpoint": {
+    "run": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o",
+    "preview": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-mix.wav",
+    "audio_sha256": "bb3022f748bcce9f0a6c0c68e13eea740126ee1160a3ee1e636621b9fa8ff0f2",
+    "decision_id": "ea52f7b362a1430eb0a295c6a5c78939",
+    "source_reference": "chat:2026-11-14-v8-much-better-whole-song-excitement",
+    "scope": "User accepts improved blend as current eight-bar basis; whole-song integration unperformed.",
+    "audio": "tracks/haunted-two-step/renders/fugue-ghost-v8-n22pc70o/haunted-two-step-fugue-ghost-v8-mix.wav",
+    "source": "chat:2026-11-14-v8-much-better-whole-song-excitement",
+    "summary": "V8 ghostly blend/lower fugue, accepted notes/basic sound, dirty/slosh groove and approved96-bar compact form. New full-song realization awaits listening."
+  },
+  "github_checkpoint": {
+    "commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "branch": "codex/haunted-two-step-v9-checkpoint-20261114",
+    "url": "https://github.com/dr-neptune/supercollider-projects/commit/ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "verified_remote": true,
+    "files": 86,
+    "scope": "Source/note/docs checkpoint before interludes; private audio local; shared checkout/index preserved."
+  },
+  "previous_interlude_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "Three2-bar song-derived interludes inside the accepted96-bar clock; reverse subject into dub, tuned slosh miniature into development, tape-collapse doorway into warp. Main V9 score/master unchanged; new alternatives await listening.",
+    "run": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx",
+    "preview": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-three-scenes.wav",
+    "full_alternative": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-full-alternative.wav",
+    "scenes": [
+      {
+        "name": "reverse-postcard",
+        "preview": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-reverse-postcard.wav",
+        "scene_start_seconds": 3.6363636363636362,
+        "handoff_seconds": 7.2727272727272725,
+        "comparison_gain_db": {
+          "reference": 0.0,
+          "candidate": 0.37633847073998894
+        }
+      },
+      {
+        "name": "pocket-fairground",
+        "preview": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-pocket-fairground.wav",
+        "scene_start_seconds": 3.6363636363636362,
+        "handoff_seconds": 7.2727272727272725,
+        "comparison_gain_db": {
+          "reference": 0.0,
+          "candidate": -0.14100510231742994
+        }
+      },
+      {
+        "name": "tape-trapdoor",
+        "preview": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/haunted-two-step-interludes-v10-tape-trapdoor.wav",
+        "scene_start_seconds": 3.6363636363636362,
+        "handoff_seconds": 7.2727272727272725,
+        "comparison_gain_db": {
+          "reference": 0.0,
+          "candidate": 0.5026945233659511
+        }
+      }
+    ],
+    "source_reference": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+    "checkpoint_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "scope": "One native10-channel offline render/export; exact reference, scene timing/routing, source/hash/audio/level checks. Main V9 score/master protected; new full alternative is not integrated or accepted.",
+    "delivery_check": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/delivery-check.json",
+    "listening_result": "User: idea is there, but samples/effects too low quality. Clarification: Both (source and grainy/warbly processing). None integrated.",
+    "feedback_source": "chat:2026-11-14-v10-idea-there-both-sources-and-processing-low-quality"
+  },
+  "previous_harp_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "One fairground transition rebuilt with recorded stereo harp and restrained processing; same29–36 passage/fixed bed. Natural and short-room/reverse variants matched. V9 score/master/GitHub checkpoint intact; quality awaits listening.",
+    "run": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5",
+    "preview": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-ghosted.wav",
+    "natural": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-natural.wav",
+    "comparison": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-natural-vs-ghosted.wav",
+    "old_comparison": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/haunted-two-step-interlude-quality-v11-old-vs-rebuilt.wav",
+    "scene_start_seconds": 3.6363636363636362,
+    "handoff_seconds": 7.2727272727272725,
+    "source_reference": "chat:2026-11-14-v10-idea-there-both-sources-and-processing-low-quality",
+    "source_library": {
+      "library": "VSCO2CE",
+      "publisher": "Versilian Studios / Sam Gossner, Simon Dalzell; cutting Elan Hickler",
+      "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "license": "CC0-1.0",
+      "source": "Existing pinned four stereo recordings from Lattice Bloom; unmodified byte copies.",
+      "map": "Measured root Hz, maximum2semitone nominal transposition; natural stereo/tails retained.",
+      "processing": "Native stereo PlayBuf; gentle70Hz/8.5k filters. No new plugin/library version.",
+      "sample_hashes": {
+        "KSHarp_E5_mf.wav": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+        "KSHarp_G5_mf.wav": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+        "KSHarp_B5_mf.wav": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+        "KSHarp_D6_mf.wav": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2"
+      },
+      "status": "Audition only; target-track musical fit pending."
+    },
+    "playback_gains_db": {
+      "natural_scene": 11.754893607262623,
+      "treated_scene": 11.360950147227229,
+      "old_playback": -0.14100510231742994,
+      "natural_playback": -0.1529977651378526,
+      "ghosted_playback": -0.15316343295978488,
+      "ceiling": 0.0
+    },
+    "delivery_check": "tracks/haunted-two-step/renders/interlude-quality-v11-587vtup5/delivery-check.json",
+    "scope": "One native10-channel render/export with7 sampled notes, exact old context/bed, source/rate/buffer/audio/hash checks. Short quality audition only, main V9/master/GitHub checkpoint unchanged.",
+    "listening_result": "User: harp definitely does not fit here; suspects leakage from Orca chat. Assistant acknowledges borrowing from separate Lattice Bloom work and allowing that to steer this song. Harp direction rejected; processing preference not inferred.",
+    "feedback_source": "chat:2026-11-14-harp-rejected-cross-chat-context-contamination"
+  },
+  "context_boundary": {
+    "decision_sources": [
+      "this chat",
+      "tracks/haunted-two-step",
+      "Linear KOL-44"
+    ],
+    "rule": "Do not treat another song or Orca chat instrument/arrangement choices as musical guidance for this track. Ground new source choices in Haunted Two-Step feedback and psychedelic references first.",
+    "rejected_transfer": "Lattice Bloom harp source/direction",
+    "source_reference": "chat:2026-11-14-harp-rejected-cross-chat-context-contamination"
+  },
+  "accepted_transitions": {
+    "warp": {
+      "summary": "User: the warp sounds great. Accept V12 warp-fold transition in its eight-bar context; no full-song integration yet.",
+      "run": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy",
+      "audio": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold.wav",
+      "audio_sha256": "59ed0d84c81ac56e98286d25be94ea33bad27e7ab03cef661686bcf755f6500d",
+      "decision_id": "2368c21193f64f3aadf9fe00d2733ab8",
+      "source": "chat:2026-11-14-v12-warp-great-dub-too-much-drop",
+      "current_mix_status": "Accepted gesture retained in V14 full audition with linked level rides under latest whole-song mixing request; original V12 file intact."
+    }
+  },
+  "previous_tape_v12_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "Two local transitions from accepted V9 full stereo music/room/Rainbow prints: reverse swell into dub, forward/backward fold into warp. No new instrument, granular/resonator/flutter or extra reverb. Assistant choices pending listening.",
+    "run": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy",
+    "preview": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room.wav",
+    "previews": [
+      "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room.wav",
+      "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold.wav"
+    ],
+    "comparisons": [
+      "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room-before-after.wav",
+      "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold-before-after.wav"
+    ],
+    "source_reference": "chat:2026-11-14-continue-transition-pieces-after-harp-rejection",
+    "github_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "scope": "One native six-channel offline score compile/render; event/routing/buffer/source/audio/level checks. Two eight-bar local alternatives only. No main-score integration or live lifecycle test.",
+    "verification": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/verification.json",
+    "delivery_check": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/delivery-check.json",
+    "status": "Warp accepted; dub energy drop rejected. Exact alternatives preserved."
+  },
+  "previous_dub_v13_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "Gentler dub doorway: retain more forward fugue/drum energy, slower duck and reverse5dB quieter. Same source/cue/notes/effects; accepted V12 warp preserved.",
+    "run": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w",
+    "preview": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-continuity.wav",
+    "comparison": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/haunted-two-step-dub-v13-before-after.wav",
+    "source_reference": "chat:2026-11-14-v12-warp-great-dub-too-much-drop",
+    "github_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "scope": "One six-channel native offline compile/render of eight bars. Buffer/event/source/audio/level/continuity checks. V12 warp preserved; no full-song integration or live lifecycle test.",
+    "verification": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/verification.json",
+    "delivery_check": "tracks/haunted-two-step/renders/interlude-dub-v13-audixx9w/delivery-check.json",
+    "status": "V13 awaits listening; V12 warp accepted locally. No full-song integration."
+  },
+  "previous_full_mix_v14_experiment": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "V14 complete mix with corrected section gain automation/slower handoffs, gradual kit entrance, accepted warp/provisional gentler dub gestures, constant loudness trim. No new notes/samples/engines.",
+    "run": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a",
+    "preview": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-full.wav",
+    "mp3": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-full.mp3",
+    "comparison": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-dub-boundary-before-after.wav",
+    "source_reference": "chat:2026-11-14-whole-song-sudden-drops-gains-normalize",
+    "github_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "scope": "Full native re-render of retained recorded notes/loops with revised gain automation, two printed transition assemblies, constant normalization and full-song checks. Original note synthesis not recompiled; no live/plugin/routing lifecycle change.",
+    "verification": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/verification.json",
+    "integration_check": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/checks/integration.json",
+    "status": "Technical full-song continuity checks passed. Whole-song mix/normalization choices await listening; no musical acceptance inferred.",
+    "metrics": {
+      "loudness": {
+        "integrated_lufs": -18.0,
+        "loudness_range_lu": 5.0,
+        "true_peak_dbtp": -2.8
+      },
+      "active_section_range_db": 2.5639094803729705,
+      "max_active_bar_step_db": 3.2529379225777184,
+      "arrival_step_db": 1.5077098733666041
+    }
+  },
+  "previous_platform_audition": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "V15 tests a more distinct echo behind the fugue and shaker in the V14 development section.",
+    "run": "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19",
+    "preview": "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19/phantom-platform.wav",
+    "comparison": "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19/current-then-phantom-platform.wav",
+    "source_reference": "chat:2026-11-14-v14-phantom-train-reverb",
+    "feedback_decision": "130bd982ad3d484c9b242371ffd00e88",
+    "verification": "tracks/haunted-two-step/renders/phantom-platform-v15-wple1f19/verification.json"
+  },
+  "previous_ghost_laugh_v16": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "Two softly voiced, breathy laughs over the V15 development section.",
+    "run": "tracks/haunted-two-step/renders/ghost-laugh-v16-q11_y0n4",
+    "preview": "tracks/haunted-two-step/renders/ghost-laugh-v16-q11_y0n4/passing-laugh.wav",
+    "comparison": "tracks/haunted-two-step/renders/ghost-laugh-v16-q11_y0n4/before-then-passing-laugh.wav",
+    "verification": "tracks/haunted-two-step/renders/ghost-laugh-v16-q11_y0n4/verification.json",
+    "source_reference": "chat:2026-11-14-v15-a-bit-better-ghost-laugh",
+    "feedback_decision": "d3a883197f4d490bb6402b203d346f5b"
+  },
+  "accepted_cackle_v17": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "summary": "Two original short vowel loops turn the breathy accent into a pitch-stepped cackle. V16 supplies the timing, pan and local loudness targets.",
+    "run": "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0",
+    "preview": "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/carriage-cackle.wav",
+    "comparison": "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/breathy-then-carriage-cackle.wav",
+    "verification": "tracks/haunted-two-step/renders/carriage-cackle-v17-nqeu63p0/verification.json",
+    "source_reference": "chat:2026-11-14-v16-sits-nicely-ffvi-phantom-train",
+    "feedback_decision": "95107e63a1154b62a529fa9e18e7af64",
+    "status": "Cackle accepted in bars 37–44",
+    "listening_decision": "4c322ea513864351a6bd3aeb4c89f849"
+  },
+  "previous_accepted_v9_checkpoint": {
+    "summary": "Accepted compact V9 full realization: notes, groove/slosh, ghostly mix,96-bar form and warp/return. Backed up before interlude experiments.",
+    "run": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g",
+    "audio": "tracks/haunted-two-step/renders/compact-song-v9-_5b9ix4g/haunted-two-step-compact-v9-full.wav",
+    "audio_sha256": "519c1731ab1972996b44f0bd9b77fba6d683cb025e86a4cfae4d0842249c55b4",
+    "source": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+    "decision_id": "1123b6a2aa05417f8b9a702d3b4a4eb5",
+    "github_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "github_url": "https://github.com/dr-neptune/supercollider-projects/commit/ff7abf64a5e775b06c34224e45c20aff271887fe",
+    "reopened_dimensions": [
+      "whole-song-level-consistency"
+    ],
+    "level_status": "Historical checkpoint preserved; latest feedback reopens full-song volume consistency."
+  },
+  "previous_structural_draft_v18": {
+    "issue": "https://linear.app/kolmogorov/issue/KOL-44/track-sketch-haunted-two-step-sampled-eight-bar-shuffle",
+    "run": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w",
+    "summary": "Full carriage draft. The bass theme becomes the upper tune, with an opening-fifth answer, platform and cackle, rim bookends, grouped warp accents and a close return.",
+    "preview": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/haunted-two-step-v18-full.mp3",
+    "lossless": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/haunted-two-step-v18-full.wav",
+    "theme_pair": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/theme-in-dub-and-return.wav",
+    "source_reference": "chat:2026-11-14-implement-full-structural-draft",
+    "decision_id": "9bc87cd1d3b9455691b75a46e431e21d",
+    "verification": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/verification.json",
+    "arrangement_check": "tracks/haunted-two-step/renders/carriage-draft-v18-u34vbm4w/arrangement-check.json",
+    "status": "Full draft rendered. Listening pending."
   }
 }

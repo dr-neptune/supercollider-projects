@@ -1,0 +1,19 @@
+{
+  "source_reference": "chat:2026-11-14-v9-really-dig-save-github-try-interludes",
+  "preparations_db": {
+    "reverse": 5.6572453489368915,
+    "grain": 5.830893386846377,
+    "slosh": 22.44047820572402,
+    "tape": 0.8901975436855624
+  },
+  "sources": "Accepted V9 native-fugue/core/shaker stems; existing credited CC0 latch.",
+  "rights": "Original transformed fugue/shaker; restricted drum derivatives remain local/ignored. Latch is CC0. No artist recordings sampled.",
+  "sample_paths": "tracks/haunted-two-step/renders/interludes-v10-ccgc2iwx/sources",
+  "files": {
+    "reverse.wav": "aa71491391219b7b6fdfbe94efc2fcd07c91b8c9ce6e16b75ba51360a9d5a71b",
+    "slosh.wav": "ae5601281d64835eb1a6faf136add2a35d22f656f9aa9d83612e16243859904e",
+    "grain.wav": "1ec8cd38a756f6cac0fc5a38ee64d57b388ce23f876c9ab21f4ad020be78be6c",
+    "tape.wav": "df3b69b7c9a152450ea1d06486ab5c13b315d5a2ce4bd079c1a8ca5788f6bcdb",
+    "latch.wav": "3b1dc5cb39c7b0946db8aff21aa3bc7ccbe9fc5b35d557f76975b2bfd7b1e5ea"
+  }
+}

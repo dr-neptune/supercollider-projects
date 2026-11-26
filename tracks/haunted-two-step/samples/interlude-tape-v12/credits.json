@@ -1,0 +1,43 @@
+{
+  "source_reference": "chat:2026-11-14-continue-transition-pieces-after-harp-rejection",
+  "sources": [
+    {
+      "name": "dub-entrance-music.wav",
+      "source_bars": [
+        25,
+        26
+      ],
+      "frames": 174546,
+      "sha256": "bdc8c15aae820b4970c9d297c6aba3dd435664d0b325019f153d087cf4073626",
+      "rate": 48000,
+      "channels": 2,
+      "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+    },
+    {
+      "name": "development-music.wav",
+      "source_bars": [
+        47,
+        47
+      ],
+      "frames": 87273,
+      "sha256": "9221dbc2dbf1fea965a225d869db73204deacbf03aedf793be451731b33152c0",
+      "rate": 48000,
+      "channels": 2,
+      "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+    },
+    {
+      "name": "warp-entrance-music.wav",
+      "source_bars": [
+        49,
+        49
+      ],
+      "frames": 87273,
+      "sha256": "940d45259d8798441674758601a88257de5d491fdb04f75343f492c74f095ce6",
+      "rate": 48000,
+      "channels": 2,
+      "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+    }
+  ],
+  "rights": "Own printed song material, including room spill from previously credited private drums. Keep source prints and isolated derivatives local/ignored. No artist recordings or other track sources.",
+  "processing": "Stereo, native pitch/rate, no extra synthesis/filter/reverb/flutter; fades and reversal only."
+}

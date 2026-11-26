@@ -1,0 +1,218 @@
+{
+  "created_utc": "2026-11-14T20:22:12.099093+00:00",
+  "run": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy",
+  "checkpoint_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+  "source_reference": "chat:2026-11-14-continue-transition-pieces-after-harp-rejection",
+  "bpm": 132,
+  "preview_bars": 8,
+  "passages": [
+    {
+      "name": "reverse-room",
+      "preview_bar": 20,
+      "music_duck": 0.1,
+      "drum_duck": 0.6,
+      "target_db": -2,
+      "montage_offset_frames": 0,
+      "frames": 698182,
+      "source_start_frame": 1762255,
+      "source_start_seconds": 36.71364583333333,
+      "preview_bars": [
+        21,
+        28
+      ],
+      "interlude_seconds": 3.6363636363636362,
+      "handoff_seconds": 7.2727272727272725,
+      "fade_in_seconds": 0.02,
+      "editorial_fade_out_seconds": 0.2,
+      "scene_gain_db": 12.957692189684316,
+      "actual_scene_vs_reference_rms_db": -2.0000000000000013,
+      "comparison_gain_db": {
+        "reference": 0.0,
+        "candidate": 0.08467095068824726
+      },
+      "pre_gain_outside_edit_max_error": 0.0
+    },
+    {
+      "name": "warp-fold",
+      "preview_bar": 44,
+      "music_duck": 0.07,
+      "drum_duck": 0.45,
+      "target_db": -1,
+      "montage_offset_frames": 736582,
+      "frames": 698182,
+      "source_start_frame": 3856800,
+      "source_start_seconds": 80.35,
+      "preview_bars": [
+        45,
+        52
+      ],
+      "interlude_seconds": 3.6363636363636362,
+      "handoff_seconds": 7.2727272727272725,
+      "fade_in_seconds": 0.02,
+      "editorial_fade_out_seconds": 0.2,
+      "scene_gain_db": 7.049404307450725,
+      "actual_scene_vs_reference_rms_db": -0.9999999999999997,
+      "comparison_gain_db": {
+        "reference": 0.0,
+        "candidate": -0.0009355592865360666
+      },
+      "pre_gain_outside_edit_max_error": 0.0
+    }
+  ],
+  "outputs": {
+    "haunted-two-step-tape-v12-reverse-room.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room.wav",
+      "sha256": "b38365bed25368d890b3d9614cae891868b0518788ea4de5ae69623862d5fb19",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.497595313288657,
+      "rms_dbfs": -21.763362614289804,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-reverse-room-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room-reference.wav",
+      "sha256": "f0dc8703d7a4dfb429b8b39df325bac03ff252cb9f3348531a4900264bc4f3f3",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.3071985693470216,
+      "rms_dbfs": -21.763362614276247,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-reverse-room-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room-before-after.wav",
+      "sha256": "3fc4dfa3546e1e5da0b69dbc6b99ef8da91f5a0e5f17a346d8ae96d035c88dd6",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.3071985693470216,
+      "rms_dbfs": -21.88118088949469,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-reverse-room-tape-solo.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room-tape-solo.wav",
+      "sha256": "30103cc63c6e78d8667bc67f6f5cc39601c954dfaaaf77518ea6ee079dddcdc8",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -9.070208019959043,
+      "rms_dbfs": -27.008939745260694,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-reverse-room-bed.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-reverse-room-bed.wav",
+      "sha256": "cff2537f220c1f59285d6db795f2dfa39c1fc8db9c7f174a4c3498b30807104b",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.497595313288657,
+      "rms_dbfs": -23.28066265027918,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-warp-fold.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold.wav",
+      "sha256": "59ed0d84c81ac56e98286d25be94ea33bad27e7ab03cef661686bcf755f6500d",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -4.142629478672557,
+      "rms_dbfs": -21.556336433271007,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-warp-fold-reference.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold-reference.wav",
+      "sha256": "f2a0aee10f699d6c21db67891942a01e0d144294e3d44dae8a59109cc20cf912",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -4.14169365215754,
+      "rms_dbfs": -21.55633643288919,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-warp-fold-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold-before-after.wav",
+      "sha256": "8e13719d4b058b6a67da7a054fd0fdc771bf435d9f277d9e5c2d05d6c9d99224",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -4.14169365215754,
+      "rms_dbfs": -21.674154708291766,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-warp-fold-tape-solo.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold-tape-solo.wav",
+      "sha256": "8949905f99aa9d922457535d9f199e38e0fac9d33310d96d04de4d6cb8cc35ad",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -9.456820195866078,
+      "rms_dbfs": -27.003824524065102,
+      "ending_peak": 0.0
+    },
+    "haunted-two-step-tape-v12-warp-fold-bed.wav": {
+      "path": "tracks/haunted-two-step/renders/interlude-tape-v12-j3t2ykiy/haunted-two-step-tape-v12-warp-fold-bed.wav",
+      "sha256": "8c90d9873eef283dc462da93dabd7a8b609081027a4bf83cf778d03b9ac63085",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -4.142629478672557,
+      "rms_dbfs": -22.939114097956136,
+      "ending_peak": 0.0
+    }
+  },
+  "frozen_input_count": 42,
+  "frozen_and_current_inputs_match": true,
+  "reference_and_bed_native_playback_exact": true,
+  "actual_tape_nodes": 4,
+  "buffer_allocations_frees": 5,
+  "logs": {
+    "tape-language.log": "3a1ae44baf954e7ca6c8295203275b0c608a0761a9ad58009897134d71374298",
+    "tape-render.log": "e9bb22525783ae3eb83b7f7961745d69456fea375de3b5338f61e4d81dcf7c70"
+  },
+  "scope": "One native six-channel offline score compile/render; event/routing/buffer/source/audio/level checks. Two eight-bar local alternatives only. No main-score integration or live lifecycle test.",
+  "musical_status": "Awaiting listening; V9 remains accepted. V10 quality and V11 harp direction remain rejected.",
+  "credits": {
+    "source_reference": "chat:2026-11-14-continue-transition-pieces-after-harp-rejection",
+    "sources": [
+      {
+        "name": "dub-entrance-music.wav",
+        "source_bars": [
+          25,
+          26
+        ],
+        "frames": 174546,
+        "sha256": "bdc8c15aae820b4970c9d297c6aba3dd435664d0b325019f153d087cf4073626",
+        "rate": 48000,
+        "channels": 2,
+        "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+      },
+      {
+        "name": "development-music.wav",
+        "source_bars": [
+          47,
+          47
+        ],
+        "frames": 87273,
+        "sha256": "9221dbc2dbf1fea965a225d869db73204deacbf03aedf793be451731b33152c0",
+        "rate": 48000,
+        "channels": 2,
+        "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+      },
+      {
+        "name": "warp-entrance-music.wav",
+        "source_bars": [
+          49,
+          49
+        ],
+        "frames": 87273,
+        "sha256": "940d45259d8798441674758601a88257de5d491fdb04f75343f492c74f095ce6",
+        "rate": 48000,
+        "channels": 2,
+        "origin": "accepted V9 fugue + shared-room + Rainbow, existing balance"
+      }
+    ],
+    "rights": "Own printed song material, including room spill from previously credited private drums. Keep source prints and isolated derivatives local/ignored. No artist recordings or other track sources.",
+    "processing": "Stereo, native pitch/rate, no extra synthesis/filter/reverb/flutter; fades and reversal only."
+  }
+}

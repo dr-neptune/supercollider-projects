@@ -1,0 +1,1214 @@
+{
+  "created_utc": "2026-11-14T20:52:53.046526+00:00",
+  "run": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a",
+  "source_reference": "chat:2026-11-14-whole-song-sudden-drops-gains-normalize",
+  "bpm": 132,
+  "bars": 96,
+  "seconds": 185.13545454545454,
+  "retained_note_count": 473,
+  "retained_note_map_sha256": "46eee5c8f92a46adb4ab8ec33a2f075433f0c4a208fb46fc6b56aeee80e5b31c",
+  "base_delivery_gain_db": 0.011283863833757271,
+  "normalization_gain_db": 1.3000000000000007,
+  "comparison_reference_gain_db": 0.8000000000000007,
+  "comparison_candidate_gain_db": 0,
+  "before_loudness": {
+    "integrated_lufs": -18.8,
+    "loudness_range_lu": 10.5,
+    "true_peak_dbtp": -3.2
+  },
+  "after_loudness": {
+    "integrated_lufs": -18.0,
+    "loudness_range_lu": 5.0,
+    "true_peak_dbtp": -2.8
+  },
+  "before_metrics": {
+    "section_rms_dbfs": {
+      "arrival": -33.58703207503632,
+      "groove": -19.327476257985243,
+      "dub": -28.427391518699636,
+      "development": -20.04289658103729,
+      "warp": -23.635648597949963,
+      "return": -19.25654939433638,
+      "dissolve": -24.64318363468415
+    },
+    "bar_rms_dbfs": [
+      -34.28946061593702,
+      -33.85170380319583,
+      -35.54845872046012,
+      -34.480859952627384,
+      -33.00730174609918,
+      -32.048159395942875,
+      -33.50024271473008,
+      -32.90642762308681,
+      -19.80838296141274,
+      -19.55925079274913,
+      -19.859727831564427,
+      -19.736899404843733,
+      -19.487268617064103,
+      -19.43226268044041,
+      -19.50198452474977,
+      -19.313832255858884,
+      -19.20135378187134,
+      -19.042785830266958,
+      -19.080995742594865,
+      -18.978300132015857,
+      -19.118534379162273,
+      -19.119754677904425,
+      -19.302292961998532,
+      -18.85520336073355,
+      -29.077524180408133,
+      -29.1963549802365,
+      -29.63079870710507,
+      -28.72892638049294,
+      -28.135991550395968,
+      -28.013036194019847,
+      -27.801533638575442,
+      -27.335385596031397,
+      -20.22166967511168,
+      -19.954223576433613,
+      -20.010248302204264,
+      -20.221144436153892,
+      -19.850735183101797,
+      -20.014028775275975,
+      -19.965613385814237,
+      -19.41420350506735,
+      -20.789725574487772,
+      -20.640513126653897,
+      -20.231675058828237,
+      -19.835181463505503,
+      -19.890897507850266,
+      -19.85957659155764,
+      -20.160033975992132,
+      -19.81155754031477,
+      -23.492561035538507,
+      -24.796832620429335,
+      -23.69915602128236,
+      -24.167799705623892,
+      -23.92228068605835,
+      -25.163627098630048,
+      -23.72422236747923,
+      -24.233558565828556,
+      -23.501807202921476,
+      -23.8009399473291,
+      -23.435908489042205,
+      -24.174853676914886,
+      -22.594334050694407,
+      -23.341173046918193,
+      -22.387855017685233,
+      -22.694409401879817,
+      -20.11163909612786,
+      -19.515553120774022,
+      -19.7989316432982,
+      -19.799085798067356,
+      -19.421473425222512,
+      -19.398910934306596,
+      -19.631164406780528,
+      -19.01384913149261,
+      -19.224529984782315,
+      -18.715176164326735,
+      -19.212181651218717,
+      -18.927981360712785,
+      -18.9792656194592,
+      -19.124148476662235,
+      -19.23760735587883,
+      -18.770198841794176,
+      -19.065597210628003,
+      -19.163425683842313,
+      -19.307814446690546,
+      -18.760976326769903,
+      -19.600250872971177,
+      -19.62380457914753,
+      -19.430651636204253,
+      -18.694865612779086,
+      -22.8476038412232,
+      -21.887530496586525,
+      -22.865001430331517,
+      -22.693712506972354,
+      -26.794465966862152,
+      -26.856384209724244,
+      -31.284884416441216,
+      -34.532928602158364
+    ],
+    "active_section_range_db": 9.170842124363258,
+    "max_adjacent_active_bar_change_db": 10.222320819674582,
+    "largest_bar_change_into_bar": 25,
+    "peak": 0.6930940747261047,
+    "ending_peak": 3.947764060097114e-10
+  },
+  "after_metrics": {
+    "section_rms_dbfs": {
+      "arrival": -24.59499203997151,
+      "groove": -18.857022469458485,
+      "dub": -21.30374440135997,
+      "development": -19.146687343739423,
+      "warp": -20.417182100527718,
+      "return": -18.739834920987,
+      "dissolve": -21.342316113349405
+    },
+    "bar_rms_dbfs": [
+      -26.182993546296863,
+      -25.72607312687884,
+      -27.542343757998836,
+      -26.40608417462353,
+      -25.04894397872706,
+      -24.049220173312975,
+      -24.71223136773822,
+      -20.863644050292404,
+      -19.3559341769258,
+      -19.111448284367345,
+      -19.420662506566238,
+      -19.329912969385298,
+      -19.02585831492602,
+      -18.95034493522517,
+      -19.020502248796866,
+      -18.875196270102197,
+      -18.65635826709028,
+      -18.47225660049012,
+      -18.504216936130153,
+      -18.426395243809228,
+      -18.580668009046576,
+      -18.58556624392077,
+      -19.50639319170216,
+      -18.17254334382852,
+      -21.425481266406237,
+      -21.427489271795967,
+      -21.8670895069298,
+      -21.13565258185143,
+      -21.42138307914645,
+      -21.30542950083777,
+      -21.218067020619632,
+      -20.71525786047659,
+      -19.27143946315929,
+      -18.992851993668772,
+      -19.035566577239685,
+      -19.162568464608615,
+      -18.904120377339222,
+      -19.05783589230699,
+      -19.002526409429347,
+      -18.440837490868965,
+      -19.880683647842293,
+      -19.748799987483167,
+      -19.272340725181103,
+      -18.776538501061395,
+      -18.943110313105635,
+      -18.88932733996826,
+      -18.60082067390809,
+      -20.9303304114379,
+      -20.105676362216187,
+      -21.386800994071926,
+      -20.32360541097507,
+      -20.758493847376176,
+      -20.569553297857905,
+      -21.801843833638507,
+      -20.35730647925528,
+      -20.82334233347472,
+      -20.132339155114675,
+      -20.43004642163873,
+      -20.07527243523567,
+      -20.82065985455285,
+      -19.68224492832872,
+      -20.536650044278414,
+      -19.643384887945526,
+      -19.802266809965392,
+      -19.75622763004082,
+      -19.051487019689702,
+      -19.344317700922588,
+      -19.397344686584837,
+      -18.95046501404703,
+      -18.909588501677916,
+      -19.171721393758506,
+      -18.519136469143575,
+      -18.67316871438399,
+      -18.092096060764785,
+      -18.642914472857615,
+      -18.364648182600064,
+      -18.424273285860686,
+      -18.582678143143447,
+      -18.700366157484375,
+      -18.237086477573587,
+      -18.49571015774473,
+      -18.630420757122952,
+      -18.755271769285095,
+      -18.16516522169596,
+      -19.14864004166982,
+      -19.196225000034218,
+      -18.912148610535457,
+      -18.130654171047414,
+      -20.034040843685787,
+      -19.104476367826905,
+      -20.06469688704755,
+      -19.879754006058924,
+      -22.028753643723622,
+      -22.051224657519395,
+      -25.98320214893938,
+      -28.665060778334027
+    ],
+    "active_section_range_db": 2.5639094803729705,
+    "max_adjacent_active_bar_change_db": 3.2529379225777184,
+    "largest_bar_change_into_bar": 25,
+    "peak": 0.7257842421531677,
+    "ending_peak": 6.59727883434158e-10
+  },
+  "transitions": [
+    {
+      "name": "reverse-room",
+      "start_seconds": 40.35,
+      "end_seconds": 43.986354166666665,
+      "retained_native_tape_sha256": "6f057b34355abf3fea403cd90a16ff25db945527b8cf1fcc207823c0bced6496",
+      "gain_db": 7.200973049568628,
+      "level_adaptation_db": -0.7567191401156881,
+      "linked_image_gain_ride_db": null,
+      "musical_status": "V13 provisional gentler dub gesture"
+    },
+    {
+      "name": "warp-fold",
+      "start_seconds": 83.98635416666667,
+      "end_seconds": 87.62272916666667,
+      "retained_native_tape_sha256": "6f057b34355abf3fea403cd90a16ff25db945527b8cf1fcc207823c0bced6496",
+      "gain_db": 6.691237675570989,
+      "level_adaptation_db": -0.3581666318797369,
+      "linked_image_gain_ride_db": [
+        -1.6,
+        1.4
+      ],
+      "musical_status": "V12 accepted warp gesture; level adapted"
+    }
+  ],
+  "original_cues": [
+    {
+      "seconds": 0.26999999999999996,
+      "bar": 0,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 0.85,
+        "musicLevel": 0.75,
+        "coreRate": 1,
+        "cutoff": 9000,
+        "warp": 0,
+        "pitchSemitones": 0,
+        "magic": 0.14,
+        "fxLevel": 1.35,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 7.542727272727272,
+      "bar": 4,
+      "controls": {
+        "shakerLevel": 0.95,
+        "musicLevel": 0.9,
+        "fxLevel": 1.2
+      }
+    },
+    {
+      "seconds": 14.815454545454545,
+      "bar": 8,
+      "controls": {
+        "coreLevel": 1,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "fxLevel": 1,
+        "magic": 0.14
+      }
+    },
+    {
+      "seconds": 43.906363636363636,
+      "bar": 24,
+      "controls": {
+        "coreLevel": 0.22,
+        "shakerLevel": 1.05,
+        "musicLevel": 0.75,
+        "cutoff": 7500,
+        "fxLevel": 1.5,
+        "magic": 0.3
+      }
+    },
+    {
+      "seconds": 51.17909090909091,
+      "bar": 28,
+      "controls": {
+        "coreLevel": 0.32,
+        "magic": 0.38
+      }
+    },
+    {
+      "seconds": 58.45181818181818,
+      "bar": 32,
+      "controls": {
+        "coreLevel": 0.9,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "fxLevel": 1.05,
+        "magic": 0.14
+      }
+    },
+    {
+      "seconds": 65.35,
+      "controls": {
+        "coreLevel": 0.12
+      }
+    },
+    {
+      "seconds": 65.72454545454545,
+      "bar": 36,
+      "controls": {
+        "coreLevel": 0.9
+      }
+    },
+    {
+      "seconds": 72.85,
+      "controls": {
+        "magic": 0.58,
+        "fxLevel": 1.6,
+        "pitchBend": 1.2
+      }
+    },
+    {
+      "seconds": 73.53181818181817,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1.05,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 79.89545454545454,
+      "controls": {
+        "coreLevel": 0.12
+      }
+    },
+    {
+      "seconds": 80.27,
+      "bar": 44,
+      "controls": {
+        "coreLevel": 0.9
+      }
+    },
+    {
+      "seconds": 87.54272727272726,
+      "bar": 48,
+      "controls": {
+        "coreLevel": 0.62,
+        "shakerLevel": 0.7,
+        "musicLevel": 0.82,
+        "cutoff": 1700,
+        "warp": 0.92,
+        "pitchSemitones": -7,
+        "magic": 0.65,
+        "fxLevel": 2,
+        "pitchBend": -0.25
+      }
+    },
+    {
+      "seconds": 87.62272727272726,
+      "controls": {
+        "coreRate": 0.5
+      }
+    },
+    {
+      "seconds": 102.08818181818181,
+      "bar": 56,
+      "controls": {
+        "musicLevel": 0.8,
+        "cutoff": 2400,
+        "warp": 0.72,
+        "pitchSemitones": -4,
+        "magic": 0.55,
+        "fxLevel": 1.9
+      }
+    },
+    {
+      "seconds": 109.36090909090909,
+      "bar": 60,
+      "controls": {
+        "musicLevel": 0.95,
+        "cutoff": 4500,
+        "warp": 0.4,
+        "pitchSemitones": -2,
+        "magic": 0.36,
+        "fxLevel": 1.6,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 112.99727272727272,
+      "bar": 62,
+      "controls": {
+        "musicLevel": 1,
+        "cutoff": 8500,
+        "warp": 0.12,
+        "pitchSemitones": -0.5,
+        "magic": 0.28,
+        "fxLevel": 1.3
+      }
+    },
+    {
+      "seconds": 116.2590909090909,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 0,
+        "musicLevel": 0,
+        "fxLevel": 0.8
+      }
+    },
+    {
+      "seconds": 116.63363636363636,
+      "bar": 64,
+      "controls": {
+        "coreLevel": 1,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "warp": 0,
+        "pitchSemitones": 0,
+        "magic": 0.3,
+        "fxLevel": 1.15,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 116.71363636363635,
+      "controls": {
+        "coreRate": 1
+      }
+    },
+    {
+      "seconds": 123.90636363636362,
+      "bar": 68,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1
+      }
+    },
+    {
+      "seconds": 152.62272727272727,
+      "controls": {
+        "magic": 0.36,
+        "fxLevel": 1.3,
+        "pitchBend": 0.6
+      }
+    },
+    {
+      "seconds": 152.9972727272727,
+      "bar": 84,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 160.26999999999998,
+      "bar": 88,
+      "controls": {
+        "coreLevel": 0.6,
+        "shakerLevel": 0.9,
+        "musicLevel": 0.85,
+        "fxLevel": 1.25
+      }
+    },
+    {
+      "seconds": 167.54272727272726,
+      "bar": 92,
+      "controls": {
+        "coreLevel": 0.25,
+        "shakerLevel": 0.75,
+        "musicLevel": 0.65,
+        "magic": 0.24
+      }
+    },
+    {
+      "seconds": 171.1790909090909,
+      "bar": 94,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 0.45,
+        "musicLevel": 0.45,
+        "fxLevel": 1.4
+      }
+    },
+    {
+      "seconds": 172.9972727272727,
+      "bar": 95,
+      "controls": {
+        "shakerLevel": 0.2,
+        "musicLevel": 0.32
+      }
+    },
+    {
+      "seconds": 174.81545454545451,
+      "bar": 96,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 0
+      }
+    },
+    {
+      "seconds": 174.99545454545452,
+      "controls": {
+        "musicLevel": 0
+      }
+    }
+  ],
+  "cues": [
+    {
+      "seconds": 0.26999999999999996,
+      "bar": 0,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 1,
+        "musicLevel": 1.7,
+        "coreRate": 1,
+        "cutoff": 9000,
+        "warp": 0,
+        "pitchSemitones": 0,
+        "magic": 0.14,
+        "fxLevel": 1.35,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 7.542727272727272,
+      "bar": 4,
+      "controls": {
+        "shakerLevel": 1,
+        "musicLevel": 2.0,
+        "fxLevel": 1.2
+      }
+    },
+    {
+      "seconds": 11.179090909090908,
+      "controls": {
+        "coreLevel": 0.0275
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.292727272727271,
+      "controls": {
+        "coreLevel": 0.055
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.406363636363634,
+      "controls": {
+        "coreLevel": 0.0825
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.52,
+      "controls": {
+        "coreLevel": 0.11
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.633636363636363,
+      "controls": {
+        "coreLevel": 0.1375
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.747272727272726,
+      "controls": {
+        "coreLevel": 0.165
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.86090909090909,
+      "controls": {
+        "coreLevel": 0.1925
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 11.974545454545453,
+      "controls": {
+        "coreLevel": 0.22
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.088181818181816,
+      "controls": {
+        "coreLevel": 0.2475
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.201818181818181,
+      "controls": {
+        "coreLevel": 0.275
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.315454545454545,
+      "controls": {
+        "coreLevel": 0.3025
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.429090909090908,
+      "controls": {
+        "coreLevel": 0.33
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.542727272727271,
+      "controls": {
+        "coreLevel": 0.3575
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.656363636363634,
+      "controls": {
+        "coreLevel": 0.385
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.77,
+      "controls": {
+        "coreLevel": 0.4125
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.883636363636363,
+      "controls": {
+        "coreLevel": 0.44
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 12.997272727272726,
+      "controls": {
+        "coreLevel": 0.4675
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.11090909090909,
+      "controls": {
+        "coreLevel": 0.495
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.224545454545453,
+      "controls": {
+        "coreLevel": 0.5225
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.338181818181816,
+      "controls": {
+        "coreLevel": 0.55
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.45181818181818,
+      "controls": {
+        "coreLevel": 0.5775
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.565454545454545,
+      "controls": {
+        "coreLevel": 0.605
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.679090909090908,
+      "controls": {
+        "coreLevel": 0.6325
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.792727272727271,
+      "controls": {
+        "coreLevel": 0.66
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 13.906363636363634,
+      "controls": {
+        "coreLevel": 0.6875
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.02,
+      "controls": {
+        "coreLevel": 0.715
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.133636363636363,
+      "controls": {
+        "coreLevel": 0.7425
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.247272727272726,
+      "controls": {
+        "coreLevel": 0.77
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.36090909090909,
+      "controls": {
+        "coreLevel": 0.7975
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.474545454545453,
+      "controls": {
+        "coreLevel": 0.825
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.588181818181816,
+      "controls": {
+        "coreLevel": 0.8525
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.70181818181818,
+      "controls": {
+        "coreLevel": 0.88
+      },
+      "purpose": "two-bar kit arrival fade"
+    },
+    {
+      "seconds": 14.815454545454545,
+      "bar": 8,
+      "controls": {
+        "coreLevel": 0.88,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "fxLevel": 1,
+        "magic": 0.14
+      }
+    },
+    {
+      "seconds": 43.906363636363636,
+      "bar": 24,
+      "controls": {
+        "coreLevel": 0.62,
+        "shakerLevel": 1.05,
+        "musicLevel": 1.2,
+        "cutoff": 7500,
+        "fxLevel": 1.5,
+        "magic": 0.3
+      }
+    },
+    {
+      "seconds": 51.17909090909091,
+      "bar": 28,
+      "controls": {
+        "coreLevel": 0.66,
+        "magic": 0.38
+      }
+    },
+    {
+      "seconds": 58.45181818181818,
+      "bar": 32,
+      "controls": {
+        "coreLevel": 0.85,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "fxLevel": 1.05,
+        "magic": 0.14
+      }
+    },
+    {
+      "seconds": 65.35,
+      "controls": {
+        "coreLevel": 0.45
+      }
+    },
+    {
+      "seconds": 65.72454545454545,
+      "bar": 36,
+      "controls": {
+        "coreLevel": 0.85
+      }
+    },
+    {
+      "seconds": 72.85,
+      "controls": {
+        "magic": 0.58,
+        "fxLevel": 1.6,
+        "pitchBend": 1.2
+      }
+    },
+    {
+      "seconds": 73.53181818181817,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1.05,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 79.89545454545454,
+      "controls": {
+        "coreLevel": 0.45
+      }
+    },
+    {
+      "seconds": 80.27,
+      "bar": 44,
+      "controls": {
+        "coreLevel": 0.85
+      }
+    },
+    {
+      "seconds": 87.54272727272726,
+      "bar": 48,
+      "controls": {
+        "coreLevel": 0.78,
+        "shakerLevel": 0.9,
+        "musicLevel": 1.1,
+        "cutoff": 1700,
+        "warp": 0.92,
+        "pitchSemitones": -7,
+        "magic": 0.65,
+        "fxLevel": 2,
+        "pitchBend": -0.25
+      }
+    },
+    {
+      "seconds": 87.62272727272726,
+      "controls": {
+        "coreRate": 0.5
+      }
+    },
+    {
+      "seconds": 102.08818181818181,
+      "bar": 56,
+      "controls": {
+        "musicLevel": 1.05,
+        "cutoff": 2400,
+        "warp": 0.72,
+        "pitchSemitones": -4,
+        "magic": 0.55,
+        "fxLevel": 1.9
+      }
+    },
+    {
+      "seconds": 109.36090909090909,
+      "bar": 60,
+      "controls": {
+        "musicLevel": 1.02,
+        "cutoff": 4500,
+        "warp": 0.4,
+        "pitchSemitones": -2,
+        "magic": 0.36,
+        "fxLevel": 1.6,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 112.99727272727272,
+      "bar": 62,
+      "controls": {
+        "musicLevel": 1.02,
+        "cutoff": 8500,
+        "warp": 0.12,
+        "pitchSemitones": -0.5,
+        "magic": 0.28,
+        "fxLevel": 1.3
+      }
+    },
+    {
+      "seconds": 116.2590909090909,
+      "controls": {
+        "coreLevel": 0.6,
+        "shakerLevel": 0.8,
+        "musicLevel": 0.85,
+        "fxLevel": 0.95
+      }
+    },
+    {
+      "seconds": 116.63363636363636,
+      "bar": 64,
+      "controls": {
+        "coreLevel": 0.88,
+        "shakerLevel": 1,
+        "musicLevel": 1,
+        "cutoff": 14000,
+        "warp": 0,
+        "pitchSemitones": 0,
+        "magic": 0.3,
+        "fxLevel": 1.15,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 116.71363636363635,
+      "controls": {
+        "coreRate": 1
+      }
+    },
+    {
+      "seconds": 123.90636363636362,
+      "bar": 68,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1
+      }
+    },
+    {
+      "seconds": 152.62272727272727,
+      "controls": {
+        "magic": 0.36,
+        "fxLevel": 1.3,
+        "pitchBend": 0.6
+      }
+    },
+    {
+      "seconds": 152.9972727272727,
+      "bar": 84,
+      "controls": {
+        "magic": 0.14,
+        "fxLevel": 1,
+        "pitchBend": 0
+      }
+    },
+    {
+      "seconds": 160.26999999999998,
+      "bar": 88,
+      "controls": {
+        "coreLevel": 0.72,
+        "shakerLevel": 0.9,
+        "musicLevel": 1,
+        "fxLevel": 1.25
+      }
+    },
+    {
+      "seconds": 167.54272727272726,
+      "bar": 92,
+      "controls": {
+        "coreLevel": 0.48,
+        "shakerLevel": 0.75,
+        "musicLevel": 0.85,
+        "magic": 0.24
+      }
+    },
+    {
+      "seconds": 171.1790909090909,
+      "bar": 94,
+      "controls": {
+        "coreLevel": 0.18,
+        "shakerLevel": 0.45,
+        "musicLevel": 0.65,
+        "fxLevel": 1.4
+      }
+    },
+    {
+      "seconds": 172.9972727272727,
+      "bar": 95,
+      "controls": {
+        "shakerLevel": 0.2,
+        "musicLevel": 0.45
+      }
+    },
+    {
+      "seconds": 174.81545454545451,
+      "bar": 96,
+      "controls": {
+        "coreLevel": 0,
+        "shakerLevel": 0
+      }
+    },
+    {
+      "seconds": 174.99545454545452,
+      "controls": {
+        "musicLevel": 0
+      }
+    }
+  ],
+  "outputs": {
+    "haunted-two-step-mix-v14-full.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-full.wav",
+      "sha256": "cb2e444d5997c26729d7768e955b59f5e3964fce87f8825295bedccbc100c464",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -2.78384930414262,
+      "rms_dbfs": -20.01462846443429,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-drums.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-drums.wav",
+      "sha256": "f75b119a05e93cf97ff4b9c63a0c3fb00a719af73e28d1f0a6b051f0bda2e97e",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -4.0932470530617335,
+      "rms_dbfs": -21.777994364496852,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-fugue.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-fugue.wav",
+      "sha256": "875cbf48c94ebdf3c131d00aeadff1d6d345a6a89370355af4e4532a57b4c337",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -12.79328698168522,
+      "rms_dbfs": -25.119810210213487,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-shared-room.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-shared-room.wav",
+      "sha256": "8aa479ee324b0c66444411dadcbad5945b9c440d58b1688a4e2a668bedfd20e2",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -24.407359334821273,
+      "rms_dbfs": -41.56592784993034,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-rainbow.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-rainbow.wav",
+      "sha256": "21e4788d9bcad59106b6bca77d0984b9ad1879b85e0731110393f002689343a4",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -25.811909175168676,
+      "rms_dbfs": -43.364528894798056,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-tape-transitions.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-tape-transitions.wav",
+      "sha256": "7ce539eac5bed7e4397e336c7683e79157168c9298290185622e8b33e198f9dd",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -9.733925745651735,
+      "rms_dbfs": -36.57428837226956,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-foundation.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-foundation.wav",
+      "sha256": "18c39fe78dc751605b832808a887894e0c665c539a20349f3894954fdf2b2cb3",
+      "seconds": 185.13545833333333,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -2.78384930414262,
+      "rms_dbfs": -19.994583094462946,
+      "edited": false
+    },
+    "haunted-two-step-mix-v14-dub-boundary.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-dub-boundary.wav",
+      "sha256": "7fbf2b230beccccbb3b306d3be14c908bb6efd07cf16880d9443f4d7523b6f02",
+      "seconds": 14.5454375,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.060274061264339,
+      "rms_dbfs": -19.902645217683357,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-dub-boundary-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-dub-boundary-before-after.wav",
+      "sha256": "e01a76cb8dd162707d7b4ab98fd8db5ee0dc0dabeef66c6998c154c798e612aa",
+      "seconds": 29.890875,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -2.5071983129258464,
+      "rms_dbfs": -20.518516472330486,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-dub-development.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-dub-development.wav",
+      "sha256": "722525d655f1f409f95149b85f8ed615422d9f5b86330931686a973f414bd642",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.9045373674346084,
+      "rms_dbfs": -20.052431855230193,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-dub-development-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-dub-development-before-after.wav",
+      "sha256": "15023363a509991b1c3dbc4d73c8530e63cc266dbfe4a8d8d5758136c540a6a4",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.9045373674346084,
+      "rms_dbfs": -20.897151243060712,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-warp-boundary.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-warp-boundary.wav",
+      "sha256": "bcc324dd28eaa896c5781a6abdfedc366548b5fb1071647664681f87ab0f7353",
+      "seconds": 14.545458333333332,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.2959853830351156,
+      "rms_dbfs": -19.92196061644455,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-warp-boundary-before-after.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-warp-boundary-before-after.wav",
+      "sha256": "e0a275b3bdd98d76c0a4c6575ae37d722488a69812a7c5aa714e9c7cad88313b",
+      "seconds": 29.890916666666666,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.2959853830351156,
+      "rms_dbfs": -20.43695978376805,
+      "edited": true
+    },
+    "haunted-two-step-mix-v14-three-boundaries.wav": {
+      "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-three-boundaries.wav",
+      "sha256": "b4a26abd1e428da02b75c22670c491206fc687c20ce745aa8f085b1d320a6a4e",
+      "seconds": 45.236354166666665,
+      "rate": 48000,
+      "channels": 2,
+      "peak_dbfs": -3.060274061264339,
+      "rms_dbfs": -20.114896170455367,
+      "edited": true
+    }
+  },
+  "mp3": {
+    "path": "tracks/haunted-two-step/renders/mix-levels-v14-lbuv3i3a/haunted-two-step-mix-v14-full.mp3",
+    "sha256": "7b3356d32af987fbf2beae784397a54ddfc625e6033bf37673755fb966566c1e"
+  },
+  "logs": {
+    "reference-loudness.log": "50f86448e0b949639ea6eeca1fb21ec2cf736467853bc152310696a1216c4d3e",
+    "foundation-render.log": "a8909b1abd69e7bd81d64efe56136e74c981be3312008caf7905068c5b4f2746",
+    "mp3.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pre-normalization-loudness.log": "ab5605ce96d3321474e5fa50010e07b8dfdd09460bc4331b65e43d08cab7e6eb",
+    "master-loudness.log": "f19d3ebeebf29a2ebd8a565893c13b0d6521e29f6a03494d1fe7380328c861ad",
+    "foundation-language.log": "9c0781b8e3582f0b83ba4445f5878b04e17ba38a8fc6bdecd1367e3d5ba79848"
+  },
+  "checkpoint_commit": "ff7abf64a5e775b06c34224e45c20aff271887fe",
+  "scope": "Full native re-render of retained recorded notes/loops with revised gain automation, two printed transition assemblies, constant normalization and full-song checks. Original note synthesis not recompiled; no live/plugin/routing lifecycle change.",
+  "musical_status": "Whole-song mix audition pending listening. V12 warp gesture accepted; V13 dub gesture remains provisional."
+}
