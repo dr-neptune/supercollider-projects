@@ -26,6 +26,9 @@ require.([\mix, \backing, \lead].includes(layer), "SWN_LAYER must be mix, backin
 backing = ~swhAddFlourishes.(original).select { |event|
     [\pad, \bass, \kick, \snare, \hat, \ghost].includes(event[\kind])
 };
+if(~swhReflectionBackingArrange.notNil) {
+    backing = ~swhReflectionBackingArrange.(backing);
+};
 require.(notes.size > 0 and: { notes.every { |note|
     note[\beat].inclusivelyBetween(0, 640) and: { note[\beat] < 640 }
     and: { note[\decay] > 0 } and: { note[\strength].inclusivelyBetween(0, 1) }
