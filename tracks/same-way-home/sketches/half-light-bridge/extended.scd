@@ -20,7 +20,10 @@ short.do { |pair|
 };
 {
     ~swhEditSpans = spans.asArray;
-    ~swhReflectionArrange = { |notes| answer[\melody].(originalLead.(notes)) };
+    ~swhReflectionArrange = { |notes|
+        var melody = answer[\melody].(originalLead.(notes));
+        if(savedLead.isNil, { melody }, { savedLead.(melody) })
+    };
     ~swhReflectionBackingArrange = { |events| answer[\backing].(originalBacking.(events)) };
     ~swhEditFinishScore = { |score, start, bars, bus, group, allocate|
         withRoom.(score, start, bars, bus, group, allocate);
