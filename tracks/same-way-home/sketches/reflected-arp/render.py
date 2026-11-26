@@ -15,7 +15,7 @@ TRACK = SKETCH.parent.parent
 
 
 # Edit lengths are checked against the bar map by the SuperCollider entry.
-EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152}
+EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152, "half-light-bridge": 102}
 
 
 def dependencies(arrangement="reflected-arp"):
@@ -37,8 +37,10 @@ def dependencies(arrangement="reflected-arp"):
                     "encounter-pulse/phrase.scd", "encounter-heat/line.scd")]
     if arrangement in EDIT_BARS:
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
-    if arrangement == "crossing-lines-short":
+    if arrangement in ("crossing-lines-short", "half-light-bridge"):
         sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
+    if arrangement == "half-light-bridge":
+        sources += [sketches / arrangement / name for name in ("score.scd", "melody.scd", "backing.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
@@ -64,7 +66,7 @@ def main():
     from studio.storage import atomic_json, freeze_inputs, sha
 
     snapshot = work / "snapshot"
-    folder = "crossing-lines-edit" if args.arrangement in EDIT_BARS else args.arrangement
+    folder = "crossing-lines-edit" if args.arrangement in ("crossing-lines-short", "crossing-lines-album") else args.arrangement
     entry = SKETCH.parent / folder / "score.scd"
     hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies(args.arrangement))
     compiler, server = binaries(project, work)
@@ -79,7 +81,7 @@ def main():
     settings = {"SWN_LAYER": args.layer}
     if args.arrangement in EDIT_BARS:
         prefix = "SWE"
-        settings["SWE_VERSION"] = args.arrangement.removeprefix("crossing-lines-")
+        settings["SWE_VERSION"] = "album" if args.arrangement == "crossing-lines-album" else "short"
     settings.update({f"{prefix}_SCORE_OSC": osc, f"{prefix}_START_BAR": args.start_bar,
                      f"{prefix}_BARS": args.bars})
     env = clean_environment(settings)

@@ -12,7 +12,10 @@ var peaks = (directory +/+ "peaks.scd").load;
     // The original encounter is a ten-bar audition. Override its defaults for the album form.
     "SWS_START_BAR".setenv(start ? "1");
     "SWS_BARS".setenv(count ? (161 - (start ? "1").asInteger).asString);
-    ~swhReflectionArrange = { |original| peaks.(encounter.(pulse.(original))) };
+    ~swhReflectionArrange = { |original|
+        var notes = peaks.(encounter.(pulse.(original)));
+        if(saved.isNil, { notes }, { saved.(notes) })
+    };
     (directory.dirname +/+ "suspended-strings/score.scd").load;
 }.protect {
     ~swhReflectionArrange = saved;
