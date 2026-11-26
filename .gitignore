@@ -36,6 +36,9 @@ __pycache__/
 # Reused CC0 break sources for Lattice Bloom (credits beside the WAVs).
 !/tracks/lattice-bloom/samples/breaks/*.wav
 
+# Wet stairwell print of the credited Fault Garden snare.
+!/tracks/fault-garden/samples/stairwell/snare-stairwell.wav
+
 # Licensed Tanzbar source files stay local; reproduce with the pinned package.
 /tracks/lattice-bloom/samples/tanzbar/*
 !/tracks/lattice-bloom/samples/tanzbar/credits.json
