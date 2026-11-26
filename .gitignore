@@ -30,6 +30,14 @@ __pycache__/
 /tracks/*/renders/
 /studies/*/renders/
 
+# Preserve the exact approved Same Way Home album master and listening copy.
+!/tracks/same-way-home/renders/
+/tracks/same-way-home/renders/*
+!/tracks/same-way-home/renders/short-return-v1/
+/tracks/same-way-home/renders/short-return-v1/*
+!/tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.wav
+!/tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.mp3
+
 # Required Freesound sources for Open Windows (credits beside the WAVs).
 !/tracks/open-windows/samples/freesound/*.wav
 
@@ -71,3 +79,12 @@ __pycache__/
 # The licensed Tanzbar kit is restored locally by the track setup command.
 /tracks/the-day-doubles-back/samples/tanzbar/*
 !/tracks/the-day-doubles-back/samples/tanzbar/credits.json
+
+# Required printed cloud melody for the footwork and dub audition.
+!/tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav
+
+# Original electric-string pickup used by the Same Way Home granular sampler.
+!/tracks/same-way-home/samples/grains/opening-c6.wav
+
+# Four original tape strips cut from the Same Way Home opening.
+!/tracks/same-way-home/samples/rondo-tape/splice-reel.wav

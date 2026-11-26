@@ -1,0 +1,67 @@
+{
+  "take": "tracks/same-way-home/renders/karnatic-flourishes-v1",
+  "source_parent": "b9d77030768e9b9ed523de727f6a3c0e9e6f4f18",
+  "source_hashes": {
+    "tracks/same-way-home/sketches/karnatic-flourishes/score.scd": "53e71d20909961ecd690b331b170b3f65deef482ccf55d8dabc773b8d37489c4",
+    "tracks/same-way-home/sketches/karnatic-flourishes/render.py": "c9be7e5526aaca78e5286ffe92847e49686d6334a34bde1e6d1707f7f16b3306",
+    "tracks/same-way-home/sketches/lamp-return/score.scd": "a1c82ed3abe530ed9305a9143398e0dd0f8deab999cc916239d34c38a038ae62",
+    "tracks/same-way-home/sketches/lamp-return/form.scd": "7bf682835b232d312bd5d9c74ae68cf08bcb300a642805b5ac673ea8a848d91c",
+    "tracks/same-way-home/sketches/lamp-return/harmony.scd": "646549e9adac2ff9d4c36f5c0a355872e61abd161960d8cc43b09dbaa0b88160",
+    "tracks/same-way-home/sketches/lamp-return/rhythm.scd": "c30aa7fd6c8c41ef6f2ce8bdf7d500d3ff01073a50d32af1aab1f7fe493ffb81",
+    "tracks/same-way-home/sketches/lamp-return/voices.scd": "4088104848108631800ea3cddc11d2d1097b69c348a51b9da997ca52481d380f",
+    "tracks/same-way-home/sketches/cloud-remix/voices.scd": "5a9f8d1045e6657da39c0df9547e01fb869847151a5f68d3aac367b07496a2c2",
+    "tracks/same-way-home/sketches/long-way-remix/voices.scd": "b386feeb5c93a741b3ee43d55aebc22bef3293789a7df181ff2d4a712a4894d8",
+    "tracks/same-way-home/sketches/footwork-dub/voices.scd": "2488fe866acf5412d643a857c270f34c61a8d53a758d845be8043582cf711a3f",
+    "tracks/same-way-home/sketches/footwork-dub/rhythm.scd": "6b924a83a871738a8171d1bf1367bf20471a893b00587d52956f6c8a82ae4e54",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "tracks/same-way-home/samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e",
+    "tracks/same-way-home/samples/same-way-home-lamp-answer.wav": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+    "tracks/same-way-home/samples/same-way-home-swell-return.wav": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+    "tracks/same-way-home/samples/same-way-home-door-echo.wav": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+    "tracks/same-way-home/samples/tape/global-piano-d5.wav": "48332e46b89deace1a679e0031232785c7e275510404c7595f3744f92d192684",
+    "tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav": "5ff260ac03b6033ad47c0c8005bda66dbc082eced53c4e2ba9ad471112f0ee1e"
+  },
+  "audio": {
+    "control": {
+      "path": "control.wav",
+      "seconds": 27.505333333333333,
+      "peak": 0.33518123626708984,
+      "gain_db": 0.0,
+      "active_rms": 0.08999394717995601,
+      "last_half_second_peak": 0.0,
+      "sha256": "c0ef7a988c7249fff94fbcfd09e6f1a2528230a0b452f6dfc99cba87390ef57c"
+    },
+    "candidate": {
+      "path": "candidate.wav",
+      "seconds": 27.505333333333333,
+      "peak": 0.35015368461608887,
+      "gain_db": -0.0030122708818348244,
+      "active_rms": 0.0899939489970407,
+      "last_half_second_peak": 0.0,
+      "sha256": "c3a7f1ad60e54ca3324d32ff08bfb78703d312d18c89961337973fffc48b51be"
+    }
+  },
+  "active_rms_delta_db": 1.75378427406659e-07,
+  "drum_onsets": {
+    "control": 60,
+    "candidate": 77
+  },
+  "flourish_relative_beats": [
+    [
+      7,
+      8
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      29.8,
+      32
+    ]
+  ],
+  "added_strokes": 21,
+  "scope": "Short offline drum audition. Musical acceptance awaits listening feedback.",
+  "checks": "Frozen offline audition, source-event preservation, cadence arithmetic, finite stereo 48 kHz, duration, headroom, clean endings",
+  "musical_status": "Awaiting listening feedback on flourishes-only direction"
+}

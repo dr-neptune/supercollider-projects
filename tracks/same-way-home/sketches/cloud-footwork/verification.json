@@ -1,0 +1,149 @@
+{
+  "status": "technically verified listening draft",
+  "seconds": 282.88933333333335,
+  "sample_rate": 48000,
+  "channels": 2,
+  "peak_dbfs": -5.947883933647608,
+  "rms_dbfs": -20.831315251094964,
+  "ending_half_second_peak": 0.0,
+  "audio_sha256": "801c5d01e0cd8706466f925e5798bc5ba6033f6f86d38339473900503e1b4883",
+  "lifecycle": {
+    "inputs_sha256": "529c2e12d657a2929714e7c3bb610d06df387e62cb8b95237aec65830bc3501f",
+    "log_sha256": "2a210f84d4c1d572bcaf65dce3941cc59034caa725e0a0666430fb483f52d55b",
+    "audio_sha256": "f008fae63d13f1e329cd1db1d2c965213057dc3d6ed6c86e54fda448133120bb",
+    "audio_peak": 0.38981691002845764,
+    "audio_seconds": 8.0,
+    "command": [
+      "/home/neptune/Documents/supercollider/bin/sclang",
+      "-u",
+      "46232",
+      "-D",
+      "/home/neptune/Documents/supercollider/tracks/same-way-home/renders/cloud-footwork-full-v3/snapshot/tracks/same-way-home/sketches/cloud-footwork/live-check.scd"
+    ],
+    "lifecycle_seconds": 51.97915641200234,
+    "passed": true,
+    "interactive_emacs_keypress": false,
+    "scope": "12 bars starting at bar 29: loading interruption, reevaluation, invalid range, stop, emergency stop, and natural completion; 8-second live audio capture"
+  },
+  "take": "tracks/same-way-home/renders/cloud-footwork-full-v3",
+  "bpm": 156,
+  "bars": 176,
+  "integrated_lufs": -19.2,
+  "source_parent_revision": "188ed3b7131d2b86b233e66d57c5cc31a95904d0",
+  "source_hashes": {
+    "tracks/same-way-home/sketches/cloud-footwork/score.scd": "e6906144e52308284a0e4ffc18ffd59c6d77896a87f33c62641cecf221946371",
+    "tracks/same-way-home/sketches/cloud-footwork/form.scd": "249f74151469f1e3ac0e1dc2425cfb359cdd1be27e68a8dbefd2c158acbee914",
+    "tracks/same-way-home/sketches/cloud-footwork/harmony.scd": "38c531e570bf4804b37985e98637e1663fdf2851fe6bfb9119e0abf104a0f4bb",
+    "tracks/same-way-home/sketches/cloud-footwork/rhythm.scd": "7095cdab5c821fd0b3891d100c6a97f21ada46a584e41e08c7def3039a5b953a",
+    "tracks/same-way-home/sketches/cloud-footwork/live-check.scd": "3ad50875dadf1d1372beb1e09be26104607564a14d20dd1d6d70730cf10e7647",
+    "tracks/same-way-home/sketches/cloud-footwork/checks.scd": "d3034dc3314e12c6d301dca1af83737888ea527ca46c2cd388d70b8009cbc2f0",
+    "tracks/same-way-home/sketches/cloud-footwork/render.py": "4f5e99aee0a62bfb947daf88d6bfe271d86b90cc2d9a178a5387e5797e87bcb3",
+    "tracks/same-way-home/sketches/cloud-remix/voices.scd": "5a9f8d1045e6657da39c0df9547e01fb869847151a5f68d3aac367b07496a2c2",
+    "tracks/same-way-home/sketches/long-way-remix/voices.scd": "b386feeb5c93a741b3ee43d55aebc22bef3293789a7df181ff2d4a712a4894d8",
+    "tracks/same-way-home/sketches/footwork-dub/voices.scd": "2488fe866acf5412d643a857c270f34c61a8d53a758d845be8043582cf711a3f",
+    "tracks/same-way-home/sketches/footwork-dub/rhythm.scd": "6b924a83a871738a8171d1bf1367bf20471a893b00587d52956f6c8a82ae4e54",
+    "instruments/synthetic-drums.scd": "829be319b32e2e420ba946518b42eb63f6c994d99d19b393584e09bd3823c45d",
+    "tracks/same-way-home/samples/same-way-home-diffsinger.wav": "e1140b5ca18b7be2dbf258b7abf3fe20b6c6164dd7e067707250c0bf8d40853e",
+    "tracks/same-way-home/samples/same-way-home-lamp-answer.wav": "f953dac9bf495d1b3dde44bff2858e78ae18a41ce5dfe51194db811ac6809afa",
+    "tracks/same-way-home/samples/same-way-home-swell-return.wav": "8814220c95b1517cd11497b2f1a14d42c5e7ace4bf9269589331fbdb9c65dc7d",
+    "tracks/same-way-home/samples/same-way-home-door-echo.wav": "71d9e91227d99dd17e1949918739e46cebcb0cd47ffcd04a9cc04ddfd9f113e0",
+    "tracks/same-way-home/samples/tape/global-piano-d5.wav": "48332e46b89deace1a679e0031232785c7e275510404c7595f3744f92d192684",
+    "tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav": "5ff260ac03b6033ad47c0c8005bda66dbc082eced53c4e2ba9ad471112f0ee1e"
+  },
+  "score_assertions": 25619,
+  "event_counts": {
+    "total": 1433,
+    "tonal": 427,
+    "rhythm_and_samples": 997,
+    "whole_vocals": 9
+  },
+  "delivery": {
+    "mp3_file": "same-way-home-cloud-footwork.mp3",
+    "mp3_size_bytes": 11318490,
+    "mp3_sha256": "1d61e67c53bfd53927a328860025125b009e8cf8701ef2145582c1095b45ec7f",
+    "decoded_seconds": 282.88933333333335,
+    "decoded_sample_rate": 48000,
+    "decoded_channels": 2,
+    "decoded_peak": 0.503966748714447,
+    "decoded_ending_half_second_peak": 0.0,
+    "section_levels": [
+      {
+        "name": "First light",
+        "rms_dbfs": -20.967336625309514
+      },
+      {
+        "name": "Footsteps",
+        "rms_dbfs": -20.245537713880417
+      },
+      {
+        "name": "Echo crossing",
+        "rms_dbfs": -24.187292848370674
+      },
+      {
+        "name": "Open street",
+        "rms_dbfs": -20.169705826878264
+      },
+      {
+        "name": "High windows",
+        "rms_dbfs": -21.19031648506534
+      },
+      {
+        "name": "Through the square",
+        "rms_dbfs": -19.839331439018984
+      },
+      {
+        "name": "Still air",
+        "rms_dbfs": -23.293024739846242
+      },
+      {
+        "name": "Homeward",
+        "rms_dbfs": -19.625035618781396
+      },
+      {
+        "name": "Light everywhere",
+        "rms_dbfs": -20.790035258946844
+      },
+      {
+        "name": "Door ajar",
+        "rms_dbfs": -21.04687100512997
+      }
+    ],
+    "excerpts": [
+      {
+        "path": "echo-crossing.wav",
+        "source_start_seconds": 55.504615384615384,
+        "seconds": 27.6923125,
+        "fade_in_seconds": 0.02,
+        "fade_out_seconds": 0.65,
+        "gain_db": 0,
+        "peak": 0.47601205110549927,
+        "finite": true,
+        "final_sample_peak": 0.0,
+        "sha256": "6892cf62c028aee8c47dd69adb4fe64baa0f229d620e1508a369c090632db609"
+      },
+      {
+        "path": "final-major-return.wav",
+        "source_start_seconds": 227.81230769230768,
+        "seconds": 27.6923125,
+        "fade_in_seconds": 0.02,
+        "fade_out_seconds": 0.65,
+        "gain_db": 0,
+        "peak": 0.4616619348526001,
+        "finite": true,
+        "final_sample_peak": 0.0,
+        "sha256": "d80e9bf4780d4526b45f000699a41aedfc6634363785adea565b09660cb6ebde"
+      }
+    ]
+  },
+  "accepted_feedback": {
+    "genre": "chat:2026-11-14-approved-footwork-full-song",
+    "harmony": "chat:2026-11-14-major-passage-listening-response"
+  },
+  "musical_status": "Genre direction and brighter major harmony accepted. Complete arrangement ready for listening.",
+  "review": {
+    "initial": "/tmp/swx-full-musical-review.patch",
+    "final_mix": "/tmp/swx-transition-mix.patch",
+    "blocking_findings": 0
+  },
+  "scope": "Complete offline audio and score checks. Live lifecycle covers bars 29\u201340 through the project interpreter; interactive Emacs keys and full-duration real-time playback were not exercised."
+}

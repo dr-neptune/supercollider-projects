@@ -207,7 +207,7 @@ class ProvenanceTests(unittest.TestCase):
             (w/'capture.log').write_text('original capture log')
             render.complete_capture(w)
             self.assertTrue(render.verify_capture_binding(w)['complete'])
-            frozen_score = w/'frozen/tracks/same-way-home/score.scd'
+            frozen_score = w/'frozen'/render.SOURCES[0]
             original = frozen_score.read_bytes()
             # A gain-only edit leaves pitch rows unchanged, yet invalidates audio.
             frozen_score.write_bytes(original.replace(b'masterLevel = 0.82', b'masterLevel = 0.81'))
@@ -229,7 +229,7 @@ class ProvenanceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix='swh-snapshot-mismatch-') as directory:
             w=Path(directory)
             self.prepare(w)
-            frozen = w/'frozen/tracks/same-way-home/score.scd'
+            frozen = w/'frozen'/render.SOURCES[0]
             frozen.write_bytes(frozen.read_bytes().replace(b'masterLevel = 0.82', b'masterLevel = 0.81'))
             with self.assertRaisesRegex(ValueError, 'prepared inputs'):
                 render.begin_capture(w)
