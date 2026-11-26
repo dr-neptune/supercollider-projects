@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Render the reflected arpeggio arrangement with the project's pinned instruments."""
+import argparse
+import subprocess
+import sys
+import warnings
+from pathlib import Path
+
+import numpy as np
+from scipy.io import wavfile
+
+SOURCE_ROOT = Path(__file__).resolve().parents[4]
+SKETCH = Path(__file__).resolve().parent.relative_to(SOURCE_ROOT)
+TRACK = SKETCH.parent.parent
+
+
+def dependencies():
+    sketches = SKETCH.parent
+    sources = [SKETCH / name for name in ("render.py", "score.scd", "voices.scd", "phrases.scd", "play.scd")]
+    sources += [sketches / "lamp-return" / name for name in
+                ("score.scd", "form.scd", "harmony.scd", "rhythm.scd", "voices.scd")]
+    sources += [sketches / name for name in ("lamp-instrument/flourishes.scd", "long-way-remix/voices.scd",
+                "cloud-remix/voices.scd", "footwork-dub/voices.scd", "footwork-dub/rhythm.scd")]
+    # The inherited arranger validates these files at setup. The instrumental score
+    # strips all six buffer commands and makes no sample reads during playback.
+    sources += [TRACK / "samples" / name for name in ("same-way-home-diffsinger.wav",
+                "same-way-home-lamp-answer.wav", "same-way-home-swell-return.wav",
+                "same-way-home-door-echo.wav", "tape/global-piano-d5.wav", "footwork-dub/cloud-motif-wet.wav")]
+    return sources + [Path("instruments/synthetic-drums.scd")]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--project", type=Path, default=SOURCE_ROOT)
+    parser.add_argument("--work", type=Path, required=True)
+    parser.add_argument("--start-bar", type=int, default=1)
+    parser.add_argument("--bars", type=int, default=160)
+    parser.add_argument("--layer", choices=("mix", "backing", "lead"), default="mix")
+    args = parser.parse_args()
+    if not 1 <= args.start_bar <= 160 or not 1 <= args.bars <= 161 - args.start_bar:
+        parser.error("choose a passage within bars 1–160")
+    work, project = args.work.resolve(), args.project.resolve()
+    work.mkdir(parents=True, exist_ok=False)
+    sys.path.insert(0, str(project / "tools"))
+    from studio.runtime import Session, binaries, clean_environment, execute
+    from studio.storage import atomic_json, freeze_inputs, sha
+
+    snapshot = work / "snapshot"
+    hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies())
+    compiler, server = binaries(project, work)
+    runtime_hashes = {name: sha(project / name) for name in
+                      ("bin/sclang", "flake.nix", "flake.lock", "nix/runtime.nix", "tools/studio/runtime.py")}
+    atomic_json(work / "inputs.json", dict(start_bar=args.start_bar, bars=args.bars, layer=args.layer,
+        bpm=156, source_hashes=hashes, runtime_hashes=runtime_hashes, server=server,
+        source_revision=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=SOURCE_ROOT, text=True).strip()))
+
+    osc, wav = work / "score.osc", work / "same-way-home.wav"
+    env = clean_environment(dict(SWN_SCORE_OSC=osc, SWN_START_BAR=args.start_bar,
+                                 SWN_BARS=args.bars, SWN_LAYER=args.layer))
+    with Session(work / "compile-state") as session:
+        session.run([compiler, "-u", session.ports[0], "-D", snapshot / SKETCH / "score.scd"],
+                    work / "compile.log", cwd=project, env=env, timeout=90)
+    if "SWN_EXPORTED" not in (work / "compile.log").read_text() or not osc.is_file():
+        raise RuntimeError("missing score export")
+    execute([server, "-N", osc, "_", wav, "48000", "WAV", "float", "-i", "0",
+             "-o", "2", "-m", "131072", "-D", "0", "-V", "-1"], work / "render.log",
+            cwd=project, env=env, timeout=240)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", wavfile.WavFileWarning)
+        rate, audio = wavfile.read(wav)
+    peak = float(np.max(np.abs(audio)))
+    end_peak = float(np.max(np.abs(audio[-rate // 2:])))
+    duration = len(audio) / rate
+    expected = 0.12 + args.bars * 4 * 60 / 156 + 12
+    if (rate != 48000 or audio.ndim != 2 or audio.shape[1] != 2 or not np.isfinite(audio).all()
+            or abs(duration - expected) > 0.01 or not 0.001 < peak < 0.98 or end_peak > 0.0001):
+        raise ValueError(f"audio check failed for {wav}")
+    if any(sha(SOURCE_ROOT / name) != digest for name, digest in hashes.items()):
+        raise RuntimeError("a source changed during this take")
+    result = dict(seconds=duration, sample_rate=rate, channels=2, peak_dbfs=float(20*np.log10(peak)),
+                  ending_peak=end_peak, audio_sha256=sha(wav), osc_sha256=sha(osc))
+    atomic_json(work / "verification.json", result)
+    print(result)
+
+
+if __name__ == "__main__":
+    main()
