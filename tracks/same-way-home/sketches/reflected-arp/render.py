@@ -14,7 +14,7 @@ SKETCH = Path(__file__).resolve().parent.relative_to(SOURCE_ROOT)
 TRACK = SKETCH.parent.parent
 
 
-def dependencies():
+def dependencies(arrangement="reflected-arp"):
     sketches = SKETCH.parent
     sources = [SKETCH / name for name in ("render.py", "score.scd", "voices.scd", "phrases.scd", "play.scd")]
     sources += [sketches / "lamp-return" / name for name in
@@ -26,6 +26,11 @@ def dependencies():
     sources += [TRACK / "samples" / name for name in ("same-way-home-diffsinger.wav",
                 "same-way-home-lamp-answer.wav", "same-way-home-swell-return.wav",
                 "same-way-home-door-echo.wav", "tape/global-piano-d5.wav", "footwork-dub/cloud-motif-wet.wav")]
+    if arrangement == "crossing-lines-full":
+        sources += [sketches / name for name in ("crossing-lines-full/score.scd",
+                    "crossing-lines-full/pulse.scd", "crossing-lines-full/peaks.scd",
+                    "suspended-strings/score.scd", "suspended-strings/voices.scd",
+                    "encounter-pulse/phrase.scd", "encounter-heat/line.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
@@ -35,6 +40,8 @@ def main():
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--start-bar", type=int, default=1)
     parser.add_argument("--bars", type=int, default=160)
+    parser.add_argument("--arrangement", choices=("reflected-arp", "crossing-lines-full"),
+                        default="reflected-arp")
     parser.add_argument("--layer", choices=("mix", "backing", "lead"), default="mix")
     args = parser.parse_args()
     if not 1 <= args.start_bar <= 160 or not 1 <= args.bars <= 161 - args.start_bar:
@@ -46,21 +53,23 @@ def main():
     from studio.storage import atomic_json, freeze_inputs, sha
 
     snapshot = work / "snapshot"
-    hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies())
+    entry = SKETCH.parent / args.arrangement / "score.scd"
+    hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies(args.arrangement))
     compiler, server = binaries(project, work)
     runtime_hashes = {name: sha(project / name) for name in
                       ("bin/sclang", "flake.nix", "flake.lock", "nix/runtime.nix", "tools/studio/runtime.py")}
-    atomic_json(work / "inputs.json", dict(start_bar=args.start_bar, bars=args.bars, layer=args.layer,
+    atomic_json(work / "inputs.json", dict(entry=str(entry), start_bar=args.start_bar, bars=args.bars, layer=args.layer,
         bpm=156, source_hashes=hashes, runtime_hashes=runtime_hashes, server=server,
         source_revision=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=SOURCE_ROOT, text=True).strip()))
 
     osc, wav = work / "score.osc", work / "same-way-home.wav"
-    env = clean_environment(dict(SWN_SCORE_OSC=osc, SWN_START_BAR=args.start_bar,
-                                 SWN_BARS=args.bars, SWN_LAYER=args.layer))
+    prefix = "SWS" if args.arrangement == "crossing-lines-full" else "SWN"
+    env = clean_environment({f"{prefix}_SCORE_OSC": osc, f"{prefix}_START_BAR": args.start_bar,
+                             f"{prefix}_BARS": args.bars, "SWN_LAYER": args.layer})
     with Session(work / "compile-state") as session:
-        session.run([compiler, "-u", session.ports[0], "-D", snapshot / SKETCH / "score.scd"],
+        session.run([compiler, "-u", session.ports[0], "-D", snapshot / entry],
                     work / "compile.log", cwd=project, env=env, timeout=90)
-    if "SWN_EXPORTED" not in (work / "compile.log").read_text() or not osc.is_file():
+    if f"{prefix}_EXPORTED" not in (work / "compile.log").read_text() or not osc.is_file():
         raise RuntimeError("missing score export")
     execute([server, "-N", osc, "_", wav, "48000", "WAV", "float", "-i", "0",
              "-o", "2", "-m", "131072", "-D", "0", "-V", "-1"], work / "render.log",
