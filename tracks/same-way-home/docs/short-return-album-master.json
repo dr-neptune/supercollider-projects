@@ -1,0 +1,65 @@
+{
+  "track": "Same Way Home",
+  "album": "Around the Usual Time",
+  "version": "Short Return",
+  "approved_on": "2026-11-26",
+  "decision": {
+    "source": "codex://threads/01a1b753-34c6-7011-a85a-31dae01f61fe",
+    "feedback": "nice, the bridge lands better now. let's keep this shorter cut as the album version of Same Way Home and merge it into main",
+    "issue": "https://linear.app/kolmogorov/issue/KOL-13"
+  },
+  "bars": 102,
+  "bpm": 156,
+  "frames": 8114112,
+  "seconds": 169.044,
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "master": {
+    "path": "tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.wav",
+    "format": "24-bit PCM WAV",
+    "sha256": "4ba4b9dc1a8c682c5b51e15549b9708b2a93540f2ff41fa3ef9dcc1ceb5a63d0"
+  },
+  "listening_copy": {
+    "path": "tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.mp3",
+    "format": "256 kb/s MP3",
+    "sha256": "207cfdf1ce5e824b03e327e08f1888b018b5009fa92bd2e3e1abb0b8f5fe61e9"
+  },
+  "render_source": {
+    "entry": "tracks/same-way-home/sketches/short-return/score.scd",
+    "entry_sha256": "def8ee139755f7a8e69f8cb7957b4770fa099e64617f54d77d5aa5f62a84a07f",
+    "checkpoint_commit": "f406e261e4234340ef0c6fdac3c9c2398e75ec9a",
+    "frozen_score_sha256": "df5c52502b89236c0c09b61e31c89a9eb7bb566229aba4d413f3a7a338a6e8cf",
+    "previous_master_sha256": "2c7777a4b6be7051f95a559f48e0f7b87d7332380cde721d8ec70de22cd1b554",
+    "approved_opening_sha256": "12bdf0044d145ce0a6cf23d47b652cec4be19462da55f716b6d61fd4199975c9"
+  },
+  "render_checks": {
+    "master_gain_db": 1.2,
+    "original_zero_based_bar_cuts": [
+      [
+        42,
+        46
+      ],
+      [
+        50,
+        52
+      ],
+      [
+        56,
+        58
+      ]
+    ],
+    "join_seconds": [
+      64.735375,
+      70.88922916666667,
+      77.04308333333333
+    ],
+    "approved_opening_pcm_identical_frames": 2885760,
+    "approved_closing_pcm_identical_frames": 3897878
+  },
+  "wav_measurements": {
+    "peak_dbfs": -6.829577592046844,
+    "integrated_lufs": -20.0,
+    "true_peak_dbtp": -6.8,
+    "last_checked_samples_peak": 0.0
+  }
+}

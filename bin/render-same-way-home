@@ -18,7 +18,7 @@ import argparse, fcntl, hashlib, json, os, re, shutil, signal, socket, subproces
 
 ROOT = Path(__file__).resolve().parent.parent
 TRACK = 'tracks/same-way-home'
-SOURCES = [TRACK + '/score.scd'] + [TRACK + '/parts/' + name + '.scd' for name in ['form', 'synthetic-rushes', 'singer-returns', 'diffsinger-vocal']] + ['instruments/' + name + '.scd' for name in ['electronic-voice-am', 'round-bass', 'synthetic-drums']]
+SOURCES = [TRACK + '/score-120-bars.scd'] + [TRACK + '/parts/' + name + '.scd' for name in ['form', 'synthetic-rushes', 'singer-returns', 'diffsinger-vocal']] + ['instruments/' + name + '.scd' for name in ['electronic-voice-am', 'round-bass', 'synthetic-drums']]
 SAMPLES = [TRACK + '/samples/same-way-home' + x + '.wav' for x in ['-diffsinger', '-lamp-answer', '-swell-return', '-door-echo']]
 CONFIG = ['bin/sclang', 'flake.nix', 'flake.lock', 'nix/instruments.nix', 'nix/make-presets.py', 'emacs/supercollider-project.el', 'tracks/same-way-home/openutau/same-way-home-vocal-plan.json']
 FFMPEG = '/nix/store/gjzf3dca4v804mx46z1xnr2vqmi8r90n-ffmpeg-7.1.1-bin/bin/ffmpeg'

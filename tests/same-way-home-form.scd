@@ -81,8 +81,8 @@ if(failures == 0) {
     check.(~swhFormRhythm.(13, []).bass.collect { |e| e[1] } == [26,26,33], "hook first bar exact bass pitches");
     check.(~swhFormRhythm.(14, []).bass.collect { |e| e[1] } == [26,38,33,26], "hook second bar exact bass pitches");
 };
-check.(thisProcess.interpreter.compile(File.readAllString(root +/+ "tracks/same-way-home/score.scd")).notNil,
-    "ordinary main score compiles without executing playback");
+check.(thisProcess.interpreter.compile(File.readAllString(root +/+ "tracks/same-way-home/score-120-bars.scd")).notNil,
+    "the 120-bar score compiles without executing playback");
 ("Form checks: " ++ checks ++ ", failures: " ++ failures).postln;
 if(failures == 0, { 0.exit }, { 1.exit });
 )

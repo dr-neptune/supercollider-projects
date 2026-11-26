@@ -18,7 +18,7 @@ class ProjectLayoutTests(unittest.TestCase):
             work = Path(directory)
             render.prepare(work)
             for relative in (
-                'tracks/same-way-home/score.scd',
+                'tracks/same-way-home/score-120-bars.scd',
                 'tracks/same-way-home/parts/form.scd',
                 'tracks/same-way-home/parts/diffsinger-vocal.scd',
                 'tracks/same-way-home/parts/singer-returns.scd',

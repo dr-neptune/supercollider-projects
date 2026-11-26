@@ -30,6 +30,14 @@ __pycache__/
 /tracks/*/renders/
 /studies/*/renders/
 
+# Preserve the exact approved Same Way Home album master and listening copy.
+!/tracks/same-way-home/renders/
+/tracks/same-way-home/renders/*
+!/tracks/same-way-home/renders/short-return-v1/
+/tracks/same-way-home/renders/short-return-v1/*
+!/tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.wav
+!/tracks/same-way-home/renders/short-return-v1/same-way-home-short-return.mp3
+
 # Required Freesound sources for Open Windows (credits beside the WAVs).
 !/tracks/open-windows/samples/freesound/*.wav
 
