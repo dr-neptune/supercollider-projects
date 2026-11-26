@@ -16,7 +16,7 @@ TRACK = SKETCH.parent.parent
 
 # Edit lengths are checked against the bar map by the SuperCollider entry.
 EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152,
-             "half-light-bridge": 102, "half-light-extended": 110}
+             "half-light-bridge": 102, "half-light-extended": 110, "glimpse-grains": 110}
 
 
 def dependencies(arrangement="reflected-arp"):
@@ -27,7 +27,7 @@ def dependencies(arrangement="reflected-arp"):
     sources += [sketches / name for name in ("lamp-instrument/flourishes.scd", "long-way-remix/voices.scd",
                 "cloud-remix/voices.scd", "footwork-dub/voices.scd", "footwork-dub/rhythm.scd")]
     # The inherited arranger validates these files at setup. The instrumental score
-    # strips all six buffer commands and makes no sample reads during playback.
+    # strips all six inherited buffer reads. The granular cut loads its own pickup below.
     sources += [TRACK / "samples" / name for name in ("same-way-home-diffsinger.wav",
                 "same-way-home-lamp-answer.wav", "same-way-home-swell-return.wav",
                 "same-way-home-door-echo.wav", "tape/global-piano-d5.wav", "footwork-dub/cloud-motif-wet.wav")]
@@ -40,11 +40,16 @@ def dependencies(arrangement="reflected-arp"):
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
     if arrangement in EDIT_BARS and arrangement != "crossing-lines-album":
         sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
-    if arrangement in ("half-light-bridge", "half-light-extended"):
-        entry_files = ("extended.scd", "answer.scd") if arrangement == "half-light-extended" else ("score.scd",)
+    extended_bridge = arrangement in ("half-light-extended", "glimpse-grains")
+    if arrangement == "half-light-bridge" or extended_bridge:
+        entry_files = ("extended.scd", "answer.scd") if extended_bridge else ("score.scd",)
         sources += [sketches / "half-light-bridge" / name for name in (*entry_files, "melody.scd", "backing.scd")]
-    if arrangement == "half-light-extended":
+    if extended_bridge:
         sources += [sketches / "string-room" / name for name in ("routing.scd", "room.scd")]
+    if arrangement == "glimpse-grains":
+        sources += [sketches / name for name in ("early-light/score.scd", "glimpse-grains/score.scd",
+                    "glimpse-grains/phrases.scd")]
+        sources.append(TRACK / "samples/grains/opening-c6.wav")
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 

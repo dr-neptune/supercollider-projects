@@ -71,3 +71,6 @@ __pycache__/
 
 # Required printed cloud melody for the footwork and dub audition.
 !/tracks/same-way-home/samples/footwork-dub/cloud-motif-wet.wav
+
+# Original electric-string pickup used by the Same Way Home granular sampler.
+!/tracks/same-way-home/samples/grains/opening-c6.wav

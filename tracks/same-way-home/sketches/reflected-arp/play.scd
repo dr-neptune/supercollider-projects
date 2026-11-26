@@ -4,6 +4,7 @@
 ~swhReflectionPlay = { |first = 0, bars = 160|
     var server = s, makeScore = ~swhReflectionScore;
     var bus, group, score, loading, resource, stop, onEmergency;
+    var buffers = Dictionary.new;
     var active = false, stopped = false, previous = ~swiResources;
 
     if(first != first.asInteger or: { bars != bars.asInteger or: {
@@ -31,6 +32,7 @@
         // CmdPeriod can clear a pending clock callback when pressed repeatedly.
         // Keep the emergency hook until a callback actually releases this run.
         SystemClock.sched(server.latency + 0.1, {
+            buffers.values.do { |buffer| buffer.free }; buffers.clear;
             if(bus.notNil) { bus.free; bus = nil };
             if(~swiResources === resource) { ~swiResources = nil };
             CmdPeriod.remove(onEmergency); nil
@@ -50,10 +52,27 @@
                 ~swiResources = resource;
                 group.onFree { stop.value(true) };
                 score = makeScore.(first, bars, bus.index, group.nodeID, false, { server.nextNodeID });
+                // Offline scores own fixed buffer numbers. A live server can already
+                // be using those numbers for other instruments or a recording.
+                score.score.do { |row|
+                    var cmd = row[1];
+                    if(cmd[0] == \b_allocRead) {
+                        buffers[cmd[1]] = Buffer.read(server, cmd[2])
+                    }
+                };
                 score.score = score.score.reject { |row|
                     if(row[1][0] == \d_recv) {
                         server.sendMsg(*row[1]); true
-                    } { false }
+                    } { [\b_allocRead, \b_free].includes(row[1][0]) }
+                };
+                if(buffers.notEmpty) {
+                    score.score.do { |row|
+                        var cmd = row[1], index;
+                        if(cmd[0] == \s_new) {
+                            index = cmd.indexOf(\bufnum);
+                            if(index.notNil) { cmd[index + 1] = buffers.at(cmd[index + 1]).bufnum }
+                        }
+                    }
                 };
                 server.sync;
                 if(stopped.not) {
