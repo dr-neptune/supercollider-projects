@@ -16,7 +16,7 @@ TRACK = SKETCH.parent.parent
 
 # Edit lengths are checked against the bar map by the SuperCollider entry.
 EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152,
-             "half-light-bridge": 102, "half-light-extended": 110, "glimpse-grains": 110}
+             "half-light-bridge": 102, "half-light-extended": 110, "glimpse-grains": 110, "first-minute-lift": 110}
 
 
 def dependencies(arrangement="reflected-arp"):
@@ -40,16 +40,19 @@ def dependencies(arrangement="reflected-arp"):
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
     if arrangement in EDIT_BARS and arrangement != "crossing-lines-album":
         sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
-    extended_bridge = arrangement in ("half-light-extended", "glimpse-grains")
+    uses_grains = arrangement in ("glimpse-grains", "first-minute-lift")
+    extended_bridge = arrangement == "half-light-extended" or uses_grains
     if arrangement == "half-light-bridge" or extended_bridge:
         entry_files = ("extended.scd", "answer.scd") if extended_bridge else ("score.scd",)
         sources += [sketches / "half-light-bridge" / name for name in (*entry_files, "melody.scd", "backing.scd")]
     if extended_bridge:
         sources += [sketches / "string-room" / name for name in ("routing.scd", "room.scd")]
-    if arrangement == "glimpse-grains":
+    if uses_grains:
         sources += [sketches / name for name in ("early-light/score.scd", "glimpse-grains/score.scd",
                     "glimpse-grains/phrases.scd")]
         sources.append(TRACK / "samples/grains/opening-c6.wav")
+    if arrangement == "first-minute-lift":
+        sources += [sketches / arrangement / name for name in ("score.scd", "melody.scd", "drums.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
