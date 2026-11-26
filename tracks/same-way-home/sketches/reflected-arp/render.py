@@ -43,6 +43,8 @@ def dependencies(arrangement="reflected-arp"):
     if arrangement in ("half-light-bridge", "half-light-extended"):
         entry_files = ("extended.scd", "answer.scd") if arrangement == "half-light-extended" else ("score.scd",)
         sources += [sketches / "half-light-bridge" / name for name in (*entry_files, "melody.scd", "backing.scd")]
+    if arrangement == "half-light-extended":
+        sources += [sketches / "string-room" / name for name in ("routing.scd", "room.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
