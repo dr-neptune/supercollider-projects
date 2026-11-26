@@ -14,6 +14,10 @@ SKETCH = Path(__file__).resolve().parent.relative_to(SOURCE_ROOT)
 TRACK = SKETCH.parent.parent
 
 
+# Edit lengths are checked against the bar map by the SuperCollider entry.
+EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152}
+
+
 def dependencies(arrangement="reflected-arp"):
     sketches = SKETCH.parent
     sources = [SKETCH / name for name in ("render.py", "score.scd", "voices.scd", "phrases.scd", "play.scd")]
@@ -26,11 +30,13 @@ def dependencies(arrangement="reflected-arp"):
     sources += [TRACK / "samples" / name for name in ("same-way-home-diffsinger.wav",
                 "same-way-home-lamp-answer.wav", "same-way-home-swell-return.wav",
                 "same-way-home-door-echo.wav", "tape/global-piano-d5.wav", "footwork-dub/cloud-motif-wet.wav")]
-    if arrangement == "crossing-lines-full":
+    if arrangement == "crossing-lines-full" or arrangement in EDIT_BARS:
         sources += [sketches / name for name in ("crossing-lines-full/score.scd",
                     "crossing-lines-full/pulse.scd", "crossing-lines-full/peaks.scd",
                     "suspended-strings/score.scd", "suspended-strings/voices.scd",
                     "encounter-pulse/phrase.scd", "encounter-heat/line.scd")]
+    if arrangement in EDIT_BARS:
+        sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
@@ -39,13 +45,16 @@ def main():
     parser.add_argument("--project", type=Path, default=SOURCE_ROOT)
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--start-bar", type=int, default=1)
-    parser.add_argument("--bars", type=int, default=160)
-    parser.add_argument("--arrangement", choices=("reflected-arp", "crossing-lines-full"),
+    parser.add_argument("--bars", type=int, help="defaults to the rest of the selected arrangement")
+    parser.add_argument("--arrangement", choices=("reflected-arp", "crossing-lines-full", *EDIT_BARS),
                         default="reflected-arp")
     parser.add_argument("--layer", choices=("mix", "backing", "lead"), default="mix")
     args = parser.parse_args()
-    if not 1 <= args.start_bar <= 160 or not 1 <= args.bars <= 161 - args.start_bar:
-        parser.error("choose a passage within bars 1–160")
+    total = EDIT_BARS.get(args.arrangement, 160)
+    if args.bars is None:
+        args.bars = total + 1 - args.start_bar
+    if not 1 <= args.start_bar <= total or not 1 <= args.bars <= total + 1 - args.start_bar:
+        parser.error(f"choose a passage within bars 1–{total}")
     work, project = args.work.resolve(), args.project.resolve()
     work.mkdir(parents=True, exist_ok=False)
     sys.path.insert(0, str(project / "tools"))
@@ -53,19 +62,25 @@ def main():
     from studio.storage import atomic_json, freeze_inputs, sha
 
     snapshot = work / "snapshot"
-    entry = SKETCH.parent / args.arrangement / "score.scd"
+    folder = "crossing-lines-edit" if args.arrangement in EDIT_BARS else args.arrangement
+    entry = SKETCH.parent / folder / "score.scd"
     hashes = freeze_inputs(SOURCE_ROOT, snapshot, dependencies(args.arrangement))
     compiler, server = binaries(project, work)
     runtime_hashes = {name: sha(project / name) for name in
                       ("bin/sclang", "flake.nix", "flake.lock", "nix/runtime.nix", "tools/studio/runtime.py")}
-    atomic_json(work / "inputs.json", dict(entry=str(entry), start_bar=args.start_bar, bars=args.bars, layer=args.layer,
+    atomic_json(work / "inputs.json", dict(entry=str(entry), arrangement=args.arrangement, start_bar=args.start_bar, bars=args.bars, layer=args.layer,
         bpm=156, source_hashes=hashes, runtime_hashes=runtime_hashes, server=server,
         source_revision=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=SOURCE_ROOT, text=True).strip()))
 
     osc, wav = work / "score.osc", work / "same-way-home.wav"
     prefix = "SWS" if args.arrangement == "crossing-lines-full" else "SWN"
-    env = clean_environment({f"{prefix}_SCORE_OSC": osc, f"{prefix}_START_BAR": args.start_bar,
-                             f"{prefix}_BARS": args.bars, "SWN_LAYER": args.layer})
+    settings = {"SWN_LAYER": args.layer}
+    if args.arrangement in EDIT_BARS:
+        prefix = "SWE"
+        settings["SWE_VERSION"] = args.arrangement.removeprefix("crossing-lines-")
+    settings.update({f"{prefix}_SCORE_OSC": osc, f"{prefix}_START_BAR": args.start_bar,
+                     f"{prefix}_BARS": args.bars})
+    env = clean_environment(settings)
     with Session(work / "compile-state") as session:
         session.run([compiler, "-u", session.ports[0], "-D", snapshot / entry],
                     work / "compile.log", cwd=project, env=env, timeout=90)

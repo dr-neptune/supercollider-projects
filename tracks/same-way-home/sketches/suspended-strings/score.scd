@@ -26,5 +26,5 @@ if(output.notNil) {
     score.write(output, TempoClock.new(1));
     ["SWS_EXPORTED", first + 1, count, score.endTime].postln;
     0.exit
-} { ~swhReflectionPlay.(first, count) };
+} { if((~swsSetupOnly ? false).not) { ~swhReflectionPlay.(first, count) } };
 )
