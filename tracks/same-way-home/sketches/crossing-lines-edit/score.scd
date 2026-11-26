@@ -138,5 +138,5 @@ if(output.notNil) {
     var score = assemble.(first,count);
     score.write(output, TempoClock.new(1));
     ["SWE_EXPORTED", version, first + 1, count, score.endTime].postln; 0.exit
-} { play.(first,count) };
+} { if((~swhEditSetupOnly ? false).not) { play.(first,count) } };
 )

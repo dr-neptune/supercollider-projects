@@ -16,7 +16,8 @@ TRACK = SKETCH.parent.parent
 
 # Edit lengths are checked against the bar map by the SuperCollider entry.
 EDIT_BARS = {"crossing-lines-short": 102, "crossing-lines-album": 152,
-             "half-light-bridge": 102, "half-light-extended": 110, "glimpse-grains": 110, "first-minute-lift": 110}
+             "half-light-bridge": 102, "half-light-extended": 110, "glimpse-grains": 110, "first-minute-lift": 110,
+             "short-return": 102}
 
 
 def dependencies(arrangement="reflected-arp"):
@@ -40,7 +41,8 @@ def dependencies(arrangement="reflected-arp"):
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
     if arrangement in EDIT_BARS and arrangement != "crossing-lines-album":
         sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
-    uses_grains = arrangement in ("glimpse-grains", "first-minute-lift")
+    uses_lift = arrangement in ("first-minute-lift", "short-return")
+    uses_grains = arrangement == "glimpse-grains" or uses_lift
     extended_bridge = arrangement == "half-light-extended" or uses_grains
     if arrangement == "half-light-bridge" or extended_bridge:
         entry_files = ("extended.scd", "answer.scd") if extended_bridge else ("score.scd",)
@@ -51,8 +53,10 @@ def dependencies(arrangement="reflected-arp"):
         sources += [sketches / name for name in ("early-light/score.scd", "glimpse-grains/score.scd",
                     "glimpse-grains/phrases.scd")]
         sources.append(TRACK / "samples/grains/opening-c6.wav")
-    if arrangement == "first-minute-lift":
-        sources += [sketches / arrangement / name for name in ("score.scd", "melody.scd", "drums.scd")]
+    if uses_lift:
+        sources += [sketches / "first-minute-lift" / name for name in ("score.scd", "melody.scd", "drums.scd")]
+    if arrangement == "short-return":
+        sources += [sketches / name / "score.scd" for name in ("underlift", "close-wide", arrangement)]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 
