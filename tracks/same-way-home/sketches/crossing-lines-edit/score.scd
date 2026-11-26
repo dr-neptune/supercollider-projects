@@ -7,6 +7,7 @@ var maps = (directory +/+ "map.scd").load;
 var version = ("SWE_VERSION".getenv ? "short").asSymbol;
 var spans = maps[version], length, first, count;
 var savedSetup = ~swsSetupOnly, savedExport = "SWS_SCORE_OSC".getenv;
+var savedBacking = ~swhReflectionBackingArrange;
 var output = "SWE_SCORE_OSC".getenv, sourceScore, sourcePlay, barSeconds = 4 * 60 / 156;
 var checkRange, clipSpans, assemble, play;
 
@@ -28,9 +29,20 @@ checkRange = { |start, bars|
 };
 checkRange.(first, count);
 {
+    if(version == \short) {
+        var firstCrossing = (directory +/+ "first-crossing.scd").load;
+        var secondCrossing = (directory +/+ "second-crossing.scd").load;
+        ~swhReflectionBackingArrange = { |events|
+            var harmonized = secondCrossing.(firstCrossing.(events));
+            if(savedBacking.isNil, { harmonized }, { savedBacking.(harmonized) })
+        }
+    };
     ~swsSetupOnly = true; "SWS_SCORE_OSC".unsetenv;
     (directory.dirname +/+ "crossing-lines-full/score.scd").load;
-}.protect { ~swsSetupOnly = savedSetup; "SWS_SCORE_OSC".setenv(savedExport) };
+}.protect {
+    ~swhReflectionBackingArrange = savedBacking;
+    ~swsSetupOnly = savedSetup; "SWS_SCORE_OSC".setenv(savedExport)
+};
 sourceScore = ~swhReflectionScore;
 sourcePlay = ~swhReflectionPlay;
 

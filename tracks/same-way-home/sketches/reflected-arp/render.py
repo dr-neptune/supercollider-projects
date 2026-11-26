@@ -37,6 +37,8 @@ def dependencies(arrangement="reflected-arp"):
                     "encounter-pulse/phrase.scd", "encounter-heat/line.scd")]
     if arrangement in EDIT_BARS:
         sources += [sketches / "crossing-lines-edit" / name for name in ("score.scd", "map.scd")]
+    if arrangement == "crossing-lines-short":
+        sources += [sketches / "crossing-lines-edit" / name for name in ("first-crossing.scd", "second-crossing.scd")]
     return sources + [Path("instruments/synthetic-drums.scd")]
 
 

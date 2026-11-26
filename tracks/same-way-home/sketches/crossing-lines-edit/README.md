@@ -4,6 +4,8 @@ Evaluate the saved `score.scd` for the 102-bar short cut at 156 BPM. Set `SWE_VE
 
 `map.scd` lists retained source ranges from the 160-bar Crossing Lines score, with zero-based starts and exclusive ends. The continuous bass, space, grain and master nodes carry across each join. The incoming section takes over their controls and the outgoing pads release across the downbeat.
 
+In the short cut, the high A at 0:43 rings over F(add9), G(add9) and B♭maj9. The second rush lands on C over B♭maj9 at 2:06. Three beats later the bass moves to F and two pad voices carry across the change. `first-crossing.scd` and `second-crossing.scd` set these voicings.
+
 The project Emacs helper plays the saved entry with `C-c r`. After loading, `~swhEditPlay.(12, 8)` plays the first join. For an offline render, run the shared renderer into a fresh directory.
 
 ```sh
