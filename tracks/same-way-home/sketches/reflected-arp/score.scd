@@ -14,6 +14,10 @@ var require = { |condition, message| if(condition.not) { Error(message).throw } 
 (directory.dirname +/+ "lamp-instrument/flourishes.scd").load;
 (directory +/+ "voices.scd").load;
 (directory +/+ "phrases.scd").load;
+// A listening sketch can revoice a passage before the performance captures its notes.
+if(~swhReflectionArrange.notNil) {
+    ~swhReflectionNotes = ~swhReflectionArrange.(~swhReflectionNotes);
+};
 notes = ~swhReflectionNotes;
 original = ~swiAllEvents;
 inheritedScore = ~swiMakeScore;
