@@ -6,7 +6,11 @@ Reusable SuperCollider voices belong in `instruments/`. Existing SynthDef and en
 
 The Bessel kit is shared; its SuperCollider auditions live in `studies/bessel-drums/` and its standalone browser laboratory in `tools/bessel-lab/`.
 
-Required source audio has explicit exceptions in `.gitignore`. Add a matching exception when adding a new required sample. Generated recordings and renders are ignored.
+Required source audio has explicit exceptions in `.gitignore`. Add an exception for a required sample when its license permits redistribution, and keep its credits with the sample. Generated recordings and renders are ignored by default. The approved *Same Way Home* Short Return WAV and MP3 are explicit tracked exceptions.
+
+`listening/` holds local playlists, assembled EPs, and playback receipts. The [listening guide](album-listening.md) names the current editions. The local 17-piece queue uses `docs/album-listening.json` to identify its exact source takes.
+
+`bin/studio` runs the shared listening workflow implemented in `tools/studio/`. Preview runs store frozen sources, manifests and checks beside their audio under `tracks/<name>/renders/studio/`. Track direction and chat-sourced decisions live in `tracks/<name>/docs/studio-state.json` and `studio-decisions.jsonl` where present. [Listening workflow](studio-workflow.md)
 
 ## Historical paths
 
@@ -14,8 +18,4 @@ The old `pieces/`, `samples/`, `renders/`, `recordings/`, and application folder
 
 Historical sample JSON, event traces, plans, and capture evidence retain their original bytes, source hashes, and paths. Resolve those paths through the migration map when inspecting an old experiment. Do not interpret an old source hash as verification of the refactored source. New captures record the new paths and hashes.
 
-The long former root README is preserved as [production notes](../tracks/same-way-home/docs/production-notes.md), with links adjusted to the new locations. It includes earlier arrangement states as well as credits and setup details; use the current score and track README for the active version.
-
-## Concurrent Open Windows work
-
-Open Windows was composed in another chat during this refactor. Its latest source and tests now use `tracks/open-windows/score.scd` and the shared `instruments/` paths; its renders also live with the track. Temporary compatibility links were removed after that transition. The old `pieces/` folder retains only pre-existing editor lock files.
+The long former root README is preserved as [production notes](../tracks/same-way-home/docs/production-notes.md), with links adjusted to the new locations. It includes earlier arrangement states as well as credits and setup details. Use the current score and track README for the active version.
